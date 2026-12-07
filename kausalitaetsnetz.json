@@ -6905,7 +6905,7 @@
         "de": "Offen: Wie endet der Krieg?"
       },
       "detail": {
-        "de": "Stand 7. Dezember 2026 ist der Krieg nicht beendet. Russland hält rund ein Fünftel der Ukraine, kommt am Boden nicht mehr voran und verstärkt den Luftkrieg; verhandelt wird ohne Ergebnis. Dieser Knoten ist keine Tatsache, sondern ein Wegweiser: Die sechs Szenarien dahinter beschreiben mögliche Fortgänge, jeweils mit den Signalen, an denen man sie erkennt. Die Gewichte sind eine Einschätzung vom 20. November 2026 — sie ergeben zusammen 100 Prozent und ändern sich mit der Lage."
+        "de": "Stand 7. Dezember 2026 ist der Krieg nicht beendet. Russland hält rund ein Fünftel der Ukraine, kommt am Boden nicht mehr voran und verstärkt den Luftkrieg; verhandelt wird ohne Ergebnis. Dieser Knoten ist keine Tatsache, sondern ein Wegweiser: Die sechs Szenarien dahinter beschreiben mögliche Fortgänge, jeweils mit den Signalen, an denen man sie erkennt. Die Gewichte sind eine grobe Einschätzung vom 20. November 2026, auf Fünferschritte gerundet: Sie zeigen die Reihenfolge, keine Messung, ergeben zusammen 100 Prozent und ändern sich mit der Lage."
       },
       "tags": [
         "szenario",
@@ -6959,7 +6959,7 @@
       ],
       "art": "szenario",
       "stand": "2026-11-20",
-      "p": 23
+      "p": 25
     },
     {
       "id": "sz_abnutzung",
@@ -6983,7 +6983,7 @@
       ],
       "art": "szenario",
       "stand": "2026-11-20",
-      "p": 17
+      "p": 15
     },
     {
       "id": "sz_russische_bedingungen",
@@ -7004,7 +7004,7 @@
       ],
       "art": "szenario",
       "stand": "2026-11-20",
-      "p": 13
+      "p": 15
     },
     {
       "id": "sz_regimebruch",
@@ -7025,7 +7025,7 @@
       ],
       "art": "szenario",
       "stand": "2026-11-20",
-      "p": 12
+      "p": 10
     },
     {
       "id": "sz_eskalation",
@@ -11955,7 +11955,7 @@
       "target": "sz_vermitteltes_einfrieren",
       "type": "indirekt",
       "why": {
-        "de": "Gewicht rund 23 Prozent: Waffenruhe an der Kontaktlinie mit europäischen Garantien."
+        "de": "Gewicht rund 25 Prozent: Waffenruhe an der Kontaktlinie mit europäischen Garantien."
       },
       "certainty": "offen"
     },
@@ -11964,7 +11964,7 @@
       "target": "sz_abnutzung",
       "type": "indirekt",
       "why": {
-        "de": "Gewicht rund 17 Prozent: Keine Seite bricht, der Krieg geht weiter."
+        "de": "Gewicht rund 15 Prozent: Keine Seite bricht, der Krieg geht weiter."
       },
       "certainty": "offen"
     },
@@ -11973,7 +11973,7 @@
       "target": "sz_russische_bedingungen",
       "type": "indirekt",
       "why": {
-        "de": "Gewicht rund 13 Prozent: Kiew muss unter Druck Moskaus Bedingungen annehmen."
+        "de": "Gewicht rund 15 Prozent: Kiew muss unter Druck Moskaus Bedingungen annehmen."
       },
       "certainty": "offen"
     },
@@ -11982,7 +11982,7 @@
       "target": "sz_regimebruch",
       "type": "indirekt",
       "why": {
-        "de": "Gewicht rund 12 Prozent: Ein Machtwechsel in Moskau beendet den Krieg."
+        "de": "Gewicht rund 10 Prozent: Ein Machtwechsel in Moskau beendet den Krieg."
       },
       "certainty": "offen"
     },
