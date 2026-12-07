@@ -69,6 +69,10 @@ Knoten und Links in `kausalitaetsnetz.json`:
 - `src` (Knoten): Quellen für das **Ereignis** selbst.
 - `src` (Kante, optional): Quellen für die **Kausalbehauptung** — also dafür, dass A zu B beigetragen hat, nicht nur dafür, dass A und B stattfanden.
 - `gegen` (Kante, optional): die wichtigste belegte Gegenposition zur Kausalbehauptung. Wird im Panel unter der Begründung angezeigt.
+- `end_yr` (Knoten, optional): Endjahr bei Ereignissen über mehrere Jahre; das Panel zeigt dann `2014–2022`.
+- `stand` (Knoten, optional): Datum `JJJJ-MM-TT`, bis zu dem ein laufendes Ereignis nachgeführt ist. Das Panel zeigt „Stand: …“.
+- `art: "szenario"` (Knoten, optional): kein Ereignis, sondern ein möglicher Fortgang eines offenen Konflikts. Wird gestrichelt gezeichnet, trägt statt der Jahreszahl „offen“ und zählt nicht zur Jahresspanne im Titel. `yr` legt nur die Lage auf der Zeitachse fest.
+- `p` (Szenario, optional): Gewicht in Prozent — eine Einschätzung, keine Messung. Die Gewichte der Szenarien eines Konflikts ergeben zusammen 100; `stand` nennt das Datum der Einschätzung.
 
 **Wichtigkeit (imp):**
 - `4` = Epochal (strukturell weltverändernd)
@@ -82,8 +86,13 @@ Knoten und Links in `kausalitaetsnetz.json`:
 - `belegt` = Mindestens eine Quelle beschreibt den Zusammenhang ausdrücklich als Ursache und Wirkung (Fachliteratur, Untersuchungsbericht, Qualitätsmedium), und es gibt keine ernsthafte Gegenposition.
 - `plausibel` = Zeitliche Abfolge und ein nachvollziehbarer Mechanismus, aber kein direkter Beleg für den Kausalzusammenhang.
 - `umstritten` = Es gibt eine ernsthafte, belegte Gegenposition. Dann ist `gegen` auszufüllen.
+- `offen` = Verbindung zu einem Szenario: beschreibt, was für oder gegen diesen Fortgang spricht. Wird gestrichelt gezeichnet.
 
-**Fakt und Deutung:** `detail` beschreibt zuerst, was geschah (prüfbare Zahlen, Daten, Namen). Wertungen sind erlaubt, sollen aber als Deutung erkennbar sein.
+**Fakt und Deutung:** `detail` beschreibt zuerst, was geschah (prüfbare Zahlen, Daten, Namen). Wertungen sind erlaubt, sollen aber als Deutung erkennbar sein. Angaben einer Kriegspartei stehen nie als Befund im Text, sondern als ihre Angabe („nach ukrainischen Angaben“, „Zahlen des russischen Finanzministeriums“).
+
+**Szenarien:** Wo ein Konflikt nicht abgeschlossen ist, führt ein Knoten „Offen: …“ zu den möglichen Fortgängen. Jedes Szenario nennt, was dafür und was dagegen spricht und an welchen Signalen man es erkennt. Derzeit ausgearbeitet: der Krieg Russlands gegen die Ukraine (`kriegsende_offen`).
+
+**Schreibweisen:** deutsche Umschrift in den Texten (Nawalny, Prigoschin, Chodorkowski, Hormus). Kennungen (`id`) bleiben unverändert, damit alte Direktlinks gelten.
 
 ---
 
@@ -95,6 +104,22 @@ Jede Ansicht hat eine eigene Adresse; der Knopf „Link kopieren“ im Panel kop
 - `&ursachen=2&folgen=3` — Tiefe der angezeigten Ursachen/Folgen (0–5)
 - `?von=finanzkrise_2008&nach=trump_2016` — Kausalkette zwischen zwei Knoten
 - `&imp=alle` (oder `1`–`4`), `&region=usa`, `&thema=krieg` — Filter
+- `?imp=alle&thema=ukrainekrieg` — der ganze Strang Russland–Ukraine, von 1991 bis zu den Szenarien
+- `?node=kriegsende_offen` — die Szenarien zum Kriegsende
+
+Die Zurück-Taste des Browsers führt zum vorigen Ereignis.
+
+---
+
+## Bedienung
+
+- **Netz:** Ereignis anklicken zeigt Ursachen und Folgen; die Tiefe ist im Panel einstellbar. Die Zeitachse dehnt sich, wo viele Ereignisse liegen.
+- **☰ Liste:** dieselben Ereignisse in zeitlicher Folge — auch mit Tastatur und Vorleseprogramm bedienbar.
+- **⇢ Kette:** kürzester Kausalweg zwischen zwei Ereignissen.
+- **Suche:** Taste `/`; Treffer im Titel stehen vor Treffern im Text, Akzente spielen keine Rolle.
+- **Thema im Panel:** Ein Klick auf ein Thema eines Ereignisses zeigt alle Ereignisse dazu.
+
+D3.js liegt in `vendor/` (ISC-Lizenz, siehe `vendor/D3-LICENSE`); die Seite lädt nichts von fremden Servern.
 
 ---
 
