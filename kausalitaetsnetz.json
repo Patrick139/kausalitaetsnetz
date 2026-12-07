@@ -29,11 +29,12 @@
         "de": "Putin wird Präsident"
       },
       "detail": {
-        "de": "KGB-Offizier übernimmt Russland nach Jelzins Rücktritt. Zentralisierung beginnt sofort. Medien und Oligarchen entmachtet. Tschetschenien-Krieg eskaliert."
+        "de": "Am 31. Dezember 1999 tritt Jelzin zurück und übergibt an seinen Regierungschef, den früheren KGB-Offizier Wladimir Putin; am 26. März 2000 wird er mit rund 53 Prozent zum Präsidenten gewählt. Die Zentralisierung beginnt sofort: Die unabhängigen Fernsehsender kommen unter staatliche Kontrolle, die Oligarchen werden entmachtet, der Tschetschenien-Krieg eskaliert."
       },
       "tags": [
         "geopolitik",
-        "krieg"
+        "krieg",
+        "ukrainekrieg"
       ],
       "src": [
         "https://www.britannica.com/biography/Vladimir-Putin",
@@ -52,7 +53,11 @@
       "detail": {
         "de": "Al-Qaeda tötet fast 3.000 Menschen. Fundamentale Wende in Weltpolitik, Sicherheit und Bürgerrechten. Nichts ist danach wie vorher."
       },
-      "tags": [],
+      "tags": [
+        "terror",
+        "katastrophe",
+        "geopolitik"
+      ],
       "src": [
         "https://www.britannica.com/event/September-11-attacks",
         "https://orf.at/stories/3441457/",
@@ -87,7 +92,10 @@
       "detail": {
         "de": "Die USA greifen nach 9/11 im Oktober 2001 mit Verbündeten an, die NATO übernimmt 2003 die Führung der ISAF-Truppe. Dauert 20 Jahre — rund 2,3 Billionen Dollar — für nichts. Taliban übernehmen 2021 in Tagen."
       },
-      "tags": [],
+      "tags": [
+        "krieg",
+        "geopolitik"
+      ],
       "src": [
         "https://www.britannica.com/event/Afghanistan-War",
         "https://www.cfr.org/timeline/us-war-afghanistan",
@@ -128,7 +136,10 @@
       "detail": {
         "de": "USA und UK ohne UN-Mandat. Keine Massenvernichtungswaffen. Folge: IS, Hunderttausende Tote (eine Studie von 2013 schätzt rund 461.000 bis 2011), Destabilisierung einer ganzen Region für Jahrzehnte."
       },
-      "tags": [],
+      "tags": [
+        "krieg",
+        "geopolitik"
+      ],
       "src": [
         "https://www.bbc.com/news/world-64980565",
         "https://www.cfr.org/articles/remembering-operation-iraqi-freedom",
@@ -203,11 +214,12 @@
         "de": "Putin: Münchner Rede"
       },
       "detail": {
-        "de": "Putin erklärt westliche Ordnung für gescheitert. 'Unipolare Welt ist inakzeptabel.' Rückblickend: Kriegsankündigung auf Raten."
+        "de": "Am 10. Februar 2007 greift Putin auf der Münchner Sicherheitskonferenz die USA und die NATO-Erweiterung frontal an und erklärt die westliche Ordnung für gescheitert: Eine „unipolare Welt“ sei inakzeptabel. Rückblickend: Kriegsankündigung auf Raten."
       },
       "tags": [
         "geopolitik",
-        "krieg"
+        "krieg",
+        "ukrainekrieg"
       ],
       "src": [
         "https://securityconference.org/en/publications/books/selected-key-speeches-volume-i/2000-2009/speech-vladimir-putin-2007/",
@@ -247,11 +259,12 @@
         "de": "Russland greift Georgien an"
       },
       "detail": {
-        "de": "Erster russischer Angriffskrieg in Europa. NATO reagiert nicht. Putin testet westliche Entschlossenheit — und findet sie mangelhaft."
+        "de": "Vom 7. bis 12. August 2008 führen Russland und Georgien Krieg um Südossetien. Russische Truppen stoßen bis ins georgische Kernland vor; danach erkennt Moskau Südossetien und Abchasien als Staaten an und stationiert dort dauerhaft Truppen. Erster russischer Angriffskrieg in Europa. Die NATO reagiert nicht. Putin testet westliche Entschlossenheit — und findet sie mangelhaft."
       },
       "tags": [
         "geopolitik",
-        "krieg"
+        "krieg",
+        "ukrainekrieg"
       ],
       "src": [
         "https://www.britannica.com/place/Georgia/Independent-Georgia",
@@ -375,11 +388,12 @@
         "de": "Russland annektiert Krim"
       },
       "detail": {
-        "de": "Erste Annexion europäischen Territoriums seit 1945. Westliche Sanktionen bleiben begrenzt. Putin zieht Schluss: der Westen handelt nicht."
+        "de": "Ende Februar 2014 besetzen russische Soldaten ohne Hoheitszeichen Parlament, Flughäfen und Kasernen der Krim. Am 16. März folgt eine Abstimmung unter Besatzung, am 18. März die Aufnahme in die Russische Föderation. Erste Annexion europäischen Territoriums seit 1945. Die UN-Generalversammlung erklärt sie für ungültig, westliche Sanktionen bleiben begrenzt. Putin zieht den Schluss: Der Westen handelt nicht."
       },
       "tags": [
         "geopolitik",
-        "krieg"
+        "krieg",
+        "ukrainekrieg"
       ],
       "src": [
         "https://www.britannica.com/topic/Ukraine-crisis",
@@ -522,17 +536,19 @@
         "de": "Russland invadiert Ukraine"
       },
       "detail": {
-        "de": "Größter Angriffskrieg in Europa seit 1945. Kiew hält. NATO-Allianz hält. Russlands strategischer Fehler — aber Krieg dauert an."
+        "de": "Am 24. Februar 2022 greift Russland die Ukraine von Norden, Osten und Süden an — der größte Angriffskrieg in Europa seit 1945. Der Plan, Kiew in wenigen Tagen zu nehmen, scheitert: Die Regierung bleibt, das Land hält stand, die NATO rückt zusammen und wächst. Russland besetzt rund ein Fünftel der Ukraine, Millionen Menschen fliehen, auf beiden Seiten zusammen gibt es über eine Million Tote und Verwundete. Russlands strategischer Fehler — aber der Krieg dauert an, Stand Dezember 2026 im fünften Winter."
       },
       "tags": [
         "geopolitik",
-        "krieg"
+        "krieg",
+        "ukrainekrieg"
       ],
       "src": [
         "https://www.bbc.com/news/av/world-europe-64750155",
         "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine",
         "https://www.bbc.com/newsround/av/68130904"
-      ]
+      ],
+      "stand": "2026-12-07"
     },
     {
       "id": "energiekrise_2022",
@@ -547,7 +563,8 @@
         "de": "Europa zu 40% von russischem Gas abhängig. Preisexplosion. Teuerungswelle trifft Mittelschicht. Populismus profitiert."
       },
       "tags": [
-        "politik"
+        "politik",
+        "ukrainekrieg"
       ],
       "src": [
         "https://www.brookings.edu/articles/europes-messy-russian-gas-divorce/",
@@ -632,7 +649,11 @@
       "detail": {
         "de": "AfD, Tommy Robinson, Reform UK. Vier Regierungschefs verurteilen ihn an einem Tag. Privatmann mit mehr politischem Einfluss als manche Regierung."
       },
-      "tags": []
+      "tags": [
+        "politik",
+        "konzern",
+        "technologie"
+      ]
     },
     {
       "id": "orban_abgewaehlt",
@@ -666,7 +687,11 @@
       "detail": {
         "de": "SARS-CoV-2 tötet offiziell 7 Millionen, real weit mehr. Globaler Lockdown, Wirtschaftseinbruch, Staatsverschuldung auf Rekordhoch. Größte gesellschaftliche Zäsur seit dem Zweiten Weltkrieg."
       },
-      "tags": [],
+      "tags": [
+        "gesundheit",
+        "katastrophe",
+        "gesellschaft"
+      ],
       "src": [
         "https://www.cdc.gov/museum/timeline/covid19.html",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC7569573/",
@@ -685,7 +710,10 @@
       "detail": {
         "de": "Staaten pumpen über 16 Billionen Dollar in die Wirtschaft. Inflationsdruck aufgebaut. Grundstein für die Teuerungswelle 2022–2023 gelegt."
       },
-      "tags": []
+      "tags": [
+        "wirtschaft",
+        "staat"
+      ]
     },
     {
       "id": "mrna_impfstoff",
@@ -715,7 +743,10 @@
       "detail": {
         "de": "Remote Work normalisiert sich dauerhaft. Innenstädte verlieren Pendler, Vorstädte boomen. Digitale Infrastruktur wird strategische Priorität weltweit."
       },
-      "tags": []
+      "tags": [
+        "gesellschaft",
+        "wirtschaft"
+      ]
     },
     {
       "id": "cambridge_analytica",
@@ -934,10 +965,10 @@
       "r": "iran",
       "imp": 3,
       "short": {
-        "de": "Iran-Krieg: USA/Israel, Hormuz-Blockade"
+        "de": "Iran-Krieg: USA/Israel, Hormus-Blockade"
       },
       "detail": {
-        "de": "USA und Israel greifen am 28. Februar 2026 Irans Nuklear- und Militärinfrastruktur an, Revolutionsführer Ali Khamenei wird getötet. Iran schließt die Straße von Hormuz — rund ein Fünftel des weltweiten Ölverbrauchs. Ölpreisschock. Waffenruhe ab 7. April, US-Seeblockade iranischer Häfen, im Juni ein von Pakistan vermitteltes Interimsabkommen mit Wiederöffnung der Meerenge. Beendet ist der Konflikt nicht: Stand September 2026 werfen sich beide Seiten Verstöße vor, Atomprogramm, Hormuz und Sanktionen sind ungelöst."
+        "de": "USA und Israel greifen am 28. Februar 2026 Irans Nuklear- und Militärinfrastruktur an, Revolutionsführer Ali Khamenei wird getötet. Iran schließt die Straße von Hormus — rund ein Fünftel des weltweiten Ölverbrauchs. Ölpreisschock. Waffenruhe ab 7. April, US-Seeblockade iranischer Häfen, im Juni ein von Pakistan vermitteltes Interimsabkommen mit Wiederöffnung der Meerenge. Beendet ist der Konflikt nicht. Stand Dezember 2026 ist die Meerenge erneut weitgehend blockiert: Mitte November zählte der Internationale Währungsfonds zwei Durchfahrten am Tag statt 85 vor dem Krieg; Anfang Dezember melden beide Seiten Seeminen und brennende Tanker, ihre Angaben widersprechen einander. Atomprogramm, Hormus und Sanktionen sind ungelöst."
       },
       "tags": [
         "krieg",
@@ -945,8 +976,12 @@
       ],
       "src": [
         "https://www.cfr.org/global-conflict-tracker/conflict/confrontation-between-united-states-and-iran",
-        "https://www.aljazeera.com/economy/2026/3/3/shutdown-of-hormuz-strait-raises-fears-of-soaring-oil-prices"
-      ]
+        "https://www.aljazeera.com/economy/2026/3/3/shutdown-of-hormuz-strait-raises-fears-of-soaring-oil-prices",
+        "https://www.stuttgarter-zeitung.de/politik/strasse-von-hormus-vier-tanker-laut-iran-in-brand-geraten-79829830.html",
+        "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
+        "https://straits.live/briefs/2026-11-20"
+      ],
+      "stand": "2026-12-07"
     },
     {
       "id": "iran_waffenstillstand",
@@ -958,7 +993,7 @@
         "de": "Waffenstillstand April 2026"
       },
       "detail": {
-        "de": "Nach internationalem Druck — vor allem aus Peking — einigen sich USA und Iran auf Waffenstillstand (April 7, verlängert 21. April). Hormuz wieder offen. Nuklearprogramm wird Verhandlungssache."
+        "de": "Nach internationalem Druck — vor allem aus Peking — einigen sich USA und Iran auf Waffenstillstand (April 7, verlängert 21. April). Hormus wieder offen. Nuklearprogramm wird Verhandlungssache."
       },
       "tags": [
         "krieg",
@@ -1013,7 +1048,11 @@
       "detail": {
         "de": "Drei Wochen vor der Ukraine-Invasion erklären Xi und Putin eine Partnerschaft 'ohne Grenzen'. China liefert keine Waffen — gibt aber wirtschaftlichen Rückhalt der westliche Sanktionen abpuffert."
       },
-      "tags": [],
+      "tags": [
+        "geopolitik",
+        "vertrag",
+        "ukrainekrieg"
+      ],
       "src": [
         "https://www.aljazeera.com/news/2022/2/4/chinas-xi-to-meet-russias-putin-ahead-of-olympics-opening-rites",
         "https://www.rferl.org/a/ukraine-russia-eu-sanctions-leyen/31686228.html"
@@ -1031,7 +1070,10 @@
       "detail": {
         "de": "Handelsdeal-Verhandlungen nach Zoll-Eskalation — 90-Tage Pause vereinbart. Strukturelle Spannungen ungelöst, Taiwan-Frage vertagt. Erste direkte Machtdemonstration des neuen bipolaren Systems."
       },
-      "tags": []
+      "tags": [
+        "geopolitik",
+        "wirtschaft"
+      ]
     },
     {
       "id": "khashoggi_2018",
@@ -1079,7 +1121,9 @@
       "detail": {
         "de": "Energiekrise plus COVID-Geldflut plus Lieferkettenchaos: Inflation auf 40-Jahres-Hoch. EZB und Fed erhöhen Zinsen aggressiv. Mittelschicht-Kaufkraft erodiert. Immobilienmärkte global eingefroren."
       },
-      "tags": [],
+      "tags": [
+        "wirtschaft"
+      ],
       "src": [
         "https://www.imf.org/en/Publications/WEO/Issues/2022/10/11/world-economic-outlook-october-2022",
         "https://www.aljazeera.com/economy/2022/7/13/bbus-inflation-jumps-9-1-in-june-higher-than-forecast"
@@ -1089,7 +1133,7 @@
       "id": "ukraine_gegenoffensive",
       "yr": 2023,
       "end_yr": null,
-      "r": "russland",
+      "r": "ukraine",
       "imp": 2,
       "short": {
         "de": "Ukraine-Gegenoffensive scheitert"
@@ -1099,7 +1143,8 @@
       },
       "tags": [
         "geopolitik",
-        "krieg"
+        "krieg",
+        "ukrainekrieg"
       ]
     },
     {
@@ -1134,7 +1179,11 @@
       "detail": {
         "de": "Erdbeben und Tsunami zerstören japanisches AKW. Drei Kernschmelzen. Deutschland beschließt Atomausstieg in Wochen. Energiepolitik global neu verhandelt — mit direkter Linie zur Abhängigkeit von russischem Gas."
       },
-      "tags": [],
+      "tags": [
+        "katastrophe",
+        "energie",
+        "technologie"
+      ],
       "src": [
         "https://www.britannica.com/event/Fukushima-accident",
         "https://www.world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident.aspx"
@@ -1275,7 +1324,10 @@
       "detail": {
         "de": "US-Abzug nach 20 Jahren endet in chaotischer Flucht vom Kabul-Flughafen. Taliban übernehmen in Tagen. 2.400 US-Soldaten, rund 2,3 Billionen Dollar, 20 Jahre — für nichts. Westen verliert Glaubwürdigkeit als Ordnungsmacht."
       },
-      "tags": [],
+      "tags": [
+        "krieg",
+        "geopolitik"
+      ],
       "src": [
         "https://www.cfr.org/timeline/us-war-afghanistan",
         "https://www.aljazeera.com/news/2021/8/30/us-completes-afghanistan-withdrawal-as-final-flight-leaves-kabul",
@@ -1289,7 +1341,7 @@
       "r": "russland",
       "imp": 3,
       "short": {
-        "de": "Navalny verhaftet und vergiftet"
+        "de": "Nawalny verhaftet und vergiftet"
       },
       "detail": {
         "de": "Erkrankt im August 2020 auf einem Inlandsflug in Russland an einer Nowitschok-Vergiftung, überlebt nach Behandlung in Berlin — fliegt freiwillig zurück nach Russland, wird sofort verhaftet. Organisationen verboten. 2024 stirbt er in Haft. Putin eliminiert letzten glaubwürdigen Oppositionsführer."
@@ -1316,7 +1368,8 @@
         "de": "Deutschlands Kanzler erklärt historischen Bruch: 100-Milliarden-Sondervermögen für Bundeswehr. NATO-Ziel 2% wird plötzlich real. Europa begreift: 30 Jahre Friedensillusion sind vorbei."
       },
       "tags": [
-        "politik"
+        "politik",
+        "ukrainekrieg"
       ],
       "src": [
         "https://www.bundesregierung.de/breg-en/news/policy-statement-by-olaf-scholz-chancellor-of-the-federal-republic-of-germany-and-member-of-the-german-bundestag-27-february-2022-in-berlin-2008378",
@@ -1351,7 +1404,10 @@
       "detail": {
         "de": "Erster Ausbruch eines neuartigen Coronavirus. China verzögert Informationen. WHO kämpft mit nationalen Egoismen. Trockenlauf für COVID — Warnungen werden nicht gehört."
       },
-      "tags": []
+      "tags": [
+        "gesundheit",
+        "katastrophe"
+      ]
     },
     {
       "id": "tsunami_2004",
@@ -1365,7 +1421,10 @@
       "detail": {
         "de": "Stärkste Erdbebenkatastrophe der modernen Geschichte. 14 Länder betroffen, 230.000 Tote. Erste globale Sofort-Katastrophenhilfe via Internet. Frühwarnsysteme global ausgebaut."
       },
-      "tags": []
+      "tags": [
+        "katastrophe",
+        "umwelt"
+      ]
     },
     {
       "id": "roe_wade_2022",
@@ -1390,14 +1449,15 @@
       "r": "russland",
       "imp": 2,
       "short": {
-        "de": "Prigozhin-Aufstand gegen Putin"
+        "de": "Prigoschin-Aufstand gegen Putin"
       },
       "detail": {
-        "de": "Wagner-Chef marschiert auf Moskau — und stoppt nach 24 Stunden. Erster bewaffnete Herausforderung Putins von innen. Zwei Monate später stirbt Prigozhin im Flugzeugabsturz. Putin demonstriert: Verrat hat einen Preis."
+        "de": "Am 23./24. Juni 2023 marschiert Wagner-Chef Jewgeni Prigoschin mit seinen Söldnern auf Moskau — und stoppt nach 24 Stunden. Erste bewaffnete Herausforderung Putins von innen. Zwei Monate später stirbt Prigoschin bei einem Flugzeugabsturz. Putin demonstriert: Verrat hat einen Preis."
       },
       "tags": [
         "geopolitik",
-        "krieg"
+        "krieg",
+        "ukrainekrieg"
       ]
     },
     {
@@ -1445,7 +1505,8 @@
         "de": "Nach Ukraine-Invasion und Trump-Wahlsieg erhöhen alle EU-Staaten Verteidigungsbudgets. Deutschland bricht Schuldenbremse. Europäische Rüstungsindustrie boomt. Strategische Autonomie wird erstmals ernstgemeint."
       },
       "tags": [
-        "politik"
+        "politik",
+        "ukrainekrieg"
       ]
     },
     {
@@ -2581,7 +2642,7 @@
       "id": "solidarnosc_1980",
       "yr": 1980,
       "end_yr": null,
-      "r": "russland",
+      "r": "eu",
       "imp": 2,
       "short": {
         "de": "Solidarność gegründet in Polen"
@@ -2645,7 +2706,7 @@
       "id": "runder_tisch_polen_1989",
       "yr": 1989,
       "end_yr": null,
-      "r": "russland",
+      "r": "eu",
       "imp": 2,
       "short": {
         "de": "Runder Tisch in Polen — Erste freie Teilwahl"
@@ -2733,7 +2794,8 @@
       "tags": [
         "politik",
         "katastrophe",
-        "geopolitik"
+        "geopolitik",
+        "ukrainekrieg"
       ],
       "src": [
         "https://www.britannica.com/event/the-collapse-of-the-Soviet-Union",
@@ -2811,7 +2873,8 @@
       },
       "tags": [
         "krieg",
-        "geopolitik"
+        "geopolitik",
+        "ukrainekrieg"
       ]
     },
     {
@@ -3095,7 +3158,8 @@
       },
       "tags": [
         "vertrag",
-        "geopolitik"
+        "geopolitik",
+        "ukrainekrieg"
       ]
     },
     {
@@ -4933,7 +4997,7 @@
       "r": "russland",
       "imp": 2,
       "short": {
-        "de": "Khodorkowski verhaftet — Oligarchen unterworfen"
+        "de": "Chodorkowski verhaftet — Oligarchen unterworfen"
       },
       "detail": {
         "de": "Michail Chodorkowski, reichster Russe und Yukos-Eigentümer (größter Ölkonzern), wird Oktober 2003 verhaftet. 2005 zu 9 Jahren Lager verurteilt. Yukos zerschlagen — Vermögenswerte gehen praktisch an Rosneft (Staatskonzern). Lehre an alle Oligarchen: politische Loyalität oder Vernichtung. Beginn der Verstaatlichung des Energiesektors, von dem die russische Staatswirtschaft dauerhaft abhängt. Putin etabliert 'managed democracy' — formal demokratisch, faktisch autoritär."
@@ -4972,7 +5036,7 @@
         "de": "Nawalny stirbt im Lager"
       },
       "detail": {
-        "de": "Alexej Nawalny stirbt am 16. Februar 2024 in der Strafkolonie 'Polarwolf' am Polarkreis. Westliche Regierungen und seine Familie machen Putin verantwortlich. Reiht sich in eine Serie von Toden an prominenten Kritikern: Politkowskaja (Moskau 2006, Schuss am Geburtstag Putins), Litwinenko (Polonium-Vergiftung London 2006), Nemzow (Erschossen am Kreml 2015), Prigozhin (Flugzeugabsturz 2023). Letzter prominenter Oppositionsführer ausgeschaltet — genau einen Monat vor der Putin-Wiederwahl."
+        "de": "Alexej Nawalny stirbt am 16. Februar 2024 in der Strafkolonie 'Polarwolf' am Polarkreis. Westliche Regierungen und seine Familie machen Putin verantwortlich. Reiht sich in eine Serie von Toden an prominenten Kritikern: Politkowskaja (Moskau 2006, Schuss am Geburtstag Putins), Litwinenko (Polonium-Vergiftung London 2006), Nemzow (Erschossen am Kreml 2015), Prigoschin (Flugzeugabsturz 2023). Letzter prominenter Oppositionsführer ausgeschaltet — genau einen Monat vor der Putin-Wiederwahl."
       },
       "tags": [
         "terror",
@@ -5001,7 +5065,7 @@
       "id": "kursk_inkursion_2024",
       "yr": 2024,
       "end_yr": 2025,
-      "r": "russland",
+      "r": "ukraine",
       "imp": 2,
       "short": {
         "de": "Ukrainische Inkursion in Kursk"
@@ -5011,7 +5075,8 @@
       },
       "tags": [
         "krieg",
-        "politik"
+        "politik",
+        "ukrainekrieg"
       ]
     },
     {
@@ -5028,7 +5093,8 @@
       },
       "tags": [
         "wirtschaft",
-        "geopolitik"
+        "geopolitik",
+        "ukrainekrieg"
       ]
     },
     {
@@ -6400,6 +6466,587 @@
         "https://um.fi/finland-and-nato",
         "https://www.armscontrol.org/act/2024-04/news-briefs/sweden-joins-nato"
       ]
+    },
+    {
+      "id": "us_hilfe_blockade_2024",
+      "yr": 2024,
+      "end_yr": null,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "US-Kongress blockiert Ukraine-Hilfe"
+      },
+      "detail": {
+        "de": "Ab Herbst 2023 blockieren Trump-nahe Republikaner im Repräsentantenhaus neue Hilfen für die Ukraine. Sechs Monate lang kommt fast nichts mehr: An der Front fehlt Artilleriemunition, im Februar 2024 fällt Awdijiwka. Erst am 20. April 2024 lenkt Sprecher Mike Johnson ein, der Kongress gibt rund 61 Milliarden Dollar frei. Die Lücke kostet die Ukraine Gelände und Menschen — und zeigt Europa wie Moskau, dass die Hilfe aus Washington von der amerikanischen Innenpolitik abhängt."
+      },
+      "tags": [
+        "politik",
+        "krieg",
+        "geopolitik",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://orf.at/stories/3355036/",
+        "https://orf.at/stories/3355340/"
+      ]
+    },
+    {
+      "id": "nordkorea_russland_2024",
+      "yr": 2024,
+      "end_yr": null,
+      "r": "russland",
+      "imp": 2,
+      "short": {
+        "de": "Nordkoreanische Soldaten kämpfen für Russland"
+      },
+      "detail": {
+        "de": "Am 19. Juni 2024 unterzeichnen Putin und Kim Jong Un in Pjöngjang einen Beistandspakt. Nordkorea liefert bereits Artilleriemunition und Raketen in großem Umfang; ab Oktober 2024 schickt es Soldaten — nach Angaben der Ukraine, Südkoreas und der USA mehr als 10.000. Sie kämpfen im russischen Gebiet Kursk gegen die dort eingedrungenen ukrainischen Truppen. Im April 2025 bestätigen Moskau und Pjöngjang den Einsatz. Erstmals kämpft die Armee eines Drittstaats in diesem Krieg — auf russischer Seite. Deutung: Wer Soldaten aus Nordkorea braucht, hat ein Personalproblem."
+      },
+      "tags": [
+        "krieg",
+        "geopolitik",
+        "vertrag",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://orf.at/stories/3375806/",
+        "https://www.zdfheute.de/politik/ausland/nordkorea-truppen-ukraine-krieg-russland-100.html"
+      ]
+    },
+    {
+      "id": "oval_office_2025",
+      "yr": 2025,
+      "end_yr": null,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "Eklat im Weißen Haus: USA stoppen Militärhilfe"
+      },
+      "detail": {
+        "de": "Am 28. Februar 2025 soll Selenskyj im Weißen Haus ein Abkommen über ukrainische Rohstoffe unterschreiben. Vor laufenden Kameras werfen ihm Trump und Vizepräsident Vance Undankbarkeit und Respektlosigkeit vor; Selenskyj muss das Haus ohne Unterschrift verlassen. Drei Tage später setzen die USA die gesamte Militärhilfe aus. Der Kreml begrüßt den Schritt. Das Rohstoffabkommen wird Ende April doch unterzeichnet, die Lieferungen laufen wieder an. Deutung: Seit diesem Tag tritt Washington als Vermittler mit eigenen Geschäftsinteressen auf, nicht mehr als Verbündeter der Ukraine."
+      },
+      "tags": [
+        "geopolitik",
+        "politik",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://orf.at/stories/3386342/",
+        "https://orf.at/stories/3386601/",
+        "https://www.zdfheute.de/politik/ausland/usa-militaerhilfe-stopp-ukraine-krieg-russland-100.html"
+      ]
+    },
+    {
+      "id": "alaska_2025",
+      "yr": 2025,
+      "end_yr": null,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "Alaska-Gipfel: Trump empfängt Putin"
+      },
+      "detail": {
+        "de": "Am 15. August 2025 empfängt Trump Putin auf einem Luftwaffenstützpunkt in Anchorage mit rotem Teppich — das erste Treffen seit sieben Jahren und Putins Rückkehr auf die Weltbühne trotz Haftbefehl des Internationalen Strafgerichtshofs. Nach knapp drei Stunden gibt es kein Ergebnis. Die zuvor angedrohten schweren Konsequenzen für den Fall, dass Putin keiner Waffenruhe zustimmt, bleiben aus; Trump verlangt danach statt einer Waffenruhe gleich ein Friedensabkommen — Putins Linie. Russland gewinnt Zeit, Bodenkrieg und Luftangriffe gehen weiter."
+      },
+      "tags": [
+        "geopolitik",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://orf.at/stories/3402675/",
+        "https://www.srf.ch/news/international/trump-trifft-putin-in-alaska-keine-einigung-keine-details-keine-waffenruhe",
+        "https://www.zdfheute.de/politik/deutschland/trump-putin-gipfel-merz-analyse-100.html"
+      ]
+    },
+    {
+      "id": "koalition_der_willigen",
+      "yr": 2025,
+      "end_yr": 2026,
+      "r": "eu",
+      "imp": 2,
+      "short": {
+        "de": "Koalition der Willigen: Europas Garantien"
+      },
+      "detail": {
+        "de": "Nach dem Eklat im Weißen Haus schließen sich ab März 2025 unter Führung Großbritanniens und Frankreichs die Unterstützer der Ukraine zusammen, um einen künftigen Waffenstillstand selbst abzusichern. Am 6. Jänner 2026 verabschieden 35 Staaten in Paris gemeinsam mit der Ukraine und den USA die „Erklärung von Paris“: Überwachung der Waffenruhe, weitere Aufrüstung der ukrainischen Armee, eine multinationale Truppe zu Land, zur See und in der Luft, bindende Zusagen für den Fall eines neuen Angriffs. Im November 2026 beschließt die Koalition in Berlin die Truppe; Deutschland, Frankreich, Großbritannien, Italien und Polen verhandeln für Europa. Moskau lehnt europäische Soldaten in der Ukraine ab. Solange es keine Waffenruhe gibt, bleibt alles Papier."
+      },
+      "tags": [
+        "geopolitik",
+        "vertrag",
+        "krieg",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://www.elysee.fr/en/emmanuel-macron/2026/01/06/robust-security-guarantees-for-a-solid-and-lasting-peace-in-ukraine",
+        "https://www.bundesregierung.de/breg-de/aktuelles/pressekonferenz-koalition-der-willigen-2401806",
+        "https://www.bundesregierung.de/breg-de/aktuelles/koalition-der-willigen-in-berlin-2461162"
+      ],
+      "stand": "2026-12-07"
+    },
+    {
+      "id": "friedensplan_2025",
+      "yr": 2025,
+      "end_yr": null,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "28-Punkte-Plan: Frieden nach Moskaus Wunschliste"
+      },
+      "detail": {
+        "de": "Im November 2025 wird ein Plan mit 28 Punkten bekannt, den Trumps Gesandter Witkoff und Putins Unterhändler Dmitrijew ohne die Ukraine und ohne Europa aufgesetzt haben: der gesamte Donbas an Russland, auch die Teile, die die Ukraine hält; kleinere Armee, kein NATO-Beitritt. Trump setzt Kiew eine Frist von einer Woche. Europäische Regierungen legen einen Gegenentwurf vor; in Genf kürzen Ukrainer und Amerikaner den Text am 23. November auf 19 Punkte und klammern Gebiete und NATO aus. In Moskau findet die geänderte Fassung keine Zustimmung. Der Kern des Streits ist seither derselbe: Russland verlangt Land, das es nicht erobert hat."
+      },
+      "tags": [
+        "geopolitik",
+        "vertrag",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://orf.at/stories/3412322/",
+        "https://www.zdfheute.de/politik/ausland/us-friedensplan-europa-ukraine-krieg-russland-100.html",
+        "https://www.profil.at/ausland/das-geschaeft-mit-dem-frieden-wie-trumps-freunde-um-die-ukraine-feilschen-wirkoff-kushner/403107129"
+      ]
+    },
+    {
+      "id": "eu_kredit_2025",
+      "yr": 2025,
+      "end_yr": null,
+      "r": "eu",
+      "imp": 2,
+      "short": {
+        "de": "EU finanziert die Ukraine: 90 Milliarden"
+      },
+      "detail": {
+        "de": "Beim Gipfel am 18./19. Dezember 2025 will die EU die eingefrorenen russischen Zentralbankgelder für ein „Reparationsdarlehen“ an die Ukraine nutzen. Belgien, wo der Großteil liegt, verweigert sich aus Sorge vor Klagen und Vergeltung. Der Ausweg: ein zinsloser Kredit über 90 Milliarden Euro für 2026 und 2027, finanziert über gemeinsame EU-Schulden und getragen von 25 der 27 Staaten. Die russischen Gelder bleiben eingefroren und dienen als Sicherheit für die Rückzahlung. Im April 2026 wird das Paket endgültig beschlossen. Damit ist die Ukraine bis Ende 2027 finanziert — ohne die USA."
+      },
+      "tags": [
+        "wirtschaft",
+        "politik",
+        "geopolitik",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://orf.at/stories/3414861/",
+        "https://data.consilium.europa.eu/doc/document/ST-26-2025-INIT/de/pdf",
+        "https://www.mpg.de/25928053/frozen-assets-schwierige-kompromissfindung-im-europaischen-rat"
+      ]
+    },
+    {
+      "id": "kriegswirtschaft_russland",
+      "yr": 2022,
+      "end_yr": null,
+      "r": "russland",
+      "imp": 3,
+      "short": {
+        "de": "Russland stellt auf Kriegswirtschaft um"
+      },
+      "detail": {
+        "de": "Nach den Sanktionen richtet Russland Haushalt und Industrie auf den Krieg aus. Für 2027 sind 17,1 Billionen Rubel für Verteidigung geplant, 35 Prozent aller Staatsausgaben. Das Wachstum der ersten Kriegsjahre kam aus Rüstungsaufträgen und Sold; der Preis sind Inflation, ein Leitzins von zeitweise 21 Prozent und Arbeitskräftemangel. 2026 stammen nur noch 19 Prozent der Einnahmen aus Öl und Gas, die Mehrwertsteuer wurde auf 22 Prozent erhöht. Die flüssige Reserve des Nationalen Wohlstandsfonds ist von 113,5 Milliarden Dollar vor dem Krieg auf rund 3,6 Billionen Rubel geschrumpft — beim laufenden Defizit Geld für wenige Monate (Zahlen des russischen Finanzministeriums). Deutung: Der Staat besteuert seine eigenen Kriegsausgaben. Endet der Krieg, bricht dieser Kreislauf ein — ein Grund, weiterzurüsten."
+      },
+      "tags": [
+        "wirtschaft",
+        "krieg",
+        "staat",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://carnegieendowment.org/russia-eurasia/politika/2026/09/russia-budget-war-overview",
+        "https://www.osw.waw.pl/en/node/33640?page=50",
+        "https://sanctions.kse.ua/?p=13306"
+      ],
+      "stand": "2026-11-20"
+    },
+    {
+      "id": "luftkrieg_energie",
+      "yr": 2022,
+      "end_yr": null,
+      "r": "ukraine",
+      "imp": 2,
+      "short": {
+        "de": "Russlands Luftkrieg gegen Städte und Stromnetz"
+      },
+      "detail": {
+        "de": "Seit Oktober 2022 greift Russland mit Raketen und Drohnen gezielt Kraftwerke, Umspannwerke und Wohnviertel an — jeden Winter mit dem Ziel, das Land unbewohnbar zu machen. Im Jänner 2026 ruft Kiew den Notstand im Energiesektor aus. In der Nacht auf den 14. Mai 2026 folgt der bis dahin größte Luftangriff des Krieges. Am 7. November 2026 feuert Russland 36 ballistische Raketen ab, von denen die Ukraine mangels Abfangraketen nur vier abwehrt; Anfang Dezember trifft es Kiew drei Tage in Folge am helllichten Tag. Das Institute for the Study of War (ISW) urteilt: Die Bombardierung hat die Infrastruktur schwer beschädigt, die Verteidigung an der Front aber nicht geschwächt."
+      },
+      "tags": [
+        "krieg",
+        "energie",
+        "katastrophe",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://www.reuters.com/world/europe/ukrainian-capital-kyiv-under-massive-russian-attack-mayor-says-2026-05-14/",
+        "https://www.latintimes.com/russian-strikes-kyiv-energy-infrastructure-dnipro-bridge-601033",
+        "https://www.kyivpost.com/post/92026",
+        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026",
+        "https://en.wikipedia.org/wiki/2026_in_Ukraine"
+      ],
+      "stand": "2026-12-07"
+    },
+    {
+      "id": "tiefschlag_kampagne",
+      "yr": 2024,
+      "end_yr": null,
+      "r": "ukraine",
+      "imp": 2,
+      "short": {
+        "de": "Ukrainische Schläge tief in Russland"
+      },
+      "detail": {
+        "de": "Seit Anfang 2024 greift die Ukraine mit eigenen Langstreckendrohnen und Raketen Raffinerien, Häfen, Flugplätze und Rüstungswerke tief in Russland an — Waffen, über deren Einsatz kein Verbündeter mitentscheidet. Am 1. Juni 2025 trifft die Operation „Spinnennetz“ strategische Bomber auf mehreren Stützpunkten. 2026 wird jede der 20 größten russischen Raffinerien mindestens einmal getroffen (Angabe des ukrainischen Geheimdienstes); bis zu 40 Prozent der Raffineriekapazität fallen aus, Benzin und Diesel werden in Russland knapp. Im November 2026 zerstören Angriffe den Straßenteil der Krimbrücke und Brücken der Nachschubstraße M-14. Deutung: Die Kampagne trifft den Krieg dort, wo er bezahlt und versorgt wird."
+      },
+      "tags": [
+        "krieg",
+        "energie",
+        "technologie",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026",
+        "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine",
+        "https://www.aljazeera.com/news/2026/11/6/in-ukraine-russias-territorial-gains-dwindle-as-its-diesel-goes-unsold"
+      ],
+      "stand": "2026-12-07"
+    },
+    {
+      "id": "drapatyj_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "ukraine",
+      "imp": 1,
+      "short": {
+        "de": "Ukraine tauscht Armeeführung aus"
+      },
+      "detail": {
+        "de": "Im Juli 2026 baut Selenskyj unter dem Druck landesweiter Proteste Regierung und Armeeführung um: Die Regierungschefin tritt zurück, am 21. Juli löst General Mychajlo Drapatyj den Oberbefehlshaber Syrskyj ab. Drapatyj ersetzt Kommandeure und ordnet die Fronttruppen neu. Im Dezember erklärt er, der russische Vormarsch im Donbas sei weitgehend gestoppt und die eigenen Verluste an Gefallenen und Vermissten seien seit dem Sommer um ein Viertel gesunken (eigene Angabe)."
+      },
+      "tags": [
+        "krieg",
+        "politik",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://en.wikipedia.org/wiki/2026_in_Ukraine",
+        "https://www.deccanherald.com/world/rest-of-world/ukraine-cut-troop-losses-by-a-quarter-while-holding-back-russia-commander-says-4244659"
+      ]
+    },
+    {
+      "id": "waffenruhen_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "ukraine",
+      "imp": 1,
+      "short": {
+        "de": "Kurze Waffenruhen ohne Folgen"
+      },
+      "detail": {
+        "de": "Zweimal schweigen 2026 kurz die Waffen: 32 Stunden zum orthodoxen Osterfest ab 11. April und drei Tage vom 9. bis 11. Mai, verkündet von Trump. Beide Seiten werfen einander Verstöße vor, die Ukraine zählt zu Ostern 469. In der Nacht auf den 14. Mai folgt der bis dahin größte russische Luftangriff des Krieges. Die Feuerpausen zeigen, dass eine Waffenruhe technisch möglich ist — und dass ihr nichts folgt, solange Moskau an seinen Forderungen festhält."
+      },
+      "tags": [
+        "krieg",
+        "vertrag",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://www.aljazeera.com/news/2026/4/11/russia-ukraine-orthodox-easter-ceasefire-begins",
+        "https://www.theguardian.com/world/2026/apr/13/ukraine-war-briefing-easter-truce-expires-as-both-sides-accuse-the-other-of-violations",
+        "https://en.wikipedia.org/wiki/Decree_374/2026"
+      ]
+    },
+    {
+      "id": "trilaterale_gespraeche_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "global",
+      "imp": 2,
+      "short": {
+        "de": "Gespräche zu dritt: Abu Dhabi und Genf"
+      },
+      "detail": {
+        "de": "2026 sitzen Russland, die Ukraine und die USA erstmals seit 2022 an einem Tisch: am 23./24. Jänner und 4./5. Februar in Abu Dhabi, am 17./18. Februar in Genf. Dann reißt der Faden für fast neun Monate. Am 10./11. November folgt eine vierte Runde in Abu Dhabi: Vereinbart wird ein großer Gefangenenaustausch, sonst nichts. Der Kern bleibt ungelöst — Russland verlangt den Rückzug der Ukraine aus dem Rest des Gebiets Donezk und lehnt europäische Truppen ab, Kiew verlangt belastbare Garantien. Anfang Dezember 2026 beraten Trumps Gesandte in Washington mit den Sicherheitsberatern Deutschlands, Frankreichs und Großbritanniens; die EU lockert ihre Bedingungen für Gespräche mit Moskau. Der Chef des US-Auslandsgeheimdienstes CIA erwartet ernsthafte russische Verhandlungen frühestens im Frühjahr 2027."
+      },
+      "tags": [
+        "geopolitik",
+        "vertrag",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://www.aljazeera.com/news/2026/2/18/russia-ukraine-talks-all-the-mediation-efforts-and-where-they-stand",
+        "https://euronews.com/2026/01/24/abu-dhabi-hosts-russia-ukraine-peace-talks-with-territorial-issues-a-priority",
+        "https://meduza.io/en/feature/2026/11/13/three-days-of-ukraine-peace-talks-from-abu-dhabi-to-moscow-to-dublin-who-met-with-whom-and-what-did-they-actually-agree-on",
+        "https://de.euronews.com/2026/12/07/europa-eu-bedingung-ukraine-krieg-russland",
+        "https://www.dawn.com/news/2049541/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief"
+      ],
+      "stand": "2026-12-07"
+    },
+    {
+      "id": "starshield_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "USA drosseln Satellitenverbindung der Ukraine"
+      },
+      "detail": {
+        "de": "Die ukrainische Armee hängt an den Satelliten von Elon Musks SpaceX — zivil über Starlink, militärisch über Starshield. Im Februar 2026 schaltet SpaceX in der Ukraine alle nicht eigens freigegebenen Starlink-Geräte ab. Vom 14. bis 24. Oktober und erneut ab 12. November wird Starshield über den besetzten Gebieten gedrosselt: Abfangdrohnen verlieren die Verbindung, Angriffe auf russischen Nachschub brechen ein. Laut Reuters hat das Weiße Haus die Drosselung angeordnet. Die EU räumt ein, dass sie Starlink kurzfristig nicht ersetzen kann. Deutung: Ein US-Konzern und das Weiße Haus entscheiden, ob ukrainische Drohnen fliegen — und setzen das als Druckmittel gegen Kiew ein."
+      },
+      "tags": [
+        "technologie",
+        "konzern",
+        "geopolitik",
+        "krieg",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://www.pravda.com.ua/eng/news/2026/10/16/8058254/",
+        "https://aljazeera.com/news/2026/11/16/why-starshield-limits-are-hurting-ukraine-against-jet-powered-drones",
+        "https://en.wikipedia.org/wiki/2026_in_Ukraine"
+      ],
+      "stand": "2026-11-20"
+    },
+    {
+      "id": "front_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "ukraine",
+      "imp": 3,
+      "short": {
+        "de": "2026: Russlands Offensive läuft sich fest"
+      },
+      "detail": {
+        "de": "2025 eroberte Russland noch rund 5.600 Quadratkilometer. Von Jänner bis Oktober 2026 sind es netto 117 — die Ukraine gewinnt bei Lyman, Kupjansk und an anderen Abschnitten mehr als 1.000 Quadratkilometer zurück, im September und Oktober verliert Russland unter dem Strich Gebiet. Für November zählt das Institute for the Study of War (ISW) keinen einzigen taktisch bedeutsamen russischen Gewinn und die höchsten russischen Monatsverluste des Krieges; nach ukrainischen Angaben liegen sie seit Juli über 40.000 Mann im Monat und damit über der Rekrutierung. Russland hält weiter rund ein Fünftel der Ukraine. Am Boden kommt es nicht mehr voran — und verlegt den Krieg in die Luft."
+      },
+      "tags": [
+        "krieg",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026",
+        "https://www.aljazeera.com/news/2026/11/6/in-ukraine-russias-territorial-gains-dwindle-as-its-diesel-goes-unsold",
+        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-1-2026",
+        "https://www.deccanherald.com/world/rest-of-world/ukraine-cut-troop-losses-by-a-quarter-while-holding-back-russia-commander-says-4244659"
+      ],
+      "stand": "2026-12-07"
+    },
+    {
+      "id": "krimbruecke_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "ukraine",
+      "imp": 1,
+      "short": {
+        "de": "Krimbrücke: Straßenbogen stürzt ein"
+      },
+      "detail": {
+        "de": "In mehreren Nächten Mitte November 2026 greift die Ukraine die Brücke über die Straße von Kertsch an. Am 17. November stürzt ein Straßenbogen ein, die Fahrbahn liegt im Wasser; der ukrainische Geheimdienst SBU veröffentlicht das Video. Ob Züge noch fahren, ist offen — Russland meldet eingleisigen Betrieb, bestätigt ist das nicht. Die Reparatur dauert nach Einschätzung von Fachleuten ein Jahr oder länger. Die Brücke, 2018 von Putin persönlich eröffnet, war Nachschubweg und Sinnbild der Annexion zugleich."
+      },
+      "tags": [
+        "krieg",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://www.tagesspiegel.de/internationales/angriff-auf-putins-prestigeprojekt-ukraine-bringt-krim-brucke-teilweise-zum-einsturz--krisensitzung-einberufen-16292941.html",
+        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-17-2026",
+        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026"
+      ]
+    },
+    {
+      "id": "shenzhen_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "china",
+      "imp": 2,
+      "short": {
+        "de": "Shenzhen: Trump, Xi und Putin ohne Ergebnis"
+      },
+      "detail": {
+        "de": "Beim APEC-Gipfel in Shenzhen treffen am 19. November 2026 Trump, Xi und Putin für 80 Minuten zu dritt zusammen. Die gemeinsame „Erklärung zum Frieden“ nennt strategische Stabilität, UN-Reform, Öllieferungen und die Ablehnung des Internationalen Strafgerichtshofs — die Ukraine und der Iran kommen nicht vor, eine Waffenruhe wird nicht vereinbart. Das Protokoll zeigt die Rangordnung: Xi empfängt Trump am Flugzeug, Putin wird von der Nummer fünf der Partei abgeholt und beim Bankett abseits gesetzt. Deutung: China stellt das Verhältnis zu Washington über das zu Moskau. Es hilft Putin nicht zu einem Abschluss — drängt ihn aber auch nicht zum Ende."
+      },
+      "tags": [
+        "geopolitik",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://meduza.io/en/feature/2026/11/18/four-ways-china-treated-trump-and-putin-differently-at-the-apec-summit-in-shenzhen",
+        "https://www.euronews.com/2026/11/19/us-and-china-want-to-help-end-ukraine-war-trump-says-ahead-of-trilateral-with-russia",
+        "https://www.scmp.com/news/china/diplomacy/article/3374831/putin-gets-highest-level-airport-welcome-shenzhen-he-arrives-apec"
+      ]
+    },
+    {
+      "id": "eskalation_europa_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "eu",
+      "imp": 2,
+      "short": {
+        "de": "Russische Geschosse treffen Botschaften und Polen"
+      },
+      "detail": {
+        "de": "In der Nacht auf den 19. November 2026 schlägt bei einem russischen Angriff auf Kiew ein Geschoss unmittelbar vor der österreichischen Botschaft ein; in derselben Nacht wird die niederländische Botschaft beschädigt, zwei Tage zuvor das österreichische Honorarkonsulat in Dnipro. Wien und Den Haag bestellen die russischen Botschafter ein; die russische Botschaft in Wien schiebt die Verantwortung Österreich zu. In der Nacht auf den 20. November stürzen drei russische Flugkörper auf polnischem Gebiet ab, laut Warschau wahrscheinlich zwei Marschflugkörper und eine Drohne. Verletzt wird niemand. Polen spricht von einer weiteren Provokation."
+      },
+      "tags": [
+        "krieg",
+        "geopolitik",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://orf.at/stories/3448702/",
+        "https://www.sn.at/politik/weltpolitik/russischer-angriff-beschaedigt-oesterreichs-botschaft-in-kiew-art-685038",
+        "https://www.handelsblatt.com/politik/international/polen-drei-russische-flugobjekte-abgestuerzt/100271566.html"
+      ]
+    },
+    {
+      "id": "kriegsende_offen",
+      "yr": 2027,
+      "end_yr": null,
+      "r": "ukraine",
+      "imp": 3,
+      "short": {
+        "de": "Offen: Wie endet der Krieg?"
+      },
+      "detail": {
+        "de": "Stand 7. Dezember 2026 ist der Krieg nicht beendet. Russland hält rund ein Fünftel der Ukraine, kommt am Boden nicht mehr voran und verstärkt den Luftkrieg; verhandelt wird ohne Ergebnis. Dieser Knoten ist keine Tatsache, sondern ein Wegweiser: Die sechs Szenarien dahinter beschreiben mögliche Fortgänge, jeweils mit den Signalen, an denen man sie erkennt. Die Gewichte sind eine Einschätzung vom 20. November 2026 — sie ergeben zusammen 100 Prozent und ändern sich mit der Lage."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026",
+        "https://www.dawn.com/news/2049541/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief"
+      ],
+      "art": "szenario",
+      "stand": "2026-11-20"
+    },
+    {
+      "id": "sz_erzwungenes_einfrieren",
+      "yr": 2027,
+      "end_yr": null,
+      "r": "ukraine",
+      "imp": 2,
+      "short": {
+        "de": "Szenario: Russland friert ein, weil es muss"
+      },
+      "detail": {
+        "de": "Russland friert den Krieg von sich aus ein, weil Geld oder Soldaten nicht mehr reichen. Dafür spricht: Die Bodenoffensive ist erschöpft, die Verluste liegen seit Juli 2026 über der Rekrutierung, die flüssige Reserve des Wohlstandsfonds deckt das laufende Defizit nur noch für Monate. Dagegen: In Rubel kann der Staat weiterzahlen, eine neue Mobilmachung bleibt möglich, die Forderungen des Kremls sind unverändert. Signale: russisches Öl über ein Quartal unter 55 Dollar, Defizit über Plan, eine Mobilmachung, weitere Monate ohne Geländegewinn."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "ukrainekrieg"
+      ],
+      "art": "szenario",
+      "stand": "2026-11-20",
+      "p": 25
+    },
+    {
+      "id": "sz_vermitteltes_einfrieren",
+      "yr": 2027,
+      "end_yr": null,
+      "r": "ukraine",
+      "imp": 2,
+      "short": {
+        "de": "Szenario: Vermitteltes Einfrieren an der Front"
+      },
+      "detail": {
+        "de": "Unter Vermittlung der USA wird der Krieg entlang der Kontaktlinie eingefroren: Waffenruhe, schrittweise Lockerung der Sanktionen, europäische Truppen und Garantien für die Ukraine; die Gebietsfrage bleibt rechtlich offen. Dafür spricht: Der Gesprächsfaden besteht, Europa sitzt inzwischen mit am Tisch, die Garantien liegen ausformuliert vor. Dagegen: Moskau lehnt europäische Truppen ab und verlangt weiter das ganze Gebiet Donezk. Signale: eine Gesprächsrunde mit den Europäern, ein Dokument, das die Kontaktlinie nennt, ein Gefangenenaustausch, der wie vereinbart abläuft."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "ukrainekrieg"
+      ],
+      "art": "szenario",
+      "stand": "2026-11-20",
+      "p": 23
+    },
+    {
+      "id": "sz_abnutzung",
+      "yr": 2027,
+      "end_yr": null,
+      "r": "ukraine",
+      "imp": 2,
+      "short": {
+        "de": "Szenario: Der Krieg läuft zäh weiter"
+      },
+      "detail": {
+        "de": "Keine Seite bricht, keine gibt nach: Der Krieg geht 2027 und darüber hinaus als Abnutzungskrieg weiter — wenig Bewegung an der Front, russische Luftangriffe auf Städte und Kraftwerke, ukrainische Schläge auf Raffinerien. Dafür spricht die Lage Ende 2026: Der Chef der CIA erwartet ernsthafte russische Verhandlungen frühestens im Frühjahr 2027, die Ukraine ist bis Ende 2027 finanziert. Dagegen: Beide Seiten nähern sich Grenzen — Russland bei Soldaten und Reserven, die Ukraine bei der Luftverteidigung."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://www.dawn.com/news/2049541/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief"
+      ],
+      "art": "szenario",
+      "stand": "2026-11-20",
+      "p": 17
+    },
+    {
+      "id": "sz_russische_bedingungen",
+      "yr": 2027,
+      "end_yr": null,
+      "r": "ukraine",
+      "imp": 2,
+      "short": {
+        "de": "Szenario: Einfrieren zu Moskaus Bedingungen"
+      },
+      "detail": {
+        "de": "Kiew nimmt unter Druck an, was es bisher ablehnt: Neutralität, faktische Abtretung besetzter und noch gehaltener Gebiete, schwache Garantien. Die Hebel dafür liegen in Washington — Abfangraketen, Satellitenverbindung, Aufklärung. Dafür spricht: Das Weiße Haus hat diese Hebel 2025 und 2026 bereits gegen Kiew eingesetzt. Dagegen: Die Ukraine hält die Front, Europa finanziert sie. Signale: ausbleibende Lieferungen für die Luftverteidigung, wochenlange Stromausfälle in den Großstädten, ein EU-Gipfel ohne Geld für die Zeit nach 2027."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "ukrainekrieg"
+      ],
+      "art": "szenario",
+      "stand": "2026-11-20",
+      "p": 13
+    },
+    {
+      "id": "sz_regimebruch",
+      "yr": 2027,
+      "end_yr": null,
+      "r": "ukraine",
+      "imp": 2,
+      "short": {
+        "de": "Szenario: Bruch im russischen Regime"
+      },
+      "detail": {
+        "de": "Ein Auslöser — Niederlage, Geldnot, Mobilmachung, Putins Ausfall — setzt eine Kette in Gang, an deren Ende eine neue Führung den Krieg beendet. Dafür spricht wenig Sichtbares: Die Zustimmung zu Putin sinkt in Umfragen seit Anfang 2026, und der Prigoschin-Aufstand zeigte 2023, wie dünn die Loyalität sein kann. Dagegen: Ein Riss in der Elite oder im Sicherheitsapparat ist nicht zu erkennen. Offen ist auch, ob ein Nachfolger den Krieg tatsächlich beenden würde."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "ukrainekrieg"
+      ],
+      "art": "szenario",
+      "stand": "2026-11-20",
+      "p": 12
+    },
+    {
+      "id": "sz_eskalation",
+      "yr": 2027,
+      "end_yr": null,
+      "r": "ukraine",
+      "imp": 2,
+      "short": {
+        "de": "Szenario: Russland weitet den Krieg aus"
+      },
+      "detail": {
+        "de": "Russland weitet den Krieg aus, statt ihn zu beenden — gegen NATO-Gebiet oder mit neuen Waffen. Die Treffer auf Botschaften in Kiew und die Flugkörper über Polen im November 2026 gehen in diese Richtung. Frühere Tiefpunkte der Zustimmung zu Putin gingen 2014 und 2022 einer Eskalation nach außen voraus. Eine Eskalation beendet den Krieg nicht, sie verlängert ihn. Signale: Treffer auf NATO-Gebiet oder auf diplomatische Vertretungen mit Toten."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "ukrainekrieg"
+      ],
+      "art": "szenario",
+      "stand": "2026-11-20",
+      "p": 10
     }
   ],
   "links": [
@@ -6871,15 +7518,6 @@
       "certainty": "plausibel"
     },
     {
-      "source": "ukraine_2022",
-      "target": "hitzewelle_2022",
-      "type": "indirekt",
-      "why": {
-        "de": "Energiekrise durch Ukraine-Krieg trieb kurzfristig Kohle-Rückkehr an — das verschärfte Klima-Druck zusätzlich."
-      },
-      "certainty": "plausibel"
-    },
-    {
       "source": "finanzkrise_2008",
       "target": "fpoe_2024",
       "type": "indirekt",
@@ -6903,15 +7541,6 @@
       "type": "indirekt",
       "why": {
         "de": "Haider normalisierte Rechtspopulismus in Österreich salonfähig — Kickl baut auf diesem kulturellen Fundament."
-      },
-      "certainty": "plausibel"
-    },
-    {
-      "source": "fpoe_2024",
-      "target": "orban_abgewaehlt",
-      "type": "indirekt",
-      "why": {
-        "de": "Ungarns Demonstration dass autoritäre Populisten gestürzt werden können war Rückenwind für österreichische Anti-FPÖ-Mobilisierung."
       },
       "certainty": "plausibel"
     },
@@ -6965,7 +7594,7 @@
       "target": "iran_waffenstillstand",
       "type": "direkt",
       "why": {
-        "de": "Sechs Wochen Hormuz-Krise und Ölpreisschock zwangen beide Seiten an den Verhandlungstisch — China vermittelte."
+        "de": "Sechs Wochen Hormus-Krise und Ölpreisschock zwangen beide Seiten an den Verhandlungstisch — China vermittelte."
       },
       "certainty": "plausibel"
     },
@@ -7217,7 +7846,7 @@
       "target": "ukraine_2022",
       "type": "indirekt",
       "why": {
-        "de": "Navalnys Ausschaltung 2021 zeigte Putins innenpolitische Handlungsfreiheit — keine Opposition, kein Gegengewicht zur Ukraine-Entscheidung."
+        "de": "Nawalnys Ausschaltung 2021 zeigte Putins innenpolitische Handlungsfreiheit — keine Opposition, kein Gegengewicht zur Ukraine-Entscheidung."
       },
       "certainty": "plausibel"
     },
@@ -9553,7 +10182,7 @@
       "target": "prigozhin_2023",
       "type": "direkt",
       "why": {
-        "de": "Prigozhin-Aufstand war direkte Folge der gescheiterten Wagner-Strategie in der Ukraine — Konflikt mit dem Verteidigungsministerium um Munition und Kontrolle eskalierte zum Marsch auf Moskau."
+        "de": "Prigoschin-Aufstand war direkte Folge der gescheiterten Wagner-Strategie in der Ukraine — Konflikt mit dem Verteidigungsministerium um Munition und Kontrolle eskalierte zum Marsch auf Moskau."
       },
       "certainty": "belegt"
     },
@@ -10933,6 +11562,600 @@
         "de": "Um eine zweite Mobilmachung zu vermeiden, stützte sich der Kreml auf Wagner und dessen Sträflinge — und machte Prigoschin damit mächtig genug für den Aufstand."
       },
       "certainty": "plausibel"
+    },
+    {
+      "source": "ukraine_gegenoffensive",
+      "target": "us_hilfe_blockade_2024",
+      "type": "indirekt",
+      "why": {
+        "de": "Das Ausbleiben eines Durchbruchs 2023 gab den Gegnern weiterer Hilfe im US-Kongress ihr stärkstes Argument: Das Geld bringe keinen Sieg."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "us_hilfe_blockade_2024",
+      "target": "europa_ruestung",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Sechs Monate ohne amerikanische Lieferungen zeigten den Europäern, dass sie die Ukraine und sich selbst notfalls allein versorgen müssen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "us_hilfe_blockade_2024",
+      "target": "eu_kredit_2025",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Erfahrung der Blockade ist der Hintergrund, vor dem die EU die Finanzierung der Ukraine für zwei Jahre im Voraus und ohne Washington sicherte."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "kursk_inkursion_2024",
+      "target": "nordkorea_russland_2024",
+      "type": "direkt",
+      "why": {
+        "de": "Die nordkoreanischen Soldaten wurden eingesetzt, um die ukrainischen Truppen aus dem Gebiet Kursk zu vertreiben."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "mobilmachung_annexion_2022",
+      "target": "nordkorea_russland_2024",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Mobilmachung von 2022 hatte Hunderttausende außer Landes getrieben. Um eine zweite zu vermeiden, holte sich der Kreml Soldaten von außen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "trump_2024",
+      "target": "oval_office_2025",
+      "type": "direkt",
+      "why": {
+        "de": "Mit Trumps Amtsantritt wurde die Ukraine-Hilfe vom Bündnisversprechen zur Verhandlungsmasse."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "oval_office_2025",
+      "target": "koalition_der_willigen",
+      "type": "direkt",
+      "why": {
+        "de": "Zwei Tage nach dem Eklat rief der britische Premier Starmer in London die Koalition der Willigen aus — als Antwort auf den drohenden Ausfall der USA."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "oval_office_2025",
+      "target": "europa_ruestung",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Der Stopp der US-Militärhilfe machte aus der europäischen Aufrüstung eine Frage von Wochen statt Jahren."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "trump_2024",
+      "target": "alaska_2025",
+      "type": "direkt",
+      "why": {
+        "de": "Trump hatte versprochen, den Krieg schnell zu beenden — und setzte dafür auf das direkte Gespräch mit Putin, an der Ukraine und Europa vorbei."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "alaska_2025",
+      "target": "rosneft_sanktionen_2025",
+      "type": "indirekt",
+      "why": {
+        "de": "Als auf den Gipfel keine russische Bewegung folgte, verhängte Trump zwei Monate später Sanktionen gegen die beiden größten russischen Ölkonzerne."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "alaska_2025",
+      "target": "friedensplan_2025",
+      "type": "indirekt",
+      "why": {
+        "de": "Der direkte Draht zwischen Trumps und Putins Unterhändlern, in Alaska geknüpft, brachte drei Monate später den 28-Punkte-Plan hervor."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "mobilmachung_annexion_2022",
+      "target": "friedensplan_2025",
+      "type": "indirekt",
+      "why": {
+        "de": "Weil die vier Gebiete seit 2022 in der russischen Verfassung stehen, verlangt der Plan auch die von der Ukraine gehaltenen Teile des Donbas."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "istanbul_2022",
+      "target": "friedensplan_2025",
+      "type": "indirekt",
+      "why": {
+        "de": "Neutralität, kleinere Armee, kein NATO-Beitritt: Die russischen Forderungen von Istanbul kehren im Plan von 2025 wieder."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "friedensplan_2025",
+      "target": "trilaterale_gespraeche_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Aus dem Streit um den Plan wurden Verhandlungen: Auf Genf und Berlin folgten ab Jänner 2026 die Gespräche zu dritt."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "friedensplan_2025",
+      "target": "eu_kredit_2025",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Vom Plan ausgeschlossen, sicherten die Europäer vier Wochen später wenigstens das Geld — und damit die Möglichkeit Kiews, Nein zu sagen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "sanktionen_2022",
+      "target": "eu_kredit_2025",
+      "type": "direkt",
+      "why": {
+        "de": "Die 2022 eingefrorenen Zentralbankgelder sind die Sicherheit, auf die sich der EU-Kredit stützt."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.mpg.de/25928053/frozen-assets-schwierige-kompromissfindung-im-europaischen-rat"
+      ]
+    },
+    {
+      "source": "sanktionen_2022",
+      "target": "energiekrise_2022",
+      "type": "direkt",
+      "why": {
+        "de": "Auf die Sanktionen antwortete Moskau mit der Drosselung und schließlich dem Stopp der Gaslieferungen nach Europa."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "sanktionen_2022",
+      "target": "kriegswirtschaft_russland",
+      "type": "direkt",
+      "why": {
+        "de": "Vom westlichen Kapital und Markt abgeschnitten, lenkte der Staat Geld und Industrie in die Rüstung."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "mobilmachung_annexion_2022",
+      "target": "kriegswirtschaft_russland",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Mit der Mobilmachung wurde aus der „Sonderoperation“ ein langer Krieg, der Soldaten, Sold und Waffen in großer Zahl verlangt."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "kriegswirtschaft_russland",
+      "target": "tiefschlag_kampagne",
+      "type": "indirekt",
+      "why": {
+        "de": "Weil der Krieg aus Öl und Rüstungswerken bezahlt und versorgt wird, nahm die Ukraine genau diese Anlagen ins Visier."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "kriegswirtschaft_russland",
+      "target": "front_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Russland wirbt seine Soldaten mit Geld an. 2026 reichen Prämien und Sold nicht mehr, um die Verluste zu ersetzen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "ukraine_2022",
+      "target": "luftkrieg_energie",
+      "type": "direkt",
+      "why": {
+        "de": "Als der schnelle Sieg ausblieb, ging Russland dazu über, die Lebensgrundlagen des Landes zu zerstören."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "charkiw_cherson_2022",
+      "target": "luftkrieg_energie",
+      "type": "direkt",
+      "why": {
+        "de": "Die Angriffe auf das Stromnetz begannen im Oktober 2022, wenige Wochen nach den Niederlagen bei Charkiw — als Ersatz für Erfolge an der Front."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "luftkrieg_energie",
+      "target": "tiefschlag_kampagne",
+      "type": "indirekt",
+      "why": {
+        "de": "Auf die Zerstörung des eigenen Energiesystems antwortete die Ukraine mit Angriffen auf die russische Öl- und Treibstoffversorgung."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "luftkrieg_energie",
+      "target": "eskalation_europa_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Die Treffer an den Botschaften fielen in die schwersten Angriffswellen auf Kiew; Russland nahm sie mindestens in Kauf."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "ukraine_gegenoffensive",
+      "target": "tiefschlag_kampagne",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach dem gescheiterten Durchbruch von 2023 verlegte die Ukraine ihre Offensive dorthin, wo keine Minenfelder liegen: ins russische Hinterland."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "tiefschlag_kampagne",
+      "target": "krimbruecke_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Der Einsturz war nach ukrainischen Angaben Teil einer mehrwöchigen Operation gegen die Nachschubwege auf die Krim."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "krim_2014",
+      "target": "krimbruecke_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Die Brücke wurde nach der Annexion gebaut, um die Krim ohne Landverbindung an Russland anzubinden."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "tiefschlag_kampagne",
+      "target": "front_2026",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Nach Einschätzung des ISW bremsen die Schläge auf Brücken, Depots und Treibstoff den russischen Vormarsch."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026"
+      ]
+    },
+    {
+      "source": "drapatyj_2026",
+      "target": "front_2026",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Der neue Oberbefehlshaber verstärkte gezielt die bedrohten Abschnitte im Donbas und tauschte Kommandeure aus."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "eu_kredit_2025",
+      "target": "front_2026",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Mit gesicherter Finanzierung konnte die Ukraine 2026 Sold, Drohnen und Munition bezahlen, obwohl aus Washington kaum noch Geld kam."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "trump_2024",
+      "target": "starshield_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Laut Reuters wies das Weiße Haus das Pentagon an, den Dienst für das ukrainische Militär zu drosseln."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.pravda.com.ua/eng/news/2026/10/16/8058254/"
+      ]
+    },
+    {
+      "source": "trilaterale_gespraeche_2026",
+      "target": "waffenruhen_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Die kurzen Feuerpausen waren das Einzige, was die Gesprächsrunden des Frühjahrs sichtbar hervorbrachten."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "xi_putin_2022",
+      "target": "shenzhen_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Vier Jahre nach der „grenzenlosen Freundschaft“ ist Russland von China abhängig — und Peking zeigt es öffentlich."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "trump_xi_2026",
+      "target": "shenzhen_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Nach der Einigung im Handelsstreit vom Mai wurde der APEC-Gipfel zur Bühne des neuen Verhältnisses zwischen Washington und Peking — mit Putin als Drittem."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "europa_ruestung",
+      "target": "koalition_der_willigen",
+      "type": "indirekt",
+      "why": {
+        "de": "Erst mit wachsenden eigenen Mitteln konnten die Europäer anbieten, einen Waffenstillstand selbst abzusichern."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "budapester_memorandum_1994",
+      "target": "koalition_der_willigen",
+      "type": "indirekt",
+      "why": {
+        "de": "Weil die Zusagen von 1994 nichts wert waren, verlangt Kiew Truppen und bindende Verpflichtungen statt Erklärungen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "minsk_2015",
+      "target": "koalition_der_willigen",
+      "type": "indirekt",
+      "why": {
+        "de": "Minsk war ein Waffenstillstand ohne jemanden, der ihn durchsetzt. Die multinationale Truppe soll genau diese Lücke schließen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "ukraine_2022",
+      "target": "kriegsende_offen",
+      "type": "direkt",
+      "why": {
+        "de": "Der Krieg dauert im fünften Winter an. Wie er endet, ist offen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "front_2026",
+      "target": "kriegsende_offen",
+      "type": "direkt",
+      "why": {
+        "de": "Seit Russland am Boden nicht mehr vorankommt, stellt sich die Frage nach dem Ende neu — für beide Seiten."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "trilaterale_gespraeche_2026",
+      "target": "kriegsende_offen",
+      "type": "direkt",
+      "why": {
+        "de": "Es wird verhandelt, aber ohne Ergebnis: Die Gespräche sind der Ort, an dem sich ein Ende zuerst zeigen würde."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "kriegsende_offen",
+      "target": "sz_erzwungenes_einfrieren",
+      "type": "indirekt",
+      "why": {
+        "de": "Gewicht rund 25 Prozent: Russland gehen Geld oder Soldaten aus."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "kriegsende_offen",
+      "target": "sz_vermitteltes_einfrieren",
+      "type": "indirekt",
+      "why": {
+        "de": "Gewicht rund 23 Prozent: Waffenruhe an der Kontaktlinie mit europäischen Garantien."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "kriegsende_offen",
+      "target": "sz_abnutzung",
+      "type": "indirekt",
+      "why": {
+        "de": "Gewicht rund 17 Prozent: Keine Seite bricht, der Krieg geht weiter."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "kriegsende_offen",
+      "target": "sz_russische_bedingungen",
+      "type": "indirekt",
+      "why": {
+        "de": "Gewicht rund 13 Prozent: Kiew muss unter Druck Moskaus Bedingungen annehmen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "kriegsende_offen",
+      "target": "sz_regimebruch",
+      "type": "indirekt",
+      "why": {
+        "de": "Gewicht rund 12 Prozent: Ein Machtwechsel in Moskau beendet den Krieg."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "kriegsende_offen",
+      "target": "sz_eskalation",
+      "type": "indirekt",
+      "why": {
+        "de": "Gewicht rund 10 Prozent: Russland weitet den Krieg aus."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "kriegswirtschaft_russland",
+      "target": "sz_erzwungenes_einfrieren",
+      "type": "direkt",
+      "why": {
+        "de": "Ist die flüssige Reserve aufgebraucht, bleiben Schulden bei den eigenen Banken, Notenpresse oder Kürzungen — jede Wahl erhöht den Druck, den Krieg anzuhalten."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "front_2026",
+      "target": "sz_erzwungenes_einfrieren",
+      "type": "direkt",
+      "why": {
+        "de": "Verluste über der Rekrutierung lassen sich nur durch eine Mobilmachung ausgleichen — oder durch ein Ende der Angriffe."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "tiefschlag_kampagne",
+      "target": "sz_erzwungenes_einfrieren",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Jede getroffene Raffinerie und Brücke verteuert den Krieg und verkürzt die Zeit, die Russland ihn durchhält."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "rosneft_sanktionen_2025",
+      "target": "sz_erzwungenes_einfrieren",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Die Sanktionen gegen die Ölkonzerne drücken auf die Einnahmen, aus denen der Krieg mitbezahlt wird."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "iran_usa_2026",
+      "target": "sz_erzwungenes_einfrieren",
+      "type": "indirekt",
+      "why": {
+        "de": "Wirkt derzeit dagegen: Solange die Straße von Hormus blockiert ist, stützt der hohe Ölpreis den russischen Haushalt. Öffnet sie sich, fällt diese Stütze weg."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "trilaterale_gespraeche_2026",
+      "target": "sz_vermitteltes_einfrieren",
+      "type": "direkt",
+      "why": {
+        "de": "Das Format für eine vermittelte Waffenruhe besteht. Was fehlt, ist die russische Bereitschaft, an der Kontaktlinie haltzumachen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "koalition_der_willigen",
+      "target": "sz_vermitteltes_einfrieren",
+      "type": "indirekt",
+      "why": {
+        "de": "Truppe und Garantien liegen bereit — sie machen ein Einfrieren für Kiew annehmbar und für Moskau schwerer zu brechen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "friedensplan_2025",
+      "target": "sz_russische_bedingungen",
+      "type": "indirekt",
+      "why": {
+        "de": "Der 28-Punkte-Plan zeigt, wie ein Abschluss zu russischen Bedingungen aussähe — und dass Washington ihn mitgetragen hätte."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "starshield_2026",
+      "target": "sz_russische_bedingungen",
+      "type": "direkt",
+      "why": {
+        "de": "Wer die Satellitenverbindung drosseln kann, kann Kiew an den Tisch zwingen. 2026 wurde dieser Hebel benutzt."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "luftkrieg_energie",
+      "target": "sz_russische_bedingungen",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Fällt die Luftverteidigung aus und bleibt der Strom über Wochen weg, wächst der Druck auf Kiew, auch schlechte Bedingungen anzunehmen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "shenzhen_2026",
+      "target": "sz_abnutzung",
+      "type": "indirekt",
+      "why": {
+        "de": "Wenn selbst ein Treffen der drei Großmächte keine Waffenruhe bringt, spricht das für ein Weiterlaufen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "eu_kredit_2025",
+      "target": "sz_abnutzung",
+      "type": "indirekt",
+      "why": {
+        "de": "Mit Geld bis Ende 2027 kann die Ukraine den Krieg fortsetzen — sie muss nicht aus Geldnot abschließen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "waffenruhen_2026",
+      "target": "sz_abnutzung",
+      "type": "indirekt",
+      "why": {
+        "de": "Zwei Feuerpausen ohne Folgen zeigen das Muster: Unterbrechung ja, Ende nein."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "prigozhin_2023",
+      "target": "sz_regimebruch",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Aufstand von 2023 ist der einzige Hinweis darauf, wie ein Bruch von innen aussehen könnte — und wie schnell Putin ihn damals eindämmte."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "kriegswirtschaft_russland",
+      "target": "sz_regimebruch",
+      "type": "indirekt",
+      "why": {
+        "de": "Inflation, Kürzungen oder eine Mobilmachung treffen die Bevölkerung und die Eliten, die bisher vom Krieg verschont blieben."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "eskalation_europa_2026",
+      "target": "sz_eskalation",
+      "type": "direkt",
+      "why": {
+        "de": "Treffer auf Botschaften von EU-Staaten und Flugkörper über Polen sind die Vorstufe: Druck auf Europa statt Abschluss."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "nordkorea_russland_2024",
+      "target": "sz_eskalation",
+      "type": "indirekt",
+      "why": {
+        "de": "Mit Nordkoreas Soldaten hat Russland den Krieg bereits einmal über die beiden Kriegsparteien hinaus ausgeweitet."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "apec_1989",
+      "target": "shenzhen_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Das 1989 gegründete Forum ist der Rahmen, in dem sich die Staatschefs der Pazifikanrainer jährlich treffen — 2026 mit Trump, Xi und Putin an einem Tisch."
+      },
+      "certainty": "belegt"
     }
   ]
 }
