@@ -19,7 +19,7 @@
 ║   vollständig, neutral, trocken. Schule. Lehrbuch. Wikipedia.        ║
 ║   Das ist das falsche Format für das falsche Medium.                 ║
 ║                                                                      ║
-║   Dieses Tool zeigt Geschichte als das was sie ist: ein Netz         ║
+║   Dieses Tool zeigt Geschichte als das, was sie ist: ein Netz        ║
 ║   von Ursachen und Folgen. Kein Ereignis existiert isoliert.         ║
 ║   Der Irak-Krieg 2003 und Trump 2016 hängen zusammen.               ║
 ║   Die Finanzkrise 2008 und der Brexit 2016 hängen zusammen.         ║
@@ -576,7 +576,7 @@ h1 em { color: #4a9eff; font-style: normal; }
 
 /* ── Lesbarkeit: größere Schrift, mehr Kontrast (Fließtext mindestens 4,5:1) ── */
 .fb { font-size: 0.72rem; padding: 0.3rem 0.6rem; color: #8ea2c0; border-color: #2a3850; }
-.dd-label { font-size: 0.6rem; color: #6f86a8; }
+.dd-label { font-size: 0.68rem; color: #7d93b3; }
 .dd-item { font-size: 0.78rem; padding: 0.45rem 0.8rem; color: #a9b8cf; }
 .dd-count { font-size: 0.66rem; color: #8296b4; }
 .icon-btn { font-size: 0.75rem; padding: 0.3rem 0.65rem; color: #8ea2c0; border-color: #2a3850; }
@@ -654,7 +654,7 @@ button:focus-visible, input:focus-visible, .dd-item:focus-visible,
 }
 #legend-toggle {
   font: inherit; background: none; border: none; color: #8ea2c0; cursor: pointer;
-  padding: 0; letter-spacing: 0.06em;
+  padding: 0.3rem 0.1rem; min-height: 28px; letter-spacing: 0.06em;
 }
 #legend.zu #legend-body { display: none; }
 
@@ -700,7 +700,7 @@ body.panel-open #zoom-ctl { right: calc(380px + 1.2rem); }
 
 /* ── Hilfe ── */
 #help-box { font-size: 0.82rem; color: #a9b8cf; max-width: 560px; }
-.help-section { font-size: 0.66rem; color: #8296b4; }
+.help-section { font-size: 0.72rem; color: #8296b4; }
 .help-text, .help-row { font-size: 0.82rem; }
 #help-start { font-size: 0.82rem; }
 .help-starts { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.3rem 0 0.6rem; }
@@ -777,6 +777,14 @@ body.panel-open #zoom-ctl { right: calc(380px + 1.2rem); }
   #g-axis { display: inline; }
   .axis-label { font-size: 22px; }
 }
+
+/* Handy-Browser: 100vh reicht hinter die Adressleiste; dvh ist die tatsächlich sichtbare Höhe */
+@supports (height: 100dvh) {
+  body, #canvas { height: 100dvh; }
+  @media (min-width: 769px) {
+    #panel { height: calc(100dvh - var(--hdr-h, 62px)); }
+  }
+}
 </style>
 </head>
 <body>
@@ -842,10 +850,10 @@ body.panel-open #zoom-ctl { right: calc(380px + 1.2rem); }
       Das ist das falsche Format für das falsche Medium.
     </div>
     <div class="help-text" style="color:#c8d4e4;font-size:0.82rem;line-height:1.7;margin-bottom:1rem">
-      Dieses Tool zeigt Geschichte als das was sie ist: <strong style="color:#22d3ee">ein Netz von Ursachen und Folgen.</strong> Kein Ereignis existiert isoliert. Der Irak-Krieg 2003 und Trump 2016 hängen zusammen. Die Finanzkrise 2008 und der Brexit 2016 hängen zusammen.
+      Dieses Tool zeigt Geschichte als das, was sie ist: <strong style="color:#22d3ee">ein Netz von Ursachen und Folgen.</strong> Kein Ereignis existiert isoliert. Der Irak-Krieg 2003 und Trump 2016 hängen zusammen. Die Finanzkrise 2008 und der Brexit 2016 hängen zusammen.
     </div>
     <div class="help-text" style="color:#e8f0fc;font-size:0.82rem;line-height:1.7;margin-bottom:1.4rem">
-      Klick auf ein Ereignis. Sieh was dazu geführt hat. Sieh was es ausgelöst hat. Zieh den Faden durch die Jahrzehnte.
+      Klick auf ein Ereignis. Sieh, was dazu geführt hat. Sieh, was es ausgelöst hat. Zieh den Faden durch die Jahrzehnte.
     </div>
 
     <div class="help-section">EINSTIEGE</div>
