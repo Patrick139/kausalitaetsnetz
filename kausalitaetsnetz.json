@@ -1419,11 +1419,14 @@
         "de": "Tsunami: 230.000 Tote"
       },
       "detail": {
-        "de": "Stärkste Erdbebenkatastrophe der modernen Geschichte. 14 Länder betroffen, 230.000 Tote. Erste globale Sofort-Katastrophenhilfe via Internet. Frühwarnsysteme global ausgebaut."
+        "de": "Am 26. Dezember 2004 löst ein Seebeben der Stärke 9,1 vor Sumatra den tödlichsten Tsunami der Geschichte aus. 14 Länder betroffen, rund 230.000 Tote, davon über 100.000 allein in der indonesischen Provinz Aceh. Erste globale Sofort-Katastrophenhilfe via Internet. Frühwarnsysteme global ausgebaut. In Aceh öffnet die Katastrophe den Weg zum Frieden nach fast 30 Jahren Aufstand."
       },
       "tags": [
         "katastrophe",
         "umwelt"
+      ],
+      "src": [
+        "https://www.aljazeera.com/news/2005/1/29/jakarta-rebels-vow-to-work-for-peace"
       ]
     },
     {
@@ -3271,12 +3274,16 @@
         "de": "AIDS-Epidemie beginnt"
       },
       "detail": {
-        "de": "Erste AIDS-Fälle in den USA 1981 dokumentiert — zunächst hauptsächlich bei homosexuellen Männern. Reagan-Administration ignoriert die Epidemie jahrelang öffentlich, erste Erwähnung erst 1987 als bereits 36.000 Amerikaner diagnostiziert sind. Bis 1989 etwa 60.000 US-Tote. Transformiert die Schwulen-Bewegung, befeuert Aktivismus (ACT-UP). 1996 ermöglichen Protease-Inhibitoren erstmals Behandlung."
+        "de": "Erste AIDS-Fälle in den USA 1981 dokumentiert — zunächst hauptsächlich bei homosexuellen Männern. Die Reagan-Regierung schweigt jahrelang: Reagan spricht das Wort AIDS erst im September 1985 auf eine Reporterfrage aus, seine erste große Rede dazu hält er im Mai 1987, als bereits 36.000 Amerikaner erkrankt sind. Bis 1989 etwa 60.000 US-Tote. Transformiert die Schwulen-Bewegung, befeuert Aktivismus (ACT-UP). 1996 ermöglichen Protease-Inhibitoren erstmals Behandlung."
       },
       "tags": [
         "gesundheit",
         "gesellschaft",
         "katastrophe"
+      ],
+      "src": [
+        "https://www.history.com/news/aids-epidemic-ronald-reagan",
+        "https://www.nlm.nih.gov/exhibition/againsttheodds/exhibit/action_on_aids/fighting_discrimination.html"
       ]
     },
     {
@@ -4857,12 +4864,15 @@
         "de": "Wahlgewalt in Kenia"
       },
       "detail": {
-        "de": "Dezember 2007: Umstrittene Präsidentschaftswahl Kibaki gegen Odinga eskaliert zu ethnischer Gewalt zwischen Kikuyu und Luo. 1.200+ Tote, 600.000 Vertriebene innerhalb weniger Wochen. ICC-Anklage 2010 gegen Uhuru Kenyatta und William Ruto (beide werden später Präsident/Vize). Erschüttert Kenias Ruf als stabile Demokratie. Power-Sharing-Vertrag 2008 unter Kofi-Annan-Vermittlung — frühes Beispiel für post-electoral Konfliktlösung in Afrika."
+        "de": "Dezember 2007: Umstrittene Präsidentschaftswahl Kibaki gegen Odinga eskaliert zu ethnischer Gewalt zwischen Kikuyu und Luo. Nach der Untersuchungskommission über 1.100 Tote und rund 650.000 Vertriebene innerhalb weniger Wochen. ICC-Anklage 2010 gegen Uhuru Kenyatta und William Ruto (beide werden später Präsident/Vize). Erschüttert Kenias Ruf als stabile Demokratie. Power-Sharing-Vertrag 2008 unter Kofi-Annan-Vermittlung — frühes Beispiel für post-electoral Konfliktlösung in Afrika."
       },
       "tags": [
         "wahl",
         "krieg",
         "gesellschaft"
+      ],
+      "src": [
+        "https://www.hrw.org/world-report/2011/country-chapters/kenya"
       ]
     },
     {
@@ -7048,6 +7058,75 @@
       "art": "szenario",
       "stand": "2026-11-20",
       "p": 10
+    },
+    {
+      "id": "aceh_frieden_2005",
+      "yr": 2005,
+      "end_yr": null,
+      "r": "indonesien",
+      "imp": 2,
+      "short": {
+        "de": "Frieden in Aceh nach dem Tsunami"
+      },
+      "detail": {
+        "de": "15. August 2005: Indonesiens Regierung und die Bewegung Freies Aceh (GAM) unterzeichnen in Helsinki ein Abkommen, vermittelt vom früheren finnischen Präsidenten Martti Ahtisaari. Es beendet einen fast 30-jährigen Aufstand mit über 12.000 Toten: Amnestie und Entwaffnung der GAM, Abzug ortsfremder Soldaten und Polizisten bis Ende 2005, Selbstverwaltung für Aceh statt Unabhängigkeit. Die Gespräche begannen im Januar 2005, einen Monat nach dem Tsunami. Ahtisaari erhält 2008 den Friedensnobelpreis, auch für Aceh. Eines der wenigen Friedensabkommen, die bis heute halten."
+      },
+      "tags": [
+        "krieg",
+        "vertrag",
+        "politik"
+      ],
+      "src": [
+        "https://www.aljazeera.com/news/2005/8/15/indonesia-aceh-rebels-sign-truce",
+        "https://www.crisisgroup.org/node/3368"
+      ]
+    },
+    {
+      "id": "pepfar_2003",
+      "yr": 2003,
+      "end_yr": null,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "Bush startet AIDS-Hilfe PEPFAR"
+      },
+      "detail": {
+        "de": "Im Januar 2003 kündigt George W. Bush in der Rede zur Lage der Nation ein Notprogramm gegen AIDS an, im Mai unterschreibt er das Gesetz: 15 Milliarden Dollar für fünf Jahre, Start in 14 besonders betroffenen Ländern, die meisten in Afrika. Damals bekamen in Afrika südlich der Sahara weniger als 50.000 Menschen Medikamente gegen HIV. Nach Angaben der US-Regierung rettet PEPFAR bis 2023 rund 25 Millionen Leben. Im selben Jahr beginnt Bush den Irak-Krieg. Im Januar 2025 stoppt die Regierung Trump die Auslandshilfe für 90 Tage; Kliniken schließen, bis eine Ausnahme die Behandlung wieder erlaubt."
+      },
+      "tags": [
+        "gesundheit",
+        "politik",
+        "geopolitik"
+      ],
+      "src": [
+        "https://www.britannica.com/topic/Presidents-Emergency-Plan-for-AIDS-Relief",
+        "https://www.hiv.gov/federal-response/pepfar-global-aids/pepfar",
+        "https://www.unaids.org/en/impact-US-funding-cuts/about"
+      ]
+    },
+    {
+      "id": "kenia_verfassung_2010",
+      "yr": 2010,
+      "end_yr": null,
+      "r": "afrika",
+      "imp": 1,
+      "short": {
+        "de": "Kenia gibt sich eine neue Verfassung"
+      },
+      "detail": {
+        "de": "Am 4. August 2010 stimmen rund zwei Drittel der Kenianer für eine neue Verfassung, friedlich, anders als bei der Wahl 2007. Sie beschneidet die Macht des Präsidenten, schafft einen Senat, 47 Bezirke mit eigenen Gouverneuren, eine Grundrechtecharta und eine unabhängigere Justiz. Die Reform war Teil der Abmachung, mit der Kibaki und Odinga 2008 die Gewalt beendeten. Am 1. September 2017 erklärt das Oberste Gericht die Wiederwahl von Uhuru Kenyatta wegen Unregelmäßigkeiten für ungültig, nach allgemeiner Einschätzung das erste Mal in Afrika, dass ein Gericht eine Präsidentenwahl aufhebt."
+      },
+      "tags": [
+        "politik",
+        "gesetz",
+        "wahl"
+      ],
+      "src": [
+        "https://reliefweb.int/report/kenya/factbox-kenyas-difficult-path-new-constitution",
+        "https://www.pbs.org/newshour/world/kenya-referendum",
+        "https://www.rnz.co.nz/news/world/338543/court-annuls-kenya-presidential-election",
+        "https://africacheck.org/spot-check/is-kenya-the-first-african-country-to-overturn-a-presidential-election/"
+      ]
     }
   ],
   "links": [
@@ -12157,6 +12236,43 @@
         "de": "Das 1989 gegründete Forum ist der Rahmen, in dem sich die Staatschefs der Pazifikanrainer jährlich treffen — 2026 mit Trump, Xi und Putin an einem Tisch."
       },
       "certainty": "belegt"
+    },
+    {
+      "source": "tsunami_2004",
+      "target": "aceh_frieden_2005",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Der Tsunami zerstörte Aceh und brachte Helfer und Weltöffentlichkeit in die abgeschottete Provinz. Beide Seiten standen unter Druck, die Hilfe nicht zu blockieren; die GAM gab in Helsinki die Forderung nach Unabhängigkeit auf. Kontakte gab es schon 2004, der Tsunami machte aus ihnen ein Abkommen."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.swp-berlin.org/publications/products/comments/Com36_05_hdk_ks.pdf",
+        "https://assets.publishing.service.gov.uk/media/5c19112c40f0b60bc4029ce0/Indonesia_case_study.pdf"
+      ]
+    },
+    {
+      "source": "aids_epidemie_1981",
+      "target": "pepfar_2003",
+      "type": "direkt",
+      "why": {
+        "de": "Ohne die Epidemie kein Programm: PEPFAR war die Antwort auf rund 30 Millionen HIV-Infizierte in Afrika, die fast keinen Zugang zu Behandlung hatten."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://usip.org/node/152686"
+      ]
+    },
+    {
+      "source": "kenia_wahlgewalt_2007",
+      "target": "kenia_verfassung_2010",
+      "type": "direkt",
+      "why": {
+        "de": "Die neue Verfassung gehörte zu den Reformen, auf die sich die Koalition nach der Gewalt von 2007 verpflichtete. Die Machtfülle des Präsidenten galt als ein Grund, warum die Wahl zum Kampf um alles geworden war."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.hrw.org/world-report/2011/country-chapters/kenya"
+      ]
     }
   ]
 }
