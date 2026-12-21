@@ -90,7 +90,30 @@ Knoten und Links in `kausalitaetsnetz.json`:
 
 **Fakt und Deutung:** `detail` beschreibt zuerst, was geschah (prüfbare Zahlen, Daten, Namen). Wertungen sind erlaubt, sollen aber als Deutung erkennbar sein. Angaben einer Kriegspartei stehen nie als Befund im Text, sondern als ihre Angabe („nach ukrainischen Angaben“, „Zahlen des russischen Finanzministeriums“).
 
-**Szenarien:** Wo ein Konflikt nicht abgeschlossen ist, führt ein Knoten „Offen: …“ zu den möglichen Fortgängen. Jedes Szenario nennt, was dafür und was dagegen spricht und an welchen Signalen man es erkennt. Derzeit ausgearbeitet: der Krieg Russlands gegen die Ukraine (`kriegsende_offen`).
+**Szenarien:** Wo ein Konflikt nicht abgeschlossen ist, führt ein Knoten „Offen: …“ zu den möglichen Fortgängen. Jedes Szenario nennt, was dafür und was dagegen spricht und an welchen Signalen man es erkennt. Derzeit ausgearbeitet: der Krieg Russlands gegen die Ukraine (`kriegsende_offen`, mit Gewichten) und der KI-Boom (`ki_ende_offen`, bewusst ohne Gewichte; die Szenarien nehmen frühere Blasen als Vorbild).
+
+**Blasen im Vergleich** (`blasen`, neben `nodes` und `links`): Grundlage der Ansicht „◍ Blasen“.
+
+```json
+{
+  "id": "dotcom",
+  "name": { "de": "Dotcom" },
+  "art": "markt",
+  "mass": { "de": "Nasdaq" },
+  "hoch": "2000-03",
+  "tief": "2002-10",
+  "rueckgang": 78,
+  "erholt": 2015,
+  "boom": "netscape_ipo_1995",
+  "platzt": "dotcom_blase_2000",
+  "erbe": "dotcom_erbe_open_source_2003"
+}
+```
+
+- `art`: `markt` (Leitindex oder Preise eines ganzen Marktes), `leitwert` (bekannteste Aktie des Themas), `krypto` oder `ohne` (kein gemeinsamer Kurs, dann nur `hinweis`).
+- `rueckgang`: Verlust vom höchsten zum tiefsten Stand in ganzen Prozent. Die Zahl steht auch im verlinkten Knoten.
+- `tief` fehlt, solange die Blase läuft; dann nennt `stand` das Datum der Zahl. `erholt` ist das Jahr, in dem das alte Hoch wieder erreicht wurde; fehlt es, ist das bisher nicht geschehen.
+- `boom`, `platzt`, `erbe`: Kennungen der zugehörigen Knoten.
 
 **Schreibweisen:** deutsche Umschrift in den Texten (Nawalny, Prigoschin, Chodorkowski, Hormus). Kennungen (`id`) bleiben unverändert, damit alte Direktlinks gelten.
 
@@ -106,6 +129,9 @@ Jede Ansicht hat eine eigene Adresse; der Knopf „Link kopieren“ im Panel kop
 - `&imp=alle` (oder `1`–`4`), `&region=usa`, `&thema=krieg` — Filter
 - `?imp=alle&thema=ukrainekrieg` — der ganze Strang Russland–Ukraine, von 1991 bis zu den Szenarien
 - `?node=kriegsende_offen` — die Szenarien zum Kriegsende
+- `?ansicht=blasen` — alle Blasen im Vergleich
+- `?imp=alle&thema=bubble` — der ganze Blasen-Strang im Netz
+- `?node=ki_ende_offen` — die Szenarien zum KI-Boom
 
 Die Zurück-Taste des Browsers führt zum vorigen Ereignis.
 
@@ -115,6 +141,7 @@ Die Zurück-Taste des Browsers führt zum vorigen Ereignis.
 
 - **Netz:** Ereignis anklicken zeigt Ursachen und Folgen; die Tiefe ist im Panel einstellbar. Die Zeitachse dehnt sich, wo viele Ereignisse liegen.
 - **☰ Liste:** dieselben Ereignisse in zeitlicher Folge — auch mit Tastatur und Vorleseprogramm bedienbar.
+- **◍ Blasen:** alle Spekulationsblasen seit 1987 im Vergleich — wie tief der Kurs fiel, wie lange es dauerte, was danach kam. Jede Zeile führt zu den Ereignissen im Netz.
 - **⇢ Kette:** kürzester Kausalweg zwischen zwei Ereignissen.
 - **Suche:** Taste `/`; Treffer im Titel stehen vor Treffern im Text, Akzente spielen keine Rolle.
 - **Thema im Panel:** Ein Klick auf ein Thema eines Ereignisses zeigt alle Ereignisse dazu.
@@ -123,7 +150,11 @@ D3.js liegt in `vendor/` (ISC-Lizenz, siehe `vendor/D3-LICENSE`); die Seite läd
 
 ---
 
-## Linkprüfung
+## Prüfung
+
+`python3 werkzeuge/pruefe.py` prüft den Aufbau der Daten (Kennungen, Verbindungen, Pflichtfelder, Blasen-Vergleich) und nennt Knoten ohne Quelle. Vor jeder Einreichung laufen lassen.
+
+### Links
 
 `werkzeuge/linkcheck.py` prüft alle Quellen-Links (Knoten und Kanten). Ein GitHub-Ablauf führt die Prüfung am 1. jedes Monats und bei jeder Datenänderung auf `main` aus und legt bei toten Links ein Issue an. Zu jeder Quelle zeigt die Seite außerdem einen Archiv-Link (archive.org) als Rückfall.
 

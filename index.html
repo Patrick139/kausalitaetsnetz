@@ -769,7 +769,7 @@ body.panel-open #zoom-ctl { right: calc(380px + 1.2rem); }
   .dropdown { order: 2; flex: 1 1 30%; min-width: 0; }
   .dropdown .fb { width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; letter-spacing: 0; text-align: left; }
   .dd-label { display: none; }
-  #btn-list, #btn-path, #btn-help, #btn-reset { order: 3; flex: 1 1 22%; padding-left: 0.2rem; padding-right: 0.2rem; }
+  #btn-list, #btn-blasen, #btn-path, #btn-help, #btn-reset { order: 3; flex: 1 1 auto; padding-left: 0.2rem; padding-right: 0.2rem; }
   #path-hint { order: 4; flex-basis: 100%; }
   .fb, .icon-btn { min-height: 36px; padding: 0.35rem 0.5rem; }
   #panel { height: 52vh; }
@@ -784,6 +784,88 @@ body.panel-open #zoom-ctl { right: calc(380px + 1.2rem); }
   @media (min-width: 769px) {
     #panel { height: calc(100dvh - var(--hdr-h, 62px)); }
   }
+}
+/* Bildschirm: Die Suche gibt nach, bevor die Kopfzeile in zwei Reihen bricht */
+@media (min-width: 769px) {
+  #search-wrap { flex: 1 1 130px; max-width: 240px; }
+  #search-in { width: 100%; }
+}
+
+/* ── Blasen im Vergleich ── */
+#blasen-panel {
+  position: fixed; inset: 0; z-index: 110; background: #0a0e14; overflow-y: auto;
+  padding: calc(var(--hdr-h, 70px) + 1rem) 1.2rem 3rem; overscroll-behavior: contain;
+}
+#blasen-panel[hidden] { display: none; }
+.bl-box { max-width: 1040px; margin: 0 auto; }
+.bl-kopf { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
+.bl-kopf h2 { font-size: 1.35rem; line-height: 1.25; outline: none; }
+.bl-lead { font-size: 0.92rem; line-height: 1.6; color: #b4c1d4; margin: 0.45rem 0 0.9rem; max-width: 70ch; }
+.bl-lead strong { color: #e8f0fc; font-weight: 600; }
+.bl-legende { display: flex; flex-wrap: wrap; gap: 0.35rem 1.1rem; font-size: 0.8rem; color: #a9b8cf; margin-bottom: 0.3rem; }
+.bl-legende span { display: inline-flex; align-items: center; gap: 0.4rem; }
+.bl-legende i { width: 11px; height: 11px; border-radius: 50%; background: var(--c); }
+.bl-legende i.laeuft { background: none; border: 2px dashed #a9b8cf; }
+#bl-chart { position: relative; }
+#bl-chart svg { display: block; width: 100%; touch-action: pan-y; }
+.bl-grid { stroke: #1c2535; stroke-width: 1; }
+.bl-achse { fill: #8296b4; font-size: 12px; }
+.bl-kreis { stroke: #0a0e14; stroke-width: 2; cursor: pointer; }
+.bl-kreis.laeuft { stroke-dasharray: 5 3; }
+.bl-kreis.aktiv { stroke: #fff; stroke-width: 2.5; }
+.bl-name { fill: #c8d4e4; font-size: 12px; paint-order: stroke; stroke: #0a0e14; stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.bl-name.laeuft { font-weight: 700; fill: #fff; }
+#bl-tip {
+  position: absolute; pointer-events: none; background: #101824; border: 1px solid #3a4a60; border-radius: 4px;
+  padding: 0.4rem 0.6rem; font-size: 0.8rem; line-height: 1.4; color: #c8d4e4; max-width: 230px; z-index: 2;
+}
+#bl-tip[hidden] { display: none; }
+#bl-tip b { color: #fff; }
+.bl-hinweis { font-size: 0.78rem; line-height: 1.5; color: #8296b4; margin: 0.3rem 0 1.2rem; max-width: 80ch; }
+.bl-werkzeug { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin-bottom: 0.5rem; }
+.bl-werkzeug .icon-btn { font-size: 0.78rem; }
+.bl-werkzeug .icon-btn[aria-pressed="true"] { color: #fff; border-color: #22d3ee; }
+.bl-werkzeug #bl-netz { margin-left: auto; }
+.bl-zeile { border-top: 1px solid #1c2535; }
+.bl-zeile:last-child { border-bottom: 1px solid #1c2535; }
+.bl-knopf {
+  display: grid; grid-template-columns: 3.2rem minmax(9rem, 13rem) 1fr 14.5rem 1rem; gap: 0.2rem 0.9rem; align-items: center;
+  width: 100%; background: none; border: none; color: #c8d4e4; font: inherit; text-align: left; padding: 0.55rem 0.3rem; cursor: pointer;
+}
+.bl-knopf:hover { background: #101824; }
+.bl-jahr { font-family: monospace; font-size: 0.78rem; color: #8296b4; }
+.bl-titel { font-size: 0.92rem; font-weight: 600; line-height: 1.3; }
+.bl-titel small { display: block; font-size: 0.76rem; font-weight: 400; color: #8296b4; }
+.bl-balken { display: flex; align-items: center; gap: 0.5rem; font-size: 0.86rem; font-variant-numeric: tabular-nums; }
+.bl-balken i { display: block; height: 10px; border-radius: 0 4px 4px 0; background: var(--c); min-width: 2px; }
+.bl-balken i.laeuft { background: repeating-linear-gradient(90deg, var(--c) 0 6px, transparent 6px 9px); }
+.bl-dauer { font-size: 0.8rem; line-height: 1.35; color: #a9b8cf; }
+.bl-pfeil { color: #8296b4; transition: transform 0.15s; }
+.bl-zeile.offen .bl-pfeil { transform: rotate(90deg); }
+.bl-mehr { padding: 0.1rem 0.3rem 0.9rem 4.4rem; font-size: 0.86rem; line-height: 1.5; color: #b4c1d4; }
+.bl-mehr[hidden] { display: none; }
+.bl-links { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
+.bl-links button {
+  font: inherit; font-size: 0.82rem; background: #101824; border: 1px solid #2a3850; color: #c8d4e4;
+  border-radius: 3px; padding: 0.4rem 0.65rem; cursor: pointer; text-align: left;
+}
+.bl-links button:hover { border-color: #22d3ee; }
+.bl-links button b { display: block; font-size: 0.7rem; font-weight: 400; color: #8296b4; }
+.bl-box h3 { font-size: 0.95rem; margin: 1.6rem 0 0.4rem; }
+#bl-verweis { font-size: 0.68rem; color: #8ea2c0; border: 1px solid #2a3850; background: transparent; border-radius: 2px; padding: 0.28rem 0.6rem; margin: 0 0.4rem 0.8rem 0; cursor: pointer; font-family: monospace; }
+#bl-verweis:hover { border-color: #22d3ee; color: #c8d4e4; }
+@media (max-width: 768px) {
+  #blasen-panel { padding-left: 0.85rem; padding-right: 0.85rem; }
+  .bl-kopf h2 { font-size: 1.15rem; }
+  .bl-knopf { grid-template-columns: 2.7rem 1fr 1rem; padding: 0.7rem 0.1rem; }
+  .bl-balken { grid-column: 2; grid-row: 2; }
+  .bl-dauer { grid-column: 2; grid-row: 3; }
+  .bl-pfeil { grid-column: 3; grid-row: 1; }
+  .bl-mehr { padding-left: 2.8rem; }
+  .bl-links button { padding: 0.55rem 0.7rem; font-size: 0.86rem; }
+  .bl-werkzeug .icon-btn { flex: 1 1 40%; }
+  .bl-werkzeug #bl-netz { margin-left: 0; flex-basis: 100%; }
+  #bl-verweis { font-size: 0.74rem; padding: 0.45rem 0.7rem; }
 }
 </style>
 </head>
@@ -825,6 +907,7 @@ body.panel-open #zoom-ctl { right: calc(380px + 1.2rem); }
     <div class="sep-v"></div>
     <!-- Tools -->
     <button class="icon-btn" id="btn-list" aria-expanded="false" aria-controls="list-panel" aria-label="Ereignisse als Liste anzeigen">☰ Liste</button>
+    <button class="icon-btn" id="btn-blasen" aria-expanded="false" aria-controls="blasen-panel" aria-label="Blasen im Vergleich anzeigen">◍ Blasen</button>
     <button class="icon-btn" id="btn-path" aria-label="Kausalkette zwischen zwei Knoten finden">⇢ Kette</button>
     <button class="icon-btn" id="btn-help" aria-label="Hilfe anzeigen">? Hilfe</button>
     <button class="icon-btn" id="btn-reset" aria-label="Alle Filter zurücksetzen">✕ Reset</button>
@@ -858,6 +941,9 @@ body.panel-open #zoom-ctl { right: calc(380px + 1.2rem); }
 
     <div class="help-section">EINSTIEGE</div>
     <div class="help-starts">
+      <button type="button" data-start="blasen">Blasen im Vergleich: von Japan bis KI</button>
+      <button type="button" data-start="glasfaser">Kette: Glasfaser-Wahn 1996 → KI-Ausverkauf 2026</button>
+      <button type="button" data-start="ki">Wie endet der KI-Boom? Szenarien</button>
       <button type="button" data-start="ukraine">Russland–Ukraine: der ganze Strang</button>
       <button type="button" data-start="ende">Wie endet der Krieg? Szenarien</button>
       <button type="button" data-start="kette">Kette: 9/11 → Trump 2016</button>
@@ -870,6 +956,7 @@ body.panel-open #zoom-ctl { right: calc(380px + 1.2rem); }
     <div class="help-row"><span class="help-key">Drag Hintergrund</span><span>Netz verschieben</span></div>
     <div class="help-row"><span class="help-key">Klick Hintergrund</span><span>Auswahl aufheben</span></div>
     <div class="help-row"><span class="help-key">☰ Liste</span><span>Dieselben Ereignisse in zeitlicher Folge statt als Netz</span></div>
+    <div class="help-row"><span class="help-key">◍ Blasen</span><span>Alle Spekulationsblasen im Vergleich: wie tief, wie lange, was blieb</span></div>
     <div class="help-row"><span class="help-key">Zurück-Taste</span><span>Führt zum vorigen Ereignis, nicht aus der Seite</span></div>
     <div class="help-row"><span class="help-key">Taste /</span><span>Springt in die Suche · Esc schließt</span></div>
 
@@ -948,6 +1035,25 @@ body.panel-open #zoom-ctl { right: calc(380px + 1.2rem); }
   <div id="list-body"></div>
 </aside>
 
+<section id="blasen-panel" aria-labelledby="bl-h" hidden>
+  <div class="bl-box">
+    <div class="bl-kopf"><h2 id="bl-h" tabindex="-1">Blasen im Vergleich</h2><button id="bl-zu" class="icon-btn" type="button">✕ Schließen</button></div>
+    <p class="bl-lead" id="bl-lead"></p>
+    <div class="bl-legende" id="bl-legende"></div>
+    <div id="bl-chart"><div id="bl-tip" hidden></div></div>
+    <p class="bl-hinweis">Je tiefer der Kreis, desto größer der Verlust vom Hoch. Je größer der Kreis, desto länger dauerte es bis zum Tief. Ab 2010 ist die Zeitachse gedehnt.</p>
+    <div class="bl-werkzeug">
+      <button type="button" class="icon-btn" data-sort="jahr" aria-pressed="true">Nach Jahr</button>
+      <button type="button" class="icon-btn" data-sort="tiefe" aria-pressed="false">Nach Tiefe</button>
+      <button type="button" class="icon-btn" id="bl-netz">Ganzen Strang im Netz zeigen</button>
+    </div>
+    <div id="bl-liste"></div>
+    <h3>Ohne gemeinsamen Kurs</h3>
+    <div id="bl-ohne"></div>
+    <p class="bl-hinweis" style="margin-top:1rem">Verlust vom höchsten zum tiefsten Stand, auf ganze Prozent gerundet; mehr als 99 % steht als 99 %. Bei breiten Märkten zählt der Leitindex, bei Themen die bekannteste Aktie: Eine einzelne Aktie fällt fast immer tiefer als ein ganzer Markt, deshalb die verschiedenen Farben. Die Zahlen stehen auch in den verlinkten Ereignissen.</p>
+  </div>
+</section>
+
 <div id="loading" role="status">Lade Kausalnetz …</div>
 <noscript><div style="position:fixed;top:40%;left:0;right:0;text-align:center;color:#c8d4e4;font-family:sans-serif;padding:1rem">Das Kausalnetz braucht JavaScript. Die Daten liegen offen in <a href="kausalitaetsnetz.json" style="color:#4a9eff">kausalitaetsnetz.json</a>.</div></noscript>
 
@@ -958,7 +1064,7 @@ body.panel-open #zoom-ctl { right: calc(380px + 1.2rem); }
 // ╚══════════════════════════════════════════════════════════════╝
 
 async function init() {
-  let NODES, LINKS;
+  let NODES, LINKS, BLASEN;
   try {
     // no-cache: der Browser fragt nach, ob es eine neuere Fassung gibt — Datenänderungen sind sofort sichtbar
     const res = await fetch('kausalitaetsnetz.json', {cache: 'no-cache'});
@@ -966,6 +1072,7 @@ async function init() {
     const data = await res.json();
     NODES = data.nodes;
     LINKS = data.links;
+    BLASEN = data.blasen || [];
   } catch(e) {
     document.getElementById('loading').innerHTML = `<span style="color:#ff4a6e">Konnte kausalitaetsnetz.json nicht laden.</span><br>
       Verbindung prüfen und neu laden.<br>
@@ -998,7 +1105,8 @@ const RCOL = {
   afrika:"#fb923c", sudan:"#dc2626", aethiopien:"#eab308",
   mali:"#65a30d", nigeria:"#16a34a", suedafrika:"#f59e0b",
   // Osteuropa
-  ukraine:"#f5f07a", belarus:"#d4a5a5",
+  ukraine:"#f5f07a", belarus:"#d4a5a5", serbien:"#93c5fd",
+  nepal:"#f0abfc",
   // Default
   _default:"#4a6080"
 };
@@ -1019,7 +1127,7 @@ const RNAME = {
   chile:"Chile", kolumbien:"Kolumbien", mexiko:"Mexiko",
   afrika:"Afrika", sudan:"Sudan", aethiopien:"Äthiopien",
   mali:"Mali", nigeria:"Nigeria", suedafrika:"Südafrika",
-  ukraine:"Ukraine", belarus:"Belarus"
+  ukraine:"Ukraine", belarus:"Belarus", serbien:"Serbien", nepal:"Nepal"
 };
 const IRAD = {4:28, 3:22, 2:13, 1:7};
 const IMP_NAME = {4:"★★★★ epochal", 3:"★★★ historisch", 2:"★★ wichtig", 1:"★ relevant"};
@@ -1040,6 +1148,11 @@ let LW = layoutWidth();
 // Header-Höhe dynamisch: auf Mobile wickelt der Header mehrzeilig
 let HDR_H = (document.getElementById('hdr')?.offsetHeight) || (W < 768 ? 130 : 70);
 document.documentElement.style.setProperty('--hdr-h', HDR_H + 'px');
+// Lange Filternamen können die Kopfzeile umbrechen: Liste, Panel und Vergleich beginnen immer darunter
+new ResizeObserver(() => {
+  HDR_H = document.getElementById('hdr').offsetHeight || HDR_H;
+  document.documentElement.style.setProperty('--hdr-h', HDR_H + 'px');
+}).observe(document.getElementById('hdr'));
 
 // Deep-copy nodes so D3 can mutate
 const nodes = NODES.map(d => ({...d}));
@@ -1142,17 +1255,21 @@ let causeDepth = 1;   // Tiefe der angezeigten Ursachen (1 = nur direkt)
 let effectDepth = 1;  // Tiefe der angezeigten Folgen (1 = nur direkt)
 const MAX_DEPTH = 5;
 let currentPath = null;  // {von, nach} wenn gerade eine Kausalkette angezeigt wird
+let blasenOffen = false; // Ansicht „Blasen im Vergleich“ liegt über dem Netz
 
 // ── TEILBARE ADRESSE ──
 // Die Adresszeile spiegelt die aktuelle Ansicht, damit jeder Zustand per Link teilbar ist:
 //   ?node=ID&ursachen=N&folgen=N   ausgewählter Knoten mit Tiefen
 //   ?von=ID&nach=ID                Kausalkette zwischen zwei Knoten
+//   ?ansicht=blasen                Blasen im Vergleich
 //   &imp=1..4|alle &region=… &thema=…   Filter (nur wenn vom Standard abweichend)
 const urlParams = new URLSearchParams(location.search);
-const hasDeepLink = urlParams.has('node') || (urlParams.has('von') && urlParams.has('nach'));
+const hasDeepLink = urlParams.get('ansicht') === 'blasen' || urlParams.has('node') || (urlParams.has('von') && urlParams.has('nach'));
 function buildViewUrl() {
   const p = new URLSearchParams();
-  if(currentPath) {
+  if(blasenOffen) {
+    p.set('ansicht', 'blasen');
+  } else if(currentPath) {
     p.set('von', currentPath.von); p.set('nach', currentPath.nach);
   } else if(selectedNode) {
     p.set('node', selectedNode.id);
@@ -1171,6 +1288,7 @@ function buildViewUrl() {
 let lastIdentity = null;   // null = noch kein Zustand geschrieben
 let restoring = false;     // true, während ein Zustand aus Adresse oder Verlauf wiederhergestellt wird
 function viewIdentity() {
+  if(blasenOffen) return 'b';
   if(currentPath) return 'k:' + currentPath.von + '>' + currentPath.nach;
   return selectedNode ? 'n:' + selectedNode.id : '';
 }
@@ -1293,11 +1411,14 @@ links.forEach(l => {
 // ── SIMULATION ──
 const sim = d3.forceSimulation(nodes)
   .force("link", d3.forceLink(links).id(d => d.id)
-    .distance(d => d._dist).strength(0.15))
+    .distance(d => d._dist).strength(d => d.certainty === 'offen' ? 0.04 : 0.15))  // Szenarien bleiben rechts der Gegenwart
   .force("charge", d3.forceManyBody().strength(d => d.imp === 4 ? -350 : d.imp === 3 ? -250 : d.imp === 2 ? -160 : -100))
   .force("collision", d3.forceCollide(d => IRAD[d.imp] + 22))
   .force("x", d3.forceX(d => yrToX(d.yr, LW)).strength(0.6))
   .force("y", d3.forceY(H/2 + HDR_H/2).strength(0.35));
+// Lage der Knoten vorausrechnen statt sie sekundenlang wandern zu lassen: Das Netz steht sofort, und
+// Direktlinks zoomen gleich an die richtige Stelle. Die letzten Schritte laufen normal, damit „end“ auslöst.
+sim.stop().tick(300).alpha(0.0013).restart();
 
 // ── DRAW LINKS ──
 const linkEls = gL.selectAll(".link").data(links).join("line")
@@ -1432,6 +1553,7 @@ function handleNodeClick(e, d) {
 
 // ── SELECT NODE ──
 function selectNode(d, resetDepth = true) {
+  if(blasenOffen) toggleBlasen(false, true);
   selectedNode = d;
   currentPath = null;
   if(resetDepth) { causeDepth = 1; effectDepth = 1; }
@@ -1670,6 +1792,7 @@ function renderPanel(d, causes, effects) {
     ${standLine}
     ${tagRow}
     ${renderSources(d)}
+    ${(() => { const b = blaseZuKnoten(d.id); return b ? `<button id="bl-verweis" type="button" data-blase="${b.id}">◍ Im Vergleich: ${tx(b.name)} −${b.rueckgang} %</button>` : ''; })()}
     <button id="share-btn" type="button" title="Link zu dieser Ansicht in die Zwischenablage kopieren">🔗 Link kopieren</button>
   `;
 
@@ -1876,6 +1999,7 @@ document.addEventListener("keydown", e => {
       openDd.classList.remove("open");
       return;
     }
+    if(blasenOffen) { toggleBlasen(false); document.getElementById("btn-blasen").focus(); return; }
     // Liste schließen
     if(!document.getElementById("list-panel").hidden) {
       toggleList(false);
@@ -2136,6 +2260,13 @@ document.getElementById("panel-content").addEventListener("click", e => {
     document.getElementById("panel").classList.remove("open");
     setFilter("#tag-menu", "tag", chip.dataset.tag);
     zoomToFitVisible();
+    return;
+  }
+  const verweis = e.target.closest("#bl-verweis");
+  if(verweis) {
+    e.stopPropagation();
+    toggleBlasen(true);
+    zeigeBlase(verweis.dataset.blase);
     return;
   }
   const shareBtn = e.target.closest("#share-btn");
@@ -2487,6 +2618,13 @@ window.addEventListener("popstate", () => {
   restoring = true;
   const p = new URLSearchParams(location.search);
   const von = p.get("von"), nach = p.get("nach"), nid = p.get("node");
+  if(p.get("ansicht") === "blasen") {
+    toggleBlasen(true);
+    restoring = false;
+    lastIdentity = viewIdentity();
+    return;
+  }
+  toggleBlasen(false);
   const depth = v => { const n = parseInt(v, 10); return Number.isFinite(n) ? Math.max(0, Math.min(MAX_DEPTH, n)) : 1; };
   if(von && nach && byId[von] && byId[nach]) {
     const path = showPath(byId[von], byId[nach]);
@@ -2537,12 +2675,13 @@ document.getElementById("zoom-out").addEventListener("click", () => svg.transiti
 function renderList() {
   const panelEl = document.getElementById("list-panel");
   if(!panelEl || panelEl.hidden) return;
-  const vis = nodes.filter(isNodeVisible).sort((a, b) => a.yr - b.yr || b.imp - a.imp);
+  const strang = n => !isScenario(n) ? 0 : (n.tags || []).includes("ukrainekrieg") ? 1 : 2;
+  const vis = nodes.filter(isNodeVisible).sort((a, b) => strang(a) - strang(b) || a.yr - b.yr || b.imp - a.imp);
   document.getElementById("list-count").textContent =
     vis.length + (vis.length === 1 ? " Ereignis" : " Ereignisse") + " · aktuelle Filter";
   let html = "", dec = null;
   for(const n of vis) {
-    const dk = isScenario(n) ? "OFFEN — SZENARIEN" : Math.floor(n.yr / 10) * 10 + "ER";
+    const dk = isScenario(n) ? (strang(n) === 1 ? "OFFEN — KRIEGSENDE" : "OFFEN — KI-BOOM") : Math.floor(n.yr / 10) * 10 + "ER";
     if(dk !== dec) { dec = dk; html += `<div class="li-dec">${dk}</div>`; }
     const col = RCOL[n.r] || "#4a6080";
     const active = selectedNode && selectedNode.id === n.id;
@@ -2595,6 +2734,13 @@ document.getElementById("help-n3").textContent = facts.filter(n => n.imp >= 3).l
     if(sim.alpha() > 0.05) sim.on("end.einstieg", () => { sim.on("end.einstieg", null); fn(); });
   };
   const STARTS = {
+    blasen: () => toggleBlasen(true),
+    glasfaser: () => {
+      if(!byId["telekom_boom_1996"] || !byId["ki_ausverkauf_2026"]) return;
+      const path = showPath(byId["telekom_boom_1996"], byId["ki_ausverkauf_2026"]);
+      if(path) whenSettled(() => zoomToFitNodes(path.map(id => byId[id]), 1.8));
+    },
+    ki: () => { if(byId["ki_ende_offen"]) { selectNode(byId["ki_ende_offen"], true); whenSettled(zoomToFitSelection); } },
     ukraine: () => {
       setFilter("#imp-menu", "imp", "alle");
       setFilter("#tag-menu", "tag", "ukrainekrieg");
@@ -2614,6 +2760,197 @@ document.getElementById("help-n3").textContent = facts.filter(n => n.imp >= 3).l
     if(fn) fn();
   }));
 })();
+
+// ═══ BLASEN IM VERGLEICH ═══
+// Daten: „blasen“ in kausalitaetsnetz.json. Drei Farben, auf dem dunklen Grund auch bei Farbsehschwäche unterscheidbar.
+function blaseZuKnoten(id) { return BLASEN.find(b => b.rueckgang != null && (b.platzt === id || b.boom === id)); }
+function blMonate(b) {                       // Monate vom Hoch bis zum Tief, bei laufenden bis zum Stand
+  const z = s => { const m = /^(\d{4})-(\d{2})/.exec(s || ''); return m ? +m[1] * 12 + (+m[2]) - 1 : null; };
+  const a = z(b.hoch), e = z(b.tief || b.stand);
+  return a == null || e == null ? null : Math.max(1, e - a);
+}
+function blDauer(m) {
+  if(m < 24) return m + (m === 1 ? ' Monat' : ' Monate');
+  return Math.round(m / 12) + ' Jahre';
+}
+const BL_ART = {
+  markt:    {name: 'breiter Markt', farbe: '#3987e5'},
+  leitwert: {name: 'bekannteste Aktie des Themas', farbe: '#d55181'},
+  krypto:   {name: 'Bitcoin', farbe: '#008300'}
+};
+const blLaeuft = b => b.rueckgang != null && !b.tief;
+const blMitKurs = BLASEN.filter(b => b.rueckgang != null);
+let blSort = 'jahr', blOffen = null, blPunkte = [];
+
+function toggleBlasen(auf, ohneAdresse) {
+  const el = document.getElementById('blasen-panel'), btn = document.getElementById('btn-blasen');
+  const zeigen = auf == null ? !blasenOffen : auf;
+  if(zeigen === blasenOffen) return;
+  blasenOffen = zeigen;
+  el.hidden = !zeigen;
+  btn.classList.toggle('active', zeigen);
+  btn.setAttribute('aria-expanded', zeigen ? 'true' : 'false');
+  if(zeigen) {
+    if(!document.getElementById('list-panel').hidden) toggleList(false);
+    zeichneBlasen(); listeBlasen();
+    el.scrollTop = 0;
+    document.getElementById('bl-h').focus({preventScroll: true});
+    if(blOffen) document.querySelector(`#bl-liste [data-id="${blOffen}"]`)?.scrollIntoView({block: 'center'});
+  }
+  if(!ohneAdresse && !restoring) updateUrl();
+}
+
+(function blKopf() {
+  if(!blMitKurs.length) { document.getElementById('btn-blasen').hidden = true; return; }
+  const fertig = blMitKurs.filter(b => b.tief), laeuft = blMitKurs.filter(blLaeuft);
+  const spanne = art => {
+    const w = fertig.filter(b => b.art === art).map(b => b.rueckgang);
+    return Math.min(...w) + '\u00a0bis\u00a0' + Math.max(...w) + '\u00a0%';
+  };
+  const nie = fertig.filter(b => !b.erholt).length;
+  document.getElementById('bl-lead').innerHTML =
+    `Breite Märkte verloren nach dem Platzen <strong>${spanne('markt')}</strong>, die bekanntesten Aktien einzelner Themen <strong>${spanne('leitwert')}</strong>. ` +
+    `Von ${fertig.length} abgeschlossenen Blasen haben <strong>${nie}</strong> ihr altes Hoch nicht wieder erreicht. ` +
+    `Noch offen: ${laeuft.sort((a, b) => b.rueckgang - a.rueckgang).map(b => `${tx(b.name)} (−${b.rueckgang}\u00a0%)`).join(', ')}.`;
+  document.getElementById('bl-legende').innerHTML =
+    Object.values(BL_ART).map(a => `<span><i style="--c:${a.farbe}"></i>${a.name}</span>`).join('') + '<span><i class="laeuft"></i>läuft noch</span>';
+})();
+
+function zeichneBlasen() {
+  const box = document.getElementById('bl-chart');
+  box.querySelector('svg')?.remove();
+  const w = box.clientWidth, schmal = w < 600, h = schmal ? 380 : 460;
+  const r = {l: 54, r: 14, o: 14, u: 40};
+  const x = d3.scaleLinear().domain([1986, 2010, 2028]).range([r.l + 12, r.l + (w - r.l - r.r) * 0.36, w - r.r]);
+  const y = d3.scaleLinear().domain([0, 104]).range([r.o, h - r.u]);
+  const rad = m => Math.max(schmal ? 5 : 6, Math.sqrt(m) * (schmal ? 1.25 : 1.9));
+  const s = d3.create('svg').attr('viewBox', `0 0 ${w} ${h}`).attr('height', h).attr('role', 'img')
+    .attr('aria-label', 'Blasendiagramm: Jahr des Hochs und Verlust in Prozent. Dieselben Angaben stehen in der Liste darunter.');
+  [0, 25, 50, 75, 100].forEach(v => {
+    s.append('line').attr('class', 'bl-grid').attr('x1', r.l).attr('x2', w - r.r).attr('y1', y(v)).attr('y2', y(v));
+    s.append('text').attr('class', 'bl-achse').attr('x', r.l - 8).attr('y', y(v) + 4).attr('text-anchor', 'end').text(v ? '−' + v + ' %' : 'Hoch');
+  });
+  [1990, 2000, 2010, 2015, 2020, 2025].forEach(v =>
+    s.append('text').attr('class', 'bl-achse').attr('x', x(v)).attr('y', h - 8).attr('text-anchor', 'middle').text(v));
+  blPunkte = blMitKurs.map(b => {
+    const [j, m] = b.hoch.split('-').map(Number);
+    return {b, x: x(j + (m - 0.5) / 12), y: y(b.rueckgang), r: rad(blMonate(b))};
+  }).sort((a, c) => c.r - a.r);              // große zuerst, damit kleine obenauf liegen
+  s.append('g').selectAll('circle').data(blPunkte).join('circle')
+    .attr('class', p => 'bl-kreis' + (blLaeuft(p.b) ? ' laeuft' : '') + (blOffen === p.b.id ? ' aktiv' : ''))
+    .attr('data-id', p => p.b.id).attr('cx', p => p.x).attr('cy', p => p.y).attr('r', p => p.r)
+    .attr('fill', p => BL_ART[p.b.art].farbe).attr('fill-opacity', p => blLaeuft(p.b) ? 0.35 : 0.85)
+    .style('stroke', p => blLaeuft(p.b) ? '#e8f0fc' : null);
+  box.prepend(s.node());
+  // Beschriftung: der Reihe nach die freie Stelle suchen; was keinen Platz hat, steht in der Liste
+  const belegt = blPunkte.map(p => ({x0: p.x - p.r, x1: p.x + p.r, y0: p.y - p.r, y1: p.y + p.r, p}));
+  const rang = p => (blLaeuft(p.b) ? 0 : p.b.id === 'japan' || p.b.id === 'dotcom' || p.b.id === 'immobilien_usa' ? 1 : 2);
+  [...blPunkte].sort((a, c) => rang(a) - rang(c) || c.r - a.r).forEach(p => {
+    const el = s.append('text').attr('class', 'bl-name' + (blLaeuft(p.b) ? ' laeuft' : '')).text(tx(p.b.name));
+    const bw = el.node().getComputedTextLength(), bh = 13, a = p.r + 5;
+    const stellen = [[p.x + a, p.y + 4], [p.x - a - bw, p.y + 4], [p.x - bw / 2, p.y - a - 1], [p.x - bw / 2, p.y + a + 10],
+                     [p.x + a - 3, p.y - a + 5], [p.x - a - bw + 3, p.y - a + 5]];
+    for(const [tx0, ty] of stellen) {
+      const k = {x0: tx0 - 2, x1: tx0 + bw + 2, y0: ty - bh + 2, y1: ty + 3};
+      if(k.x0 < r.l || k.x1 > w - 2 || k.y0 < 0 || k.y1 > h - 22) continue;
+      if(belegt.some(q => q.p !== p && k.x0 < q.x1 && k.x1 > q.x0 && k.y0 < q.y1 && k.y1 > q.y0)) continue;
+      el.attr('x', tx0).attr('y', ty);
+      belegt.push(k);
+      return;
+    }
+    el.remove();
+  });
+}
+// Treffer: der nächste Kreis im Umkreis — am Handy sind einzelne Kreise kleiner als ein Finger
+function blTreffer(e) {
+  const f = document.getElementById('bl-chart').getBoundingClientRect(), px = e.clientX - f.left, py = e.clientY - f.top;
+  let best = null, bd = 26;
+  blPunkte.forEach(p => { const d = Math.max(0, Math.hypot(p.x - px, p.y - py) - p.r); if(d < bd || (d === 0 && best && p.r < best.r)) { bd = d; best = p; } });
+  return best;
+}
+(function blMaus() {
+  const box = document.getElementById('bl-chart'), tip = document.getElementById('bl-tip');
+  box.addEventListener('pointermove', e => {
+    if(e.pointerType === 'touch') return;
+    const p = blTreffer(e);
+    box.style.cursor = p ? 'pointer' : '';
+    tip.hidden = !p;
+    if(!p) return;
+    tip.innerHTML = `<b>${tx(p.b.name)}</b><br>${tx(p.b.mass)} −${p.b.rueckgang} %<br>${blVerlauf(p.b)}`;
+    tip.style.left = Math.max(0, Math.min(p.x + p.r + 10, box.clientWidth - tip.offsetWidth)) + 'px';
+    tip.style.top = Math.max(0, p.y - tip.offsetHeight - p.r - 8) + 'px';
+  });
+  box.addEventListener('pointerleave', () => { tip.hidden = true; });
+  box.addEventListener('click', e => { const p = blTreffer(e); if(p) zeigeBlase(p.b.id); });
+})();
+function blVerlauf(b) {
+  if(blLaeuft(b)) return 'läuft noch<br>Stand ' + fmtDate(b.stand);
+  return blDauer(blMonate(b)) + ' bis zum Tief<br>' + (b.erholt ? 'altes Hoch ' + b.erholt + ' wieder erreicht' : 'altes Hoch nie wieder erreicht');
+}
+function blMehr(b) {
+  const knopf = (id, titel) => id && byId[id] ? `<button type="button" data-knoten="${id}"><b>${titel}</b>${tx(byId[id].short)}</button>` : '';
+  const doppelt = b.boom === b.platzt;
+  return (b.hinweis ? `<div>${tx(b.hinweis)}</div>` : '') +
+    `<div class="bl-links">${doppelt ? '' : knopf(b.boom, 'Aufstieg')}${knopf(b.platzt, 'Platzen')}${knopf(b.erbe, byId[b.erbe] && isScenario(byId[b.erbe]) ? 'Wie es weitergehen kann' : 'Was danach kam')}</div>`;
+}
+function listeBlasen() {
+  const nach = blSort === 'tiefe' ? (a, b) => b.rueckgang - a.rueckgang || a.hoch.localeCompare(b.hoch) : (a, b) => a.hoch.localeCompare(b.hoch);
+  document.getElementById('bl-liste').innerHTML = [...blMitKurs].sort(nach).map(b => {
+    const offen = blOffen === b.id, c = BL_ART[b.art].farbe;
+    return `<div class="bl-zeile${offen ? ' offen' : ''}" data-id="${b.id}">
+      <button type="button" class="bl-knopf" aria-expanded="${offen}">
+        <span class="bl-jahr">${b.hoch.slice(0, 4)}</span>
+        <span class="bl-titel">${tx(b.name)}<small>${tx(b.mass)}</small></span>
+        <span class="bl-balken"><i class="${blLaeuft(b) ? 'laeuft' : ''}" style="--c:${c};width:${b.rueckgang * 0.7}%"></i>−${b.rueckgang} %</span>
+        <span class="bl-dauer">${blVerlauf(b)}</span>
+        <span class="bl-pfeil" aria-hidden="true">›</span>
+      </button>
+      <div class="bl-mehr"${offen ? '' : ' hidden'}>${blMehr(b)}</div>
+    </div>`;
+  }).join('');
+  document.getElementById('bl-ohne').innerHTML = BLASEN.filter(b => b.rueckgang == null).map(b =>
+    `<div class="bl-zeile" style="padding:0.6rem 0.3rem"><span class="bl-titel">${tx(b.name)}</span><div class="bl-mehr" style="padding:0.1rem 0 0.2rem">${blMehr(b)}</div></div>`).join('');
+}
+function zeigeBlase(id, ohneRollen) {
+  blOffen = id;
+  listeBlasen();
+  document.querySelectorAll('.bl-kreis').forEach(k => k.classList.toggle('aktiv', k.dataset.id === id));
+  if(id && !ohneRollen) document.querySelector(`#bl-liste [data-id="${id}"]`)?.scrollIntoView({block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+}
+document.getElementById('blasen-panel').addEventListener('click', e => {
+  const k = e.target.closest('[data-knoten]');
+  if(k) { selectById(k.dataset.knoten); return; }
+  const s = e.target.closest('[data-sort]');
+  if(s) {
+    blSort = s.dataset.sort;
+    document.querySelectorAll('.bl-werkzeug [data-sort]').forEach(b => b.setAttribute('aria-pressed', b === s ? 'true' : 'false'));
+    listeBlasen();
+    return;
+  }
+  const z = e.target.closest('.bl-knopf');
+  if(z) {
+    const id = z.parentElement.dataset.id;
+    zeigeBlase(blOffen === id ? null : id, true);
+    if(blOffen) document.querySelector(`#bl-liste [data-id="${id}"] .bl-knopf`)?.focus({preventScroll: true});
+  }
+});
+document.getElementById('btn-blasen').addEventListener('click', () => toggleBlasen());
+// Filter, Liste und Kette wirken auf das Netz: dann soll es auch zu sehen sein
+document.getElementById('hdr').addEventListener('click', e => {
+  if(blasenOffen && e.target.closest('.dd-item, #btn-list, #btn-path, #btn-reset')) toggleBlasen(false);
+}, true);
+document.getElementById('bl-zu').addEventListener('click', () => { toggleBlasen(false); document.getElementById('btn-blasen').focus(); });
+document.getElementById('bl-netz').addEventListener('click', () => {
+  toggleBlasen(false, true);
+  document.getElementById('panel').classList.remove('open');
+  setFilter('#imp-menu', 'imp', 'alle');
+  setFilter('#tag-menu', 'tag', 'bubble');
+  zoomToFitVisible();
+});
+window.addEventListener('resize', () => { if(blasenOffen) requestAnimationFrame(zeichneBlasen); });
+if(urlParams.get('ansicht') === 'blasen' && blMitKurs.length) {
+  restoring = true; toggleBlasen(true); updateUrl(); restoring = false;
+}
 
 document.getElementById("loading").remove();
 // ═══ ENGINE END ═══
