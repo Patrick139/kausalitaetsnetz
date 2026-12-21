@@ -7,7 +7,7 @@
       "r": "usa",
       "imp": 2,
       "short": {
-        "de": "LTCM-Kollaps"
+        "de": "Hedgefonds LTCM bricht zusammen"
       },
       "detail": {
         "de": "Hedgefonds Long-Term Capital Management (LTCM) bricht im September 1998 zusammen. Verluste durch falsche Wetten auf russische Anleihen nach Russland-Default. Fed organisiert privates Rettungspaket über 3,6 Mrd. USD. Erstes \"too big to fail\" der Geldgeschichte. Lehre für 2008 — die niemand zog. Asienkrise war der globale Auslöser, LTCM die US-Erschütterung."
@@ -236,7 +236,7 @@
         "de": "Globale Finanzkrise"
       },
       "detail": {
-        "de": "Lehman kollabiert. Schlimmste Krise seit 1929. Banken gerettet, Mittelschicht zahlt. Nährboden für Populismus in ganz Europa und den USA."
+        "de": "Lehman kollabiert. Schlimmste Krise seit 1929. Banken gerettet, Mittelschicht zahlt. Nährboden für Populismus in ganz Europa und den USA. Der US-Aktienindex S&P 500 verliert von Oktober 2007 bis März 2009 57 % und erreicht sein altes Hoch erst 2013 wieder."
       },
       "tags": [
         "bubble",
@@ -451,7 +451,7 @@
         "de": "Pariser Klimaabkommen"
       },
       "detail": {
-        "de": "196 Vertragsparteien einigen sich darauf, die Erwärmung deutlich unter 2 °C zu halten und 1,5 °C anzustreben. Historisch — ohne Durchsetzungsmechanismus. Trump kündigt 2017 aus."
+        "de": "196 Vertragsparteien einigen sich darauf, die Erwärmung deutlich unter 2 °C zu halten und 1,5 °C anzustreben. Historisch — ohne Durchsetzungsmechanismus. Trump kündigt 2017 aus, 2025 ein zweites Mal."
       },
       "tags": [
         "umwelt",
@@ -581,7 +581,7 @@
         "de": "ChatGPT / KI-Revolution"
       },
       "detail": {
-        "de": "OpenAI verändert in Monaten die Welt. KI-Wettlauf beginnt. Fundamentale Disruption am Arbeitsmarkt — und in der Demokratie."
+        "de": "Am 30. November 2022 stellt OpenAI das Sprachprogramm ChatGPT frei ins Netz. Nach rund zwei Monaten nutzen es etwa 100 Millionen Menschen, so schnell wie kein Dienst zuvor. Der Wettlauf der Konzerne um KI beginnt, mit ihm eine der größten Investitionswellen der Technikgeschichte. Schulen, Büros und Redaktionen ändern ihre Arbeit, Fälschungen werden billig. Deutung: Was ChatGPT für Arbeitsmarkt und Demokratie bedeutet, ist noch nicht entschieden — dass es beide verändert, schon."
       },
       "tags": [
         "technologie",
@@ -832,10 +832,16 @@
         "de": "NVIDIA: Chip-Monopol der KI"
       },
       "detail": {
-        "de": "NVIDIA-GPU wird zur kritischen Infrastruktur der globalen KI-Revolution. Marktkapitalisierung überholt kurzzeitig Apple. Wer die Chips kontrolliert, kontrolliert die KI — geopolitische Dimension erkannt."
+        "de": "NVIDIA-GPU wird zur kritischen Infrastruktur der globalen KI-Revolution. Nvidia steigt zum wertvollsten Unternehmen der Welt auf und ist im Oktober 2025 als erstes 5 Billionen Dollar wert. Wer die Chips kontrolliert, kontrolliert die KI — geopolitische Dimension erkannt."
       },
       "tags": [
-        "technologie"
+        "technologie",
+        "konzern",
+        "wirtschaft"
+      ],
+      "src": [
+        "https://fortune.com/2025/09/28/nvidia-openai-circular-financing-ai-bubble/",
+        "https://aljazeera.com/news/2026/11/12/ai-titan-jensen-huang-out-as-nvidia-ceo"
       ]
     },
     {
@@ -993,11 +999,15 @@
         "de": "Waffenstillstand April 2026"
       },
       "detail": {
-        "de": "Nach internationalem Druck — vor allem aus Peking — einigen sich USA und Iran auf Waffenstillstand (April 7, verlängert 21. April). Hormus wieder offen. Nuklearprogramm wird Verhandlungssache."
+        "de": "Unter internationalem Druck, auch aus Peking, einigen sich USA und Iran am 7. April 2026 auf eine Waffenruhe, am 21. April wird sie verlängert. Mitte April öffnet der Iran die Straße von Hormus für den Schiffsverkehr, der Ölpreis fällt deutlich. Von Dauer ist das nicht: Die USA halten ihre Blockade iranischer Häfen aufrecht, der Iran macht die freie Durchfahrt von deren Ende abhängig. Im Herbst ist die Meerenge wieder weitgehend gesperrt. Das Atomprogramm bleibt Verhandlungssache."
       },
       "tags": [
         "krieg",
         "religion"
+      ],
+      "src": [
+        "https://orf.at/stories/3427227/",
+        "https://de.euronews.com/2026/04/28/iran-hormus-trump"
       ]
     },
     {
@@ -1013,7 +1023,8 @@
         "de": "'Liberation Day' am 2. April 2025: 10% Basiszoll auf Importe aus fast allen Ländern, dazu Ländersätze, u. a. 20% auf die EU und 34% zusätzlich auf China. Eine Woche später werden die Ländersätze für 90 Tage auf 10% ausgesetzt — außer für China, dort steigen die Zölle auf 145%. Globale Lieferketten werden neu geordnet. Inflationsdruck kehrt zurück. WTO-Weltordnung strukturell beschädigt."
       },
       "tags": [
-        "geopolitik"
+        "geopolitik",
+        "wirtschaft"
       ],
       "src": [
         "https://www.aljazeera.com/economy/2025/4/3/five-key-takeaways-from-trumps-liberation-day-reciprocal-tariffs",
@@ -1034,6 +1045,9 @@
       },
       "tags": [
         "geopolitik"
+      ],
+      "src": [
+        "https://www.cfr.org/article/ten-most-significant-world-events-2025"
       ]
     },
     {
@@ -1489,7 +1503,7 @@
         "de": "ÖVP-SPÖ-NEOS Koalition"
       },
       "detail": {
-        "de": "Nach gescheiterten Koalitionsverhandlungen mit FPÖ bildet Österreich historische Dreierkoalition unter Stocker. Erste Mal SPÖ und ÖVP ohne dritte Alternative. Strukturell fragil, aber funktional."
+        "de": "Nach gescheiterten Koalitionsverhandlungen mit FPÖ bekommt Österreich im März 2025 eine Koalition aus ÖVP, SPÖ und NEOS unter Christian Stocker — die erste Dreierkoalition seit den 1940er-Jahren. Strukturell fragil, aber funktional."
       },
       "tags": [
         "politik"
@@ -1618,7 +1632,7 @@
         "de": "Asienkrise zwingt Korea unter IMF"
       },
       "detail": {
-        "de": "Im November 1997 ist Südkorea zahlungsunfähig. Der Won verliert binnen Wochen die Hälfte seines Werts. Ein vom IMF angeführtes Rettungspaket über 58 Milliarden US-Dollar (davon 21 Milliarden vom IMF) — das größte der IMF-Geschichte zu dem Zeitpunkt. Bedingungen: Auflösung der engen Staat-Chaebol-Verflechtung, Öffnung für ausländisches Kapital, flexibler Arbeitsmarkt. Wirtschaftliches Trauma das das Selbstverständnis Südkoreas bis heute prägt."
+        "de": "Im November 1997 ist Südkorea zahlungsunfähig. Der Won verliert binnen Wochen die Hälfte seines Werts. Ein vom IMF angeführtes Rettungspaket über 58 Milliarden US-Dollar (davon 21 Milliarden vom IMF) — das größte der IMF-Geschichte zu dem Zeitpunkt. Bedingungen: Auflösung der engen Staat-Chaebol-Verflechtung, Öffnung für ausländisches Kapital, flexibler Arbeitsmarkt. Wirtschaftliches Trauma das das Selbstverständnis Südkoreas bis heute prägt. Der Leitindex KOSPI fällt von 1.139 Punkten (November 1994) auf 280 (Juni 1998), minus 75 %; das alte Hoch erreicht er 2005 wieder."
       },
       "tags": [
         "wirtschaft",
@@ -1775,7 +1789,7 @@
         "de": "Blase platzt — Nikkei-Crash"
       },
       "detail": {
-        "de": "Bank of Japan erhöht Zinsen von 2,5% auf 6%, um Spekulation zu bremsen. Nikkei stürzt 1990 von 38.957 auf unter 20.000, Immobilienpreise kollabieren. Banken sitzen auf nicht eintreibbaren Krediten. Beginn der Stagnation, die als 'verlorenes Jahrzehnt' bekannt wird — und sich zu drei verlorenen Jahrzehnten verlängert."
+        "de": "Bank of Japan erhöht Zinsen von 2,5% auf 6%, um Spekulation zu bremsen. Nikkei stürzt 1990 von 38.957 auf unter 20.000, Immobilienpreise kollabieren. Banken sitzen auf nicht eintreibbaren Krediten. Beginn der Stagnation, die als 'verlorenes Jahrzehnt' bekannt wird — und sich zu drei verlorenen Jahrzehnten verlängert. Das endgültige Tief folgt erst im März 2009 bei 7.055 Punkten, 82 % unter dem Hoch. Erst im Februar 2024, nach 34 Jahren, steht der Nikkei wieder dort, wo er Ende 1989 stand."
       },
       "tags": [
         "wirtschaft",
@@ -2678,7 +2692,6 @@
       "src": [
         "https://www.britannica.com/biography/Mikhail-Gorbachev",
         "https://www.rferl.org/a/gorbachev-obituary-dead-91-soviet-union/32011310.html",
-        "https://blog.nationalarchives.gov.uk/man-one-business",
         "https://www.nobelprize.org/prizes/peace/1990/gorbachev/biographical/"
       ]
     },
@@ -3361,10 +3374,10 @@
       "r": "global",
       "imp": 1,
       "short": {
-        "de": "Black Monday: Börsen-Crash"
+        "de": "Schwarzer Montag: Börsenkrach 1987"
       },
       "detail": {
-        "de": "Am 19. Oktober 1987 stürzt der Dow Jones um 22,6% an einem Tag — größter prozentualer Tagessturz der Geschichte. Auslöser: computergesteuerte Verkaufsprogramme (Portfolio-Insurance), die sich gegenseitig hochschaukelten. Greenspan (gerade Fed-Chef geworden) flutet System mit Liquidität, Erholung schnell. Setzt Vorlage für Krisenintervention: Fed rettet immer."
+        "de": "Am 19. Oktober 1987 stürzt der Dow Jones um 22,6% an einem Tag — größter prozentualer Tagessturz der Geschichte. Auslöser: computergesteuerte Verkaufsprogramme (Portfolio-Insurance), die sich gegenseitig hochschaukelten. Greenspan (gerade Fed-Chef geworden) flutet System mit Liquidität, Erholung schnell. Setzt Vorlage für Krisenintervention: Fed rettet immer. Vom Hoch im August bis zum 19. Oktober verliert der Dow 36 %; 1989 ist das alte Hoch wieder erreicht."
       },
       "tags": [
         "wirtschaft",
@@ -3578,7 +3591,7 @@
       "r": "usa",
       "imp": 2,
       "short": {
-        "de": "Netscape-IPO startet Internet-Goldrausch"
+        "de": "Netscape-Börsengang startet den Internet-Goldrausch"
       },
       "detail": {
         "de": "Am 9. August 1995 geht Netscape an die Börse. Aktie verdreifacht sich am ersten Tag von 28 auf 75 USD. Beginn der Dotcom-Blase. Browser-Krieg gegen Microsoft beginnt. Signal: Internet wird Massenmarkt. Investoren stürzen sich auf alles mit '.com'."
@@ -3636,7 +3649,7 @@
         "de": "Dotcom-Blase platzt"
       },
       "detail": {
-        "de": "Massive Spekulation in Internet-Aktien zwischen 1995 und 2000. Nasdaq verfünffacht sich, platzt im März 2000 — 78% Verlust bis 2002. Viele Firmen verschwinden, aber das Tech-Ökosystem (Amazon, eBay, Google) überlebt. Schule für Risikokapital-Boom in San Francisco. Erste wirklich amerikanische Spekulationsblase nach den 1920ern in dem Ausmaß."
+        "de": "Massive Spekulation in Internet-Aktien zwischen 1995 und 2000. Nasdaq verfünffacht sich, platzt im März 2000 — 78% Verlust bis 2002. Viele Firmen verschwinden, aber das Tech-Ökosystem (Amazon, eBay, Google) überlebt. Schule für Risikokapital-Boom in San Francisco. Erste wirklich amerikanische Spekulationsblase nach den 1920ern in dem Ausmaß. Das Hoch von März 2000 erreicht der Nasdaq erst 2015 wieder."
       },
       "tags": [
         "wirtschaft",
@@ -4214,11 +4227,14 @@
         "de": "Petro: Erster linker Präsident Kolumbiens"
       },
       "detail": {
-        "de": "Gustavo Petro gewinnt am 19. Juni 2022 die kolumbianische Stichwahl — erster linker Präsident in der 212-jährigen Republikgeschichte. Vize Francia Márquez wird erste schwarze Vize-Präsidentin. Ex-Guerillero (M-19), später Bürgermeister Bogotás. Bricht 200-jährige konservative Tradition. Friedensprozess-Vertiefung, Drogenpolitik-Wende. Trump sanktioniert ihn 2025 als 'illegalen Drogendealer' nach Kritik an US-Karibik-Schlägen."
+        "de": "Gustavo Petro gewinnt am 19. Juni 2022 die kolumbianische Stichwahl — erster linker Präsident in der 212-jährigen Republikgeschichte. Vize Francia Márquez wird erste schwarze Vize-Präsidentin. Ex-Guerillero (M-19), später Bürgermeister Bogotás. Bricht 200-jährige konservative Tradition. Friedensprozess-Vertiefung, Drogenpolitik-Wende. Trump sanktioniert ihn 2025 als 'illegalen Drogendealer' nach Kritik an US-Karibik-Schlägen. 2026 wählt Kolumbien wieder rechts."
       },
       "tags": [
         "politik",
         "wahl"
+      ],
+      "src": [
+        "https://www.riotimesonline.com/latin-america-elections-supercycle-2026/"
       ]
     },
     {
@@ -4310,11 +4326,14 @@
         "de": "Kast gewinnt Chile-Stichwahl"
       },
       "detail": {
-        "de": "Der Hardright-Konservative José Antonio Kast gewinnt am 14. Dezember 2025 die chilenische Stichwahl. Pinochet-Sympathisant, Sohn deutscher Migranten der NS-Zeit. Amtsantritt März 2026. Ende der vierjährigen progressiven Boric-Regierung. Teil der 'konservativen Welle' 2024-26 in Lateinamerika: Milei (Argentinien), Trump (USA), Paz (Bolivien), erwarteter Rechtsruck in Kolumbien (Mai 2026) und Brasilien (Oktober 2026)."
+        "de": "Der Hardright-Konservative José Antonio Kast gewinnt am 14. Dezember 2025 die chilenische Stichwahl. Pinochet-Sympathisant, Sohn deutscher Migranten der NS-Zeit. Amtsantritt März 2026. Ende der vierjährigen progressiven Boric-Regierung. Teil der 'konservativen Welle' 2024-26 in Lateinamerika: Milei (Argentinien), Trump (USA), Paz (Bolivien). 2026 rücken auch Kolumbien und Peru nach rechts; in Brasilien setzt sich dagegen Lula im Oktober 2026 knapp durch."
       },
       "tags": [
         "politik",
         "wahl"
+      ],
+      "src": [
+        "https://www.riotimesonline.com/latin-america-elections-supercycle-2026/"
       ]
     },
     {
@@ -4333,6 +4352,10 @@
         "geopolitik",
         "krieg",
         "politik"
+      ],
+      "src": [
+        "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/",
+        "https://www.philstar.com/nation/2026/12/16/2577203/most-important-global-events-2026"
       ]
     },
     {
@@ -4515,7 +4538,7 @@
         "de": "Mercosur gegründet"
       },
       "detail": {
-        "de": "Vertrag von Asunción am 26. März 1991: Argentinien, Brasilien, Paraguay, Uruguay gründen Mercosur (Gemeinsamer Markt des Südens). Erste ernsthafte regionale Wirtschaftsintegration in Lateinamerika seit der Kolonialzeit. Funktioniert mäßig — interne Spannungen, asymmetrische Größen. Bleibt aber strukturell relevant, EU-Mercosur-Abkommen 2019 verhandelt. Venezuela 2017 ausgeschlossen, Bolivien 2024 vollwertiges Mitglied."
+        "de": "Vertrag von Asunción am 26. März 1991: Argentinien, Brasilien, Paraguay, Uruguay gründen Mercosur (Gemeinsamer Markt des Südens). Erste ernsthafte regionale Wirtschaftsintegration in Lateinamerika seit der Kolonialzeit. Funktioniert mäßig — interne Spannungen, asymmetrische Größen. Bleibt aber strukturell relevant, das Abkommen mit der EU wird seit 1. Mai 2026 vorläufig angewendet. Venezuela 2017 ausgeschlossen, Bolivien 2024 vollwertiges Mitglied."
       },
       "tags": [
         "vertrag",
@@ -4661,7 +4684,7 @@
         "de": "Sudan-Bürgerkrieg: SAF gegen RSF"
       },
       "detail": {
-        "de": "Am 15. April 2023 bricht in Khartum Krieg zwischen Sudans Armee (SAF, General Burhan) und der RSF-Miliz (General Hemedti) aus — beide Generäle hatten 2019 zusammen Bashir gestürzt und 2021 die zivile Übergangsregierung. UAE bewaffnet die RSF, Ägypten und Saudi-Arabien unterstützen die SAF. el-Fasher (Darfur) fällt Oktober 2025 an RSF mit Massakern. 12 Millionen Vertriebene (größte Krise weltweit), Hungersnot in Darfur, 150.000+ Tote bis 2026. Äthiopien und Eritrea als Hintergrundakteure — Verflechtung mit Tigray-Konflikt."
+        "de": "Am 15. April 2023 bricht in Khartum Krieg zwischen Sudans Armee (SAF, General Burhan) und der RSF-Miliz (General Hemedti) aus — beide Generäle hatten 2019 zusammen Bashir gestürzt und 2021 die zivile Übergangsregierung. UAE bewaffnet die RSF, Ägypten und Saudi-Arabien unterstützen die SAF. el-Fasher (Darfur) fällt Oktober 2025 an RSF mit Massakern. 12 Millionen Vertriebene (größte Krise weltweit), Hungersnot in Darfur, je nach Schätzung 150.000 bis 400.000 Tote. Äthiopien und Eritrea als Hintergrundakteure — Verflechtung mit Tigray-Konflikt."
       },
       "tags": [
         "krieg",
@@ -4847,7 +4870,7 @@
         "de": "M23-Aufstand im Ost-Kongo"
       },
       "detail": {
-        "de": "April 2012: Die M23-Miliz rebelliert im Ost-Kongo (Nord-Kivu) gegen die Regierung. Stark unterstützt durch Ruanda (UN-Expertenberichte 2012, 2022, 2024 bestätigen). M23 erobert November 2024 Goma, eine Millionenstadt — Beginn der schweren Eskalation 2025/26 mit der 'Alliance Fleuve Congo' (M23 plus weitere Milizen). Kobalt-, Coltan- und Goldreichtum als ökonomischer Treiber — Smartphones der Welt enthalten Mineralien aus diesem Krieg. Erinnert an Erste/Zweite Kongo-Kriege 1996-2003 (6 Millionen Tote, deadlichster Konflikt seit Zweitem Weltkrieg)."
+        "de": "April 2012: Die M23-Miliz rebelliert im Ost-Kongo (Nord-Kivu) gegen die Regierung. Stark unterstützt durch Ruanda (UN-Expertenberichte 2012, 2022, 2024 bestätigen). Im Jänner 2025 erobert M23 die Millionenstadt Goma — Beginn der schweren Eskalation 2025/26 mit der 'Alliance Fleuve Congo' (M23 plus weitere Milizen). Kobalt-, Coltan- und Goldreichtum als ökonomischer Treiber — Smartphones der Welt enthalten Mineralien aus diesem Krieg. Erinnert an Erste/Zweite Kongo-Kriege 1996-2003 (6 Millionen Tote, tödlichster Konflikt seit Zweitem Weltkrieg)."
       },
       "tags": [
         "krieg",
@@ -5137,7 +5160,7 @@
         "de": "Telekom-Bust: WorldCom-Pleite"
       },
       "detail": {
-        "de": "WorldCom meldet 21. Juli 2002 Insolvenz an — 107 Mrd USD Bilanzsumme, größter Bankrott der US-Geschichte bis dato (übertroffen 2008 von Lehman). Bernie Ebbers wegen Bilanzfälschung über 11 Mrd USD verurteilt (25 Jahre). Global Crossing pleite Januar 2002. Qwest, Lucent, Nortel überleben verstümmelt. Rund 2 Billionen USD Börsenwert der Telekombranche vernichtet (von 7 Billionen Gesamtverlust der Börse). Angekündigt werden über 500.000 Stellenstreichungen, tatsächlich sinkt die Branchenbeschäftigung 2001–2003 um 22%. Sarbanes-Oxley-Gesetz Juli 2002 als direkte Antwort. Hinterlassen: massive Überkapazität an Glasfaser-Infrastruktur, die nahezu kostenlos verfügbar wird."
+        "de": "WorldCom meldet 21. Juli 2002 Insolvenz an — 107 Mrd USD Bilanzsumme, größter Bankrott der US-Geschichte bis dato (übertroffen 2008 von Lehman). Bernie Ebbers wegen Bilanzfälschung über 11 Mrd USD verurteilt (25 Jahre). Global Crossing pleite Januar 2002. Qwest, Lucent, Nortel überleben verstümmelt. Rund 2 Billionen USD Börsenwert der Telekombranche vernichtet (von 7 Billionen Gesamtverlust der Börse). Angekündigt werden über 500.000 Stellenstreichungen, tatsächlich sinkt die Branchenbeschäftigung 2001–2003 um 22%. Sarbanes-Oxley-Gesetz Juli 2002 als direkte Antwort. Hinterlassen: massive Überkapazität an Glasfaser-Infrastruktur, die nahezu kostenlos verfügbar wird. Die Aktie des Netzausrüsters Lucent fällt von 84 Dollar (Dezember 1999) auf unter einen Dollar (Oktober 2002)."
       },
       "tags": [
         "bubble",
@@ -5160,7 +5183,7 @@
       "r": "usa",
       "imp": 2,
       "short": {
-        "de": "Dark-Fiber-Erbe ermöglicht Web 2.0"
+        "de": "Billige Glasfaser ermöglicht das neue Internet"
       },
       "detail": {
         "de": "Nach dem Telekom-Bust 2002 wechseln die verlegten Glasfaser-Netze für Cents pro Dollar ihrer Anschaffungskosten den Besitzer. Level 3, Sprint, neue Akteure wie Google (kauft 2005 dark fiber großflächig auf) bauen darauf das Backbone des modernen Internets. Bandbreite, die 1999 hunderte Mio gekostet hätte, ist 2003 quasi gratis. Direkte Folge: YouTube (2005, gegründet wegen plötzlich verfügbarer Streaming-Bandbreite), Skype, Netflix-Streaming-Pivot 2007, Cloud Computing (AWS 2006). Klassisches Beispiel für 'Bubble verlegt Infrastruktur die unter Markt-Bedingungen nie entstanden wäre'."
@@ -5179,7 +5202,7 @@
       "r": "usa",
       "imp": 3,
       "short": {
-        "de": "US-Housing-Boom: Subprime-Welle"
+        "de": "US-Immobilienblase: Kredite für alle"
       },
       "detail": {
         "de": "Nach Greenspans Zinssenkung als Reaktion auf Dotcom-Crash (Fed Funds Rate 6,5% → 1,0% von 2001-2003) entsteht der historische US-Immobilienboom. Subprime-Hypotheken explodieren: 332 Mrd USD Neukredite (2003) → 600 Mrd USD (2006). Hauspreise steigen 2000-2006 national um fast 90%, im unteren Preissegment von Miami, Los Angeles, Las Vegas und San Diego um 200–250%. 'NINJA loans' (No Income, No Job, No Assets) werden Standard. CDOs und CDS-Märkte wachsen auf 60 Billionen USD nominaler Größe. Countrywide, Washington Mutual, Bear Stearns, Lehman dominieren die Finanzierung. 2006 Höhepunkt — Preise beginnen zu fallen, Subprime-Defaults steigen. Vorbedingung der Finanzkrise 2008."
@@ -5205,7 +5228,7 @@
       "r": "usa",
       "imp": 2,
       "short": {
-        "de": "Cleantech 1.0: Solar- und Biotreibstoff-Boom"
+        "de": "Grüne Technik, erster Boom: Solar und Biosprit"
       },
       "detail": {
         "de": "2006-2011 fließen rund 25 Mrd USD VC-Kapital in 'Cleantech': Solar (Solyndra, SunPower, First Solar), Biotreibstoffe (KiOR, Range Fuels), Batterien (A123 Systems, Boston-Power), elektrische Autos (Tesla-Frühphase, Fisker, Coda). Kombination aus Klimawandel-Diskurs, hohen Ölpreisen (147 USD/Barrel Juli 2008), Obama-Konjunkturpaket 2009 (90 Mrd USD für grüne Investitionen). DOE-Loan-Guarantees verteilen 16 Mrd USD an riskante Projekte. VC-Logik der Software-Branche prallt auf kapitalintensive, langsame Hardware-Realität — Anfängerfehler in industriellen Maßstäben."
@@ -5225,7 +5248,7 @@
       "r": "usa",
       "imp": 2,
       "short": {
-        "de": "Cleantech-Bust: Solyndra-Pleite"
+        "de": "Grüne Technik stürzt ab: Solyndra-Pleite"
       },
       "detail": {
         "de": "Solyndra meldet September 2011 Insolvenz an — 535 Mio USD DOE-Loan verbrannt, politischer Skandal für Obama. A123 Systems pleite Oktober 2012 (390 Mio USD DOE-Loan), Fisker pleite 2013, Range Fuels, KiOR, Better Place — Serie von Hochkarät-Insolvenzen. VC-Bilanz Cleantech 1.0: rund die Hälfte der 25 Mrd USD verloren. Tesla überlebt nur knapp (Mai 2013 Quartal entscheidend). Lehre: Solar-Hardware ist eine Commodity, kein Software-Geschäft. China baut parallel Solar-Industrie auf staatlicher Subvention — gewinnt strukturell. Trauma der Cleantech-VCs hält bis ~2018."
@@ -5245,10 +5268,10 @@
       "r": "global",
       "imp": 3,
       "short": {
-        "de": "ZIRP-Ära: Nullzins als neue Normalität"
+        "de": "Nullzins-Ära: Geld kostet nichts mehr"
       },
       "detail": {
-        "de": "Als Reaktion auf die Finanzkrise senkt die Fed Dezember 2008 die Zinsen auf 0-0,25% — bleiben dort bis 2015. EZB folgt 2014 mit Negativzinsen. Die Bank of Japan war schon im Februar 1999 bei Nullzins, Negativzinsen folgen dort 2016. Plus: Quantitative Easing (QE) — durch Anleihekäufe wächst die Fed-Bilanz von 891 Mrd USD (2007) auf 4,5 Billionen USD (2015). Was als Notmaßnahme begann, wird 13-Jahre-Regime. Folgen: 'Everything Bubble' — Aktien, Immobilien, Anleihen, Sammlerstücke, Krypto, Kunst gleichzeitig auf Rekordhochs. Zombie-Firmen überleben durch Gratis-Kredit (rund 20% S&P 1500 sind 2021 Zombies). Strukturelle Vorbedingung für alle Folge-Blasen: Crypto, EV, SPAC, Cannabis, NFT, Wasserstoff. Vermögensungleichheit verschärft sich global, weil Asset-Besitzer profitieren."
+        "de": "Als Reaktion auf die Finanzkrise senkt die Fed Dezember 2008 die Zinsen auf 0-0,25% — bleiben dort bis 2015. EZB folgt 2014 mit Negativzinsen. Die Bank of Japan war schon im Februar 1999 bei Nullzins, Negativzinsen folgen dort 2016. Plus: Quantitative Easing (QE) — durch Anleihekäufe wächst die Fed-Bilanz von 891 Mrd USD (2007) auf 4,5 Billionen USD (2015). Was als Notmaßnahme begann, wird zum 13-Jahre-Regime (englisch abgekürzt ZIRP). Folgen: 'Everything Bubble' — Aktien, Immobilien, Anleihen, Sammlerstücke, Krypto, Kunst gleichzeitig auf Rekordhochs. Zombie-Firmen überleben durch Gratis-Kredit (rund 20% S&P 1500 sind 2021 Zombies). Strukturelle Vorbedingung für alle Folge-Blasen: Crypto, EV, SPAC, Cannabis, NFT, Wasserstoff. Vermögensungleichheit verschärft sich global, weil Asset-Besitzer profitieren."
       },
       "tags": [
         "bubble",
@@ -5270,7 +5293,7 @@
       "r": "usa",
       "imp": 3,
       "short": {
-        "de": "Zinswende: Powell-Pivot beendet ZIRP-Ära"
+        "de": "Zinswende: Das Ende der Nullzinsen"
       },
       "detail": {
         "de": "Powell-Fed startet März 2022 mit 0,25%-Erhöhung, eskaliert auf 0,75%-Schritte bis 5,5% Sommer 2023 — schnellster Zinsanstieg seit Volcker 1979/80. EZB folgt verspätet. Auslöser: Inflation 9% (US), 11% (EU) nach Stimulus + Energiekrise + Lieferketten-Chaos. Folgen quasi sofort: alle Niedrigzins-Blasen kollabieren — EV (Rivian -90%, Lucid -85%), SPAC (de-listed in Serie), Wasserstoff (Plug -85%), Crypto (BTC -77%, Luna/FTX-Kollaps), Cannabis (Tilray -90% seit Peak). Tech-Mega-Caps verlieren 2-5 Billionen USD Marktwert in 2022. Die Hoffnung auf eine baldige Zinssenkung ('Pivot') wird 2023 mehrmals enttäuscht. AI-Boom (ChatGPT November 2022) wirkt antizyklisch und verdeckt sektoralen Schmerz."
@@ -5312,10 +5335,10 @@
       "r": "global",
       "imp": 1,
       "short": {
-        "de": "Krypto-Winter: -84% Crash"
+        "de": "Krypto-Winter: Bitcoin −84 %"
       },
       "detail": {
-        "de": "Bitcoin fällt 2018 von 19.500 auf 3.200 USD (-84%). Ethereum -94%. Über 1.000 ICO-Token werden wertlos oder de-listed. BitConnect Ponzi-Kollaps Januar 2018 (5 Mrd USD verschwunden). SEC verfolgt zahlreiche ICO-Sponsoren. Erste 'Krypto-Karriere'-Generation kapituliert. Aber: institutionelle Aufnahme beginnt parallel — Fidelity Digital Assets gegründet 2018, CME-Bitcoin-Futures Dezember 2017, später ETF-Anträge. Infrastruktur überlebt, Spekulation pausiert. Lehre wird kaum gezogen — selbe Akteure kehren 2020/21 stärker zurück."
+        "de": "Bitcoin fällt 2018 von 19.500 auf 3.200 USD (-84%). Ethereum -94%. Über 1.000 ICO-Token werden wertlos oder de-listed. BitConnect Ponzi-Kollaps Januar 2018 (5 Mrd USD verschwunden). SEC verfolgt zahlreiche ICO-Sponsoren. Erste 'Krypto-Karriere'-Generation kapituliert. Aber: institutionelle Aufnahme beginnt parallel — Fidelity Digital Assets gegründet 2018, CME-Bitcoin-Futures Dezember 2017, später ETF-Anträge. Infrastruktur überlebt, Spekulation pausiert. Lehre wird kaum gezogen — selbe Akteure kehren 2020/21 stärker zurück. Ende 2020 übertrifft Bitcoin sein altes Hoch."
       },
       "tags": [
         "bubble",
@@ -5354,7 +5377,7 @@
         "de": "FTX-Kollaps: 32 Mrd verschwinden"
       },
       "detail": {
-        "de": "Luna/Terra-Algorithmic-Stablecoin kollabiert Mai 2022 von 119 USD auf 0,0001 USD binnen drei Tagen — 60 Mrd USD ausgelöscht. Auslöst Domino: Celsius (Juli 2022), Three Arrows Capital, Voyager pleite. FTX (Sam Bankman-Fried) kollabiert November 2022 — 8 Mrd USD Kundengelder fehlen, an Schwesterfirma Alameda Research transferiert. Bankman-Fried verhaftet Dezember 2022, im November 2023 zu 25 Jahren verurteilt. Bitcoin fällt auf 15.500 USD (-77% vom Hoch). 2022 sind 2 Billionen USD Krypto-Marktkapitalisierung vernichtet. Direkte Folge der Zinswende plus eigene Betrugsdynamik. Unterschied zu 2018: institutionelle Adoption diesmal robuster — Krypto nicht beerdigt, nur entzaubert."
+        "de": "Luna/Terra-Algorithmic-Stablecoin kollabiert im Mai 2022 binnen weniger Tage von über 80 USD auf Bruchteile eines Cents (Höchststand im April: 119 USD) — 60 Mrd USD ausgelöscht. Das löst eine Kettenreaktion aus: Celsius (Juli 2022), Three Arrows Capital, Voyager pleite. FTX (Sam Bankman-Fried) kollabiert November 2022 — 8 Mrd USD Kundengelder fehlen, an Schwesterfirma Alameda Research transferiert. Bankman-Fried verhaftet Dezember 2022, im November 2023 schuldig gesprochen, im März 2024 zu 25 Jahren Haft verurteilt. Bitcoin fällt auf 15.500 USD (-77% vom Hoch). 2022 sind 2 Billionen USD Krypto-Marktkapitalisierung vernichtet. Direkte Folge der Zinswende plus eigene Betrugsdynamik. Unterschied zu 2018: institutionelle Adoption diesmal robuster — Krypto nicht beerdigt, nur entzaubert. Im März 2024 übertrifft Bitcoin sein Hoch von 2021."
       },
       "tags": [
         "bubble",
@@ -5371,10 +5394,10 @@
       "r": "usa",
       "imp": 2,
       "short": {
-        "de": "EV-Boom: Rivian und Lucid auf Mondpreise"
+        "de": "E-Auto-Boom: Rivian und Lucid zu Mondpreisen"
       },
       "detail": {
-        "de": "Tesla-Aktie steigt 2020 von ~85 auf 705 USD (8x in einem Jahr). Im S&P 500 aufgenommen Dezember 2020. Aber: hinter Tesla folgt eine Welle. NIO +1.100% in 2020. Rivian IPO November 2021 — bei 78 Mio USD Umsatz (komplett) Bewertung 153 Mrd USD am ersten Handelstag, mehr als Ford und VW. Lucid via SPAC Bewertung 89 Mrd USD. Lordstown, Nikola (Truck-Skandal 2020), Fisker-Reboot, Canoo, Faraday Future — Dutzende SPAC-EVs mit null Auslieferungen, Mrd-Bewertungen. Chinesische Konkurrenten gefördert: BYD, Xpeng, Li Auto IPOs. Treiber: ZIRP, COVID-Stimulus, 'Klima-Story', Tesla-FOMO."
+        "de": "Tesla-Aktie steigt 2020 von ~85 auf 705 USD (8x in einem Jahr). Im S&P 500 aufgenommen Dezember 2020. Aber: hinter Tesla folgt eine Welle. NIO +1.100% in 2020. Rivian geht im November 2021 fast ohne Umsatz an die Börse und ist wenige Tage später bis zu 153 Mrd USD wert, mehr als VW. Lucid via SPAC Bewertung 89 Mrd USD. Lordstown, Nikola (Truck-Skandal 2020), Fisker-Reboot, Canoo, Faraday Future — Dutzende SPAC-EVs mit null Auslieferungen, Mrd-Bewertungen. Chinesische Konkurrenten gefördert: BYD, Xpeng, Li Auto IPOs. Treiber: ZIRP, COVID-Stimulus, 'Klima-Story', Tesla-FOMO."
       },
       "tags": [
         "bubble",
@@ -5391,10 +5414,10 @@
       "r": "usa",
       "imp": 2,
       "short": {
-        "de": "EV-Bust: SPAC-EVs sterben"
+        "de": "E-Auto-Absturz: Die Börsenneulinge sterben"
       },
       "detail": {
-        "de": "Lordstown Motors pleite Juni 2023. Nikola-Gründer Trevor Milton im Oktober 2022 wegen Wertpapierbetrug verurteilt. Fisker Bankrott Juni 2024. Canoo verbrennt monatlich 80-100 Mio USD ohne nennenswerte Umsätze. Rivian-Aktie -90% vom IPO-Hoch, Lucid -85%. Tesla -65% vom Peak (Anfang 2023), erholt sich teilweise. Branchen-Realität: EV-Hardware ist kapitalintensiv (4-6 Mrd USD pro Fabrik), Margen-Strukturen wie Auto-Hersteller (nicht wie Software). Tesla startet 2023 Preiskrieg, drückt Margen aller Wettbewerber. China-Hersteller (BYD größter EV-Produzent weltweit) gewinnen strukturell — westliche Mid-Tier wie VW, Stellantis kämpfen. Bewertungsblase als ZIRP-Phänomen entlarvt — Branche bleibt aber substanziell."
+        "de": "Lordstown Motors pleite Juni 2023. Nikola-Gründer Trevor Milton im Oktober 2022 wegen Wertpapierbetrug verurteilt. Fisker Bankrott Juni 2024. Canoo verbrennt monatlich 80-100 Mio USD ohne nennenswerte Umsätze. Rivian-Aktie bis April 2024 rund -95% vom Hoch, Lucid -85%. Tesla -65% vom Peak (Anfang 2023), erholt sich teilweise. Branchen-Realität: EV-Hardware ist kapitalintensiv (4-6 Mrd USD pro Fabrik), Margen-Strukturen wie Auto-Hersteller (nicht wie Software). Tesla startet 2023 Preiskrieg, drückt Margen aller Wettbewerber. China-Hersteller (BYD größter EV-Produzent weltweit) gewinnen strukturell — westliche Mid-Tier wie VW, Stellantis kämpfen. Bewertungsblase als ZIRP-Phänomen entlarvt — Branche bleibt aber substanziell."
       },
       "tags": [
         "bubble",
@@ -5411,7 +5434,7 @@
       "r": "global",
       "imp": 1,
       "short": {
-        "de": "Wasserstoff-Hype: Plug Power auf 10x"
+        "de": "Wasserstoff-Hype: Plug Power auf das 25-Fache"
       },
       "detail": {
         "de": "Plug Power steigt 2020 von 3 auf 75 USD (+2.400%). Nel ASA (Norwegen), Ballard Power (Kanada), ITM Power (UK), McPhy (Frankreich), Bloom Energy ähnliche Verläufe. 'Wasserstoff-Wirtschaft' wird zum Investment-Thema — EU Hydrogen Strategy Juli 2020 verspricht 470 Mrd EUR Investitionen bis 2050. Deutschland nationale Wasserstoff-Strategie 9 Mrd EUR. Trumpf, Linde, Air Liquide profitieren. Realität: Grüner Wasserstoff (aus Wind/Solar-Elektrolyse) kostet 2020 3-7 USD/kg vs. grauer aus Erdgas 1-2 USD/kg. Round-Trip-Efficiency von Strom→H2→Strom unter 30%. Strukturelle Physik wird ignoriert für Story."
@@ -5431,10 +5454,10 @@
       "r": "global",
       "imp": 1,
       "short": {
-        "de": "Wasserstoff-Bust: Plug Power -85%"
+        "de": "Wasserstoff-Absturz: Plug Power −90 %"
       },
       "detail": {
-        "de": "Plug Power-Aktie fällt 2021-2023 von 75 USD auf 7 USD (-90%). Nel ASA, Ballard, ITM Power ähnlich. Realität bricht durch: Plug Power produziert 2023 weiterhin Verluste (-1,4 Mrd USD bei 900 Mio Umsatz). Skalierungsprobleme der Elektrolyseure, Wasserstoff-Tankstellen werden zurückgefahren (Shell schließt alle Kalifornien-Stationen 2024). Energie-Verluste der ganzen Kette machen direkte Elektrifizierung in Auto/Heizung billiger. Wasserstoff überlebt für Schwer-Industrie (Stahl, Chemie, Schifffahrt) wo es keine Alternative gibt — keine 'Wasserstoffwirtschaft' für Konsum. Zweite Wasserstoff-Welle bereits in Vorbereitung 2025/26 mit gleichen Akteuren."
+        "de": "Plug Power-Aktie fällt 2021-2023 von 75 USD auf 7 USD (-90%). Nel ASA, Ballard, ITM Power ähnlich. Realität bricht durch: Plug Power produziert 2023 weiterhin Verluste (-1,4 Mrd USD bei 900 Mio Umsatz). Skalierungsprobleme der Elektrolyseure, Wasserstoff-Tankstellen werden zurückgefahren (Shell schließt alle Kalifornien-Stationen 2024). Energie-Verluste der ganzen Kette machen direkte Elektrifizierung in Auto/Heizung billiger. Wasserstoff überlebt für Schwer-Industrie (Stahl, Chemie, Schifffahrt) wo es keine Alternative gibt — keine 'Wasserstoffwirtschaft' für Konsum. Zweite Wasserstoff-Welle bereits in Vorbereitung 2025/26 mit gleichen Akteuren. Im Mai 2025 kostet eine Plug-Aktie weniger als einen Dollar, 99 % unter dem Hoch von 2021."
       },
       "tags": [
         "bubble",
@@ -5451,7 +5474,7 @@
       "r": "usa",
       "imp": 2,
       "short": {
-        "de": "SPAC-Manie: 613 IPOs in einem Jahr"
+        "de": "Börsenmantel-Manie (SPAC): 613 Börsengänge in einem Jahr"
       },
       "detail": {
         "de": "Special Purpose Acquisition Companies (Blanko-Scheck-Firmen): IPO einer leeren Hülle, später Fusion mit Zielunternehmen — umgeht reguläre IPO-Prozedur, erlaubt optimistische Prognosen ('forward-looking statements'). 2020: 248 SPAC-IPOs, 83 Mrd USD eingesammelt. 2021: 613 SPAC-IPOs, 162 Mrd USD — mehr als sämtliche reguläre IPOs zusammen. Promotoren: Chamath Palihapitiya (mehrere SPACs, Selbstvermarktung), Bill Ackman, Alex Rodriguez, Shaquille O'Neal, Donald Trump (DWAC für Truth Social). Großteil der Ziele: defizitäre EV-Startups, Crypto, Space, Cannabis. Bilanz Mitte 2023: rund 75% der De-SPACs handeln unter 5 USD (vs. Standard-Start 10 USD), Mehrheit kollabiert. SEC verschärft Regulierung 2022."
@@ -5470,7 +5493,7 @@
       "r": "usa",
       "imp": 1,
       "short": {
-        "de": "Cannabis-Boom: Kanada-Legalisierung-Hype"
+        "de": "Cannabis-Boom: Kanada legalisiert"
       },
       "detail": {
         "de": "Kanada legalisiert Cannabis bundesweit am 17. Oktober 2018 — erstes G7-Land. Tilray-Aktie steigt September 2018 von 23 auf 300 USD binnen zwei Wochen (+1.200%). Aurora, Canopy Growth, Cronos, Aphria ähnliche Bewertungen. Constellation Brands (Corona-Bier) investiert 4 Mrd USD in Canopy Growth (August 2018). Altria (Marlboro) investiert 1,8 Mrd in Cronos. Story: Cannabis-Markt-Schätzungen 50-100 Mrd USD bis 2030, 'Coca-Cola für die nächste Generation'. Realität: kein einziges US-Bundesgesetz, regulatorische Fragmentierung, illegaler Markt unterbietet legale Produzenten massiv. Kapazitätsausbau auf Annahme von Mehrfach-Wachstum."
@@ -5489,10 +5512,10 @@
       "r": "usa",
       "imp": 1,
       "short": {
-        "de": "Cannabis-Crash: Tilray -98%"
+        "de": "Cannabis-Absturz: Tilray −99 %"
       },
       "detail": {
-        "de": "Cannabis-Aktien beginnen 2019 anhaltenden Niedergang. Tilray fällt von 300 auf 5 USD (-98% bis 2023). Canopy Growth -95%, Aurora -99% (mehrere Reverse-Splits zur Vermeidung von Penny-Stock-Status), Cronos -90%. Constellation Brands schreibt 4 Mrd USD Canopy-Investment teilweise ab. Markt-Probleme: Überproduktion in Kanada (Lager voll, Preise im freien Fall), illegaler Markt bleibt billiger, US-Legalisierung bundesweit kommt nicht (Senat blockiert), Steuerlast erdrückt legale Hersteller. Erstes prominentes Beispiel der späten 2010er-Boomzyklen wo selbst Constellation-Brands-Klasse-Investoren verlieren. Vorbote der EV-/SPAC-/Crypto-Busts."
+        "de": "Cannabis-Aktien beginnen 2019 anhaltenden Niedergang. Tilray fällt von 300 auf 5 USD (-98% bis 2023). Canopy Growth -95%, Aurora -99% (mehrere Reverse-Splits zur Vermeidung von Penny-Stock-Status), Cronos -90%. Constellation Brands schreibt 4 Mrd USD Canopy-Investment teilweise ab. Markt-Probleme: Überproduktion in Kanada (Lager voll, Preise im freien Fall), illegaler Markt bleibt billiger, US-Legalisierung bundesweit kommt nicht (Senat blockiert), Steuerlast erdrückt legale Hersteller. Erstes prominentes Beispiel der späten 2010er-Boomzyklen wo selbst Constellation-Brands-Klasse-Investoren verlieren. Vorbote der EV-/SPAC-/Crypto-Busts. Im Juni 2025 kostet eine Tilray-Aktie weniger als 50 Cent, mehr als 99 % unter dem Hoch."
       },
       "tags": [
         "bubble",
@@ -5527,10 +5550,10 @@
       "r": "usa",
       "imp": 1,
       "short": {
-        "de": "3D-Druck-Bust: -75% Crash"
+        "de": "3D-Druck-Absturz: −69 % in einem Jahr"
       },
       "detail": {
-        "de": "3D Systems fällt 2014 von 96 USD auf 30 USD (-69%), Stratasys von 137 auf 60 (-56%). MakerBot floppt im Consumer-Markt — Stratasys schreibt 2015 fast die gesamte 604-Mio-Akquisition ab. Realität bricht durch: Drucker-Qualität für Endverbraucher mangelhaft, Druckmaterialien zu teuer, Anwendungsfälle limitiert. Industrieller 3D-Druck wächst weiter solide aber nicht exponentiell. Bewertungsblase als Story-Blase entlarvt. Trotz späterer realer Industrie-Anwendungen (GE Leap-Engine-Nozzles, dental, Hörgeräte) erreichen die Aktien nie wieder die 2014er-Stände. Klassisches Beispiel: reale Technologie + überdrehte Story = Bubble + Crash, danach reife Industrie auf niedrigerem Niveau."
+        "de": "3D Systems fällt 2014 von 96 USD auf 30 USD (-69%), Stratasys von 137 auf 60 (-56%). MakerBot floppt im Consumer-Markt — Stratasys schreibt 2015 fast die gesamte 604-Mio-Akquisition ab. Realität bricht durch: Drucker-Qualität für Endverbraucher mangelhaft, Druckmaterialien zu teuer, Anwendungsfälle limitiert. Industrieller 3D-Druck wächst weiter solide aber nicht exponentiell. Bewertungsblase als Story-Blase entlarvt. Trotz späterer realer Industrie-Anwendungen (GE Leap-Engine-Nozzles, dental, Hörgeräte) erreichen die Aktien nie wieder die 2014er-Stände. Klassisches Beispiel: reale Technologie + überdrehte Story = Bubble + Crash, danach reife Industrie auf niedrigerem Niveau. Im Mai 2025 kostet die Aktie von 3D Systems weniger als zwei Dollar, 98 % unter dem Hoch."
       },
       "tags": [
         "bubble",
@@ -5547,7 +5570,7 @@
       "r": "usa",
       "imp": 2,
       "short": {
-        "de": "Milken-Junk-Bond-Manie"
+        "de": "Ramschanleihen-Manie: Michael Milken"
       },
       "detail": {
         "de": "Michael Milken bei Drexel Burnham Lambert revolutioniert ab 1977 Hochzins-Anleihen (Junk Bonds) — Spitze 1985-1988. Finanzierte feindliche Übernahmen, Asset-Stripping, LBOs. 1986 verdient Milken 550 Mio USD persönlich — Rekord. Drexel-Imperium kontrolliert 60% des Junk-Markts. Trickle-Down-Theorie meets Wall-Street-Predation. November 1986: SEC-Untersuchung beginnt (Ivan Boesky-Insider-Trading verrät Milken). März 1989: Milken angeklagt mit 98 Strafpunkten. Februar 1990: Drexel pleite. November 1990: Milken bekennt sich schuldig, 10 Jahre Haft (entlassen 1993). Junk-Bond-Markt kollabiert temporär — fütterte zuvor jahrelange S&L-Spekulation."
@@ -5567,7 +5590,7 @@
       "r": "usa",
       "imp": 2,
       "short": {
-        "de": "LBO-Mania: KKR, Blackstone, TPG"
+        "de": "Firmenkäufe auf Kredit: KKR, Blackstone, TPG"
       },
       "detail": {
         "de": "2006-2007 erreicht Private Equity historischen Höhepunkt: 1,4 Billionen USD globale Buyout-Volumina. KKR übernimmt TXU für 45 Mrd USD (größter LBO aller Zeiten bis dato), Blackstone Hilton 26 Mrd, Apollo Harrah's Casino 30 Mrd. Cerberus übernimmt Chrysler von Daimler für 7,4 Mrd. PE-Multiplikatoren steigen auf 9-10x EBITDA. Schwarzman (Blackstone) feiert 60. Geburtstag Februar 2007 für 5 Mio USD — Symbolbild der Exzesse. Steuerschlupfloch 'carried interest' wird zum Politikum. CDOs und Cov-Lite-Loans als Finanzierungsvehikel — parallele Struktur zur Subprime-Maschine."
@@ -5586,7 +5609,7 @@
       "r": "usa",
       "imp": 1,
       "short": {
-        "de": "LBO-Bust: Chrysler, TXU, Harrah's wackeln"
+        "de": "Firmenkäufe auf Kredit platzen: Chrysler, TXU"
       },
       "detail": {
         "de": "Mit der Finanzkrise verlieren die LBO-Schuldner Refinanzierungs-Möglichkeiten. Chrysler pleite April 2009 — Cerberus verliert komplettes Investment. TXU (umbenannt Energy Future Holdings) pleite April 2014 — 40 Mrd USD Verlust, einer der größten LBO-Crashes aller Zeiten. Harrah's überlebt mit Restrukturierungen. Tribune Company (Sam Zell-LBO 2007) pleite Dezember 2008 — 8,2 Mrd USD verloren. Reader's Digest, Linens 'n Things, Mervyn's, Circuit City alle PE-Pleiten. Cov-Lite-Strukturen verhinderten frühe Gläubiger-Eingriffe. PE-Branche restrukturiert sich langsam zu konservativeren Multiples."
@@ -5606,7 +5629,7 @@
       "r": "china",
       "imp": 2,
       "short": {
-        "de": "Chinas erste Aktienmanie: Shanghai +400%"
+        "de": "Chinas erste Aktienmanie: Shanghai +500 %"
       },
       "detail": {
         "de": "Shanghai Composite steigt 2005-2007 von 1.000 auf 6.124 Punkte (+500%). Triebkraft: Olympia-2008-Story, Aufstieg-Story Chinas, neue Mittelschicht-Investoren. PetroChina IPO Shanghai November 2007 wird kurzfristig wertvollste Firma der Welt (1 Billion USD Marktkapitalisierung — vor Aufnahme allerdings, real handelbar war wenig). 70% der Anleger sind Privatpersonen ohne Erfahrung. Q4 2007 platzt Blase: Crash bis Oktober 2008 auf 1.728 Punkte (-72%). Synchron mit US-Finanzkrise — verstärkten sich gegenseitig. Erste große Lektion für chinesische Retail-Investoren — wird 2015 wiederholt."
@@ -5625,7 +5648,7 @@
       "r": "china",
       "imp": 2,
       "short": {
-        "de": "China Stocks 2015: Margin-finanzierter Boom"
+        "de": "China-Aktien 2015: Boom auf Kredit"
       },
       "detail": {
         "de": "Shanghai Composite verdoppelt sich November 2014 - Juni 2015 (2.300 → 5.166). Margin-Trading explodiert von 400 Mrd auf 2,3 Billionen Yuan — Privatanleger kauften auf Kredit. Staatsmedien (Xinhua, People's Daily) feierten die 'gesunde Bullenphase' und ermutigten Käufe — moralische Verstärkung durch Partei. 30 Mio neue Brokerage-Konten in 6 Monaten. P/E-Multiplikatoren auf 80-100 (vs 15 normal). Staat sah es als Möglichkeit, Unternehmens-Verschuldung über Eigenkapital-Märkte zu refinanzieren."
@@ -5643,10 +5666,10 @@
       "r": "china",
       "imp": 2,
       "short": {
-        "de": "China-Crash 2015 + Yuan-Abwertung"
+        "de": "Chinas Börsenkrach 2015 und Yuan-Abwertung"
       },
       "detail": {
-        "de": "Juni-August 2015: Shanghai Composite -45% in 3 Monaten. Margin-Calls kaskadieren, Trading bei 1.500 Aktien ausgesetzt. Regierung verbietet Verkäufe großer Aktionäre, Notfall-Käufe der 'Nationalmannschaft' (staatsnahe Fonds, 200 Mrd USD eingesetzt). 11. August 2015: überraschende Yuan-Abwertung um 3% — globale Schockwelle, EM-Währungen kollabieren, S&P 500 -11% in einer Woche. Black Monday 24. August 2015. Erschütterte Vertrauen in chinesische Marktkontrolle. Strukturelle Folge: Kapitalkontrollen verschärft, Outbound-M&A-Welle 2015-2016."
+        "de": "Juni-August 2015: Shanghai Composite -45% in 3 Monaten, bis Jänner 2019 -52%. Margin-Calls kaskadieren, Trading bei 1.500 Aktien ausgesetzt. Regierung verbietet Verkäufe großer Aktionäre, Notfall-Käufe der 'Nationalmannschaft' (staatsnahe Fonds, 200 Mrd USD eingesetzt). 11. August 2015: überraschende Yuan-Abwertung um 3% — globale Schockwelle, EM-Währungen kollabieren, S&P 500 -11% in einer Woche. Black Monday 24. August 2015. Erschütterte Vertrauen in chinesische Marktkontrolle. Strukturelle Folge: Kapitalkontrollen verschärft, Outbound-M&A-Welle 2015-2016."
       },
       "tags": [
         "bubble",
@@ -5662,10 +5685,10 @@
       "r": "usa",
       "imp": 2,
       "short": {
-        "de": "WeWork: 47 Mrd → 0 in 6 Wochen"
+        "de": "WeWork: von 47 auf 8 Mrd in sechs Wochen"
       },
       "detail": {
-        "de": "August 2019: WeWork-IPO geplant mit 47 Mrd USD Bewertung (zuvor SoftBank-Bewertung). S-1-Filing offenbart: 1,6 Mrd USD Verlust 2018, Adam Neumann (CEO) als Bösewicht (Insider-Deals, Marihuana-Konsum, Tequila-Trinken im Büro, kaufte Gebäude und vermietete sie an die eigene Firma). Sechs Wochen: WSJ-Recherche, Investoren-Revolte, IPO zurückgezogen September 2019. Bewertung kollabiert auf 8 Mrd, später 2,9 Mrd. SoftBank-Vision-Fund (Masayoshi Son) verliert über 10 Mrd USD — entlarvt das gesamte Vision-Fund-Modell als überdehnt. Vorbote der SPAC-/EV-Busts. Verspätet doch IPO Oktober 2021 via SPAC bei 9 Mrd — Mai 2024 erneut Insolvenz."
+        "de": "August 2019: WeWork-IPO geplant mit 47 Mrd USD Bewertung (zuvor SoftBank-Bewertung). S-1-Filing offenbart: 1,6 Mrd USD Verlust 2018, Adam Neumann (CEO) als Bösewicht (Insider-Deals, Marihuana-Konsum, Tequila-Trinken im Büro, kaufte Gebäude und vermietete sie an die eigene Firma). Sechs Wochen: WSJ-Recherche, Investoren-Revolte, IPO zurückgezogen September 2019. Bewertung kollabiert auf 8 Mrd, später 2,9 Mrd. SoftBank-Vision-Fund (Masayoshi Son) verliert über 10 Mrd USD — entlarvt das gesamte Vision-Fund-Modell als überdehnt. Vorbote der SPAC-/EV-Busts. Verspätet doch an die Börse: Oktober 2021 via SPAC bei 9 Mrd — im November 2023 folgt die Insolvenz."
       },
       "tags": [
         "bubble",
@@ -5702,7 +5725,7 @@
       "r": "usa",
       "imp": 1,
       "short": {
-        "de": "Metaverse-Hype: Meta-Pivot"
+        "de": "Metaverse-Hype: Facebook wird Meta"
       },
       "detail": {
         "de": "Oktober 2021: Facebook benennt sich in Meta um, Mark Zuckerberg setzt 'Metaverse' als zentrale Strategie. Reality Labs-Division (Quest VR-Headsets, Horizon Worlds) bekommt Investment-Priorität. Roblox, Decentraland, The Sandbox (Crypto-basierte Metaverse) explodieren in Bewertungen. NFT-Land-Verkäufe für hunderte Millionen USD. Microsoft, Nvidia, Disney, Nike alle 'Metaverse-Strategien'. Bain & McKinsey schätzen 800 Mrd USD Markt bis 2024. Apple verspricht 'erste eigene Vision-Pro'-Iteration. Auch hinter 'COVID-Zoom-Müdigkeit'-Argument: Menschen wollen virtuelle Räume. Erste Vibes der Realitätsprüfung Ende 2022."
@@ -5721,10 +5744,10 @@
       "r": "usa",
       "imp": 1,
       "short": {
-        "de": "Metaverse-Bust: Reality Labs verbrennt 46 Mrd"
+        "de": "Metaverse-Absturz: Meta verbrennt über 57 Mrd"
       },
       "detail": {
-        "de": "Meta-Reality-Labs-Verluste: 10,2 Mrd (2021), 13,7 Mrd (2022), 16,1 Mrd (2023), 17,7 Mrd (2024) — kumuliert 57+ Mrd USD verbrannt für unter 2% Nutzungsrate. Horizon Worlds-Nutzer halten sich monatlich unter 500.000 (Ziel: 500 Mio). Quest-Verkäufe stagnieren. März 2023: Zuckerberg verkündet 'Year of Efficiency', 21.000 Mitarbeiter-Entlassungen — implizit Metaverse-Reset. Apple-Vision-Pro-Launch Februar 2024 floppt (geplante 1 Mio Geräte, real 200.000 verkauft). Crypto-Metaverse-Projekte verlieren 90%+. AI-Boom (ChatGPT) absorbiert die Aufmerksamkeit der Investoren — Story verschoben."
+        "de": "Meta-Reality-Labs-Verluste: 10,2 Mrd (2021), 13,7 Mrd (2022), 16,1 Mrd (2023), 17,7 Mrd (2024) — kumuliert 57+ Mrd USD verbrannt für unter 2% Nutzungsrate. Horizon Worlds-Nutzer halten sich monatlich unter 500.000 (Ziel: 500 Mio). Quest-Verkäufe stagnieren. März 2023: Zuckerberg verkündet 'Year of Efficiency', 21.000 Mitarbeiter-Entlassungen — implizit Metaverse-Reset. Apple-Vision-Pro-Launch Februar 2024 floppt (geplante 1 Mio Geräte, real 200.000 verkauft). Crypto-Metaverse-Projekte verlieren 90%+. AI-Boom (ChatGPT) absorbiert die Aufmerksamkeit der Investoren — Story verschoben. Die Meta-Aktie verliert vom Hoch im September 2021 bis November 2022 77 %; Anfang 2024 ist der Verlust aufgeholt."
       },
       "tags": [
         "bubble",
@@ -5741,10 +5764,10 @@
       "r": "usa",
       "imp": 2,
       "short": {
-        "de": "SVB-Pleite: regional banking-Krise"
+        "de": "SVB-Pleite: Krise der US-Regionalbanken"
       },
       "detail": {
-        "de": "10. März 2023: Silicon Valley Bank kollabiert — 2. größte US-Bankpleite der Geschichte (209 Mrd USD Aktiva). Auslöser: SVB hatte 60% der Einlagen in Long-Duration-Treasuries angelegt — Zinswende ließ Anleihen verlieren, panische Tech-Startup-Abzüge (Bank-Run-Run innerhalb von 24h durch Twitter/Slack). Signature Bank fällt am Folgewochenende. Schweiz: Credit Suisse 167-jährige Bank wird unter Zwang von UBS für 3 Mrd USD übernommen (19. März). Mai 2023: First Republic — drittgrößte US-Bankpleite — JPMorgan-Rettung. Fed startet BTFP-Notfall-Liquidität. Zinswende-Folge in Klartext: Niedrigzins-Wetten kommen alle gleichzeitig zur Vorlage. AI-Hype-Liquidität verdeckt das Drama für Markt-Allgemeinheit."
+        "de": "10. März 2023: Silicon Valley Bank kollabiert — bis dahin zweitgrößte US-Bankpleite der Geschichte (209 Mrd USD Aktiva). Auslöser: SVB hatte 60% der Einlagen in Long-Duration-Treasuries angelegt — Zinswende ließ Anleihen verlieren, panische Tech-Startup-Abzüge (Bank-Run-Run innerhalb von 24h durch Twitter/Slack). Signature Bank fällt am Folgewochenende. Schweiz: Credit Suisse 167-jährige Bank wird unter Zwang von UBS für 3 Mrd USD übernommen (19. März). Mai 2023: First Republic — noch größer als SVB — JPMorgan-Rettung. Fed startet BTFP-Notfall-Liquidität. Zinswende-Folge in Klartext: Niedrigzins-Wetten kommen alle gleichzeitig zur Vorlage. AI-Hype-Liquidität verdeckt das Drama für Markt-Allgemeinheit."
       },
       "tags": [
         "bubble",
@@ -5779,7 +5802,7 @@
       "r": "usa",
       "imp": 2,
       "short": {
-        "de": "Cleantech-Erbe: Tesla + Solar-Lernkurve"
+        "de": "Erbe der grünen Technik: Tesla und billige Solarzellen"
       },
       "detail": {
         "de": "Trotz Cleantech-1.0-Bust ist das Erbe substantiell: Tesla überlebt als einziger massgeblicher Pure-Play-EV-Hersteller weltweit — Model S 2012, Model X 2015, Model 3 2017. Solar-Lernkurve: PV-Modulpreise fallen 2008-2018 um 90% (Swanson's Law in Aktion). China nimmt dominante Position dank staatlicher Subvention (heute 80% der globalen Modul-Produktion). LiFePO4-Batterien werden durch A123-Konkursmasse weiterentwickelt (verkauft an Wanxiang/China). DOE-Loan-Programm hat trotz Solyndra/A123 90% Rückzahlungsquote — politisch übersehen. Strukturell hat Cleantech 1.0 die Vorbedingung für die Energiewende 2020+ geschaffen."
@@ -5835,7 +5858,7 @@
       "r": "china",
       "imp": 3,
       "short": {
-        "de": "China-EV-Dominanz: BYD überholt Tesla"
+        "de": "China beherrscht den E-Auto-Markt: BYD überholt Tesla"
       },
       "detail": {
         "de": "Q4 2023: BYD verkauft mehr EVs als Tesla (526.000 vs 484.000) — China gewinnt strukturell den EV-Markt. 60% aller weltweit verkauften EVs 2024 chinesisch (BYD, SAIC, Geely, Xpeng, Li Auto, NIO). Tesla bleibt premium-relevant, verliert Volumen-Marktanteil. EU verhängt ab 30. Oktober 2024 Ausgleichszölle von bis zu 35,3% zusätzlich zum regulären Autozoll von 10%, USA verhängt 100% Zölle Mai 2024 — strukturelle Antwort auf bereits verlorene Wettbewerbsschlacht. VW, Stellantis kämpfen um Überleben. Ironie: Tesla wurde mit US-Cleantech-Subventionen 2009 gerettet, China nutzte 15 Jahre staatliche Industriepolitik um nun weltweite Führung zu erreichen. Klassisches Beispiel: Bubble-Erbe geht an konsequenten Industrie-Staat."
@@ -5860,7 +5883,7 @@
       "r": "usa",
       "imp": 3,
       "short": {
-        "de": "Foreclosure-Welle: 10 Mio US-Eigenheime verloren"
+        "de": "Zwangsversteigerungen: 10 Mio US-Eigenheime verloren"
       },
       "detail": {
         "de": "2007-2014: Über 10 Mio US-Eigenheime gehen durch Zwangsversteigerung (Foreclosure) verloren. 2010 Höhepunkt: Zwangsvollstreckungsverfahren gegen fast 2,9 Mio Häuser, über 1 Mio Häuser werden in diesem Jahr von Banken übernommen — Detroit, Las Vegas, Phoenix, Florida besonders getroffen. Schwarze und Latino-Familien überproportional: Ihr Medianvermögen sinkt 2005–2009 um 53% bzw. 66% (Weiße: −16%). 'Robo-Signing'-Skandal: Banken signierten Foreclosure-Papiere ohne juristische Prüfung. Eric Holder (Obama-DOJ) verfolgt keine einzige Wall-Street-Top-Figur — 'too big to jail'. Politische Folge: Verlust des Glaubens an Demokratische Partei bei weißen Arbeiterklasse-Wählern, Wechsel zu Tea Party + später Trump. Direkter Pfad: Subprime-Geschädigte werden Trump-Basis 2016."
@@ -5874,7 +5897,6 @@
       "src": [
         "https://www.federalreservehistory.org/essays/subprime-mortgage-crisis",
         "https://www.britannica.com/money/financial-crisis-of-2007-2008",
-        "https://money.cnn.com/2011/01/13/real_estate/foreclosures_2010/",
         "https://www.pewresearch.org/social-trends/2011/07/26/wealth-gaps-rise-to-record-highs-between-whites-blacks-hispanics/"
       ]
     },
@@ -5885,7 +5907,7 @@
       "r": "global",
       "imp": 3,
       "short": {
-        "de": "Vermögens-Ungleichheit explodiert nach ZIRP"
+        "de": "Vermögens-Ungleichheit explodiert in der Nullzins-Ära"
       },
       "detail": {
         "de": "ZIRP-Ära (2008-2022) macht Asset-Besitzer reicher, Lohnabhängige nicht. US-Top-1%-Anteil am Nettovermögen: rund 28% (2008) → rund 30% (2022), 32,5% im 2. Quartal 2026. Realer Median-Stundenlohn 2009–2019 +11,7%, über 40 Jahre (1979–2019) nur +15%; S&P 500 +250%. Wohneigentum der 25- bis 34-jährigen Haushalte: 47% (2005) → 37% (2015), 40% (2024). Generationen-Vermögenstransfer: 84 Bio USD bis 2045 prognostiziert — verstärkt Konzentration weiter. Politische Folge: Bernie Sanders/AOC links, Trump/Le Pen/Salvini rechts — beide Seiten kanalisieren das Trauma. Piketty 'Capital in the 21st Century' (2013) wird Bestseller. Strukturelle Vorbedingung für autoritären Populismus 2016+."
@@ -5937,7 +5959,7 @@
         "de": "Krypto-Betrugs-Erbe: 2 Bio in 4 Jahren vernichtet"
       },
       "detail": {
-        "de": "Trotz reifender Infrastruktur ist das Krypto-Betrugs-Erbe massiv: BitConnect (2018, 5 Mrd USD), QuadrigaCX (2019, 250 Mio USD CAD, CEO 'gestorben' in Indien), Mt Gox (2014, 850.000 BTC verschwunden), Africrypt (Südafrika 2021, 3,6 Mrd USD), OneCoin (Ruja Ignatova-Ponzi 4 Mrd USD), Three Arrows Capital (2022, 3 Mrd USD), Celsius (2022, 11 Mrd Kundengelder), FTX/Alameda (2022, 8 Mrd USD), Genesis (Januar 2023). Lebensersparnisse von Millionen vernichtet — disproportional in EM (Türkei, Argentinien, Nigeria, Vietnam wo Crypto als Inflations-Hedge gekauft wurde). Vertrauensverlust in Finanzsystem allgemein. Politische Folge: Skepsis gegenüber jeder Tech-Innovation, Verstärkung der 'system is rigged'-Narrative — beidseitig nutzbar."
+        "de": "Trotz reifender Infrastruktur ist das Krypto-Betrugs-Erbe massiv: BitConnect (2018, 5 Mrd USD), QuadrigaCX (2019, rund 250 Mio kanadische Dollar, CEO 'gestorben' in Indien), Mt Gox (2014, 850.000 BTC verschwunden), Africrypt (Südafrika 2021, 3,6 Mrd USD), OneCoin (Ruja Ignatova-Ponzi 4 Mrd USD), Three Arrows Capital (2022, 3 Mrd USD), Celsius (2022, 11 Mrd Kundengelder), FTX/Alameda (2022, 8 Mrd USD), Genesis (Januar 2023). Lebensersparnisse von Millionen vernichtet — disproportional in EM (Türkei, Argentinien, Nigeria, Vietnam wo Crypto als Inflations-Hedge gekauft wurde). Vertrauensverlust in Finanzsystem allgemein. Politische Folge: Skepsis gegenüber jeder Tech-Innovation, Verstärkung der 'system is rigged'-Narrative — beidseitig nutzbar."
       },
       "tags": [
         "erbe",
@@ -7126,6 +7148,768 @@
         "https://www.pbs.org/newshour/world/kenya-referendum",
         "https://www.rnz.co.nz/news/world/338543/court-annuls-kenya-presidential-election",
         "https://africacheck.org/spot-check/is-kenya-the-first-african-country-to-overturn-a-presidential-election/"
+      ]
+    },
+    {
+      "id": "china_immobilien_2021",
+      "yr": 2021,
+      "end_yr": null,
+      "r": "china",
+      "imp": 3,
+      "short": {
+        "de": "Chinas Immobilienblase platzt: Evergrande"
+      },
+      "detail": {
+        "de": "Zwei Jahrzehnte lang trägt der Wohnungsbau Chinas Wachstum, bezahlt mit Anzahlungen der Käufer und Schulden der Bauträger. 2021 kann Evergrande mit rund 300 Milliarden Dollar Schulden seine Anleihen nicht mehr bedienen; Sunac (2022) und Country Garden (2023) folgen. Im August 2025 verschwindet Evergrande von der Börse Hongkong, die Aktien sind praktisch wertlos. Ende 2025 entgeht auch der staatsnahe Konzern Vanke nur knapp dem Zahlungsausfall. Wohnungen kosten mindestens 20 % weniger als 2021, geschätzt 80 Millionen sind unverkauft oder leer. Im August 2026 wird Evergrande-Gründer Hui Ka Yan in Shenzhen verurteilt; Verkäufe und Neubau fallen weiter. Deutung: kein Krach an einem Tag, sondern ein gesteuertes, jahrelanges Abschmelzen — näher an Japan nach 1990 als an 2008."
+      },
+      "tags": [
+        "bubble",
+        "bubble_sectoral",
+        "wirtschaft",
+        "katastrophe",
+        "konzern"
+      ],
+      "src": [
+        "https://www.nst.com.my/amp/property/2026/08/1517700/chinas-property-crisis-grinds-after-evergrande-sentencing",
+        "https://www.clickondetroit.com/business/2025/12/31/china-vankes-near-default-exposes-fragility-of-the-faltering-recovery-in-the-property-industry/",
+        "https://www.gulf-times.com/article/715797/business/chinas-property-crisis-why-market-is-a-mess/amp",
+        "https://www.atlanticcouncil.org/blogs/econographics/chinas-property-slump-deepens-and-threatens-more-than-the-housing-sector/"
+      ],
+      "stand": "2026-08-24"
+    },
+    {
+      "id": "crypto_boom_2025",
+      "yr": 2025,
+      "end_yr": null,
+      "r": "global",
+      "imp": 2,
+      "short": {
+        "de": "Krypto-Boom Nr. 3: Bitcoin auf 126.000"
+      },
+      "detail": {
+        "de": "Nach Trumps Wahlsieg steigt Bitcoin im Dezember 2024 erstmals über 100.000 Dollar, am 6. Oktober 2025 erreicht er mit 126.210 Dollar seinen Rekord. Treiber sind die 2024 zugelassenen Börsenfonds, deren Vermögen auf 165 Milliarden Dollar wächst, eine US-Regierung, die der Branche entgegenkommt und deren Präsidentenfamilie selbst an Krypto-Firmen verdient, und Unternehmen, die mit geliehenem Geld Bitcoin kaufen: Strategy (früher MicroStrategy) hält Ende 2025 über 670.000 Stück. Deutung: Anders als 2017 und 2021 kaufen diesmal vor allem Fonds und Firmen. Das Muster aus Erzählung, Kredit und Rekordkurs ist dasselbe."
+      },
+      "tags": [
+        "bubble",
+        "bubble_asset",
+        "wirtschaft",
+        "technologie",
+        "politik"
+      ],
+      "src": [
+        "https://www.pbs.org/newshour/economy/bitcoin-dips-below-85000-briefly-in-crypto-rout",
+        "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-lost-over-65-from-its-record-high-what-went-wrong-and-what-comes-next-202612181322",
+        "https://jamaica-gleaner.com/article/business/20251202/bitcoin-price-tumbles-crypto-rout"
+      ]
+    },
+    {
+      "id": "crypto_bust_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "global",
+      "imp": 2,
+      "short": {
+        "de": "Krypto-Absturz Nr. 3: Bitcoin −65 %"
+      },
+      "detail": {
+        "de": "Ab Oktober 2025 dreht der Markt. Anfang Februar 2026 ist Bitcoin nur noch die Hälfte des Rekords wert, im Dezember 2026 liegt er mehr als 65 % darunter. Das Vermögen der Bitcoin-Börsenfonds schrumpft von 165 auf rund 69 Milliarden Dollar. Strategy hält 853.500 Bitcoin und sitzt Anfang Dezember auf rund 23 Milliarden Dollar Buchverlust; die Aktie fällt auf den tiefsten Stand seit Februar 2024. Als Gründe gelten hohe Zinsen, der Abzug großer Anleger, unklare US-Gesetze und ein Rekorddiebstahl. Es ist nach 2018 und 2022 der dritte Absturz dieser Größenordnung in acht Jahren."
+      },
+      "tags": [
+        "bubble",
+        "bubble_asset",
+        "wirtschaft",
+        "katastrophe"
+      ],
+      "src": [
+        "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-lost-over-65-from-its-record-high-what-went-wrong-and-what-comes-next-202612181322",
+        "https://www.theblock.co/news/business/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+        "https://techspot.com/news/114961-bitcoin-exodus-may-underway-even-diehards-moving-coins.html"
+      ],
+      "stand": "2026-12-18"
+    },
+    {
+      "id": "ki_boom_2023",
+      "yr": 2023,
+      "end_yr": 2026,
+      "r": "usa",
+      "imp": 3,
+      "short": {
+        "de": "KI-Investitionsboom: Rechenzentren um jeden Preis"
+      },
+      "detail": {
+        "de": "Nach ChatGPT beginnt ein Wettrüsten um Rechenleistung. Die fünf größten US-Cloudkonzerne geben 2026 nach Schätzung von Nvidia rund 800 Milliarden Dollar aus, für 2027 werden 1,3 Billionen erwartet; allein Alphabet plant 2026 mit 195 bis 205 Milliarden. Die Ausgaben wachsen schneller als die Einnahmen, der freie Geldfluss der Konzerne schrumpft. Strom, Netzanschlüsse und Speicherchips werden knapp und teuer. Deutung: Wie beim Glasfaser-Boom der 1990er handelt jeder Einzelne vernünftig, weil er nicht zurückbleiben darf — zusammen bauen alle für eine Nachfrage, die noch niemand kennt."
+      },
+      "tags": [
+        "bubble",
+        "bubble_sectoral",
+        "wirtschaft",
+        "technologie",
+        "konzern",
+        "energie"
+      ],
+      "src": [
+        "https://www.nasdaq.com/articles/nvidia-stock-down-46-it-no-brainer-buy-127-or-value-trap",
+        "https://longbridge.com/news/294021290"
+      ],
+      "stand": "2026-12-15"
+    },
+    {
+      "id": "deepseek_2025",
+      "yr": 2025,
+      "end_yr": null,
+      "r": "china",
+      "imp": 2,
+      "short": {
+        "de": "DeepSeek: China baut KI ohne die besten Chips"
+      },
+      "detail": {
+        "de": "Im Jänner 2025 veröffentlicht das chinesische Unternehmen DeepSeek ein Sprachmodell, das mit den besten US-Modellen mithält — nach eigenen Angaben mit weit weniger Rechenleistung und ohne die modernsten Nvidia-Chips, deren Ausfuhr nach China die USA verboten haben. Am 27. Jänner verliert Nvidia an einem Tag rund 590 Milliarden Dollar Börsenwert. Weitere offene Modelle aus China folgen, sie sind frei verfügbar und billig. Im Dezember 2025 erlaubt Trump den Verkauf des Nvidia-Chips H200 nach China doch wieder. Deutung: Die Sperre sollte China bremsen und zwang es zur Sparsamkeit. Seither ist offen, ob der teuerste Weg zur KI auch der beste ist."
+      },
+      "tags": [
+        "technologie",
+        "geopolitik",
+        "wirtschaft",
+        "konzern"
+      ],
+      "src": [
+        "https://www.cfr.org/article/ten-most-significant-world-events-2025"
+      ]
+    },
+    {
+      "id": "ki_kreislauf_2025",
+      "yr": 2025,
+      "end_yr": null,
+      "r": "usa",
+      "imp": 3,
+      "short": {
+        "de": "Geld im Kreis: Chiphersteller finanzieren ihre Kunden"
+      },
+      "detail": {
+        "de": "Im September 2025 kündigt Nvidia an, bis zu 100 Milliarden Dollar in OpenAI zu stecken — Geld, mit dem OpenAI Nvidia-Chips kauft. OpenAI bestellt bei Oracle Rechenleistung für 300 Milliarden; AMD gibt OpenAI Bezugsrechte auf eigene Aktien, damit es AMD-Chips abnimmt. 2026 zählt der Datendienst PitchBook Beteiligungen, Finanzierungen und Partnerschaften von Nvidia über mehr als 750 Milliarden Dollar. Das Vorbild steht im Telekom-Boom: Der Netzausrüster Lucent sagte seinen Kunden 8,1 Milliarden Dollar Kredit zu, damit sie Lucent-Geräte kauften. Als die Kunden pleitegingen, brach sein Umsatz bis 2002 um 69 % ein. Nvidia-Chef Huang bestreitet, dass die Geschäfte im Kreis laufen. Deutung: Solange alle zahlen, sieht man dem Umsatz nicht an, wie viel davon eigenes Geld ist."
+      },
+      "tags": [
+        "bubble",
+        "bubble_sectoral",
+        "wirtschaft",
+        "konzern",
+        "technologie"
+      ],
+      "src": [
+        "https://fortune.com/2025/09/28/nvidia-openai-circular-financing-ai-bubble/",
+        "https://scmp.com/opinion/world-opinion/article/3366149/ai-titans-circular-deals-are-starting-look-daisy-chains",
+        "https://tomtunguz.com/nvidia_nortel_vendor_financing_comparison/",
+        "https://gfmag.com/technology/the-circle-game/"
+      ]
+    },
+    {
+      "id": "speicher_manie_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "südkorea",
+      "imp": 2,
+      "short": {
+        "de": "Speicherchip-Manie: Korea hängt an zwei Aktien"
+      },
+      "detail": {
+        "de": "Der KI-Ausbau macht Speicherchips knapp, die Preise steigen sprunghaft. Samsung und SK hynix verdienen wie nie zuvor und stellen zusammen mehr als die Hälfte des koreanischen Leitindex KOSPI. Bis Ende Juni 2026 steigt er seit Jahresbeginn um rund 95 %, dann fällt er an einem Tag um 10 %, der Handel wird unterbrochen. SK hynix nimmt im Juli an der US-Börse noch 26,5 Milliarden Dollar ein. Am 23. November liegt der KOSPI 46 % unter seinem Hoch. Die beiden Konzerne kosten nur noch das Zweieinhalb- bis Dreifache ihres erwarteten Jahresgewinns — ein Zeichen, dass der Markt diesen Gewinn für nicht haltbar hält. Speicher ist Massenware: Auf jede Knappheit folgten bisher neue Fabriken und fallende Preise."
+      },
+      "tags": [
+        "bubble",
+        "bubble_sectoral",
+        "wirtschaft",
+        "technologie",
+        "konzern"
+      ],
+      "src": [
+        "https://mbiz.heraldcorp.com/article/10948421",
+        "https://www.barchart.com/story/news/2633538/onsemi-and-semtech-shares-are-falling-what-you-need-to-know",
+        "https://www.ibtimes.com.au/south-korea-stock-market-plummets-ai-spending-concerns-1873169",
+        "https://www.koreajoongangdaily.com/world/anthropic-pulled-off-the-biggest-ipo-ever-what-that-means-by-the-numbers/12982251"
+      ],
+      "stand": "2026-11-23"
+    },
+    {
+      "id": "rekord_boersengaenge_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "Rekord-Börsengänge: SpaceX, dann Anthropic"
+      },
+      "detail": {
+        "de": "Am 12. Juni 2026 geht Elon Musks Konzern SpaceX an die Börse und nimmt 75 Milliarden Dollar ein, fast dreimal so viel wie der bisherige Rekordhalter Saudi Aramco (2019). Fünf Monate später überholt ihn die KI-Firma Anthropic: 81,3 Milliarden, Firmenwert rund 1,5 Billionen. Fünf Jahre zuvor hatte Anthropic seine ersten 124 Millionen eingesammelt. Weitere 26 Milliarden kommen von Firmen, die zugleich Lieferanten oder Kunden sind, darunter Nvidia, Google, Microsoft, AMD und Broadcom. Am ersten Handelstag eröffnet die Aktie bei 111,50 Dollar und schließt bei 97,17. Deutung: Kritiker sehen in Rekord-Börsengängen die Ausstiegsluke der frühen Geldgeber; bei Anthropic waren 98 % der verkauften Aktien neu. Ob 2026 das Netscape-Jahr oder das Jahr 2000 dieser Blase war, weiß man erst nachher."
+      },
+      "tags": [
+        "bubble",
+        "bubble_sectoral",
+        "wirtschaft",
+        "konzern",
+        "technologie"
+      ],
+      "src": [
+        "https://aljazeera.com/economy/2026/11/19/anthropic-raises-81-3bn-in-biggest-ipo-of-all-time",
+        "https://www.aljazeera.com/amp/news/2026/11/19/charting-the-worlds-biggest-ipos-as-anthropic-overtakes-spacex",
+        "https://renaissancecapital.com/IPO-Center/News/122776/anthropic-prices-upsized-ipo-at-83-above-the-range%3B-raises-81b",
+        "https://forklog.com/en/anthropics-81-3-billion-ipo-sets-record/"
+      ]
+    },
+    {
+      "id": "huang_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "Nvidia-Chef Huang tritt ab — und kehrt zurück"
+      },
+      "detail": {
+        "de": "Anfang November 2026 wird eine Affäre von Nvidia-Chef Jensen Huang mit einer früheren Managerin des Singapurer Cloud-Anbieters Megaspeed bekannt; gegen sie steht der Verdacht der Spionage für China im Raum. Am 12. November tritt er mit sofortiger Wirkung zurück, die Aktie eröffnet 14 % tiefer. Trump verteidigt ihn, elf Tage später ist Huang wieder im Amt. Am 3. Dezember befragt ihn der Bankenausschuss des US-Senats unter Eid zu geschmuggelten Chips; Huang bestreitet, wissentlich an Zwischenhändler für China geliefert zu haben. Deutung: Der Fall zeigt, wie viel Börsenwert an einem einzelnen Mann hängt — und dass der wichtigste Chiplieferant der Welt mitten im Machtkampf zwischen Washington und Peking steht."
+      },
+      "tags": [
+        "konzern",
+        "technologie",
+        "geopolitik",
+        "wirtschaft"
+      ],
+      "src": [
+        "https://aljazeera.com/news/2026/11/12/ai-titan-jensen-huang-out-as-nvidia-ceo",
+        "https://fortune.com/2026/12/02/jensen-huang-nvidia-gtc-dc-joke-fired-reinstated-trump-congress-testimony/",
+        "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee",
+        "https://www.investmentnews.com/equities/nvidia-ceo-jensen-huang-resigns-as-shares-tumble-on-succession-fears/268985"
+      ],
+      "stand": "2026-12-03"
+    },
+    {
+      "id": "notenbanken_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "global",
+      "imp": 3,
+      "short": {
+        "de": "Zinsen steigen wieder: EZB und Fed"
+      },
+      "detail": {
+        "de": "Der Iran-Krieg und die blockierte Straße von Hormus treiben die Energiepreise und mit ihnen fast alles andere. Die Europäische Zentralbank erhöht im Juni, September und Dezember 2026 auf 2,75 % und rechnet für 2026 und 2027 mit je 3,1 % Teuerung; ihr Ziel sind 2 %. Die US-Notenbank geht am 9. Dezember auf 4 bis 4,25 %, gegen die Forderungen Trumps. Die Bank of England hält bei 4 %, die Schweizerische Nationalbank bei null. Deutung: Teurer Kredit trifft zuerst, was von billigem Geld lebt — Krypto, hoch verschuldete Firmen, Rechenzentren auf Pump. Auch in Japan 1989/90 und in den USA 1999/2000 und 2004 bis 2006 ging dem Platzen eine Serie von Zinserhöhungen voraus."
+      },
+      "tags": [
+        "bubble",
+        "bubble_global",
+        "wirtschaft",
+        "politik"
+      ],
+      "src": [
+        "https://orf.at/stories/3451322/",
+        "https://de.euronews.com/2026/12/17/ezb-erhoht-zinsen-zum-dritten-mal-2026-energieschock-treibt-inflation",
+        "https://global.morningstar.com/de/wirtschaft/ezb-erhht-zinsen-hhere-inflationsprognose-liefert-argumente-fr-weitere-erhhung-2027",
+        "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-weiterer-schritt-2027-im-gespraech-733894/"
+      ],
+      "stand": "2026-12-17"
+    },
+    {
+      "id": "ki_ausverkauf_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "global",
+      "imp": 3,
+      "short": {
+        "de": "KI-Ausverkauf: Nvidia halbiert sich in zehn Wochen"
+      },
+      "detail": {
+        "de": "Im Herbst 2026 kippt die Stimmung. Am 5. November fällt der Halbleiterindex SOX um 12 %, sein schlimmster Tag seit März 2020, der Nasdaq um 5,5 %. Eine Frage steht im Vordergrund: Bringen die KI-Ausgaben ihr Geld je zurück? Ende November liegen einzelne Chipwerte weltweit bis zu 70 % unter ihrem Hoch. Nvidia, im Oktober noch das wertvollste Unternehmen im S&P 500, verliert vom Rekord am 6. Oktober bis 15. Dezember 50 %, rund 2,9 Billionen Dollar. Zu Ende ist der Boom damit nicht: Die Cloudkonzerne haben ihre Ausgaben bisher nicht gekürzt, und der Halbleiterindex steht noch rund 25 % über dem Jahresanfang. Wie 2000 drehen die Kurse vor den Geschäftszahlen."
+      },
+      "tags": [
+        "bubble",
+        "bubble_global",
+        "wirtschaft",
+        "technologie",
+        "katastrophe"
+      ],
+      "src": [
+        "https://www.scmp.com/tech/tech-trends/article/3378294/investors-reassess-nvidia-valuation-after-shares-tumble-50-all-time-high",
+        "https://mbiz.heraldcorp.com/article/10927788",
+        "https://mbiz.heraldcorp.com/article/10948421",
+        "https://www.nasdaq.com/articles/nvidia-stock-down-46-it-no-brainer-buy-127-or-value-trap"
+      ],
+      "stand": "2026-12-15"
+    },
+    {
+      "id": "ki_ende_offen",
+      "yr": 2027,
+      "end_yr": null,
+      "r": "global",
+      "imp": 3,
+      "short": {
+        "de": "Offen: Wie endet der KI-Boom?"
+      },
+      "detail": {
+        "de": "Stand Dezember 2026 ist nicht entschieden, ob der KI-Boom platzt, ausläuft oder sich trägt. Dieser Knoten ist keine Tatsache, sondern ein Wegweiser: Die vier Szenarien dahinter nehmen frühere Blasen als Vorbild und nennen die Signale, an denen man sie erkennt. Sie stehen bewusst ohne Gewichte da und schließen einander nicht ganz aus. Zu beobachten sind vor allem die Investitionspläne der Cloudkonzerne für 2027, die Vertragspreise für Speicherchips, die Zinsen und der erste Zahlungsausfall eines großen Betreibers von Rechenzentren."
+      },
+      "tags": [
+        "szenario",
+        "bubble",
+        "wirtschaft",
+        "technologie"
+      ],
+      "stand": "2026-12-21",
+      "art": "szenario"
+    },
+    {
+      "id": "sz_ki_telekom",
+      "yr": 2027,
+      "end_yr": null,
+      "r": "global",
+      "imp": 2,
+      "short": {
+        "de": "Szenario: Wie 2001 — Firmen weg, Anlagen bleiben"
+      },
+      "detail": {
+        "de": "Die Cloudkonzerne kürzen, Betreiber von Rechenzentren und KI-Firmen ohne Gewinn gehen pleite, ihre Anlagen wechseln für einen Bruchteil den Besitzer. Rechenleistung wird billig, und erst die zweite Generation von Firmen verdient damit. Dafür spricht: die Lieferantenkredite, der Gleichschritt aller Käufer, die billigen offenen Modelle. Dagegen spricht: Anders als Glasfaser veraltet ein Chip in wenigen Jahren — das Erbe wären eher Gebäude, Stromanschlüsse und Leitungen als Prozessoren. Signale: gekürzte Investitionspläne, fallende Mietpreise für Rechenleistung, Notverkäufe."
+      },
+      "tags": [
+        "szenario",
+        "bubble",
+        "wirtschaft"
+      ],
+      "stand": "2026-12-21",
+      "art": "szenario"
+    },
+    {
+      "id": "sz_ki_kredit",
+      "yr": 2027,
+      "end_yr": null,
+      "r": "global",
+      "imp": 2,
+      "short": {
+        "de": "Szenario: Wie 2008 — der Kredit reißt mit"
+      },
+      "detail": {
+        "de": "Der Ausfall eines großen Schuldners trifft Banken, Versicherer und Kreditfonds, die Rechenzentren finanziert haben. Aus einem Kursrückgang wird eine Kreditklemme, die auch Firmen ohne KI erreicht. Dafür spricht: Der Ausbau läuft zunehmend auf Pump, und die Zinsen steigen. Dagegen spricht: Die größten Käufer sind hochprofitable Konzerne, und Wohnungen von Millionen Familien hängen nicht daran. Signale: stark steigende Risikoaufschläge, geplatzte Anleihen, Verluste bei Versicherern."
+      },
+      "tags": [
+        "szenario",
+        "bubble",
+        "wirtschaft"
+      ],
+      "stand": "2026-12-21",
+      "art": "szenario"
+    },
+    {
+      "id": "sz_ki_japan",
+      "yr": 2027,
+      "end_yr": null,
+      "r": "global",
+      "imp": 2,
+      "short": {
+        "de": "Szenario: Wie Japan — jahrelange Flaute"
+      },
+      "detail": {
+        "de": "Kein großer Knall, sondern ein langes Abschmelzen: Die Kurse erholen sich nicht, Verluste werden gestreckt statt gebucht, Staaten stützen ihre Vorzeigekonzerne. Der japanische Leitindex brauchte 34 Jahre, um sein Hoch von 1989 wieder zu erreichen. Dafür spricht: Regierungen in Washington, Peking und Seoul erklären Chips und KI zur Machtfrage und lassen niemanden gern fallen. Dagegen spricht: Technikfirmen ohne Gewinn verschwinden meist schnell. Signale: Staatshilfen, verlängerte Abschreibungen, immer neue Umschuldungen."
+      },
+      "tags": [
+        "szenario",
+        "bubble",
+        "wirtschaft"
+      ],
+      "stand": "2026-12-21",
+      "art": "szenario"
+    },
+    {
+      "id": "sz_ki_traegt",
+      "yr": 2027,
+      "end_yr": null,
+      "r": "global",
+      "imp": 2,
+      "short": {
+        "de": "Szenario: Die Nachfrage wächst hinein"
+      },
+      "detail": {
+        "de": "Die Einnahmen aus KI steigen schnell genug, um die Rechenzentren zu bezahlen; der Ausverkauf von 2026 bleibt eine Korrektur wie 1998, bevor die Dotcom-Blase erst richtig begann. Dafür spricht: Die Umsätze von Nvidia und der KI-Firmen wachsen 2026 weiter kräftig. Dagegen spricht: Ein Teil dieser Umsätze ist Geld der Lieferanten, und für die Investitionen von 2027 müssten sich die Einnahmen vervielfachen. Signale: steigende Einnahmen bei Kunden außerhalb der Branche, positiver freier Geldfluss der Cloudkonzerne."
+      },
+      "tags": [
+        "szenario",
+        "bubble",
+        "wirtschaft"
+      ],
+      "stand": "2026-12-21",
+      "art": "szenario"
+    },
+    {
+      "id": "assad_sturz_2024",
+      "yr": 2024,
+      "end_yr": null,
+      "r": "mittelost",
+      "imp": 3,
+      "short": {
+        "de": "Assad stürzt: Syriens Diktatur zerfällt in elf Tagen"
+      },
+      "detail": {
+        "de": "Ende November 2024 beginnt die Miliz HTS im Nordwesten Syriens eine Offensive; am 8. Dezember fällt Damaskus fast kampflos. Baschar al-Assad flieht nach Moskau. Nach mehr als 50 Jahren endet die Herrschaft seiner Familie, nach fast 14 Jahren der Bürgerkrieg in seiner bisherigen Form. Seine Schutzmächte retten ihn nicht mehr: Russland ist in der Ukraine gebunden, Iran und die Hisbollah sind durch den Krieg mit Israel geschwächt. HTS-Führer Ahmed al-Scharaa übernimmt die Macht. Israel fliegt Hunderte Angriffe auf syrische Militäranlagen, damit deren Waffen nicht der neuen Führung zufallen."
+      },
+      "tags": [
+        "geopolitik",
+        "krieg",
+        "revolution",
+        "politik"
+      ],
+      "src": [
+        "https://orf.at/stories/3379132/",
+        "https://kyivpost.com/post/44202",
+        "https://tribune.com.pk/story/2519219/2024-a-year-for-the-history-books"
+      ]
+    },
+    {
+      "id": "israel_iran_2025",
+      "yr": 2025,
+      "end_yr": null,
+      "r": "iran",
+      "imp": 2,
+      "short": {
+        "de": "Zwölftagekrieg: Israel und USA bombardieren Irans Atomanlagen"
+      },
+      "detail": {
+        "de": "Im Juni 2025 greift Israel Irans Atomanlagen und Militärführung an, Iran antwortet mit Raketen auf israelische Städte. Am 22. Juni bombardieren US-Tarnkappenbomber iranische Atomanlagen, zwei Tage später gilt eine Waffenruhe. Trump erklärt das Atomprogramm für völlig ausgelöscht; wahrscheinlich hatte Iran sein angereichertes Uran aber vorher weggebracht. Der Krieg klärt damit nichts: Acht Monate später folgt der große."
+      },
+      "tags": [
+        "krieg",
+        "geopolitik"
+      ],
+      "src": [
+        "https://www.cfr.org/article/ten-most-significant-world-events-2025"
+      ]
+    },
+    {
+      "id": "gaza_waffenruhe_2025",
+      "yr": 2025,
+      "end_yr": null,
+      "r": "israel",
+      "imp": 2,
+      "short": {
+        "de": "Gaza: Waffenruhe nach zwei Jahren Krieg"
+      },
+      "detail": {
+        "de": "Im Oktober 2025 einigen sich Israel und die Hamas auf eine Waffenruhe, die zweite des Jahres, und auf einen von den USA vermittelten Plan in drei Phasen. Der UN-Sicherheitsrat billigt ihn im November. Danach stockt die Umsetzung: Die Hamas gibt ihre Waffen nicht ab, Israel fliegt weiter Angriffe, für die geplante internationale Truppe findet sich zunächst kein Land. Im Dezember 2026 zählt die Gesundheitsbehörde in Gaza über 74.000 Tote seit Kriegsbeginn."
+      },
+      "tags": [
+        "krieg",
+        "vertrag",
+        "geopolitik"
+      ],
+      "src": [
+        "https://www.cfr.org/article/ten-most-significant-world-events-2025",
+        "https://www.bostonglobe.com/2026/12/10/world/israel-politics/?p1=SCMenu_Article"
+      ],
+      "stand": "2026-12-10"
+    },
+    {
+      "id": "israel_wahl_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "israel",
+      "imp": 2,
+      "short": {
+        "de": "Israel: Eisenkot löst Netanjahu ab"
+      },
+      "detail": {
+        "de": "Bei der Wahl am 27. Oktober 2026 verliert Benjamin Netanjahus Lager die Mehrheit. Am 10. Dezember wählt das Parlament mit 58 zu 50 Stimmen den früheren Generalstabschef Gadi Eisenkot zum Regierungschef, mit Hilfe arabischer Abgeordneter und einer ultraorthodoxen Partei, die zuvor Netanjahu gestützt hatte. Eisenkot hatte 2024 das Kriegskabinett verlassen, sein Sohn fiel in Gaza. Er kündigt eine staatliche Untersuchung des 7. Oktober an. Seine Minderheitsregierung steht auf schwachen Beinen. Netanjahu, in 19 der vergangenen 30 Jahre Regierungschef, muss sich ohne Amt dem Korruptionsprozess stellen."
+      },
+      "tags": [
+        "politik",
+        "wahl"
+      ],
+      "src": [
+        "https://www.aljazeera.com/amp/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+        "https://www.bostonglobe.com/2026/12/10/world/israel-politics/?p1=SCMenu_Article",
+        "https://ynetnews.com/article/sy9fswug7e"
+      ]
+    },
+    {
+      "id": "korea_kriegsrecht_2024",
+      "yr": 2024,
+      "end_yr": null,
+      "r": "südkorea",
+      "imp": 2,
+      "short": {
+        "de": "Südkorea: Kriegsrecht für sechs Stunden"
+      },
+      "detail": {
+        "de": "Am Abend des 3. Dezember 2024 ruft Präsident Yoon Suk Yeol das Kriegsrecht aus und wirft der Opposition staatsfeindliche Umtriebe vor — das erste Mal seit mehr als 40 Jahren. Abgeordnete klettern über Zäune ins Parlament, Bürger stellen sich vor die Soldaten. Nach rund sechs Stunden ist das Kriegsrecht aufgehoben. Noch im Dezember enthebt das Parlament Yoon des Amtes, im April 2025 bestätigt das Verfassungsgericht die Absetzung, im Juni gewinnt der Oppositionsführer Lee Jae-myung die Neuwahl. Deutung: Eine Demokratie, die ihre Diktatur noch in Erinnerung hat, wehrt sich schneller."
+      },
+      "tags": [
+        "politik",
+        "staat",
+        "protest"
+      ],
+      "src": [
+        "https://tribune.com.pk/story/2519219/2024-a-year-for-the-history-books",
+        "https://www.wionews.com/world/2024-the-year-that-witnessed-major-political-upheavals-8576228",
+        "https://www.oneindia.com/international/major-world-events-in-2024-top-10-moments-that-shaped-the-year-global-natural-disaster-syria-4021587.html"
+      ]
+    },
+    {
+      "id": "genz_proteste_2024",
+      "yr": 2024,
+      "end_yr": 2026,
+      "r": "global",
+      "imp": 3,
+      "short": {
+        "de": "Aufstand der Jungen: von Dhaka bis Paris"
+      },
+      "detail": {
+        "de": "Eine Generation, die sich über das Handy organisiert, stürzt Regierungen. In Bangladesch wird aus dem Protest gegen eine Quote im Staatsdienst ein Aufstand mit Hunderten Toten; im August 2024 flieht Regierungschefin Sheikh Hasina nach Indien. 2025 fallen die Regierungen in Nepal und Madagaskar. 2026 erreicht die Welle Europa: In Serbien verliert nach fast zwei Jahren Studentenprotest die Regierung die Macht, in Frankreich münden Massenproteste im Oktober in die schwersten Unruhen seit Jahren mit Tausenden Festnahmen; kleinere Proteste gibt es in Deutschland und Italien. Die Auslöser wechseln, der Kern ähnelt sich: teures Leben, schlechte Aussichten, Eliten unter sich."
+      },
+      "tags": [
+        "protest",
+        "gesellschaft",
+        "bewegung",
+        "politik"
+      ],
+      "src": [
+        "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/",
+        "https://tribune.com.pk/story/2519219/2024-a-year-for-the-history-books"
+      ],
+      "stand": "2026-12-17"
+    },
+    {
+      "id": "serbien_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "serbien",
+      "imp": 2,
+      "short": {
+        "de": "Serbien: Studenten beenden die Ära Vučić"
+      },
+      "detail": {
+        "de": "Am 1. November 2024 stürzt in Novi Sad das Vordach des Bahnhofs ein, 16 Menschen sterben. Studierende machen Pfusch und Korruption verantwortlich, blockieren Universitäten und Straßen und geben fast zwei Jahre lang nicht nach. Bei der vorgezogenen Parlamentswahl am 25. Oktober 2026 verliert die nationalistische Regierung ihre Mehrheit. Nach 14 Jahren endet die Vorherrschaft von Aleksandar Vučić, der Serbien zwischen EU, Moskau und Peking gehalten hatte."
+      },
+      "tags": [
+        "politik",
+        "wahl",
+        "protest"
+      ],
+      "src": [
+        "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/"
+      ]
+    },
+    {
+      "id": "us_zwischenwahl_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "usa",
+      "imp": 3,
+      "short": {
+        "de": "USA: Demokraten gewinnen beide Kammern"
+      },
+      "detail": {
+        "de": "Bei den Zwischenwahlen am 3. November 2026 verlieren Trumps Republikaner das Repräsentantenhaus und den Senat. Die Demokraten holen Sitze in Texas, South Carolina und Iowa; in Kansas gewinnen sie erstmals seit fast hundert Jahren einen Senatssitz. Im Senat kommen sie auf mindestens 54 von 100 Sitzen, im Repräsentantenhaus auf ihre größte Mehrheit seit mindestens 2008. Als Gründe gelten die Teuerung und der Krieg gegen den Iran. Der Versuch der Republikaner, Wahlkreise zu ihren Gunsten neu zuzuschneiden, scheitert weitgehend. Ab Jänner 2027 behält Trump sein Veto, verliert aber die Gesetzgebung und muss mit Untersuchungen des Kongresses rechnen."
+      },
+      "tags": [
+        "politik",
+        "wahl"
+      ],
+      "src": [
+        "https://www.aljazeera.com/news/2026/11/4/democrats-win-control-of-house-and-senate-key-us-midterms-takeaways",
+        "https://nation.africa/kenya/business/companies/democrats-capture-congress-as-trumps-candidates-stumble--11202362",
+        "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/"
+      ]
+    },
+    {
+      "id": "oberstes_gericht_zoelle_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "Oberstes US-Gericht kippt Trumps Zölle"
+      },
+      "detail": {
+        "de": "Am 20. Februar 2026 entscheidet der Oberste Gerichtshof der USA mit 6 zu 3: Das Notstandsgesetz IEEPA gibt dem Präsidenten kein Recht, Zölle zu verhängen. Damit fallen die weltweiten Zölle vom April 2025; Rückzahlungen werden auf rund 170 Milliarden Dollar geschätzt. Noch am selben Tag kündigt Trump Ersatz an: 10 % auf fast alle Einfuhren nach einem Handelsgesetz von 1974, befristet auf 150 Tage. Zölle auf einzelne Branchen wie Stahl und Autos bleiben. Deutung: Das Gericht setzt der Macht des Präsidenten eine Grenze, die Unsicherheit für den Welthandel bleibt."
+      },
+      "tags": [
+        "gesetz",
+        "politik",
+        "wirtschaft",
+        "staat"
+      ],
+      "src": [
+        "https://globaltaxnews.ey.com/news/2026-0486",
+        "https://www.cfr.org/articles/the-supreme-court-clipped-trumps-tariff-powers-and-opened-new-trade-battle-fronts",
+        "https://www.dlapiper.com/en-cn/insights/publications/2026/02/us-supreme-court-holds-ieepa-does-not-authorize-tariffs"
+      ]
+    },
+    {
+      "id": "eu_handelsabkommen_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "eu",
+      "imp": 3,
+      "short": {
+        "de": "Europa öffnet sich: Mercosur, Indien, Mexiko"
+      },
+      "detail": {
+        "de": "Während die USA Zollmauern bauen, schließt die EU in einem Jahr ab, woran sie Jahrzehnte verhandelt hat. Am 17. Jänner 2026 unterzeichnet sie das Abkommen mit den Mercosur-Staaten, über das seit 1999 gesprochen wurde; seit 1. Mai gilt es vorläufig, das EU-Parlament hat den Europäischen Gerichtshof angerufen. Im Mai folgt ein erneuerter Vertrag mit Mexiko, am 16. Dezember das Abkommen mit Indien: rund zwei Milliarden Menschen, Zölle auf 96,6 % der EU-Warenausfuhren sinken oder fallen weg. Das EU-Parlament muss noch zustimmen. Kritik kommt von Bauern und Umweltverbänden. Deutung: Trumps Zölle haben geschafft, was Diplomaten in 25 Jahren nicht gelang."
+      },
+      "tags": [
+        "vertrag",
+        "wirtschaft",
+        "geopolitik"
+      ],
+      "src": [
+        "https://de.euronews.com/2026/12/16/4-milliarden-euro-zoll-ersparnis-eu-und-indien-schliessen-historisches-handelsabkommen",
+        "https://www.ihk.de/regensburg/fachthemen/international/nachrichten-international/eu-und-indien-unterzeichnen-freihandelsabkommen-7271014",
+        "https://www.wko.at/eu-mercosur",
+        "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/mercosur-auf-dem-weg-2398594",
+        "https://taz.de/Freihandel-/-Freihandelsabkommen/!t5012002"
+      ],
+      "stand": "2026-12-16"
+    },
+    {
+      "id": "seltene_erden_2025",
+      "yr": 2025,
+      "end_yr": null,
+      "r": "china",
+      "imp": 2,
+      "short": {
+        "de": "China setzt Seltene Erden als Waffe ein"
+      },
+      "detail": {
+        "de": "Im April 2025 antwortet Peking auf Trumps Zölle mit einem Ausfuhrstopp für sieben Seltene Erden und Magnete. Motoren, Windräder, Autos und Waffen brauchen sie; China fördert rund 60 % und verarbeitet rund 90 % der Weltmenge. Binnen eines Monats nimmt Trump den größten Teil seiner Zölle auf China zurück. Im Oktober kündigt Peking noch strengere Regeln an und setzt sie nach einer Einigung für ein Jahr aus. Deutung: Zum ersten Mal zwingt China die USA mit einem Rohstoff zum Rückzug — und Europa sieht, wie abhängig es selbst ist."
+      },
+      "tags": [
+        "geopolitik",
+        "wirtschaft",
+        "energie"
+      ],
+      "src": [
+        "https://www.cfr.org/article/ten-most-significant-world-events-2025"
+      ]
+    },
+    {
+      "id": "indien_pakistan_2025",
+      "yr": 2025,
+      "end_yr": null,
+      "r": "indien",
+      "imp": 2,
+      "short": {
+        "de": "Indien und Pakistan: Drei Tage Krieg"
+      },
+      "detail": {
+        "de": "Im April 2025 töten Terroristen bei Pahalgam in Kaschmir 26 Menschen. Indien macht Pakistan verantwortlich, greift im Mai Ziele im Nachbarland an und setzt den Vertrag über das Wasser des Indus aus. Nach drei Tagen mit Kampfflugzeugen, Raketen und Drohnen schweigen die Waffen. Trump beansprucht die Vermittlung für sich; Pakistan bestätigt das, Indien widerspricht. Wenig später belegt Trump indische Waren mit hohen Zöllen. Zwei Atommächte haben einander damit so schwer angegriffen wie seit Jahrzehnten nicht."
+      },
+      "tags": [
+        "krieg",
+        "geopolitik",
+        "terror"
+      ],
+      "src": [
+        "https://www.cfr.org/article/ten-most-significant-world-events-2025"
+      ]
+    },
+    {
+      "id": "el_fascher_2025",
+      "yr": 2025,
+      "end_yr": null,
+      "r": "sudan",
+      "imp": 2,
+      "short": {
+        "de": "El Fascher fällt: Massaker in Darfur"
+      },
+      "detail": {
+        "de": "Nach 18 Monaten Belagerung erobert die RSF-Miliz am 26. Oktober 2025 El Fascher, die letzte Großstadt Darfurs in der Hand der Armee. Es folgen Massaker an der Zivilbevölkerung. Die RSF beherrscht damit fast ganz Darfur, eine Teilung des Landes wird möglich. Schätzungen reichen bis zu 400.000 Toten seit 2023, mehr als zwölf Millionen Menschen sind vertrieben — die größte Vertreibungskrise der Welt, die in Europa kaum vorkommt."
+      },
+      "tags": [
+        "krieg",
+        "katastrophe"
+      ],
+      "src": [
+        "https://www.cfr.org/article/ten-most-significant-world-events-2025",
+        "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/574004/jahresrueckblick-2025/"
+      ]
+    },
+    {
+      "id": "ebola_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "afrika",
+      "imp": 3,
+      "short": {
+        "de": "Ebola im Kongo: über 5.500 Tote"
+      },
+      "detail": {
+        "de": "Im Mai 2026 wird im Osten der Demokratischen Republik Kongo ein Ausbruch des Bundibugyo-Stamms gemeldet, gegen den es keinen erprobten Impfstoff gibt. Er erreicht acht Provinzen, Fälle treten auch in Uganda, Kenia und Nigeria auf. Bis November zählen die Behörden mehr als 11.500 Erkrankte und über 5.500 Tote, der schwerste Ausbruch in der Geschichte des Landes. Kämpfe zwischen Armee und Milizen behindern die Helfer."
+      },
+      "tags": [
+        "gesundheit",
+        "katastrophe"
+      ],
+      "src": [
+        "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/"
+      ],
+      "stand": "2026-11-26"
+    },
+    {
+      "id": "hitze_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "eu",
+      "imp": 2,
+      "short": {
+        "de": "Hitzesommer 2026: Zehntausende Tote in Europa"
+      },
+      "detail": {
+        "de": "Rekordhitze kostet in Europa Zehntausende Menschen das Leben. Ernten verdorren, der Rhein ist wegen Niedrigwassers zeitweise nicht schiffbar, in Frankreich und Spanien brennen große Flächen. Der Versicherer Allianz schätzt den Schaden allein für Deutschlands Wirtschaft auf rund 25 Milliarden Euro. In Indonesien brennen über Monate fast drei Millionen Hektar; der Rauch macht Hunderttausende krank und zieht bis Malaysia und Singapur."
+      },
+      "tags": [
+        "umwelt",
+        "klima",
+        "katastrophe"
+      ],
+      "src": [
+        "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/"
+      ]
+    },
+    {
+      "id": "nepal_gletscher_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "nepal",
+      "imp": 2,
+      "short": {
+        "de": "Himalaya: Gletscherabbruch tötet Tausende"
+      },
+      "detail": {
+        "de": "Am 26. August 2026 bricht an der Grenze zwischen Nepal und China ein hoch gelegener Gletscher ab. Wasser, Eis und Geröll stürzen wie eine Flutwelle durch die Täler, an einer Stelle 1.700 Höhenmeter in sieben Minuten. Mehr als 1.400 Menschen sterben, über 5.500 werden vermisst. Nepal schätzt die Kosten des Wiederaufbaus auf 4,8 Milliarden Dollar — für eines der ärmsten Länder Asiens, das zur Erwärmung fast nichts beigetragen hat."
+      },
+      "tags": [
+        "umwelt",
+        "klima",
+        "katastrophe"
+      ],
+      "src": [
+        "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/"
+      ]
+    },
+    {
+      "id": "lula_2026",
+      "yr": 2026,
+      "end_yr": null,
+      "r": "brasilien",
+      "imp": 2,
+      "short": {
+        "de": "Brasilien: Lula hält die Rechte knapp auf"
+      },
+      "detail": {
+        "de": "Am 25. Oktober 2026 gewinnt Präsident Lula da Silva die Stichwahl gegen Senator Flávio Bolsonaro mit 51,8 zu 48,2 %. Im ersten Durchgang hatte der Sohn des früheren Präsidenten noch vorne gelegen; Jair Bolsonaro sitzt wegen des Putschversuchs nach der Wahl 2022 eine Strafe von 27 Jahren ab. Flávio Bolsonaro erkennt das Ergebnis nicht an und verlässt das Land Richtung USA. Lula sagt an Washington gerichtet, Brasilien sei niemandes Hinterhof. Der Sieg bricht eine Reihe rechter Wahlerfolge in Lateinamerika, zuletzt in Chile, Peru und Kolumbien."
+      },
+      "tags": [
+        "politik",
+        "wahl"
+      ],
+      "src": [
+        "https://aljazeera.com/news/2026/10/26/lula-holds-off-far-right-with-victory-in-brazil-presidential-election",
+        "https://saudigazette.com.sa/article/665726/world/brazils-president-lula-wins-fourth-term-after-runoff-election",
+        "https://www.opb.org/article/2026/10/26/in-stunning-victory-brazils-lula-wins-fourth-presidential-term/",
+        "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/"
       ]
     }
   ],
@@ -12259,7 +13043,7 @@
       },
       "certainty": "belegt",
       "src": [
-        "https://usip.org/node/152686"
+        "https://www.hiv.gov/federal-response/pepfar-global-aids/pepfar"
       ]
     },
     {
@@ -12273,6 +13057,1113 @@
       "src": [
         "https://www.hrw.org/world-report/2011/country-chapters/kenya"
       ]
+    },
+    {
+      "source": "finanzkrise_2008",
+      "target": "china_immobilien_2021",
+      "type": "indirekt",
+      "why": {
+        "de": "China beantwortete die Finanzkrise mit einem Konjunkturpaket von 4 Billionen Yuan. Ein großer Teil floss über Banken und Lokalregierungen in Boden und Bau — der Anfang des Booms, der 2021 endete."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "china_stocks_2015_bust",
+      "target": "china_immobilien_2021",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Nach dem Börsenkrach senkte Peking die Zinsen und lockerte die Regeln für Wohnungskredite. Das Geld der Sparer wanderte von Aktien in Wohnungen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "china_immobilien_2021",
+      "target": "ev_china_dominanz_2024",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Als der Wohnungsbau als Wachstumsmotor ausfiel, lenkte Peking Kredit in die Industrie: Elektroautos, Batterien, Solar."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "trump_2024",
+      "target": "crypto_boom_2025",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Trump versprach der Branche im Wahlkampf freie Hand. Einen Monat nach seinem Sieg stieg Bitcoin erstmals über 100.000 Dollar, danach lockerten die Behörden ihre Regeln."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://finance.yahoo.com/news/burned-bitcoin-investors-enter-less-050100702.html"
+      ]
+    },
+    {
+      "source": "crypto_infrastruktur_2020",
+      "target": "crypto_boom_2025",
+      "type": "direkt",
+      "why": {
+        "de": "Erst die 2024 zugelassenen Börsenfonds machten Bitcoin für Pensionskassen, Vermögensverwalter und Banken kaufbar."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "crypto_boom_2025",
+      "target": "crypto_bust_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Wer auf Kredit und über Fonds gekauft hatte, verkaufte ebenso schnell: Die Abflüsse aus den Börsenfonds verstärkten den Fall, die Bitcoin-Käufer auf Kredit rutschten unter ihren Einstandspreis."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-lost-over-65-from-its-record-high-what-went-wrong-and-what-comes-next-202612181322"
+      ]
+    },
+    {
+      "source": "chatgpt_2022",
+      "target": "ki_boom_2023",
+      "type": "direkt",
+      "why": {
+        "de": "ChatGPT zeigte, dass sich mit Sprachmodellen ein Massenpublikum erreichen lässt. Danach wollte kein Großkonzern der Zweite sein."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.cnbc.com/2023/11/30/chatgpts-one-year-anniversary-how-the-viral-ai-chatbot-has-changed.html"
+      ]
+    },
+    {
+      "source": "nvidia_monopol",
+      "target": "ki_boom_2023",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Fast alle Rechenzentren für KI brauchen Nvidia-Chips. Knappheit und lange Lieferzeiten brachten die Käufer dazu, früher und mehr zu bestellen, als sie einbauen konnten."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "glasfaser_erbe_2003",
+      "target": "ki_boom_2023",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Cloudkonzerne, die heute Rechenzentren bauen, sind auf dem billigen Glasfasernetz groß geworden, das die Telekom-Pleiten hinterließen. Eine Blase hat die Voraussetzung für die nächste gelegt."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "nvidia_monopol",
+      "target": "deepseek_2025",
+      "type": "indirekt",
+      "why": {
+        "de": "Weil China die besten Chips nicht kaufen durfte, mussten seine Entwickler mit schwächeren auskommen — und lernten, sparsamer zu rechnen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "chatgpt_2022",
+      "target": "deepseek_2025",
+      "type": "direkt",
+      "why": {
+        "de": "ChatGPT löste auch in China einen Wettlauf um Sprachmodelle aus."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "ki_boom_2023",
+      "target": "ki_kreislauf_2025",
+      "type": "direkt",
+      "why": {
+        "de": "Die KI-Firmen konnten die bestellte Rechenleistung aus eigenen Einnahmen nicht bezahlen. Also streckten die Lieferanten das Geld vor."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://gfmag.com/technology/the-circle-game/"
+      ]
+    },
+    {
+      "source": "nvidia_monopol",
+      "target": "ki_kreislauf_2025",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Mit den Gewinnen aus seiner Monopolstellung hatte Nvidia genug Geld, um die eigene Nachfrage zu finanzieren."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "ki_boom_2023",
+      "target": "speicher_manie_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Rechenzentren für KI kauften den Markt für Speicherchips leer. Zwei koreanische Konzerne wurden zum Stellvertreter für die ganze KI-Wette."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.ibtimes.com.au/south-korea-stock-market-plummets-ai-spending-concerns-1873169"
+      ]
+    },
+    {
+      "source": "chaebol_reform_1998",
+      "target": "speicher_manie_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Reformen nach der Asienkrise ließen wenige Großkonzerne gestärkt zurück. Dass zwei Firmen heute den halben Leitindex ausmachen, ist auch deren Folge."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "ki_boom_2023",
+      "target": "rekord_boersengaenge_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Der Ausbau verschlingt mehr Geld, als private Geldgeber allein aufbringen. Der Gang an die Börse öffnete die Kassen von Fonds und Kleinanlegern."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.dailysabah.com/business/tech/anthropic-raises-81b-in-record-ipo-eclipsing-spacex-debut/amp"
+      ]
+    },
+    {
+      "source": "nvidia_monopol",
+      "target": "huang_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Weil Nvidias Chips über den Vorsprung bei KI entscheiden, wurde ihr Weg nach China zur Frage der nationalen Sicherheit — und das Privatleben des Chefs zur Staatsaffäre."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "iran_usa_2026",
+      "target": "notenbanken_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Der Energieschock durch den Krieg hielt die Teuerung über dem Ziel. Die EZB nannte ihn als Grund für ihre drei Erhöhungen."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://de.euronews.com/2026/12/17/ezb-erhoht-zinsen-zum-dritten-mal-2026-energieschock-treibt-inflation"
+      ]
+    },
+    {
+      "source": "notenbanken_2026",
+      "target": "crypto_bust_2026",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Steigende Zinsen machen Anlagen ohne laufenden Ertrag unattraktiv. Hohe Zinsen gelten als einer der Hauptgründe für den Kapitalabzug."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://techspot.com/news/114961-bitcoin-exodus-may-underway-even-diehards-moving-coins.html"
+      ]
+    },
+    {
+      "source": "ki_kreislauf_2025",
+      "target": "ki_ausverkauf_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Je mehr Lieferanten für ihre Kunden bürgten, desto stärker zweifelten Anleger, wie viel echte Nachfrage hinter den Umsätzen steht. Ein Bericht über eine Bürgschaft von rund 250 Milliarden Dollar für ein OpenAI-Rechenzentrum drückte die Nvidia-Aktie im Sommer um fast 5 %."
+      },
+      "certainty": "plausibel",
+      "src": [
+        "https://www.tbsnews.net/world/global-economy/asian-chip-stocks-slide-china-competition-fears-rattle-ai-trade-1499901"
+      ]
+    },
+    {
+      "source": "speicher_manie_2026",
+      "target": "ki_ausverkauf_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Die Speicherwerte brachen schon im Juni ein, vier Monate vor dem Rest. Der am stärksten überhitzte Rand gab zuerst nach."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "huang_2026",
+      "target": "ki_ausverkauf_2026",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Rücktritt, Spionageverdacht und Anhörungen im Kongress trafen den größten Einzelwert mitten im Abschwung."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.scmp.com/tech/tech-trends/article/3378294/investors-reassess-nvidia-valuation-after-shares-tumble-50-all-time-high"
+      ]
+    },
+    {
+      "source": "notenbanken_2026",
+      "target": "ki_ausverkauf_2026",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Mit steigenden Zinsen wird jeder Gewinn, der erst in vielen Jahren kommen soll, heute weniger wert — und das Bauen auf Kredit teurer."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "deepseek_2025",
+      "target": "ki_ausverkauf_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Sorge vor billigen Modellen und eigenen Chips aus China drückte im Sommer 2026 auf die Kurse der Chiphersteller."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.tbsnews.net/world/global-economy/asian-chip-stocks-slide-china-competition-fears-rattle-ai-trade-1499901"
+      ]
+    },
+    {
+      "source": "ki_ausverkauf_2026",
+      "target": "ki_ende_offen",
+      "type": "direkt",
+      "why": {
+        "de": "Die Kurse sind gefallen, die Investitionen nicht. Eines von beiden wird sich bewegen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "ki_boom_2023",
+      "target": "ki_ende_offen",
+      "type": "direkt",
+      "why": {
+        "de": "Alles hängt daran, ob die Cloudkonzerne ihre Pläne für 2027 aufrechterhalten."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "ki_ende_offen",
+      "target": "sz_ki_telekom",
+      "type": "indirekt",
+      "why": {
+        "de": "Überbaute Anlagen, gescheiterte Betreiber, billige Rechenleistung danach."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "ki_ende_offen",
+      "target": "sz_ki_kredit",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Schaden wandert von der Börse in die Bilanzen der Kreditgeber."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "ki_ende_offen",
+      "target": "sz_ki_japan",
+      "type": "indirekt",
+      "why": {
+        "de": "Verluste werden gestreckt statt verbucht."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "ki_ende_offen",
+      "target": "sz_ki_traegt",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Einnahmen holen die Investitionen ein."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "glasfaser_erbe_2003",
+      "target": "sz_ki_telekom",
+      "type": "indirekt",
+      "why": {
+        "de": "Das Vorbild: Nach 2002 wechselten Glasfasernetze für einen Bruchteil ihrer Kosten den Besitzer. Darauf bauten YouTube, Netflix und die Cloud."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "deepseek_2025",
+      "target": "sz_ki_telekom",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Spricht dafür: Billige offene Modelle drücken den Preis, mit dem die teuren Anlagen verdient werden müssten."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "finanzkrise_2008",
+      "target": "sz_ki_kredit",
+      "type": "indirekt",
+      "why": {
+        "de": "Das Vorbild: 2008 waren nicht die fallenden Hauspreise das Hauptproblem, sondern die Kredite, die überall in den Bilanzen darauf aufbauten."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "notenbanken_2026",
+      "target": "sz_ki_kredit",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Spricht dafür: Jede Zinserhöhung verteuert die Anschlussfinanzierung."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "ki_kreislauf_2025",
+      "target": "sz_ki_kredit",
+      "type": "direkt",
+      "why": {
+        "de": "Spricht dafür: Bürgschaften der Lieferanten verbinden Firmen, die sonst einzeln scheitern würden."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "verlorenes_jahrzehnt_1991",
+      "target": "sz_ki_japan",
+      "type": "indirekt",
+      "why": {
+        "de": "Das Vorbild: Japans Banken hielten zahlungsunfähige Firmen am Leben, statt Verluste zu buchen. Aus einem Jahrzehnt wurden drei."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "syrien_krieg",
+      "target": "assad_sturz_2024",
+      "type": "direkt",
+      "why": {
+        "de": "Der nie beendete Bürgerkrieg flammte wieder auf — gegen eine ausgehöhlte Armee, die kaum noch kämpfte."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://kyivpost.com/post/44202"
+      ]
+    },
+    {
+      "source": "hamas_2023",
+      "target": "assad_sturz_2024",
+      "type": "indirekt",
+      "why": {
+        "de": "Israels Krieg gegen Hisbollah und Iran nach dem 7. Oktober schwächte genau die Verbündeten, die Assad bis dahin gehalten hatten."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://uk.investing.com/news/stock-market-news/recap-2024-trumps-triumph-bitcoins-comeback-and-geopolitical-turmoil-3852765"
+      ]
+    },
+    {
+      "source": "ukraine_2022",
+      "target": "assad_sturz_2024",
+      "type": "indirekt",
+      "why": {
+        "de": "Russlands Luftwaffe und Söldner, die Assad 2015 gerettet hatten, waren in der Ukraine gebunden."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "hamas_2023",
+      "target": "israel_iran_2025",
+      "type": "indirekt",
+      "why": {
+        "de": "Seit dem 7. Oktober führte Israel Krieg gegen Irans Verbündete in Gaza, im Libanon und in Syrien. Im Juni 2025 griff es den Geldgeber selbst an."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "assad_sturz_2024",
+      "target": "israel_iran_2025",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Ohne Assad fiel Syriens Flugabwehr weg, und Iran verlor seine Landbrücke zur Hisbollah."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "israel_iran_2025",
+      "target": "iran_usa_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Die Angriffe von 2025 beschädigten das Atomprogramm, beendeten es aber nicht. Daraus entstand der Grund für den zweiten, größeren Krieg."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "hamas_2023",
+      "target": "gaza_waffenruhe_2025",
+      "type": "direkt",
+      "why": {
+        "de": "Der Überfall vom 7. Oktober löste den Krieg aus, den die Waffenruhe unterbricht."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.cfr.org/article/ten-most-significant-world-events-2025"
+      ]
+    },
+    {
+      "source": "hamas_2023",
+      "target": "israel_wahl_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Netanjahu verweigerte bis zuletzt eine Untersuchung, wie der 7. Oktober möglich war. Die Wahl wurde zur Abstimmung über eine Amtszeit voller Krieg."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/"
+      ]
+    },
+    {
+      "source": "iran_usa_2026",
+      "target": "israel_wahl_2026",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Der Krieg gegen Iran brachte neue Fronten statt der versprochenen Sicherheit."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "gwangju_1980",
+      "target": "korea_kriegsrecht_2024",
+      "type": "indirekt",
+      "why": {
+        "de": "Das letzte Kriegsrecht endete 1980 im Massaker von Gwangju. Diese Erinnerung trieb die Menschen in derselben Nacht vor das Parlament."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "juni_aufstand_1987",
+      "target": "korea_kriegsrecht_2024",
+      "type": "indirekt",
+      "why": {
+        "de": "Die 1987 erkämpfte Verfassung gibt dem Parlament das Recht, ein Kriegsrecht aufzuheben. Genau davon machte es Gebrauch."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "vermoegens_ungleichheit_2010",
+      "target": "genz_proteste_2024",
+      "type": "indirekt",
+      "why": {
+        "de": "Wer nach 2000 geboren ist, kennt steigende Vermögenspreise vor allem als verschlossene Tür: Wohnen, Ausbildung und Aufstieg wurden teurer, die Löhne hielten nicht mit."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "inflation_2022",
+      "target": "genz_proteste_2024",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Die Teuerung seit 2022 traf junge Menschen ohne Vermögen und mit unsicheren Stellen am stärksten."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "tiktok_2019",
+      "target": "genz_proteste_2024",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Kurzvideos und Gruppen am Handy ersetzten Parteien und Anführer: Ein Aufruf erreicht in Stunden ein ganzes Land."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "genz_proteste_2024",
+      "target": "serbien_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Die Wahl war das Ergebnis einer Bewegung, die Studierende ohne Partei und ohne Anführer getragen hatten."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/"
+      ]
+    },
+    {
+      "source": "orban_abgewaehlt",
+      "target": "serbien_2026",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Ein halbes Jahr zuvor hatte Ungarn gezeigt, dass auch ein fest eingebauter Machtapparat abgewählt werden kann. Vučić verlor zugleich seinen engsten Verbündeten in der EU."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "trump_2024",
+      "target": "us_zwischenwahl_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Die Wahl war eine Abrechnung mit zwei Jahren Trump — auch in Staaten, die er 2024 klar gewonnen hatte."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://nation.africa/kenya/business/companies/democrats-capture-congress-as-trumps-candidates-stumble--11202362"
+      ]
+    },
+    {
+      "source": "iran_usa_2026",
+      "target": "us_zwischenwahl_2026",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Der Krieg verteuerte Benzin und Lebensmittel. Die Teuerung war ein Hauptgrund für die Niederlage."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/"
+      ]
+    },
+    {
+      "source": "zoll_2025",
+      "target": "oberstes_gericht_zoelle_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Kleine Importfirmen klagten gegen die Zölle vom April 2025 — und gewannen in letzter Instanz."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://globaltaxnews.ey.com/news/2026-0486"
+      ]
+    },
+    {
+      "source": "zoll_2025",
+      "target": "eu_handelsabkommen_2026",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Als der US-Markt unberechenbar wurde, brauchten beide Seiten andere Abnehmer. Alte Streitpunkte wogen plötzlich weniger."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "mercosur_1991",
+      "target": "eu_handelsabkommen_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Erst der gemeinsame Markt im Süden Amerikas machte einen Vertrag zwischen zwei Wirtschaftsblöcken möglich."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.wko.at/eu-mercosur"
+      ]
+    },
+    {
+      "source": "indien_liberalisierung_1991",
+      "target": "eu_handelsabkommen_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Seit der Öffnung von 1991 wuchs Indien zu einer der größten Volkswirtschaften der Welt — und damit zu einem Partner, den Europa nicht mehr übergehen konnte."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "zoll_2025",
+      "target": "seltene_erden_2025",
+      "type": "direkt",
+      "why": {
+        "de": "Der Ausfuhrstopp war Pekings direkte Antwort auf die Zölle."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.cfr.org/article/ten-most-significant-world-events-2025"
+      ]
+    },
+    {
+      "source": "china_werkbank_1990er",
+      "target": "seltene_erden_2025",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Westen ließ Abbau und Verarbeitung über Jahrzehnte nach China abwandern, weil es dort billiger war und den Schmutz andere hatten."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "seltene_erden_2025",
+      "target": "trump_xi_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Mit den Seltenen Erden saß Peking bei den Verhandlungen von 2026 am längeren Hebel."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "kargil_krieg_1999",
+      "target": "indien_pakistan_2025",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Streit um Kaschmir blieb nach 1999 ungelöst; jeder größere Anschlag bringt beide Staaten an den Rand eines Krieges."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "pakistan_atomwaffen_1998",
+      "target": "indien_pakistan_2025",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Atomwaffen auf beiden Seiten begrenzten den Krieg: Beide hörten nach drei Tagen auf."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "sudan_buergerkrieg_2023",
+      "target": "el_fascher_2025",
+      "type": "direkt",
+      "why": {
+        "de": "El Fascher war der letzte große Stützpunkt der Armee in Darfur; mit seinem Fall teilte sich die Front in Ost und West."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.cfr.org/article/ten-most-significant-world-events-2025"
+      ]
+    },
+    {
+      "source": "darfur_krieg_2003",
+      "target": "el_fascher_2025",
+      "type": "indirekt",
+      "why": {
+        "de": "Die RSF ging aus den Reitermilizen hervor, die schon 2003 in Darfur mordeten. Bestraft wurde kaum jemand."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
+      ]
+    },
+    {
+      "source": "m23_drc_2012",
+      "target": "ebola_2026",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Der Ausbruch begann in einem Kriegsgebiet. Wo Milizen und Armee kämpfen, kommen weder Ärzte noch Kontaktverfolgung hin."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/"
+      ]
+    },
+    {
+      "source": "doge_2025",
+      "target": "ebola_2026",
+      "type": "beschleunigt",
+      "why": {
+        "de": "2025 zerschlug die Regierung Trump die Entwicklungsbehörde USAID und kündigte den Austritt aus der Weltgesundheitsorganisation an. Geld für Labore und Seuchenüberwachung fiel weg."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "paris_klima",
+      "target": "hitze_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Das Abkommen setzte Ziele, aber keine Strafen. Die Emissionen sanken weltweit nicht, 2025 stiegen die USA zum zweiten Mal aus."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "ipcc_rot",
+      "target": "hitze_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Weltklimarat hatte 2021 häufigere und stärkere Hitzewellen in Europa vorhergesagt."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "paris_klima",
+      "target": "nepal_gletscher_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Erwärmung macht Gletscher und gefrorene Hänge im Himalaya instabil. Welchen Anteil sie an diesem Abbruch hatte, ist nicht abschließend geklärt."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "lula_rueckkehr_2022",
+      "target": "lula_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Lula verteidigte das Amt, das er 2022 knapp zurückgewonnen hatte — wieder gegen einen Bolsonaro."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.kunc.org/npr-news/2026-10-25/brazils-left-wing-president-lula-elected-for-fourth-term"
+      ]
+    },
+    {
+      "source": "kast_chile_2025",
+      "target": "lula_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Siege der Rechten in den Nachbarländern gaben Flávio Bolsonaro Rückenwind; in Brasilien reichte es nicht."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "trump_2024",
+      "target": "lula_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Trump setzte auf die Familie Bolsonaro. Der offene Druck aus Washington nützte dem Amtsinhaber, der auf Eigenständigkeit setzte."
+      },
+      "certainty": "plausibel"
+    }
+  ],
+  "blasen": [
+    {
+      "id": "krach_1987",
+      "name": {
+        "de": "Börsenkrach 1987"
+      },
+      "art": "markt",
+      "mass": {
+        "de": "Dow Jones"
+      },
+      "hoch": "1987-08",
+      "tief": "1987-10",
+      "rueckgang": 36,
+      "erholt": 1989,
+      "platzt": "black_monday_1987"
+    },
+    {
+      "id": "japan",
+      "name": {
+        "de": "Japan"
+      },
+      "art": "markt",
+      "mass": {
+        "de": "Nikkei 225"
+      },
+      "hoch": "1989-12",
+      "tief": "2009-03",
+      "rueckgang": 82,
+      "erholt": 2024,
+      "boom": "japan_blase_1986",
+      "platzt": "japan_blase_platzt_1990",
+      "erbe": "verlorenes_jahrzehnt_1991"
+    },
+    {
+      "id": "asienkrise",
+      "name": {
+        "de": "Asienkrise (Korea)"
+      },
+      "art": "markt",
+      "mass": {
+        "de": "KOSPI"
+      },
+      "hoch": "1994-11",
+      "tief": "1998-06",
+      "rueckgang": 75,
+      "erholt": 2005,
+      "boom": "tigerstaaten_aufstieg_1980er",
+      "platzt": "imf_krise_korea_1997",
+      "erbe": "chaebol_reform_1998"
+    },
+    {
+      "id": "dotcom",
+      "name": {
+        "de": "Dotcom"
+      },
+      "art": "markt",
+      "mass": {
+        "de": "Nasdaq"
+      },
+      "hoch": "2000-03",
+      "tief": "2002-10",
+      "rueckgang": 78,
+      "erholt": 2015,
+      "boom": "netscape_ipo_1995",
+      "platzt": "dotcom_blase_2000",
+      "erbe": "dotcom_erbe_open_source_2003"
+    },
+    {
+      "id": "telekom",
+      "name": {
+        "de": "Glasfaser"
+      },
+      "art": "leitwert",
+      "mass": {
+        "de": "Lucent"
+      },
+      "hoch": "1999-12",
+      "tief": "2002-10",
+      "rueckgang": 99,
+      "boom": "telekom_boom_1996",
+      "platzt": "telekom_bust_2002",
+      "erbe": "glasfaser_erbe_2003"
+    },
+    {
+      "id": "china_2007",
+      "name": {
+        "de": "China-Aktien 2007"
+      },
+      "art": "markt",
+      "mass": {
+        "de": "Shanghai Composite"
+      },
+      "hoch": "2007-10",
+      "tief": "2008-10",
+      "rueckgang": 72,
+      "platzt": "china_stocks_2007"
+    },
+    {
+      "id": "immobilien_usa",
+      "name": {
+        "de": "US-Immobilien"
+      },
+      "art": "markt",
+      "mass": {
+        "de": "S&P 500"
+      },
+      "hoch": "2007-10",
+      "tief": "2009-03",
+      "rueckgang": 57,
+      "erholt": 2013,
+      "boom": "housing_boom_2003",
+      "platzt": "finanzkrise_2008",
+      "erbe": "foreclosure_welle_2009"
+    },
+    {
+      "id": "3d_druck",
+      "name": {
+        "de": "3D-Druck"
+      },
+      "art": "leitwert",
+      "mass": {
+        "de": "3D Systems"
+      },
+      "hoch": "2014-01",
+      "tief": "2025-05",
+      "rueckgang": 98,
+      "boom": "3d_druck_boom_2013",
+      "platzt": "3d_druck_bust_2014",
+      "erbe": "3d_druck_industriereife_2018"
+    },
+    {
+      "id": "china_2015",
+      "name": {
+        "de": "China-Aktien 2015"
+      },
+      "art": "markt",
+      "mass": {
+        "de": "Shanghai Composite"
+      },
+      "hoch": "2015-06",
+      "tief": "2019-01",
+      "rueckgang": 52,
+      "boom": "china_stocks_2015_boom",
+      "platzt": "china_stocks_2015_bust"
+    },
+    {
+      "id": "krypto_1",
+      "name": {
+        "de": "Krypto 2017"
+      },
+      "art": "krypto",
+      "mass": {
+        "de": "Bitcoin"
+      },
+      "hoch": "2017-12",
+      "tief": "2018-12",
+      "rueckgang": 84,
+      "erholt": 2020,
+      "boom": "crypto_boom_2017",
+      "platzt": "crypto_winter_2018",
+      "erbe": "crypto_infrastruktur_2020"
+    },
+    {
+      "id": "cannabis",
+      "name": {
+        "de": "Cannabis"
+      },
+      "art": "leitwert",
+      "mass": {
+        "de": "Tilray"
+      },
+      "hoch": "2018-09",
+      "tief": "2025-06",
+      "rueckgang": 99,
+      "boom": "cannabis_bubble_2018",
+      "platzt": "cannabis_bust_2019"
+    },
+    {
+      "id": "wasserstoff",
+      "name": {
+        "de": "Wasserstoff"
+      },
+      "art": "leitwert",
+      "mass": {
+        "de": "Plug Power"
+      },
+      "hoch": "2021-01",
+      "tief": "2025-05",
+      "rueckgang": 99,
+      "boom": "wasserstoff_hype_2020",
+      "platzt": "wasserstoff_bust_2022"
+    },
+    {
+      "id": "metaverse",
+      "name": {
+        "de": "Metaverse"
+      },
+      "art": "leitwert",
+      "mass": {
+        "de": "Meta"
+      },
+      "hoch": "2021-09",
+      "tief": "2022-11",
+      "rueckgang": 77,
+      "erholt": 2024,
+      "boom": "metaverse_hype_2021",
+      "platzt": "metaverse_bust_2023"
+    },
+    {
+      "id": "eautos",
+      "name": {
+        "de": "E-Autos"
+      },
+      "art": "leitwert",
+      "mass": {
+        "de": "Rivian"
+      },
+      "hoch": "2021-11",
+      "tief": "2024-04",
+      "rueckgang": 95,
+      "boom": "ev_boom_2020",
+      "platzt": "ev_bust_2023",
+      "erbe": "ev_china_dominanz_2024"
+    },
+    {
+      "id": "krypto_2",
+      "name": {
+        "de": "Krypto 2021"
+      },
+      "art": "krypto",
+      "mass": {
+        "de": "Bitcoin"
+      },
+      "hoch": "2021-11",
+      "tief": "2022-11",
+      "rueckgang": 77,
+      "erholt": 2024,
+      "boom": "crypto_mania_2021",
+      "platzt": "ftx_kollaps_2022",
+      "erbe": "crypto_betrugs_erbe_2023"
+    },
+    {
+      "id": "china_immobilien",
+      "name": {
+        "de": "China-Immobilien"
+      },
+      "art": "markt",
+      "mass": {
+        "de": "Wohnungspreise"
+      },
+      "hoch": "2021-06",
+      "rueckgang": 20,
+      "platzt": "china_immobilien_2021",
+      "erbe": "ev_china_dominanz_2024",
+      "stand": "2025-12-31",
+      "hinweis": {
+        "de": "Mindestwert; die Aktien von Evergrande sind praktisch wertlos."
+      }
+    },
+    {
+      "id": "krypto_3",
+      "name": {
+        "de": "Krypto 2025"
+      },
+      "art": "krypto",
+      "mass": {
+        "de": "Bitcoin"
+      },
+      "hoch": "2025-10",
+      "rueckgang": 65,
+      "boom": "crypto_boom_2025",
+      "platzt": "crypto_bust_2026",
+      "stand": "2026-12-18"
+    },
+    {
+      "id": "speicher",
+      "name": {
+        "de": "Speicherchips"
+      },
+      "art": "markt",
+      "mass": {
+        "de": "KOSPI"
+      },
+      "hoch": "2026-06",
+      "rueckgang": 46,
+      "boom": "ki_boom_2023",
+      "platzt": "speicher_manie_2026",
+      "stand": "2026-11-23"
+    },
+    {
+      "id": "ki",
+      "name": {
+        "de": "KI"
+      },
+      "art": "leitwert",
+      "mass": {
+        "de": "Nvidia"
+      },
+      "hoch": "2026-10",
+      "rueckgang": 50,
+      "boom": "ki_boom_2023",
+      "platzt": "ki_ausverkauf_2026",
+      "erbe": "ki_ende_offen",
+      "stand": "2026-12-15"
+    },
+    {
+      "id": "junk",
+      "name": {
+        "de": "Ramschanleihen"
+      },
+      "art": "ohne",
+      "platzt": "junk_bonds_milken_1985",
+      "hinweis": {
+        "de": "Drexel Burnham Lambert 1990 insolvent."
+      }
+    },
+    {
+      "id": "sparkassen_usa",
+      "name": {
+        "de": "US-Sparkassen"
+      },
+      "art": "ohne",
+      "platzt": "savings_loan_krise_1989",
+      "hinweis": {
+        "de": "Rund 1.000 Kassen betroffen, Rettung mit Steuergeld."
+      }
+    },
+    {
+      "id": "lbo",
+      "name": {
+        "de": "Firmenkäufe auf Kredit"
+      },
+      "art": "ohne",
+      "boom": "lbo_mania_2006",
+      "platzt": "lbo_bust_2008",
+      "hinweis": {
+        "de": "Chrysler, Tribune und TXU gingen in die Insolvenz."
+      }
+    },
+    {
+      "id": "cleantech",
+      "name": {
+        "de": "Grüne Technik"
+      },
+      "art": "ohne",
+      "boom": "cleantech_boom_2008",
+      "platzt": "cleantech_bust_2012",
+      "erbe": "cleantech_erbe_2014",
+      "hinweis": {
+        "de": "Rund die Hälfte von 25 Mrd Dollar Risikokapital verloren."
+      }
+    },
+    {
+      "id": "wework",
+      "name": {
+        "de": "WeWork"
+      },
+      "art": "ohne",
+      "platzt": "wework_implosion_2019",
+      "hinweis": {
+        "de": "Firmenwert vor dem Börsengang von 47 auf 8 Mrd Dollar."
+      }
+    },
+    {
+      "id": "spac",
+      "name": {
+        "de": "Börsenmäntel (SPAC)"
+      },
+      "art": "ohne",
+      "platzt": "spac_bubble_2020",
+      "hinweis": {
+        "de": "Rund drei Viertel der so an die Börse gebrachten Firmen notierten 2023 unter dem halben Ausgabepreis."
+      }
     }
   ]
 }
