@@ -13,7 +13,10 @@ Einstufung:
             zählt nicht als Fehler (viele Seiten sperren Rechenzentren)
   FEHLER    andere HTTP-Fehler oder keine Verbindung
 
-Aufruf:  python3 werkzeuge/linkcheck.py [--json ausgabe.json] [--md bericht.md]
+Aufruf:  python3 werkzeuge/linkcheck.py [--json ausgabe.json] [--md bericht.md] [--titel]
+         python3 werkzeuge/linkcheck.py --adressen "https://… https://…"   (neue Quellen vor dem Eintragen prüfen)
+--titel zeigt zu jeder Adresse den Seitentitel: So fällt auf, wenn eine Adresse zwar antwortet,
+aber zu einer anderen Seite führt als gedacht.
 Rückgabewert: 1, wenn mindestens ein Link FEHLT, sonst 0.
 Nur Standardbibliothek, keine Abhängigkeiten.
 """
@@ -80,11 +83,16 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--json", help="Ergebnis als JSON schreiben")
     ap.add_argument("--md", help="Bericht als Markdown schreiben")
+    ap.add_argument("--titel", action="store_true", help="alle Adressen mit Seitentitel ausgeben")
+    ap.add_argument("--adressen", default="", help="nur diese Adressen prüfen (durch Leerzeichen getrennt)")
     ap.add_argument("--daten", default=DATEN, help="andere Datendatei prüfen (Standard: kausalitaetsnetz.json)")
     a = ap.parse_args()
 
-    daten = json.load(open(a.daten, encoding="utf-8"))
-    eintraege = sammeln(daten)
+    if a.adressen.strip():
+        eintraege = [("Adresse", "—", "", u) for u in a.adressen.split()]
+        a.titel = True
+    else:
+        eintraege = sammeln(json.load(open(a.daten, encoding="utf-8")))
     eindeutig = sorted({e[3] for e in eintraege})
     sites = collections.defaultdict(list)
     for u in eindeutig:
@@ -123,6 +131,10 @@ def main():
               "Für tote Links gibt es auf der Seite einen Archiv-Link (archive.org) als Rückfall."]
         open(a.md, "w", encoding="utf-8").write("\n".join(z) + "\n")
 
+    if a.titel:
+        for u in eindeutig:
+            st, code, ziel, titel = erg[u]
+            print(f"{st:8} {code} {u}" + (f" → {ziel}" if ziel != u else "") + (f" | {titel}" if titel else ""))
     for art, eid, kurz, u, st, code, ziel, titel in tot:
         print(f"FEHLT  {eid}: {u}")
     sys.exit(1 if tot else 0)

@@ -3,12 +3,18 @@ name: Monatliche Linkprüfung
 # Prüft am 1. jedes Monats alle Quellen-Links in kausalitaetsnetz.json.
 # Findet sie tote Links, legt sie ein Issue an (oder ergänzt das offene).
 # Läuft auch bei jeder Änderung der Daten auf main und lässt sich unter
-# "Actions" von Hand starten.
+# "Actions" von Hand starten — auch für einzelne Adressen, bevor sie eingetragen
+# werden, und für Arbeitszweige. Nur Läufe auf main schreiben in das Issue.
 
 on:
   schedule:
     - cron: "17 5 1 * *"
   workflow_dispatch:
+    inputs:
+      adressen:
+        description: "Nur diese Adressen prüfen (durch Leerzeichen getrennt); leer = alle Quellen"
+        required: false
+        default: ""
   push:
     branches: [main]
     paths: [kausalitaetsnetz.json]
@@ -25,16 +31,18 @@ jobs:
 
       - name: Links prüfen
         id: check
+        env:
+          ADRESSEN: ${{ inputs.adressen }}
         run: |
           set +e
-          python3 werkzeuge/linkcheck.py --md bericht.md
+          python3 werkzeuge/linkcheck.py --md bericht.md --titel --adressen "$ADRESSEN"
           echo "status=$?" >> "$GITHUB_OUTPUT"
 
       - name: Bericht in der Zusammenfassung zeigen
         run: cat bericht.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Issue anlegen oder ergänzen
-        if: steps.check.outputs.status == '1'
+        if: steps.check.outputs.status == '1' && github.ref == 'refs/heads/main' && !inputs.adressen
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
