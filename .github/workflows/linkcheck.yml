@@ -15,6 +15,10 @@ on:
         description: "Nur diese Adressen prüfen (durch Leerzeichen getrennt); leer = alle Quellen"
         required: false
         default: ""
+      zahlen:
+        description: "Statt der Links die Zahlen der Texte in ihren Quellen suchen: Ereignis-Kennungen (durch Leerzeichen getrennt) oder geaendert = alles, was von main abweicht"
+        required: false
+        default: ""
   push:
     branches: [main]
     paths: [kausalitaetsnetz.json]
@@ -29,8 +33,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Zahlen der Texte in den Quellen suchen
+        if: inputs.zahlen
+        env:
+          ZAHLEN: ${{ inputs.zahlen }}
+        run: |
+          sudo apt-get install -y -qq poppler-utils > /dev/null
+          if [ "$ZAHLEN" = "geaendert" ]; then
+            git fetch -q --depth=1 origin main && git show FETCH_HEAD:kausalitaetsnetz.json > /tmp/main.json
+            python3 werkzeuge/zahlencheck.py --gegen /tmp/main.json --alles
+          else
+            python3 werkzeuge/zahlencheck.py --ids "$ZAHLEN" --alles
+          fi
+
       - name: Links prüfen
         id: check
+        if: ${{ !inputs.zahlen }}
         env:
           ADRESSEN: ${{ inputs.adressen }}
         run: |
@@ -39,6 +57,7 @@ jobs:
           echo "status=$?" >> "$GITHUB_OUTPUT"
 
       - name: Bericht in der Zusammenfassung zeigen
+        if: ${{ !inputs.zahlen }}
         run: cat bericht.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Issue anlegen oder ergänzen

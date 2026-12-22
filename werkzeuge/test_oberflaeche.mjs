@@ -26,6 +26,7 @@ const HIER = `http://127.0.0.1:${server.address().port}/`;
 const daten = JSON.parse(await readFile(join(WURZEL, 'kausalitaetsnetz.json'), 'utf8'));
 const EPOCHAL = daten.nodes.filter(n => n.imp === 4).length, AB3 = daten.nodes.filter(n => n.imp >= 3).length, ALLE = daten.nodes.length;
 const KURSE = daten.blasen.filter(b => b.rueckgang != null).length;
+const titel = id => daten.nodes.find(n => n.id === id).short.de;
 
 let gut = 0, schlecht = 0, wo = '';
 const pruefe = (was, ok, mehr = '') => { if(ok) gut++; else { schlecht++; console.log(`  FEHLER [${wo}] ${was}${mehr === '' ? '' : ' — ' + JSON.stringify(mehr)}`); } };
@@ -81,7 +82,7 @@ async function bildschirm(browser) {
   pruefe('Hilfe bleibt beim zweiten Besuch zu', await s.isHidden('#help-overlay'));
 
   await s.knoten('finanzkrise_2008'); await s.bild('ereignis');
-  pruefe('Klick öffnet das Ereignis', (await s.frage()) === '?node=finanzkrise_2008' && (await s.textContent('#p-title')) === 'Globale Finanzkrise', (await s.frage()));
+  pruefe('Klick öffnet das Ereignis', (await s.frage()) === '?node=finanzkrise_2008' && (await s.textContent('#p-title')) === titel('finanzkrise_2008'), (await s.frage()));
   const d = await s.evaluate(messen.mitte, 'finanzkrise_2008');
   const seiten = await s.evaluate(({l, r}) => { const q = [...document.querySelectorAll('.node.box')].filter(e => e.style.display !== 'none' && !e.classList.contains('mitte')).map(e => e.querySelector('.kasten').getBoundingClientRect()); return [q.filter(b => b.right <= l).length, q.filter(b => b.left >= r).length, q.length]; }, {l: d[0], r: d[1]});
   const rein = daten.links.filter(l => l.target === 'finanzkrise_2008').length, raus = daten.links.filter(l => l.source === 'finanzkrise_2008').length;
@@ -186,7 +187,7 @@ async function bildschirm(browser) {
   wo = name + ' ohne Verlauf'; s = await neu(browser, 'handy');       // eingebettet oder als lokale Datei lässt der Browser keine Einträge im Verlauf zu
   await s.addInitScript(() => { history.pushState = history.replaceState = () => { throw new DOMException('gesperrt', 'SecurityError'); }; });
   await s.auf(''); await s.evaluate(() => { selectById('finanzkrise_2008'); selectById('trump_2016'); }); await s.waitForTimeout(200);
-  await s.druck('#zurueck'); pruefe('Zurück-Knopf führt trotzdem zum vorigen Ereignis', (await s.textContent('#p-title')) === 'Globale Finanzkrise', await s.textContent('#p-title'));
+  await s.druck('#zurueck'); pruefe('Zurück-Knopf führt trotzdem zum vorigen Ereignis', (await s.textContent('#p-title')) === titel('finanzkrise_2008'), await s.textContent('#p-title'));
   await s.druck('#zurueck'); pruefe('und dann zur Zeitleiste', (await s.evaluate(() => document.body.dataset.sicht)) === 'zeitleiste');
   await zu(s);
   wo = name + ' Erstbesuch'; s = await neu(browser, 'pc', {erstbesuch: true}); await s.auf('?node=trump_2016'); pruefe('geteilte Adresse wird nicht von der Hilfe verdeckt', await s.isHidden('#help-overlay')); await zu(s);
