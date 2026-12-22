@@ -637,7 +637,7 @@
         "de": "Südseeblase 1720"
       },
       "detail": {
-        "de": "In Paris gründet der Schotte John Law eine Bank, die Papiergeld ausgibt, und eine Gesellschaft für den Handel mit den Kolonien am Mississippi. Ihre Aktie steigt 1719 von 500 auf 10.000 Livres. In London übernimmt die Südsee-Gesellschaft Staatsschulden und tauscht sie gegen Aktien; ihr Kurs steigt 1720 von 128 Pfund im Jänner auf rund 1.000 im Sommer. Minister und Abgeordnete bekommen Aktien geschenkt, damit sie zustimmen. Handel gibt es kaum. Ende September steht der Kurs bei 150, Tausende sind ruiniert, auch Laws Papiergeld verfällt. Das britische Parlament erlaubt bis 1825 keine Aktiengesellschaft ohne eigene Genehmigung. In Frankreich bleibt das Misstrauen gegen Papiergeld und Notenbank noch Generationen lebendig."
+        "de": "In Paris gründet der Schotte John Law eine Bank, die Papiergeld ausgibt, und eine Gesellschaft für den Handel mit den Kolonien am Mississippi. Ihre Aktie steigt 1719 von 500 auf 10.000 Livres. In London übernimmt die Südsee-Gesellschaft Staatsschulden und tauscht sie gegen Aktien; ihr Kurs steigt 1720 von 128 Pfund im Jänner auf rund 1.000 im Sommer. Minister und Abgeordnete bekommen Aktien geschenkt, damit sie zustimmen. Handel gibt es kaum. Im Dezember steht der Kurs bei 124, um 88 Prozent unter dem Hoch. Tausende sind ruiniert, auch Laws Papiergeld verfällt. Das britische Parlament erlaubt bis 1825 keine Aktiengesellschaft ohne eigene Genehmigung. In Frankreich bleibt das Misstrauen gegen Papiergeld und Notenbank noch Generationen lebendig."
       },
       "tags": [
         "bubble",
@@ -970,6 +970,38 @@
       ]
     },
     {
+      "id": "whitney_1793",
+      "yr": 1793,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "Whitneys Baumwollmaschine macht die Sklaverei groß"
+      },
+      "karte": {
+        "de": "Baumwollmaschine"
+      },
+      "detail": {
+        "de": "1793 baut der junge Eli Whitney auf einer Plantage in Georgia eine Maschine, die Baumwolle von ihren klebrigen Kernen trennt. Ein Mensch reinigt damit rund 50 Pfund am Tag statt eines einzigen. Baumwolle lohnt sich nun fast überall im Süden der USA. Pflücken muss man sie weiter mit der Hand, und so vergrößert eine Erfindung, die Arbeit spart, die Sklaverei: Von 1790 bis 1860 steigt die Zahl der Versklavten von rund 700.000 auf fast vier Millionen. Händler verschleppen rund eine Million von ihnen aus den alten Staaten in den tiefen Süden und reißen dabei Familien auseinander. 1860 kommt der größte Teil der Baumwolle der Welt von dort. Whitney verdient daran wenig, die Pflanzer bauen seine Maschine einfach nach."
+      },
+      "tags": [
+        "technologie",
+        "wirtschaft",
+        "gesellschaft"
+      ],
+      "src": [
+        "https://en.wikipedia.org/wiki/Cotton_gin",
+        "https://en.wikipedia.org/wiki/Eli_Whitney",
+        "https://de.wikipedia.org/wiki/Egreniermaschine",
+        "https://de.wikipedia.org/wiki/Eli_Whitney",
+        "https://www.eliwhitney.org/museum/about-eli-whitney/cotton-gin",
+        "https://www.pbs.org/wgbh/aia/part3/3narr6.html",
+        "https://www.pbs.org/wgbh/aia/part4/4narr1.html",
+        "https://en.wikipedia.org/wiki/Slavery_in_the_United_States",
+        "https://en.wikipedia.org/wiki/Slave_trade_in_the_United_States",
+        "https://en.wikipedia.org/wiki/King_Cotton"
+      ]
+    },
+    {
       "id": "jenner_1796",
       "yr": 1796,
       "r": "uk",
@@ -1122,6 +1154,41 @@
         "https://de.wikipedia.org/wiki/Louisiana_Purchase",
         "https://en.wikipedia.org/wiki/Louisiana_Purchase",
         "https://en.wikipedia.org/wiki/Trail_of_Tears"
+      ]
+    },
+    {
+      "id": "sokoto_1804",
+      "yr": 1804,
+      "end_yr": 1903,
+      "r": "nigeria",
+      "imp": 2,
+      "short": {
+        "de": "Usman dan Fodio gründet das Kalifat von Sokoto"
+      },
+      "karte": {
+        "de": "Kalifat von Sokoto"
+      },
+      "detail": {
+        "de": "1804 ruft der Gelehrte Usman dan Fodio im Norden des heutigen Nigeria zum heiligen Krieg gegen die Könige der Hausa auf. Auch sie sind Muslime, er wirft ihnen Willkür, zu hohe Steuern und die Vermischung des Islam mit alten Bräuchen vor. Binnen weniger Jahre fallen ihre Städte. Daraus wird das Kalifat von Sokoto, im 19. Jahrhundert eines der größten Reiche Afrikas, mit Emiren, Gerichten und eigener Literatur; dan Fodios Tochter Nana Asmau bildet Lehrerinnen aus. Auf den Feldern arbeiten Versklavte, Schätzungen reichen von einer bis zu zweieinhalb Millionen. 1903 erobern es die Briten unter Frederick Lugard und lassen die Emire unter ihrer Aufsicht weiterregieren. Der Sultan von Sokoto ist bis heute das geistliche Oberhaupt der Muslime Nigerias."
+      },
+      "tags": [
+        "religion",
+        "staat",
+        "revolution"
+      ],
+      "src": [
+        "https://en.wikipedia.org/wiki/Sokoto_Caliphate",
+        "https://en.wikipedia.org/wiki/Usman_dan_Fodio",
+        "https://en.wikipedia.org/wiki/Nana_Asma%CA%BCu",
+        "https://de.wikipedia.org/wiki/Kalifat_von_Sokoto",
+        "https://de.wikipedia.org/wiki/Usman_dan_Fodio",
+        "http://countrystudies.us/nigeria/8.htm",
+        "http://countrystudies.us/nigeria/9.htm",
+        "http://countrystudies.us/nigeria/10.htm",
+        "http://countrystudies.us/nigeria/11.htm",
+        "http://countrystudies.us/nigeria/12.htm",
+        "https://www.bbc.com/news/world-africa-13949550",
+        "https://en.wikipedia.org/wiki/Northern_Nigeria_Protectorate"
       ]
     },
     {
@@ -24298,7 +24365,7 @@
       "p": 20
     },
     {
-      "id": "p_suedsee_a",
+      "id": "p_whit_a",
       "yr": 1719,
       "end_yr": 1720,
       "r": "uk",
@@ -24310,7 +24377,7 @@
         "de": "Südseeblase 1720"
       },
       "detail": {
-        "de": "Im Dezember 1720 steht die Aktie bei 124 Pfund."
+        "de": "Um 1790 lebten in den USA 697.000 Versklavte, 1860 waren es 3,95 Millionen; rund 1 Million wurde in den tiefen Süden verkauft."
       },
       "tags": [
         "bubble",
@@ -24318,15 +24385,20 @@
         "bubble_asset"
       ],
       "src": [
-        "https://www.historic-uk.com/HistoryUK/HistoryofEngland/South-Sea-Bubble/",
-        "https://en.wikipedia.org/wiki/South_Sea_Company",
-        "https://en.wikipedia.org/wiki/Mississippi_Company",
-        "https://www.library.hbs.edu/hc/ssb/",
-        "https://de.wikipedia.org/wiki/S%C3%BCdseeblase"
+        "https://en.wikipedia.org/wiki/Cotton_gin",
+        "https://en.wikipedia.org/wiki/Eli_Whitney",
+        "https://de.wikipedia.org/wiki/Egreniermaschine",
+        "https://de.wikipedia.org/wiki/Eli_Whitney",
+        "https://www.eliwhitney.org/museum/about-eli-whitney/cotton-gin",
+        "https://www.pbs.org/wgbh/aia/part3/3narr6.html",
+        "https://www.pbs.org/wgbh/aia/part4/4narr1.html",
+        "https://en.wikipedia.org/wiki/Slavery_in_the_United_States",
+        "https://en.wikipedia.org/wiki/Slave_trade_in_the_United_States",
+        "https://en.wikipedia.org/wiki/King_Cotton"
       ]
     },
     {
-      "id": "p_suedsee_b",
+      "id": "p_whit_b",
       "yr": 1719,
       "end_yr": 1720,
       "r": "uk",
@@ -24338,7 +24410,7 @@
         "de": "Südseeblase 1720"
       },
       "detail": {
-        "de": "Am Ende des Jahres 1720 kostet sie wieder 100 Pfund, im August waren es 1.000."
+        "de": "1860 kamen 75 Prozent der Baumwolle der Welt aus den USA."
       },
       "tags": [
         "bubble",
@@ -24346,14 +24418,20 @@
         "bubble_asset"
       ],
       "src": [
-        "https://www.historic-uk.com/HistoryUK/HistoryofEngland/South-Sea-Bubble/",
-        "https://en.wikipedia.org/wiki/South_Sea_Company",
-        "https://en.wikipedia.org/wiki/Mississippi_Company",
-        "https://de.wikipedia.org/wiki/S%C3%BCdseeblase"
+        "https://en.wikipedia.org/wiki/Cotton_gin",
+        "https://en.wikipedia.org/wiki/Eli_Whitney",
+        "https://de.wikipedia.org/wiki/Egreniermaschine",
+        "https://de.wikipedia.org/wiki/Eli_Whitney",
+        "https://www.eliwhitney.org/museum/about-eli-whitney/cotton-gin",
+        "https://www.pbs.org/wgbh/aia/part3/3narr6.html",
+        "https://www.pbs.org/wgbh/aia/part4/4narr1.html",
+        "https://en.wikipedia.org/wiki/Slavery_in_the_United_States",
+        "https://en.wikipedia.org/wiki/Slave_trade_in_the_United_States",
+        "https://en.wikipedia.org/wiki/King_Cotton"
       ]
     },
     {
-      "id": "p_suedsee_c",
+      "id": "p_whit_c",
       "yr": 1719,
       "end_yr": 1720,
       "r": "uk",
@@ -24365,7 +24443,7 @@
         "de": "Südseeblase 1720"
       },
       "detail": {
-        "de": "Der Kurs erreicht 1.050 Pfund am 24. Juni und fällt um 88 Prozent."
+        "de": "1860 kamen 66 Prozent der Baumwolle der Welt aus den USA."
       },
       "tags": [
         "bubble",
@@ -24373,14 +24451,20 @@
         "bubble_asset"
       ],
       "src": [
-        "https://www.historic-uk.com/HistoryUK/HistoryofEngland/South-Sea-Bubble/",
-        "https://en.wikipedia.org/wiki/South_Sea_Company",
-        "https://en.wikipedia.org/wiki/Mississippi_Company",
-        "https://de.wikipedia.org/wiki/S%C3%BCdseeblase"
+        "https://en.wikipedia.org/wiki/Cotton_gin",
+        "https://en.wikipedia.org/wiki/Eli_Whitney",
+        "https://de.wikipedia.org/wiki/Egreniermaschine",
+        "https://de.wikipedia.org/wiki/Eli_Whitney",
+        "https://www.eliwhitney.org/museum/about-eli-whitney/cotton-gin",
+        "https://www.pbs.org/wgbh/aia/part3/3narr6.html",
+        "https://www.pbs.org/wgbh/aia/part4/4narr1.html",
+        "https://en.wikipedia.org/wiki/Slavery_in_the_United_States",
+        "https://en.wikipedia.org/wiki/Slave_trade_in_the_United_States",
+        "https://en.wikipedia.org/wiki/King_Cotton"
       ]
     },
     {
-      "id": "p_ulster",
+      "id": "p_sok_a",
       "yr": 1719,
       "end_yr": 1720,
       "r": "uk",
@@ -24392,7 +24476,7 @@
         "de": "Südseeblase 1720"
       },
       "detail": {
-        "de": "1703 gehören den Katholiken 14 Prozent des Bodens, 1641 waren es 59 Prozent."
+        "de": "Schätzungen: 1 Million bis 2,5 Millionen Versklavte, 1903 erobert, 1804 begonnen."
       },
       "tags": [
         "bubble",
@@ -24400,180 +24484,18 @@
         "bubble_asset"
       ],
       "src": [
-        "http://www.bbc.co.uk/history/british/plantation/planters/index.shtml",
-        "http://www.bbc.co.uk/history/british/civil_war_revolution/cromwell_01.shtml",
-        "https://en.wikipedia.org/wiki/Plantation_of_Ulster",
-        "https://en.wikipedia.org/wiki/Protestant_Ascendancy",
-        "https://en.wikipedia.org/wiki/Battle_of_the_Boyne",
-        "https://en.wikipedia.org/wiki/Penal_Laws_(Ireland)",
-        "https://en.wikipedia.org/wiki/Williamite_War_in_Ireland",
-        "https://en.wikipedia.org/wiki/Act_for_the_Settlement_of_Ireland_1652"
-      ]
-    },
-    {
-      "id": "p_meiji",
-      "yr": 1719,
-      "end_yr": 1720,
-      "r": "uk",
-      "imp": 3,
-      "short": {
-        "de": "Südsee und Mississippi: Die ersten Aktienblasen"
-      },
-      "karte": {
-        "de": "Südseeblase 1720"
-      },
-      "detail": {
-        "de": "1600 unterlagen die Fürsten von Satsuma und Choshu bei Sekigahara."
-      },
-      "tags": [
-        "bubble",
-        "wirtschaft",
-        "bubble_asset"
-      ],
-      "src": [
-        "https://en.wikipedia.org/wiki/Battle_of_Sekigahara",
-        "https://en.wikipedia.org/wiki/Meiji_Restoration"
-      ]
-    },
-    {
-      "id": "p_schatt",
-      "yr": 1719,
-      "end_yr": 1720,
-      "r": "uk",
-      "imp": 3,
-      "short": {
-        "de": "Südsee und Mississippi: Die ersten Aktienblasen"
-      },
-      "karte": {
-        "de": "Südseeblase 1720"
-      },
-      "detail": {
-        "de": "1639 einigten sich beide Reiche, 1975 in Algier, am 17. September 1980 kündigte Saddam den Vertrag, am 22. September griff er an."
-      },
-      "tags": [
-        "bubble",
-        "wirtschaft",
-        "bubble_asset"
-      ],
-      "src": [
-        "https://www.britannica.com/event/Iran-Iraq-War",
-        "https://www.britannica.com/place/Iraq/The-Iran-Iraq-War",
-        "https://en.wikipedia.org/wiki/Iran%E2%80%93Iraq_War",
-        "https://www.iranicaonline.org/articles/safavids",
-        "https://www.iranicaonline.org/articles/esmail-i-safawi",
-        "http://countrystudies.us/iran/11.htm",
-        "https://en.wikipedia.org/wiki/Treaty_of_Zuhab",
-        "https://en.wikipedia.org/wiki/Shatt_al-Arab_dispute"
-      ]
-    },
-    {
-      "id": "p_nadeln",
-      "yr": 1719,
-      "end_yr": 1720,
-      "r": "uk",
-      "imp": 3,
-      "short": {
-        "de": "Südsee und Mississippi: Die ersten Aktienblasen"
-      },
-      "karte": {
-        "de": "Südseeblase 1720"
-      },
-      "detail": {
-        "de": "1766 war Smith in Paris."
-      },
-      "tags": [
-        "bubble",
-        "wirtschaft",
-        "bubble_asset"
-      ],
-      "src": [
-        "http://www.bbc.co.uk/history/historic_figures/smith_adam.shtml",
-        "https://plato.stanford.edu/entries/smith-moral-political/",
-        "https://de.wikipedia.org/wiki/Der_Wohlstand_der_Nationen",
-        "https://en.wikipedia.org/wiki/Adam_Smith"
-      ]
-    },
-    {
-      "id": "p_christen",
-      "yr": 1719,
-      "end_yr": 1720,
-      "r": "uk",
-      "imp": 3,
-      "short": {
-        "de": "Südsee und Mississippi: Die ersten Aktienblasen"
-      },
-      "karte": {
-        "de": "Südseeblase 1720"
-      },
-      "detail": {
-        "de": "Rund 300.000 Japaner ließen sich bis 1614 taufen."
-      },
-      "tags": [
-        "bubble",
-        "wirtschaft",
-        "bubble_asset"
-      ],
-      "src": [
-        "https://www.ndl.go.jp/nichiran/e/s1/s1_1.html",
-        "https://whc.unesco.org/en/list/1495/",
-        "https://en.wikipedia.org/wiki/Shimabara_Rebellion",
-        "https://en.wikipedia.org/wiki/Dejima",
-        "https://en.wikipedia.org/wiki/History_of_the_Catholic_Church_in_Japan",
-        "https://en.wikipedia.org/wiki/Kirishitan"
-      ]
-    },
-    {
-      "id": "p_kommune",
-      "yr": 1719,
-      "end_yr": 1720,
-      "r": "uk",
-      "imp": 3,
-      "short": {
-        "de": "Südsee und Mississippi: Die ersten Aktienblasen"
-      },
-      "karte": {
-        "de": "Südseeblase 1720"
-      },
-      "detail": {
-        "de": "1792 regierte in Paris eine aufständische Kommune."
-      },
-      "tags": [
-        "bubble",
-        "wirtschaft",
-        "bubble_asset"
-      ],
-      "src": [
-        "https://en.wikipedia.org/wiki/Paris_Commune_(1789%E2%80%931795)",
-        "https://en.wikipedia.org/wiki/Paris_Commune"
-      ]
-    },
-    {
-      "id": "p_haiti",
-      "yr": 1719,
-      "end_yr": 1720,
-      "r": "uk",
-      "imp": 3,
-      "short": {
-        "de": "Südsee und Mississippi: Die ersten Aktienblasen"
-      },
-      "karte": {
-        "de": "Südseeblase 1720"
-      },
-      "detail": {
-        "de": "1914 holen US-Marines Gold im Wert von 500.000 Dollar, 1915 besetzen sie Haiti."
-      },
-      "tags": [
-        "bubble",
-        "wirtschaft",
-        "bubble_asset"
-      ],
-      "src": [
-        "http://countrystudies.us/haiti/8.htm",
-        "http://countrystudies.us/haiti/10.htm",
-        "https://www.bbc.com/news/world-latin-america-19548814",
-        "https://en.wikipedia.org/wiki/Haitian_Revolution",
-        "https://en.wikipedia.org/wiki/Haiti_indemnity_controversy",
-        "https://en.wikipedia.org/wiki/United_States_occupation_of_Haiti"
+        "https://en.wikipedia.org/wiki/Sokoto_Caliphate",
+        "https://en.wikipedia.org/wiki/Usman_dan_Fodio",
+        "https://en.wikipedia.org/wiki/Nana_Asma%CA%BCu",
+        "https://de.wikipedia.org/wiki/Kalifat_von_Sokoto",
+        "https://de.wikipedia.org/wiki/Usman_dan_Fodio",
+        "http://countrystudies.us/nigeria/8.htm",
+        "http://countrystudies.us/nigeria/9.htm",
+        "http://countrystudies.us/nigeria/10.htm",
+        "http://countrystudies.us/nigeria/11.htm",
+        "http://countrystudies.us/nigeria/12.htm",
+        "https://www.bbc.com/news/world-africa-13949550",
+        "https://en.wikipedia.org/wiki/Northern_Nigeria_Protectorate"
       ]
     }
   ],
@@ -34023,7 +33945,7 @@
       "target": "dreissigjaehriger_1618",
       "type": "indirekt",
       "why": {
-        "de": "Seit der Glaubensspaltung standen im Reich zwei Lager gegeneinander. Der Kompromiss von 1555 ließ die Anhänger Calvins aus und zerbrach, als ein katholischer Kaiser den Protestanten in Böhmen ihre Rechte nehmen wollte."
+        "de": "Seit der Glaubensspaltung standen im Reich zwei Lager gegeneinander. Der Kompromiss von 1555 ließ die Anhänger Calvins aus und zerbrach, als die katholischen Habsburger den Protestanten in Böhmen zugesagte Rechte wieder nahmen."
       },
       "certainty": "belegt"
     },
@@ -34641,7 +34563,7 @@
       "target": "smith_1776",
       "type": "indirekt",
       "why": {
-        "de": "Smith besaß die Enzyklopädie und traf 1766 in Paris ihre Autoren und die Ökonomen um Quesnay. Von ihnen übernahm er den Gedanken, den Handel laufen zu lassen, und wohl auch das Beispiel mit den Nadeln."
+        "de": "Smith kannte die Enzyklopädie und traf 1766 in Paris ihre Autoren und die Ökonomen um Quesnay. Von ihnen übernahm er den Gedanken, den Handel laufen zu lassen, und wohl auch das Beispiel mit den Nadeln."
       },
       "certainty": "belegt"
     },
@@ -34714,6 +34636,33 @@
       "type": "direkt",
       "why": {
         "de": "Watts Maschine trieb Pumpen und Spinnereien an. Nachdem sein Patent 1800 ausgelaufen war, bauten andere kleinere Maschinen mit hohem Druck, und die ließen sich auf Räder stellen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "whitney_1793",
+      "target": "eisenbahn_1830",
+      "type": "indirekt",
+      "why": {
+        "de": "Aus dem Süden der USA kam nun immer mehr billige Baumwolle nach Liverpool. Manchesters Spinnereien wuchsen so schnell, dass die Kanäle dazwischen nicht mehr reichten."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "whitney_1793",
+      "target": "buergerkrieg_usa_1861",
+      "type": "direkt",
+      "why": {
+        "de": "Um 1790 hatten viele geglaubt, die Sklaverei werde von selbst verschwinden. Mit der Baumwolle wurde sie zum größten Vermögen des Südens, und für dieses Vermögen zog er in den Krieg."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "watt_1769",
+      "target": "whitney_1793",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Spinnmaschinen in England verarbeiteten mehr Baumwolle, als zu bekommen war. Die Preise stiegen, und wer die Kerne schneller aus der Baumwolle holte, konnte damit reich werden."
       },
       "certainty": "belegt"
     },
@@ -40440,9 +40389,9 @@
       "target": "eisenbahnmanie_1845",
       "type": "indirekt",
       "why": {
-        "de": "Nach der Südseeblase brauchte jede Aktiengesellschaft eine eigene Erlaubnis. Das strenge Verbot fiel 1825, für jede Bahnlinie war aber weiter ein eigenes Gesetz nötig. Vor der nächsten Spekulation schützte das nicht."
+        "de": "Seit der Südseeblase brauchte eine Aktiengesellschaft ein eigenes Gesetz, für Bahnen blieb es auch nach 1825 dabei. Statt zu bremsen, bewilligten die Abgeordneten 1846 mehr als 260 Strecken, und viele von ihnen besaßen selbst Bahnaktien."
       },
-      "certainty": "belegt"
+      "certainty": "plausibel"
     },
     {
       "source": "suedsee_1720",
@@ -43811,6 +43760,15 @@
       "certainty": "belegt"
     },
     {
+      "source": "sokoto_1804",
+      "target": "nigeria_1914",
+      "type": "direkt",
+      "why": {
+        "de": "Im Norden fanden die Briten einen Staat mit Emiren, Richtern und Steuern vor und regierten durch ihn hindurch. Der Süden bekam Missionsschulen und eine andere Verwaltung. Diese Kluft nahm die neue Kolonie mit."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "sklavenhandel_ende_1807",
       "target": "kongokonferenz_1884",
       "type": "indirekt",
@@ -45204,7 +45162,7 @@
       "mass": {
         "de": "South Sea Company"
       },
-      "hoch": "1720-07",
+      "hoch": "1720-08",
       "tief": "1720-12",
       "rueckgang": 88,
       "boom": "suedsee_1720",
