@@ -57,7 +57,8 @@ async function neu(browser, art, o = {}) {
   s.on('pageerror', e => s.fehler.push(e.message + ' ' + (e.stack || '').split('\n').slice(0, 3).join(' | ')));
   s.on('console', m => { if(m.type() === 'error') s.fehler.push(m.text()); });
   s.on('request', r => { if(!r.url().startsWith(HIER) && !r.url().startsWith('data:')) s.fremd.push(r.url()); });
-  if(!o.erstbesuch) await s.addInitScript(() => localStorage.setItem('kausalnetz_seen_help', '1'));
+  // Firefox lässt so früh beim Laden nicht jedes Mal an den Speicher; der Wert steht dann schon vom ersten Aufruf da
+  if(!o.erstbesuch) await s.addInitScript(() => { try { localStorage.setItem('kausalnetz_seen_help', '1'); } catch { /* siehe oben */ } });
   s.auf = async q => { await s.goto(HIER + q); await s.waitForFunction(() => !document.getElementById('loading')); await s.waitForTimeout(o.bewegt ? 1500 : 250); };
   s.druck = async w => { await s.click(w); await s.waitForTimeout(o.bewegt ? 1000 : 160); };
   s.knoten = async id => { await s.evaluate(i => document.querySelector(`.node[data-id="${i}"] .scheibe`).dispatchEvent(new MouseEvent('click', {bubbles: true})), id); await s.waitForTimeout(o.bewegt ? 1000 : 160); };
@@ -152,10 +153,13 @@ async function bildschirm(browser) {
   pruefe('Zurück-Taste führt wieder zu den Blasen', (await s.frage()) === '?ansicht=blasen' && await s.isVisible('#blasen-panel'), (await s.frage()));
   await s.druck('#btn-netz');
 
-  await s.druck('#btn-design');
-  pruefe('helles Design', await s.evaluate(() => document.documentElement.dataset.design === 'papier' && getComputedStyle(document.body).backgroundColor === 'rgb(248, 245, 238)'));
-  await s.auf('?node=ki_ende_offen'); await s.bild('papier');
-  pruefe('helles Design bleibt nach dem Neuladen', await s.evaluate(() => document.documentElement.dataset.design === 'papier'));
+  const grund = () => s.evaluate(() => getComputedStyle(document.body).backgroundColor), HELL = 'rgb(248, 245, 238)', DUNKEL = 'rgb(11, 15, 22)';
+  pruefe('helles Design ist die Vorgabe', (await grund()) === HELL, await grund());
+  await s.druck('#btn-design'); pruefe('Umschalter: dunkles Design', (await grund()) === DUNKEL, await grund());
+  await s.auf('?node=ki_ende_offen'); await s.bild('dunkel');
+  pruefe('dunkles Design bleibt nach dem Neuladen', (await grund()) === DUNKEL, await grund());
+  await s.druck('#btn-design'); await s.auf('?node=ki_ende_offen');
+  pruefe('zurück zu Hell, ebenfalls gemerkt', (await grund()) === HELL, await grund());
   pruefe('Szenario ist als solches ausgewiesen', (await s.textContent('.e-szenario')).includes('keine Tatsache'));
   await zu(s);
 
@@ -219,8 +223,11 @@ async function handy(browser) {
   const unten = await s.evaluate(() => [...document.querySelectorAll('.li-item')].filter(e => { const r = e.getBoundingClientRect(); return r.top > 100 && r.bottom < innerHeight - 58; }).map(e => +e.closest('.zl-jahr').querySelector('h3').textContent || 9999));
   pruefe('zuerst sind die jüngsten Ereignisse zu sehen', unten.length >= 5 && Math.min(...unten) >= 2024, unten);
   pruefe('nichts ragt seitlich hinaus', await s.evaluate(messen.quer) <= 0);
-  const klein = await s.evaluate(() => [...document.querySelectorAll('#leiste button, .li-item, #filter .knopf, #search-in')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.height < 36 || r.width < 40); }).map(e => e.id || e.className));
+  const klein = await s.evaluate(() => [...document.querySelectorAll('#leiste button, .li-item, #filter .knopf, #search-in, #btn-design')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.height < 36 || r.width < 40); }).map(e => e.id || e.className));
   pruefe('alles groß genug für den Finger', !klein.length, klein.slice(0, 4));
+  const grund = () => s.evaluate(() => getComputedStyle(document.body).backgroundColor), vorher = await grund();
+  await s.druck('#btn-design'); const danach = await grund(); await s.druck('#btn-design');
+  pruefe('Umschalter für Hell und Dunkel oben in der Kopfzeile', vorher === 'rgb(248, 245, 238)' && danach === 'rgb(11, 15, 22)' && (await grund()) === vorher, [vorher, danach]);
   await s.evaluate(() => { document.getElementById('rolle').scrollTop = 2400; }); await s.waitForTimeout(200);
   const lese = await s.evaluate(() => ({id: document.querySelector('.li-item.lese').dataset.id, boegen: document.querySelectorAll('#boegen path').length, y: document.getElementById('rolle').scrollTop}));
   pruefe('Zeile in Lesehöhe zeigt ihre Verbindungen', !!lese.id, lese);
