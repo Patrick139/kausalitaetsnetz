@@ -16185,7 +16185,7 @@
       "target": "kim_dae_jung_1998",
       "type": "beschleunigt",
       "why": {
-        "de": "Zwei Wochen vor der Wahl musste die Regierung den IWF um Hilfe bitten. Kim gewann mit 1,6 Punkten Vorsprung."
+        "de": "Zwei Wochen vor der Wahl musste die Regierung die Bedingungen des IWF unterschreiben. Kim gewann mit 1,6 Punkten Vorsprung."
       },
       "certainty": "belegt"
     },
@@ -28729,7 +28729,10 @@
       "why": {
         "de": "Xi und Putin haben sich seit 2013 Dutzende Male getroffen und teilen das Ziel, die Vormacht der USA zu beenden. Im Februar 2022 machten sie daraus eine gemeinsame Erklärung."
       },
-      "certainty": "plausibel"
+      "certainty": "plausibel",
+      "src": [
+        "https://www.aljazeera.com/news/2022/2/4/chinas-xi-to-meet-russias-putin-ahead-of-olympics-opening-rites"
+      ]
     },
     {
       "source": "iranische_revolution_1979",
@@ -28820,7 +28823,7 @@
       "target": "somaliland_israel_2025",
       "type": "indirekt",
       "why": {
-        "de": "Seit dem Krieg in Gaza beschießen die Huthi aus dem Jemen Israel und Schiffe im Roten Meer. Der Hafen Berbera liegt ihrem Gebiet gegenüber und wurde damit für Israel wertvoll."
+        "de": "Seit dem Krieg in Gaza beschießen die Huthi aus dem Jemen Israel und Schiffe im Roten Meer. Der Hafen Berbera liegt dem Jemen gegenüber und wurde damit für Israel wertvoll."
       },
       "certainty": "plausibel",
       "src": [
