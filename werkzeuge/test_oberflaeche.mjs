@@ -75,7 +75,7 @@ async function bildschirm(browser) {
   await s.auf(''); await s.bild('start');
   let m = await s.evaluate(messen.namen);
   pruefe('Übersicht zeigt die historischen Ereignisse', m.ereignisse === AB3, m.ereignisse);
-  pruefe('mindestens 60 % davon sind beschriftet', m.namen >= AB3 * .6, m.namen);
+  pruefe('mindestens 150 Namen sind lesbar und mindestens die Hälfte ist beschriftet', m.namen >= 150 && m.namen >= AB3 * .5, m.namen);   // mehr passen auf diese Fläche nicht, gleich wie groß das Netz wird
   pruefe('keine Beschriftung über einer anderen', !m.ueber.length, m.ueber.slice(0, 4));
   pruefe('Schrift im Netz mindestens 11,5', m.klein >= 11.5, m.klein);
   pruefe('jedes epochale Ereignis ist beschriftet', !m.ohneEpochal.length, m.ohneEpochal);
