@@ -10003,7 +10003,7 @@
         "de": "EU-Kredit für Ukraine"
       },
       "detail": {
-        "de": "Beim Gipfel am 18./19. Dezember 2025 will die EU die eingefrorenen russischen Zentralbankgelder für ein „Reparationsdarlehen“ an die Ukraine nutzen. Belgien, wo der Großteil liegt, verweigert sich aus Sorge vor Klagen und Vergeltung. Der Ausweg: ein zinsloser Kredit über 90 Milliarden Euro für 2026 und 2027, finanziert über gemeinsame EU-Schulden und getragen von 25 der 27 Staaten. Die russischen Gelder bleiben eingefroren und dienen als Sicherheit für die Rückzahlung. Im April 2026 wird das Paket endgültig beschlossen. Damit ist die Ukraine bis Ende 2027 auch ohne die USA finanziert."
+        "de": "Beim Gipfel am 18./19. Dezember 2025 will die EU die eingefrorenen russischen Zentralbankgelder für ein „Reparationsdarlehen“ an die Ukraine nutzen. Belgien, wo der Großteil liegt, verweigert sich aus Sorge vor Klagen und Vergeltung. Der Ausweg: ein zinsloser Kredit über 90 Milliarden Euro für 2026 und 2027, finanziert über gemeinsame EU-Schulden und getragen von 25 der 27 Staaten. Die russischen Gelder bleiben eingefroren und dienen als Sicherheit für die Rückzahlung. Im April 2026 wird das Paket endgültig beschlossen. Damit soll die Ukraine auch ohne Geld aus den USA auskommen. Es reicht nicht: Im Dezember 2026 berät die EU über weitere 45 Milliarden und vertagt die Entscheidung auf den 21. Jänner."
       },
       "tags": [
         "wirtschaft",
@@ -10014,8 +10014,10 @@
       "src": [
         "https://orf.at/stories/3414861/",
         "https://data.consilium.europa.eu/doc/document/ST-26-2025-INIT/de/pdf",
-        "https://www.mpg.de/25928053/frozen-assets-schwierige-kompromissfindung-im-europaischen-rat"
-      ]
+        "https://www.mpg.de/25928053/frozen-assets-schwierige-kompromissfindung-im-europaischen-rat",
+        "https://time.news/eu-leaders-approve-ukraine-talks-clusters-defer-e45-billion-loan/"
+      ],
+      "stand": "2026-12-18"
     },
     {
       "id": "kriegswirtschaft_russland",
@@ -10492,7 +10494,7 @@
         "de": "Krieg läuft weiter"
       },
       "detail": {
-        "de": "Keine Seite bricht, keine gibt nach: Der Krieg geht 2027 und darüber hinaus als Abnutzungskrieg weiter, mit wenig Bewegung an der Front, russischen Luftangriffen auf Städte und Kraftwerke und ukrainischen Schlägen auf Raffinerien. Dafür spricht die Lage Ende 2026: Der Chef der CIA erwartet ernsthafte russische Verhandlungen frühestens im Frühjahr 2027, die Ukraine ist bis Ende 2027 finanziert. Dagegen: Beide Seiten nähern sich Grenzen, Russland bei Soldaten und Reserven, die Ukraine bei der Luftverteidigung."
+        "de": "Keine Seite bricht, keine gibt nach: Der Krieg geht 2027 und darüber hinaus als Abnutzungskrieg weiter, mit wenig Bewegung an der Front, russischen Luftangriffen auf Städte und Kraftwerke und ukrainischen Schlägen auf Raffinerien. Dafür spricht die Lage Ende 2026: Der Chef der CIA erwartet ernsthafte russische Verhandlungen frühestens im Frühjahr 2027, und Europa bezahlt die Verteidigung der Ukraine weiter. Dagegen: Beide Seiten nähern sich Grenzen, Russland bei Soldaten und Reserven, die Ukraine bei der Luftverteidigung."
       },
       "tags": [
         "szenario",
@@ -11419,7 +11421,7 @@
         "de": "Starmer und Burnham"
       },
       "detail": {
-        "de": "Am 4. Juli 2024 beendet Labour nach 14 Jahren die Herrschaft der Konservativen und holt 411 von 650 Sitzen, mit nur 34 Prozent der Stimmen. Premier Keir Starmer verspricht Ruhe und Wachstum, spart aber zuerst am Heizgeld für Pensionisten und verliert binnen Monaten seinen Rückhalt. In den Umfragen führt seit 2025 die Partei Reform UK von Nigel Farage. Nach schweren Verlusten bei den Wahlen vom 7. Mai 2026 drängt ihn die eigene Partei hinaus, am 22. Juni kündigt er seinen Rücktritt an. Nachfolger wird am 20. Juli Andy Burnham, bis dahin Bürgermeister von Greater Manchester, der erst im Juni bei einer Nachwahl ins Parlament eingezogen ist. Er ist der sechste neue Regierungschef in den zehn Jahren seit dem Brexit-Votum."
+        "de": "Am 4. Juli 2024 beendet Labour nach 14 Jahren die Herrschaft der Konservativen und holt 411 von 650 Sitzen, mit nur 34 Prozent der Stimmen. Premier Keir Starmer verspricht Ruhe und Wachstum, spart aber zuerst am Heizgeld für Pensionisten und verliert binnen Monaten seinen Rückhalt. 2025 zieht in den Umfragen die Partei Reform UK von Nigel Farage vorbei. Nach schweren Verlusten bei den Wahlen vom 7. Mai 2026 drängt ihn die eigene Partei hinaus, am 22. Juni kündigt er seinen Rücktritt an. Nachfolger wird am 20. Juli Andy Burnham, bis dahin Bürgermeister von Greater Manchester, der erst im Juni bei einer Nachwahl ins Parlament eingezogen ist. Er ist der sechste neue Regierungschef in den zehn Jahren seit dem Brexit-Votum. Mit ihm liegt Labour Ende 2026 in den Umfragen wieder vorn."
       },
       "tags": [
         "politik",
@@ -11429,9 +11431,10 @@
         "https://www.politics.co.uk/people/andy-burnham/",
         "https://www.irishtimes.com/world/uk/2026/05/18/keir-starmer-revolt-revives-brexit-row-so-how-could-the-uk-rejoin-the-eu/",
         "https://en.wikipedia.org/wiki/2024_United_Kingdom_general_election",
-        "https://en.wikipedia.org/wiki/2026_Labour_Party_leadership_crisis"
+        "https://en.wikipedia.org/wiki/2026_Labour_Party_leadership_crisis",
+        "https://yougov.com/en-gb/articles/56219-voting-intention-20-21-december-2026-lab-27-con-22-ref-22-ld-12-grn-10"
       ],
-      "stand": "2026-12-18"
+      "stand": "2026-12-21"
     },
     {
       "id": "serbien_2026",
@@ -29017,7 +29020,7 @@
       "target": "sz_abnutzung",
       "type": "indirekt",
       "why": {
-        "de": "Mit Geld bis Ende 2027 kann die Ukraine den Krieg fortsetzen. Aus Geldnot muss sie nicht abschließen."
+        "de": "Mit Europas Geld kann die Ukraine den Krieg fortsetzen. Solange die EU nachlegt, muss sie nicht aus Geldnot abschließen."
       },
       "certainty": "offen"
     },
