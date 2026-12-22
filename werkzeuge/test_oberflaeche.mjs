@@ -169,7 +169,8 @@ async function bildschirm(browser) {
   wo = name + ' Erstbesuch'; s = await neu(browser, 'pc', {erstbesuch: true});
   await s.auf(''); await s.bild('hilfe');
   pruefe('begrüßt mit Einstiegen', await s.isVisible('#help-overlay') && await s.locator('[data-start]').count() >= 7);
-  for(const [start, soll] of [['krise', '?node=finanzkrise_2008'], ['kette', '?von=9_11&nach=trump_2016'], ['ukraine', '?imp=alle&thema=ukrainekrieg'], ['ende', '?node=kriegsende_offen'], ['blasen', '?ansicht=blasen'], ['ki', '?node=ki_ende_offen'], ['glasfaser', '?von=telekom_boom_1996&nach=ki_ausverkauf_2026']]) {
+  for(const [start, soll] of [['krise', '?node=finanzkrise_2008'], ['kette', '?von=9_11&nach=trump_2016'], ['ukraine', '?imp=alle&thema=ukrainekrieg'], ['ende', '?node=kriegsende_offen'], ['blasen', '?ansicht=blasen'], ['ki', '?node=ki_ende_offen'], ['glasfaser', '?von=telekom_boom_1996&nach=ki_ausverkauf_2026'],
+    ['weltkrieg', '?von=erster_weltkrieg_1914&nach=ukraine_2022'], ['balfour', '?von=balfour_1917&nach=hamas_2023'], ['krach', '?von=boersenkrach_1929&nach=finanzkrise_2008'], ['republik', '?von=oesterreich_republik_1918&nach=fpoe_2024']]) {
     if(await s.isHidden('#help-overlay')) await s.druck('#btn-help');
     await s.druck(`[data-start="${start}"]`); pruefe(`Einstieg ${start}`, (await s.frage()) === soll && await s.isHidden('#help-overlay'), (await s.frage()));
   }

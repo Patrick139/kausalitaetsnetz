@@ -210,9 +210,10 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 .heute { stroke: var(--tinte-3); stroke-width: 1; stroke-dasharray: 3 4; vector-effect: non-scaling-stroke; }
 .jahrtext { fill: var(--tinte-3); font-size: 12px; text-anchor: middle; pointer-events: none; }
 .jahrtext.rund { fill: var(--tinte-2); font-weight: 600; }
-.link { fill: none; stroke: var(--c); stroke-width: 1.3; vector-effect: non-scaling-stroke; opacity: var(--linkkraft, .25); transition: opacity .25s; pointer-events: none; }
-.hat-blick .link { opacity: calc(var(--linkkraft, .25) * .3); }
-.link.quer { opacity: .22; }
+/* stroke-opacity statt opacity: Sonst legt Chrome für jede Linie eine eigene Ebene an und hellt bei gedehnter Zeitachse die ganze Bahn auf */
+.link { fill: none; stroke: var(--c); stroke-width: 1.3; vector-effect: non-scaling-stroke; stroke-opacity: var(--linkkraft, .25); transition: stroke-opacity .25s, opacity .25s; pointer-events: none; }
+.hat-blick .link { stroke-opacity: calc(var(--linkkraft, .25) * .3); }
+.link.quer { stroke-opacity: .22; }
 .link.warte, .node.warte { opacity: 0 !important; }
 
 .node { cursor: pointer; transition: opacity .25s; }
@@ -567,10 +568,14 @@ document.body.classList.toggle('klein', matchMedia('(max-width: 759px), (max-hei
     <div class="help-starts">
       <button type="button" data-start="krise" class="g-usa">Finanzkrise 2008<small>Was sie ausgelöst hat, bis heute</small></button>
       <button type="button" data-start="kette" class="g-nahost">Von 9/11 zu Trump 2016<small>Eine Kette aus Ursachen und Folgen</small></button>
-      <button type="button" data-start="ukraine" class="g-russland">Russland gegen die Ukraine<small>Der ganze Strang ab 1991</small></button>
+      <button type="button" data-start="ukraine" class="g-russland">Russland gegen die Ukraine<small>Der ganze Strang ab 1917</small></button>
       <button type="button" data-start="ende" class="g-russland">Wie endet der Krieg?<small>Sechs Szenarien, mit Gründen dafür und dagegen</small></button>
-      <button type="button" data-start="blasen" class="g-ostasien">Blasen im Vergleich<small>Von Japan bis zur KI</small></button>
+      <button type="button" data-start="blasen" class="g-ostasien">Blasen im Vergleich<small>Von 1929 bis zur KI</small></button>
       <button type="button" data-start="ki" class="g-ostasien">Wie endet der KI-Boom?<small>Vier Szenarien nach früheren Blasen</small></button>
+      <button type="button" data-start="weltkrieg" class="g-europa">Vom Ersten Weltkrieg zur Ukraine<small>Eine Kette von 1914 bis 2022</small></button>
+      <button type="button" data-start="balfour" class="g-nahost">Von Balfour zum 7. Oktober<small>Eine Kette von 1917 bis 2023</small></button>
+      <button type="button" data-start="krach" class="g-usa">Von Börsenkrach zu Börsenkrach<small>Eine Kette von 1929 bis 2008</small></button>
+      <button type="button" data-start="republik" class="g-europa">Von der Ersten Republik zur FPÖ<small>Eine Kette von 1918 bis 2024</small></button>
       <button type="button" data-start="glasfaser" class="g-usa">Vom Glasfaser-Wahn zur KI<small>Eine Kette von 1996 bis 2026</small></button>
       <button type="button" data-start="raffer" class="g-europa">Zeitraffer<small>Zusehen, wie das Netz seit <span class="start-jahr"></span> wächst</small></button>
     </div>
@@ -632,17 +637,17 @@ const RAEUME = [
   {id: 'ostasien', name: 'Ostasien', r: ['china', 'taiwan', 'japan', 'südkorea']},
   {id: 'suedasien', name: 'Süd- & Südostasien', lang: 'Süd- und Südostasien, Australien',
     r: ['indien', 'pakistan', 'nepal', 'indonesien', 'vietnam', 'philippinen', 'thailand', 'malaysia', 'südostasien', 'australien']},
-  {id: 'lateinamerika', name: 'Lateinamerika', r: ['mexiko', 'venezuela', 'chile', 'brasilien', 'argentinien', 'kolumbien']}
+  {id: 'lateinamerika', name: 'Lateinamerika', r: ['mexiko', 'mittelamerika', 'venezuela', 'chile', 'brasilien', 'argentinien', 'kolumbien']}
 ];
 const RAUM = Object.fromEntries(RAEUME.map((g, i) => { g.i = i; return [g.id, g]; }));
 const RAUM_VON = {};
 RAEUME.forEach(g => g.r.forEach(r => RAUM_VON[r] = g));
 const RNAME = {
-  usa: 'USA', eu: 'EU', russland: 'Russland', china: 'China', mittelost: 'Naher Osten', global: 'Weltweit', oesterreich: 'Österreich',
-  uk: 'Großbritannien', japan: 'Japan', taiwan: 'Taiwan', südkorea: 'Südkorea', iran: 'Iran', israel: 'Israel', saudi: 'Saudi-Arabien',
+  usa: 'USA', eu: 'Europa', russland: 'Russland', china: 'China', mittelost: 'Naher Osten', global: 'Weltweit', oesterreich: 'Österreich',
+  uk: 'Großbritannien', japan: 'Japan', taiwan: 'Taiwan', südkorea: 'Korea', iran: 'Iran', israel: 'Israel', saudi: 'Saudi-Arabien',
   afghanistan: 'Afghanistan', brasilien: 'Brasilien', australien: 'Australien', syrien: 'Syrien', südostasien: 'Südostasien', indien: 'Indien',
   indonesien: 'Indonesien', vietnam: 'Vietnam', philippinen: 'Philippinen', thailand: 'Thailand', pakistan: 'Pakistan', malaysia: 'Malaysia',
-  argentinien: 'Argentinien', venezuela: 'Venezuela', chile: 'Chile', kolumbien: 'Kolumbien', mexiko: 'Mexiko', afrika: 'Afrika', sudan: 'Sudan',
+  argentinien: 'Argentinien', venezuela: 'Venezuela', chile: 'Chile', kolumbien: 'Kolumbien', mexiko: 'Mexiko', mittelamerika: 'Mittelamerika', afrika: 'Afrika', sudan: 'Sudan',
   aethiopien: 'Äthiopien', mali: 'Mali', nigeria: 'Nigeria', suedafrika: 'Südafrika', ukraine: 'Ukraine', belarus: 'Belarus', serbien: 'Serbien', nepal: 'Nepal'
 };
 const REGION_ICONS = {
@@ -651,15 +656,16 @@ const REGION_ICONS = {
   thailand: '🇹🇭', pakistan: '🇵🇰', malaysia: '🇲🇾', argentinien: '🇦🇷', venezuela: '🇻🇪', chile: '🇨🇱', kolumbien: '🇨🇴', mexiko: '🇲🇽', sudan: '🇸🇩',
   aethiopien: '🇪🇹', mali: '🇲🇱', nigeria: '🇳🇬', suedafrika: '🇿🇦', ukraine: '🇺🇦', belarus: '🇧🇾', serbien: '🇷🇸', nepal: '🇳🇵'
 };
-const MEHRERE = {afrika: 1, mittelost: 1, südostasien: 1};   // Kennungen, die mehrere Länder zugleich meinen
+const MEHRERE = {afrika: 1, mittelost: 1, südostasien: 1, eu: 1, mittelamerika: 1};   // Kennungen, die mehrere Länder zugleich meinen
 const TAG_NAME = {
   politik: 'Politik', geopolitik: 'Geopolitik', krieg: 'Krieg', wirtschaft: 'Wirtschaft', vertrag: 'Vertrag', gesellschaft: 'Gesellschaft', religion: 'Religion',
   technologie: 'Technologie', staat: 'Staat', katastrophe: 'Katastrophe', wahl: 'Wahl', terror: 'Terror', konzern: 'Konzern', protest: 'Protest', umwelt: 'Umwelt',
   revolution: 'Revolution', gesetz: 'Gesetz', klima: 'Klima', bewegung: 'Bewegung', kultur: 'Kultur', migration: 'Migration', gesundheit: 'Gesundheit',
   entdeckung: 'Entdeckung', energie: 'Energie', bubble: 'Alle Blasen', bubble_global: 'Weltweite Krisen', bubble_sectoral: 'Blasen einzelner Branchen',
-  bubble_asset: 'Blasen bei Anlagen', erbe: 'Was von Blasen blieb', ukrainekrieg: 'Russland gegen die Ukraine', szenario: 'Szenarien (offen)'
+  bubble_asset: 'Blasen bei Anlagen', erbe: 'Was von Blasen blieb', ukrainekrieg: 'Russland gegen die Ukraine', nahostkonflikt: 'Israel und Palästina', kalterkrieg: 'Kalter Krieg',
+  dekolonisierung: 'Ende der Kolonien', szenario: 'Szenarien (offen)'
 };
-const STRAENGE = ['ukrainekrieg', 'bubble', 'bubble_global', 'bubble_sectoral', 'bubble_asset', 'erbe', 'szenario'];   // stehen im Themen-Menü oben
+const STRAENGE = ['ukrainekrieg', 'nahostkonflikt', 'kalterkrieg', 'dekolonisierung', 'bubble', 'bubble_global', 'bubble_sectoral', 'bubble_asset', 'erbe', 'szenario'];   // stehen im Themen-Menü oben
 const IMP_NAME = {4: 'epochal', 3: 'historisch', 2: 'wichtig', 1: 'relevant'};
 const IMP_WAHL = {4: 'Nur epochal', 3: 'Ab historisch', 2: 'Ab wichtig', alle: 'Alle Stufen'};
 const ANFANG = {imp: '3', region: 'alle', raum: 'alle', thema: 'alle'};
@@ -680,7 +686,7 @@ function fmtDate(iso) {
 // ═══ KNOTEN UND VERBINDUNGEN ═══
 const byId = {};
 const knoten = DATEN.nodes.map(d => {
-  const n = {...d, titel: tx(d.short), g: RAUM_VON[d.r] || RAUM.global, szenario: d.art === 'szenario', rein: [], raus: []};
+  const n = {...d, titel: tx(d.short), kurz: tx(d.karte) || tx(d.short), g: RAUM_VON[d.r] || RAUM.global, szenario: d.art === 'szenario', rein: [], raus: []};
   return byId[d.id] = n;
 });
 const kanten = DATEN.links.map(d => ({...d, s: byId[d.source], t: byId[d.target]})).filter(l => l.s && l.t);
@@ -975,7 +981,7 @@ let suchIndex = null, treffer = [], trefferNr = -1;
 function sucheEreignisse(roh) {
   const q = falte(roh.trim());
   if(q.length < 2) return [];
-  suchIndex = suchIndex || knoten.map(n => ({n, t: falte(n.titel), d: falte(tx(n.detail)), id: falte(n.id).replace(/_/g, ' '),
+  suchIndex = suchIndex || knoten.map(n => ({n, t: falte(n.titel), d: falte(tx(n.detail)), id: falte(n.id + ' ' + n.kurz).replace(/_/g, ' '),
     meta: falte([RNAME[n.r] || n.r, n.g.name, ...(n.tags || []).map(t => TAG_NAME[t] || t)].join(' '))}));
   const worte = q.split(/\s+/), out = [];
   for(const e of suchIndex) {
@@ -1291,11 +1297,11 @@ const fuege = l => l.map((e, i) => (i && e.leer ? ' ' : '') + e.s).join('');
 const staerke = n => n.imp === 4 ? 700 : n.imp === 3 ? 600 : 400;
 const radius = n => (klein ? [0, 3.2, 4, 5.6, 8] : [0, 3.6, 4.6, 6.6, 9.5])[n.imp];
 const zweier = new Map();
-function zweizeilig(n, fs) {                      // Titel in höchstens zwei möglichst gleich lange Zeilen teilen
-  const k = n.id + fs;
+function zweizeilig(n, fs, t = n.kurz) {          // Kurzname (oder Titel) in höchstens zwei möglichst gleich lange Zeilen teilen
+  const k = n.id + fs + t;
   if(zweier.has(k)) return zweier.get(k);
-  const f = staerke(n), g = n.imp === 4 ? fs + 1 : fs, w = stuecke(n.titel), ganz = breite(n.titel, g, f);
-  let best = {zeilen: [n.titel], b: ganz};
+  const f = staerke(n), g = n.imp === 4 ? fs + 1 : fs, w = stuecke(t), ganz = breite(t, g, f);
+  let best = {zeilen: [t], b: ganz};
   if(ganz > fs * 6) for(let i = 1; i < w.length; i++) {
     const a = fuege(w.slice(0, i)), c = fuege(w.slice(i)), b = Math.max(breite(a, g, f), breite(c, g, f)) + (w[i].leer ? 0 : 6);
     if(b < best.b) best = {zeilen: [a, c], b};
@@ -1440,7 +1446,7 @@ function rechneBahnen(R) {
     const wunsch = e => { const v = e.n.rein.map(k => lagen.get(k.s)).filter(Boolean); return v.length ? v.reduce((s, p) => s + p.y, 0) / v.length : y + h / 2; };
     m.reihen.forEach(r => { r.ende = -1e9; });
     if(fuelle(l, m.reihen, wunsch)) l.forEach(e => { e.reihe = dicht.get(e); e.y = e.reihe.y; });
-    l.forEach(e => lagen.set(e.n, {x: x(e.x), y: e.y, ein: 0, aus: 0, r: radius(e.n) * (nachbarn.has(e.n) ? .8 : 1), text: zweizeilig(e.n, P.fs)}));
+    l.forEach(e => lagen.set(e.n, {x: x(e.x), y: e.y, ein: 0, aus: 0, r: radius(e.n) * (nachbarn.has(e.n) ? .8 : 1), text: zweizeilig(e.n, P.fs), kurz: zweizeilig(e.n, P.fs), lang: zweizeilig(e.n, P.fs, e.n.titel)}));
   });
   return {modus: 'bahnen', lagen, nachRang, dichte, bahnen: bandlage, links: R.l + rand, rechts: R.l + R.w,
     achse: {y0: P.A.y0, y1: P.A.y1, von: j => x(P.A.von(j)), bis: j => x(P.A.bis(j))}};
@@ -1736,7 +1742,7 @@ function maleHell(h) {
   if(h.doppel) h.doppel.setAttribute('transform', `translate(${((p[0] + 3 * p[2] + 3 * p[4] + p[6]) / 8).toFixed(1)} ${((p[1] + 3 * p[3] + 3 * p[5] + p[7]) / 8).toFixed(1)}) rotate(${(Math.atan2(p[7] + p[5] - p[3] - p[1], p[6] + p[4] - p[2] - p[0]) * 57.296).toFixed(1)})`);
 }
 function setzeText(n, v, seite) {
-  const b = v.box, key = b ? `${b.b}|${b.fs}|${b.mitte}|${b.zeilen.join('~')}|${b.grund.join('~')}` : `${v.text.fs}|${seite}|${v.r}`;
+  const b = v.box, key = b ? `${b.b}|${b.fs}|${b.mitte}|${b.zeilen.join('~')}|${b.grund.join('~')}` : `${v.text.fs}|${seite}|${v.r}|${v.text.zeilen.join('~')}`;
   if(n.textStand === key) return;
   n.textStand = key;
   const t = n.text;
@@ -1759,7 +1765,8 @@ function setzeText(n, v, seite) {
   t.setAttribute('text-anchor', quer > 0 ? 'start' : quer < 0 ? 'end' : 'middle');
   zeilen.forEach((zeile, i) => { mach('tspan', {x, y: (y0 + i * zh).toFixed(1)}, t).textContent = zeile; });
 }
-// Beschriftung der Übersicht: die wichtigsten zuerst, jede nur dort, wo in ihrer Reihe Platz ist. Mehr Dehnung, mehr Text.
+// Beschriftung der Übersicht: die wichtigsten zuerst, jede nur dort, wo in ihrer Reihe Platz ist. Mehr Dehnung, mehr Text:
+// Ab der doppelten Breite steht der volle Titel statt des Kurznamens da, wenn er hineinpasst.
 function beschrifte() {
   if(netz.modus !== 'bahnen') return;
   const {k, x} = netz.t, R = netz.R, reihen = new Map(), hoch = v => (v.text.zeilen.length * 1.14 + .1) * v.text.fs / 2;
@@ -1780,7 +1787,11 @@ function beschrifte() {
     let seite = null;
     if(v.sx > netz.links - 6 && v.sx < netz.rechts + 6) {
       // Epochales bekommt notfalls auch über kleinen Punkten seinen Namen, sonst fehlt im Gedränge die Orientierung
-      for(const grob of n.imp === 4 ? [0, 3, 4] : [0]) for(const s of [n.seite || 'r', ...SEITEN]) { const e = !seite && ort(n, s); if(e && !imWeg(e, n, grob).size) { seite = s; rein(e); } }
+      for(const text of k > 1.9 ? [v.lang, v.kurz] : [v.kurz]) {
+        if(seite) break;
+        v.text = text;
+        for(const grob of n.imp === 4 ? [0, 3, 4] : [0]) for(const s of [n.seite || 'r', ...SEITEN]) { const e = !seite && ort(n, s); if(e && !imWeg(e, n, grob).size) { seite = s; rein(e); } }
+      }
       // Steht nur ein anderer epochaler Name im Weg, weicht der auf eine freie Seite aus
       if(!seite && n.imp === 4) for(const s of SEITEN) {
         const e = ort(n, s), [o, mehr] = e ? imWeg(e, n, 4) : [];
@@ -2002,7 +2013,8 @@ function zeigeBlasen() {
 }
 // Lage jedes Kreises und jeder Linie im gewählten Blickwinkel
 function blLage(M) {
-  const jahr = m => { const j = m / 12, a = 1986, mitte = 2010, e = 2028; return M.l + 14 + (M.w - 14) * (j < mitte ? (j - a) / (mitte - a) * .36 : .36 + (j - mitte) / (e - mitte) * .64); };
+  const STUFEN = [[1926, 0], [1986, .17], [2010, .46], [2028, 1]];       // Jahr → Anteil der Breite: früher gestaucht, zuletzt gedehnt
+  const jahr = m => { const j = m / 12, i = Math.max(1, STUFEN.findIndex(e => j < e[0])), [a, p] = STUFEN[i - 1], [b, q] = STUFEN[i]; return M.l + 14 + (M.w - 14) * (p + (j - a) / (b - a) * (q - p)); };
   const dauer = m => M.l + M.w * Math.log1p(Math.max(0, m) / 6) / Math.log1p(72), y = v => M.o + v / 104 * M.h;
   blPunkte.forEach(p => {
     const b = p.b, m = blMonate(b);
@@ -2021,7 +2033,8 @@ function zeichneBlasen(ersterBlick) {
   blPunkte = [...blKurs].sort((a, b) => blMonate(b) - blMonate(a)).map(b => ({b}));       // große zuerst, damit kleine obenauf liegen
   const S = blLage(M);
   [0, 25, 50, 75, 100].forEach(v => { mach('line', {class: 'bl-grid', x1: M.l, x2: w - 16, y1: S.y(v), y2: S.y(v)}, s); text(M.l - 8, S.y(v) + 4, v ? '−' + v + ' %' : 'Hoch', 'bl-achse', 'end'); });
-  if(blAchse === 'jahr') [1990, 2000, 2010, 2015, 2020, 2025].forEach(v => text(S.jahr(v * 12), h - 26, v));
+  let vorige = -99;
+  if(blAchse === 'jahr') [1930, 1950, 1970, 1990, 2000, 2010, 2015, 2020, 2025].forEach(v => { const x = S.jahr(v * 12); if(x - vorige > 36) text(vorige = x, h - 26, v); });
   else [1, 2, 5, 10, 20, 30].forEach(v => { mach('line', {class: 'bl-grid', x1: S.dauer(v * 12), x2: S.dauer(v * 12), y1: M.o, y2: M.o + M.h}, s); text(S.dauer(v * 12), h - 26, v); });
   text(M.l + M.w / 2, h - 6, blAchse === 'jahr' ? 'Jahr des Höchststands' : 'Jahre seit dem Höchststand', 'bl-achse titel');
   text(2, 13, 'Verlust gegenüber dem Höchststand', 'bl-achse titel', 'start');
@@ -2033,7 +2046,7 @@ function zeichneBlasen(ersterBlick) {
     p.el = mach('circle', {class: 'bl-kreis ' + k, 'data-id': p.b.id}, gKreise);
   });
   box.prepend(s);
-  $('#bl-erklaerung').textContent = blAchse === 'jahr' ? 'Je tiefer der Kreis, desto größer der Verlust. Je größer der Kreis, desto länger dauerte es bis zum Tief. Ab 2010 ist die Zeitachse gedehnt.'
+  $('#bl-erklaerung').textContent = blAchse === 'jahr' ? 'Je tiefer der Kreis, desto größer der Verlust. Je größer der Kreis, desto länger dauerte es bis zum Tief. Vor 1986 ist die Zeitachse gestaucht, ab 2010 gedehnt.'
     : 'Jede Linie beginnt am Höchststand und fällt bis zum Tief. Ein offener Ring oben zeigt, wann der alte Höchststand wieder erreicht war. Der Weg dazwischen ist vereinfacht: gerade Linien, keine Tageskurse. Die ersten Jahre sind gedehnt, die späten gestaucht.';
   // Erster Blick: Die Blasen steigen auf und platzen, eine nach der anderen. Beim Wechsel gleiten sie von der alten an die neue Stelle.
   const nachZeit = [...blPunkte].sort((a, b) => a.b.hoch.localeCompare(b.b.hoch)), D = RUHIG.matches ? 0 : ersterBlick ? 2300 : 700, start = performance.now(), oben = S.y(0);
@@ -2062,12 +2075,12 @@ function zeichneBlasen(ersterBlick) {
 const blAlt = {};
 function beschrifteBlasen(g, w, h, M) {           // der Reihe nach die freie Stelle suchen; was keinen Platz hat, steht in der Liste
   const belegt = blPunkte.map(p => ({x0: p.ziel.x - p.ziel.r, x1: p.ziel.x + p.ziel.r, y0: p.ziel.y - p.ziel.r, y1: p.ziel.y + p.ziel.r, p}));
-  const rang = p => blLaeuft(p.b) ? 0 : ['japan', 'dotcom', 'immobilien_usa'].includes(p.b.id) ? 1 : 2;
+  const rang = p => blLaeuft(p.b) ? 0 : ['krach_1929', 'japan', 'dotcom', 'immobilien_usa'].includes(p.b.id) ? 1 : 2;
   const setze = (paar, text) => {
     const p = paar[0], el = mach('text', {class: 'bl-name' + (blLaeuft(p.b) ? ' laeuft' : '')}, g), {x, y, r} = p.ziel, a = r + 5;
     el.textContent = text;
     const bw = el.getComputedTextLength();
-    for(const [x0, y0] of [[x + a, y + 4], [x - a - bw, y + 4], [x - bw / 2, y - a - 1], [x - bw / 2, y + a + 10], [x + a - 3, y - a + 5], [x - a - bw + 3, y - a + 5]]) {
+    for(const [x0, y0] of [[x + a, y + 4], [x - a - bw, y + 4], [x - bw / 2, y - a - 1], [x - bw / 2, y + a + 10], [x + a - 3, y - a + 5], [x - a - bw + 3, y - a + 5], [x + a - 4, y + a + 4], [x - a - bw + 4, y + a + 4]]) {
       const k = {x0: x0 - 2, x1: x0 + bw + 2, y0: y0 - 11, y1: y0 + 3};
       if(k.x0 < M.l - 6 || k.x1 > w - 2 || k.y0 < 14 || k.y1 > h - 40 || belegt.some(q => { const ab = q.p ? 7 : 0; return !paar.includes(q.p) && k.x0 < q.x1 + ab && k.x1 > q.x0 - ab && k.y0 < q.y1 && k.y1 > q.y0; })) continue;   // Abstand zu fremden Kreisen, sonst liest man den Namen beim falschen
       el.setAttribute('x', x0); el.setAttribute('y', y0);
@@ -2155,6 +2168,10 @@ const STARTS = {
   krise: () => ereignis(byId['finanzkrise_2008']),
   kette: () => kette(byId['9_11'], byId['trump_2016']),
   glasfaser: () => kette(byId['telekom_boom_1996'], byId['ki_ausverkauf_2026']),
+  weltkrieg: () => kette(byId['erster_weltkrieg_1914'], byId['ukraine_2022']),
+  balfour: () => kette(byId['balfour_1917'], byId['hamas_2023']),
+  krach: () => kette(byId['boersenkrach_1929'], byId['finanzkrise_2008']),
+  republik: () => kette(byId['oesterreich_republik_1918'], byId['fpoe_2024']),
   ukraine: () => filtere({...ANFANG, imp: 'alle', thema: 'ukrainekrieg'}),
   ende: () => ereignis(byId['kriegsende_offen']),
   ki: () => ereignis(byId['ki_ende_offen']),
