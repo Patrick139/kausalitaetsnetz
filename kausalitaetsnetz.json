@@ -93,9 +93,6 @@
         "geopolitik"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Patriot_Act",
-        "https://www.aclu.org/issues/national-security/privacy-and-surveillance/surveillance-under-patriot-act",
-        "https://www.aclu.org/other/surveillance-under-usapatriot-act",
         "https://epic.org/issues/surveillance-oversight/patriot-act/",
         "https://www.eff.org/issues/patriot-act"
       ]
@@ -299,8 +296,7 @@
         "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath",
         "https://www.federalreservehistory.org/essays/support-for-specific-institutions",
         "https://www.britannica.com/event/financial-crisis-of-2007-2008",
-        "https://www.federalreservehistory.org/essays/great-recession-of-200709",
-        "https://en.wikipedia.org/wiki/Troubled_Asset_Relief_Program"
+        "https://www.federalreservehistory.org/essays/great-recession-of-200709"
       ]
     },
     {
@@ -326,7 +322,6 @@
       "src": [
         "https://www.britannica.com/place/Georgia/Independent-Georgia",
         "https://www.aljazeera.com/news/2008/8/8/russian-tanks-enter-south-ossetia",
-        "https://www.bbc.com/news/world-europe-17303471",
         "https://en.wikipedia.org/wiki/Russo-Georgian_War"
       ]
     },
@@ -856,9 +851,7 @@
         "staat"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Economic_impact_of_the_COVID-19_pandemic",
-        "https://www.imf.org/en/Blogs/Articles/2021/12/15/blog-global-debt-reaches-a-record-226-trillion",
-        "https://www.imf.org/en/Topics/imf-and-covid19/Fiscal-Policies-Database-in-Response-to-COVID-19"
+        "https://en.wikipedia.org/wiki/Economic_impact_of_the_COVID-19_pandemic"
       ]
     },
     {
@@ -980,7 +973,6 @@
         "technologie"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/TikTok",
         "https://www.bbc.com/news/technology-53640724",
         "https://www.bbc.com/news/technology-64797355"
       ]
@@ -1214,7 +1206,7 @@
         "de": "Iran-Krieg"
       },
       "detail": {
-        "de": "Am 28. Februar 2026 greifen die USA und Israel Atomanlagen und Militär des Iran an und töten Revolutionsführer Ali Khamenei. Der Iran schließt die Straße von Hormus, durch die rund ein Fünftel des weltweit verbrauchten Öls fährt; der Ölpreis schießt nach oben. Seit 7. April gilt eine Waffenruhe, die USA blockieren weiter iranische Häfen. Im Juni vermittelt Pakistan ein vorläufiges Abkommen, die Meerenge öffnet sich für einige Monate. Im Herbst ist sie wieder weitgehend gesperrt: Mitte November zählt der Internationale Währungsfonds zwei Durchfahrten am Tag, vor dem Krieg waren es 85. Anfang Dezember melden beide Seiten Seeminen und brennende Tanker, ihre Angaben widersprechen einander. Atomprogramm, Meerenge und Sanktionen bleiben ungelöst."
+        "de": "Am 28. Februar 2026 greifen die USA und Israel Atomanlagen und Militär des Iran an und töten Revolutionsführer Ali Khamenei. Der Iran schließt die Straße von Hormus, durch die rund ein Fünftel des weltweit verbrauchten Öls fährt; der Ölpreis schießt nach oben. Seit 7. April gilt eine Waffenruhe, die USA blockieren weiter iranische Häfen. Im Juni vermittelt Pakistan ein vorläufiges Abkommen, die Meerenge öffnet sich für einige Monate. Im Herbst ist sie wieder weitgehend gesperrt: Mitte November zählt der Internationale Währungsfonds zwei Durchfahrten am Tag, vor dem Krieg waren es 85. Am 17. Dezember trifft der Iran binnen 24 Stunden mindestens acht Tanker, so viele wie an keinem Tag zuvor; ein Fass der Sorte Brent kostet rund 90 Dollar. Atomprogramm, Meerenge und Sanktionen bleiben ungelöst."
       },
       "tags": [
         "krieg",
@@ -1225,9 +1217,10 @@
         "https://www.aljazeera.com/economy/2026/3/3/shutdown-of-hormuz-strait-raises-fears-of-soaring-oil-prices",
         "https://www.stuttgarter-zeitung.de/politik/strasse-von-hormus-vier-tanker-laut-iran-in-brand-geraten-79829830.html",
         "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
-        "https://straits.live/briefs/2026-11-20"
+        "https://straits.live/briefs/2026-11-20",
+        "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
       ],
-      "stand": "2026-12-07"
+      "stand": "2026-12-22"
     },
     {
       "id": "iran_waffenstillstand",
@@ -1251,9 +1244,7 @@
       "src": [
         "https://orf.at/stories/3427227/",
         "https://de.euronews.com/2026/04/28/iran-hormus-trump",
-        "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire",
-        "https://en.wikipedia.org/wiki/2026_Iran_war",
-        "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+        "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire"
       ]
     },
     {
@@ -1447,10 +1438,7 @@
         "ukrainekrieg"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/2023_Ukrainian_counteroffensive",
-        "https://www.rusi.org/explore-our-research/publications/special-resources/stormbreak-fighting-through-russian-defences-ukraines-2023-offensive",
-        "https://www.csis.org/analysis/seizing-initiative-ukraine-waging-war-amid-attrition",
-        "https://www.iiss.org/online-analysis/survival-online/2023/12/ukraine-the-balance-sheet/"
+        "https://www.rusi.org/explore-our-research/publications/special-resources/stormbreak-fighting-through-russian-defences-ukraines-2023-offensive"
       ]
     },
     {
@@ -1932,12 +1920,8 @@
         "staat"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Assassination_of_Park_Chung_Hee",
-        "http://countrystudies.us/south-korea/17.htm",
         "http://countrystudies.us/south-korea/18.htm",
-        "http://countrystudies.us/south-korea/19.htm",
-        "http://countrystudies.us/south-korea/20.htm",
-        "https://www.bbc.com/news/world-asia-pacific-15292674"
+        "http://countrystudies.us/south-korea/17.htm"
       ]
     },
     {
@@ -2038,11 +2022,9 @@
         "politik"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/1988_Summer_Olympics",
-        "https://en.wikipedia.org/wiki/Korean_Air_Flight_858",
-        "https://www.olympics.com/en/olympic-games/seoul-1988",
+        "https://www.bbc.com/news/world-asia-pacific-15292674",
         "https://www.bbc.com/news/world-asia-22244337",
-        "https://www.bbc.com/news/world-asia-pacific-15292674"
+        "https://en.wikipedia.org/wiki/1988_Summer_Olympics"
       ]
     },
     {
@@ -2058,7 +2040,7 @@
         "de": "Asienkrise trifft Korea"
       },
       "detail": {
-        "de": "Die Asienkrise beginnt am 2. Juli 1997 in Thailand, im Herbst erreicht sie Südkorea. Banken und Konzerne haben sich kurzfristig in Dollar verschuldet, ausländische Geldgeber ziehen ab, der Won verliert die Hälfte seines Werts. Im Dezember stellen IWF und Partner 58 Milliarden Dollar bereit, davon 21 Milliarden der IWF selbst, so viel wie nie zuvor. Die Bedingungen sind hart: hohe Zinsen, Schließung von Banken, leichtere Kündigungen, offene Märkte. Millionen verlieren die Arbeit, die Selbstmordrate steigt. Koreaner sprechen bis heute von der „IWF-Krise“. Der Leitindex KOSPI fällt von 1.139 Punkten im November 1994 auf 280 im Juni 1998, um 75 Prozent; das alte Hoch erreicht er 2005 wieder."
+        "de": "Die Asienkrise beginnt am 2. Juli 1997 in Thailand, im Herbst erreicht sie Südkorea. Banken und Konzerne haben sich kurzfristig in Dollar verschuldet, ausländische Geldgeber ziehen ab, der Won verliert die Hälfte seines Werts. Im Dezember stellen IWF und Partner 58 Milliarden Dollar bereit, davon 21 Milliarden der IWF selbst, so viel wie nie zuvor. Die Bedingungen sind hart: hohe Zinsen, Schließung von Banken, leichtere Kündigungen, offene Märkte. Millionen verlieren die Arbeit, die Selbstmordrate steigt. Koreaner sprechen bis heute von der „IWF-Krise“. Der Leitindex KOSPI fällt von mehr als 1.100 Punkten im November 1994 auf 280 im Juni 1998, um 75 Prozent; das alte Hoch erreicht er 2005 wieder."
       },
       "tags": [
         "wirtschaft",
@@ -2067,12 +2049,9 @@
         "bubble_global"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/1997_Asian_financial_crisis",
         "https://sgp.fas.org/crs/row/crs-asia2.htm",
         "https://www.imf.org/en/News/Articles/2015/09/14/01/49/pr9755",
-        "https://en.wikipedia.org/wiki/KOSPI",
-        "https://ko.wikipedia.org/wiki/%EC%BD%94%EC%8A%A4%ED%94%BC",
-        "https://en.wikipedia.org/wiki/List_of_all-time_highs_of_KOSPI"
+        "https://en.wikipedia.org/wiki/1997_Asian_financial_crisis"
       ]
     },
     {
@@ -2192,10 +2171,9 @@
         "wirtschaft"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Economic_history_of_Japan",
-        "https://www.bbc.com/news/world-asia-pacific-15219730",
         "http://countrystudies.us/japan/98.htm",
-        "http://countrystudies.us/japan/99.htm"
+        "https://www.bbc.com/news/world-asia-pacific-15219730",
+        "https://en.wikipedia.org/wiki/Economic_history_of_Japan"
       ]
     },
     {
@@ -2271,10 +2249,9 @@
         "bubble_global"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Japanese_asset_price_bubble",
         "https://internationalbanker.com/history-of-financial-crises/japans-lost-decade-1992/",
-        "https://en.wikipedia.org/wiki/Nikkei_225",
-        "https://indexes.nikkei.co.jp/en/nkave/archives/record"
+        "https://indexes.nikkei.co.jp/en/nkave/archives/record",
+        "https://en.wikipedia.org/wiki/Nikkei_225"
       ]
     },
     {
@@ -2322,9 +2299,7 @@
         "wahl"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/1993_Japanese_general_election",
-        "https://www.bbc.com/news/world-asia-pacific-15219730",
-        "https://www.nippon.com/en/japan-data/h00820/"
+        "https://www.bbc.com/news/world-asia-pacific-15219730"
       ]
     },
     {
@@ -2369,10 +2344,9 @@
         "gesellschaft"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Great_Hanshin_earthquake",
         "http://news.bbc.co.uk/onthisday/hi/dates/stories/january/17/newsid_3375000/3375733.stm",
         "https://www.bbc.com/news/world-asia-pacific-15219730",
-        "https://www.nippon.com/en/japan-data/h01210/"
+        "https://en.wikipedia.org/wiki/Great_Hanshin_earthquake"
       ]
     },
     {
@@ -2590,9 +2564,8 @@
         "geopolitik"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Migration_in_China",
-        "https://clb.org.hk/en/content/migrant-workers-and-their-children",
-        "https://www.bbc.com/news/world-asia-pacific-13017882"
+        "https://www.bbc.com/news/world-asia-pacific-13017882",
+        "https://clb.org.hk/en/content/migrant-workers-and-their-children"
       ]
     },
     {
@@ -2733,8 +2706,6 @@
       "src": [
         "https://www.lowyinstitute.org/the-interpreter/end-martial-law-important-anniversary-taiwan",
         "https://www.washingtonpost.com/archive/politics/1987/07/15/after-38-years-taiwan-lifts-martial-law/6ba420e6-f061-467a-9647-63858e4956b3/",
-        "https://en.wikipedia.org/wiki/Martial_law_in_Taiwan",
-        "https://en.wikipedia.org/wiki/Chiang_Ching-kuo",
         "https://www.bbc.com/news/world-asia-16178545"
       ]
     },
@@ -2758,10 +2729,9 @@
         "krieg"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Third_Taiwan_Strait_Crisis",
         "https://www.bbc.com/news/world-asia-34729538",
         "https://www.bbc.com/news/world-asia-16178545",
-        "https://www.csis.org/programs/china-power-project/tracking-fourth-taiwan-strait-crisis"
+        "https://en.wikipedia.org/wiki/Third_Taiwan_Strait_Crisis"
       ]
     },
     {
@@ -3026,9 +2996,8 @@
         "vertrag"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/United_States%E2%80%93Vietnam_relations",
         "https://www.bbc.com/news/world-asia-pacific-16568035",
-        "https://www.bbc.com/news/world-asia-pacific-15144597"
+        "https://en.wikipedia.org/wiki/United_States%E2%80%93Vietnam_relations"
       ]
     },
     {
@@ -3178,9 +3147,9 @@
         "wahl"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/1999_Indonesian_legislative_election",
         "https://www.bbc.com/news/world-asia-pacific-15114517",
-        "https://www.cartercenter.org/documents/292.pdf"
+        "https://www.cartercenter.org/documents/292.pdf",
+        "https://en.wikipedia.org/wiki/1999_Indonesian_legislative_election"
       ]
     },
     {
@@ -3227,10 +3196,8 @@
         "terror"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Assassination_of_Ninoy_Aquino",
         "https://www.bbc.com/news/world-asia-15581450",
-        "http://news.bbc.co.uk/onthisday/hi/dates/stories/august/21/newsid_2534000/2534549.stm",
-        "https://www.officialgazette.gov.ph/featured/ninoy-aquino/"
+        "https://en.wikipedia.org/wiki/Assassination_of_Ninoy_Aquino"
       ]
     },
     {
@@ -3328,9 +3295,7 @@
         "wirtschaft"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/APEC",
-        "https://www.apec.org/about-us/about-apec/history",
-        "https://www.apec.org/about-us/about-apec"
+        "https://en.wikipedia.org/wiki/APEC"
       ]
     },
     {
@@ -3809,10 +3774,8 @@
         "politik"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/2004_enlargement_of_the_European_Union",
-        "https://www.europarl.europa.eu/summits/lux1_en.htm",
         "https://www.europarl.europa.eu/enlargement/briefings/pdf/20a1_en.pdf",
-        "https://ec.europa.eu/commission/presscorner/detail/en/DOC_97_24"
+        "https://www.europarl.europa.eu/summits/lux1_en.htm"
       ]
     },
     {
@@ -3863,7 +3826,6 @@
         "https://www.britannica.com/biography/Margaret-Thatcher",
         "https://www.britannica.com/topic/Thatcherism",
         "https://www.gov.uk/government/history/past-prime-ministers/margaret-thatcher",
-        "https://www.bbc.com/news/uk-politics-10377842",
         "https://en.wikipedia.org/wiki/Margaret_Thatcher"
       ]
     },
@@ -4739,11 +4701,9 @@
         "bubble_global"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Dot-com_bubble",
-        "https://en.wikipedia.org/wiki/Nasdaq_Composite",
         "https://www.goldmansachs.com/our-firm/history/moments/2000-dot-com-bubble",
-        "https://www.britannica.com/topic/dot-com-bubble",
-        "https://www.princeton.edu/~starr/articles/articles02/Starr-TelecomImplosion-9-02.htm"
+        "https://en.wikipedia.org/wiki/Dot-com_bubble",
+        "https://en.wikipedia.org/wiki/Nasdaq_Composite"
       ]
     },
     {
@@ -5055,10 +5015,9 @@
         "nahostkonflikt"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/1982_Lebanon_War",
         "https://www.bbc.com/news/world-middle-east-14649284",
-        "http://news.bbc.co.uk/onthisday/hi/dates/stories/june/6/newsid_2498000/2498907.stm",
-        "http://news.bbc.co.uk/2/hi/middle_east/7381364.stm"
+        "http://news.bbc.co.uk/2/hi/middle_east/7381364.stm",
+        "https://en.wikipedia.org/wiki/1982_Lebanon_War"
       ]
     },
     {
@@ -5380,6 +5339,63 @@
       "src": [
         "https://www.bbc.com/news/world-latin-america-37237513",
         "https://en.wikipedia.org/wiki/Impeachment_of_Dilma_Rousseff"
+      ]
+    },
+    {
+      "id": "tuerkei_putsch_2016",
+      "yr": 2016,
+      "end_yr": 2017,
+      "r": "mittelost",
+      "imp": 3,
+      "short": {
+        "de": "Putschversuch in der Türkei: Erdoğan greift durch"
+      },
+      "karte": {
+        "de": "Putschversuch Türkei"
+      },
+      "detail": {
+        "de": "In der Nacht auf den 16. Juli 2016 besetzen Teile der Armee Brücken in Istanbul, Kampfflugzeuge beschießen das Parlament in Ankara. Erdoğan ruft über ein Handyvideo die Menschen auf die Straße, am Morgen ist der Putsch gescheitert, rund 250 Menschen sind tot. Er macht die Bewegung des Predigers Fethullah Gülen verantwortlich, seines früheren Verbündeten. Im Ausnahmezustand werden mehr als 100.000 Staatsbedienstete entlassen, Zehntausende verhaftet und viele Medien geschlossen. 2017 stimmt eine knappe Mehrheit von 51,4 Prozent für ein Präsidialsystem, das Erdoğan fast alle Macht gibt. Er rückt näher an Russland und kauft dort Raketen vom Typ S-400. Im März 2025 wird sein aussichtsreichster Gegner verhaftet, Istanbuls Bürgermeister Ekrem İmamoğlu."
+      },
+      "tags": [
+        "politik",
+        "staat",
+        "gesetz"
+      ],
+      "src": [
+        "https://www.bbc.com/news/world-europe-36816045",
+        "https://www.bbc.com/news/world-europe-17994865",
+        "https://en.wikipedia.org/wiki/2016_Turkish_coup_attempt",
+        "https://en.wikipedia.org/wiki/2017_Turkish_constitutional_referendum",
+        "https://de.wikipedia.org/wiki/Ekrem_%C4%B0mamo%C4%9Flu"
+      ]
+    },
+    {
+      "id": "duterte_2016",
+      "yr": 2016,
+      "end_yr": 2025,
+      "r": "philippinen",
+      "imp": 2,
+      "short": {
+        "de": "Duterte lässt töten und landet in Den Haag"
+      },
+      "karte": {
+        "de": "Dutertes Drogenkrieg"
+      },
+      "detail": {
+        "de": "Im Mai 2016 gewinnt Rodrigo Duterte, der Bürgermeister von Davao, die Präsidentenwahl auf den Philippinen mit dem Versprechen, Drogenhändler töten zu lassen. Nach amtlicher Zählung sterben bis zum Ende seiner Amtszeit mehr als 6.000 Menschen bei Einsätzen der Polizei, Ankläger rechnen mit bis zu 30.000 Toten, die meisten aus armen Vierteln. Kritische Medien verfolgt er; die Journalistin Maria Ressa erhält 2021 den Friedensnobelpreis. 2022 folgt ihm Ferdinand Marcos junior, der Sohn des 1986 gestürzten Diktators, im Bündnis mit Dutertes Tochter Sara. Das Bündnis zerbricht. Am 11. März 2025 wird Duterte in Manila festgenommen und nach Den Haag geflogen, wo ihn der Internationale Strafgerichtshof wegen Verbrechen gegen die Menschlichkeit anklagt."
+      },
+      "tags": [
+        "politik",
+        "staat",
+        "gesetz"
+      ],
+      "src": [
+        "https://www.icc-cpi.int/philippines/duterte",
+        "https://www.nobelprize.org/prizes/peace/2021/ressa/facts/",
+        "https://www.bbc.com/news/world-asia-15521300",
+        "https://en.wikipedia.org/wiki/Philippine_drug_war",
+        "https://en.wikipedia.org/wiki/Rodrigo_Duterte",
+        "https://en.wikipedia.org/wiki/Arrest_of_Rodrigo_Duterte"
       ]
     },
     {
@@ -5807,7 +5823,6 @@
         "https://www.hrw.org/reports/2001/argentina/",
         "https://www.bbc.com/news/world-latin-america-18712378",
         "https://en.wikipedia.org/wiki/1983_Argentine_general_election",
-        "https://www.usip.org/publications/1983/12/truth-commission-argentina",
         "https://en.wikipedia.org/wiki/National_Commission_on_the_Disappearance_of_Persons"
       ]
     },
@@ -6256,10 +6271,8 @@
         "geopolitik"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/2023_Nigerien_coup_d%27%C3%A9tat",
-        "https://www.bbc.com/news/world-africa-13944995",
         "https://www.bbc.com/news/world-africa-66339528",
-        "https://www.aljazeera.com/news/2024/9/16/us-completes-military-withdrawal-from-niger"
+        "https://en.wikipedia.org/wiki/2023_Nigerien_coup_d%27%C3%A9tat"
       ]
     },
     {
@@ -6529,11 +6542,7 @@
         "katastrophe"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/1998_Russian_financial_crisis",
-        "https://files.stlouisfed.org/files/htdocs/publications/review/02/11/ChiodoOwyang.pdf",
-        "http://news.bbc.co.uk/2/hi/business/the_economy/economy_reports/155455.stm",
-        "http://news.bbc.co.uk/2/hi/special_report/1998/08/98/russia_crisis/153139.stm",
-        "https://www.imf.org/external/np/sec/pr/1998/pr9831.htm"
+        "https://en.wikipedia.org/wiki/1998_Russian_financial_crisis"
       ]
     },
     {
@@ -6737,8 +6746,6 @@
         "bubble_sectoral"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Telecoms_crash",
-        "https://www.princeton.edu/~starr/articles/articles02/Starr-TelecomImplosion-9-02.htm",
         "https://www.richmondfed.org/~/media/richmondfedorg/publications/research/economic_quarterly/2003/fall/pdf/wolman.pdf"
       ]
     },
@@ -6794,9 +6801,7 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Netflix",
-        "https://en.wikipedia.org/wiki/Skype",
-        "https://www.princeton.edu/~starr/articles/articles02/Starr-TelecomImplosion-9-02.htm",
-        "https://about.netflix.com/en/news/netflix-to-announce-fourth-quarter-2025-financial-results"
+        "https://en.wikipedia.org/wiki/Skype"
       ]
     },
     {
@@ -6926,7 +6931,7 @@
         "de": "Zinswende"
       },
       "detail": {
-        "de": "Am 16. März 2022 erhöht die US-Notenbank zum ersten Mal seit 2018 den Leitzins, bis Juli 2023 steigt er von fast null auf 5,25 bis 5,5 Prozent, so schnell wie seit Anfang der 1980er-Jahre nicht. Die Europäische Zentralbank folgt im Juli 2022. Was von billigem Geld gelebt hat, stürzt ab: Rivian verliert rund 90 Prozent, der Bitcoin 77, Börsenmäntel und Wasserstofffirmen verschwinden reihenweise. Der Nasdaq fällt 2022 um ein Drittel, auch Anleihen verlieren so viel wie seit Generationen nicht. Im März 2023 brechen in den USA mehrere Banken zusammen. Dass die große Rezession ausbleibt, liegt auch am Boom der künstlichen Intelligenz, der Ende 2022 beginnt."
+        "de": "Am 16. März 2022 erhöht die US-Notenbank zum ersten Mal seit 2018 den Leitzins, bis Juli 2023 steigt er von fast null auf 5,25 bis 5,5 Prozent, so schnell wie seit Anfang der 1980er-Jahre nicht. Die Europäische Zentralbank folgt im Juli 2022. Was von billigem Geld gelebt hat, stürzt ab: Rivian verliert rund 90 Prozent, der Bitcoin mehr als drei Viertel, Börsenmäntel und Wasserstofffirmen verschwinden reihenweise. Der Nasdaq fällt 2022 um ein Drittel, auch Anleihen verlieren so viel wie seit Generationen nicht. Im März 2023 brechen in den USA mehrere Banken zusammen. Dass die große Rezession ausbleibt, liegt auch am Boom der künstlichen Intelligenz, der Ende 2022 beginnt."
       },
       "tags": [
         "bubble",
@@ -6988,9 +6993,7 @@
         "bubble_asset"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Cryptocurrency_bubble",
-        "https://www.bbc.com/news/business-46292833",
-        "https://www.theguardian.com/technology/2018/dec/07/bitcoin-price-drop-cryptocurrency"
+        "https://en.wikipedia.org/wiki/Cryptocurrency_bubble"
       ]
     },
     {
@@ -7073,10 +7076,7 @@
         "bubble_sectoral"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Rivian",
-        "https://www.bbc.com/news/business-59250849",
-        "https://www.bbc.com/news/business-59240112",
-        "https://www.theguardian.com/business/2021/nov/10/rivian-ipo-electric-trucks-amazon-ford"
+        "https://en.wikipedia.org/wiki/Rivian"
       ]
     },
     {
@@ -7102,10 +7102,7 @@
         "bubble_sectoral"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Fisker_Inc.",
-        "https://www.theguardian.com/business/article/2024/jun/18/fisker-electric-vehicles-bankruptcy",
-        "https://www.bbc.com/news/articles/cgeegn3g7yxo",
-        "https://www.theguardian.com/business/2023/jun/27/lordstown-motors-bankruptcy-foxconn"
+        "https://en.wikipedia.org/wiki/Fisker_Inc."
       ]
     },
     {
@@ -7158,9 +7155,9 @@
         "bubble_sectoral"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Hydrogen_vehicle",
         "https://companiesmarketcap.com/plug-power/stock-price-history/",
-        "https://companiesmarketcap.com/plug-power/marketcap/"
+        "https://companiesmarketcap.com/plug-power/marketcap/",
+        "https://en.wikipedia.org/wiki/Hydrogen_vehicle"
       ]
     },
     {
@@ -7176,7 +7173,7 @@
         "de": "Börsenmantel-Manie"
       },
       "detail": {
-        "de": "Ein Börsenmantel (SPAC) ist eine Firma ohne Geschäft, die Geld einsammelt und dann ein Unternehmen sucht, mit dem sie verschmilzt. So kommt dieses an die Börse, ohne die strengen Prüfungen eines normalen Börsengangs, und darf mit Prognosen werben. 2020 nehmen 248 solche Mäntel in den USA 83 Milliarden Dollar ein, 2021 sind es 613 mit 162 Milliarden, mehr als alle anderen Börsengänge des Jahres. Prominente und Sportler verleihen ihren Namen, auch Donald Trump bringt so seine Medienfirma an die Börse. Die Gründer bekommen meist ein Fünftel der Aktien fast geschenkt. Mitte 2023 steht die Mehrheit der so entstandenen Firmen unter der Hälfte des Ausgabepreises von 10 Dollar."
+        "de": "Ein Börsenmantel (SPAC) ist eine Firma ohne Geschäft, die Geld einsammelt und dann ein Unternehmen sucht, mit dem sie verschmilzt. So kommt dieses an die Börse, ohne die strengen Prüfungen eines normalen Börsengangs, und darf mit Prognosen werben. 2020 nehmen rund 250 solche Mäntel in den USA 83 Milliarden Dollar ein, 2021 sind es 613 mit 162 Milliarden, mehr als alle anderen Börsengänge des Jahres. Prominente und Sportler verleihen ihren Namen, auch Donald Trump bringt so seine Medienfirma an die Börse. Die Gründer bekommen meist ein Fünftel der Aktien fast geschenkt. Mitte 2023 steht die Mehrheit der so entstandenen Firmen unter der Hälfte des Ausgabepreises von 10 Dollar."
       },
       "tags": [
         "bubble",
@@ -7239,9 +7236,8 @@
         "bubble_sectoral"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Tilray",
         "https://companiesmarketcap.com/tilray/stock-price-history/",
-        "https://www.bbc.com/news/business-45583472"
+        "https://en.wikipedia.org/wiki/Tilray"
       ]
     },
     {
@@ -7267,9 +7263,7 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/MakerBot",
-        "https://en.wikipedia.org/wiki/3D_printing",
-        "https://www.bbc.com/news/business-22980338",
-        "https://www.theguardian.com/technology/2013/jun/19/makerbot-3d-printing-stratasys"
+        "https://en.wikipedia.org/wiki/3D_printing"
       ]
     },
     {
@@ -7295,9 +7289,7 @@
         "bubble_sectoral"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/3D_Systems",
-        "https://companiesmarketcap.com/3d-systems/stock-price-history/",
-        "https://www.macrotrends.net/stocks/charts/DDD/3d-systems/stock-price-history"
+        "https://companiesmarketcap.com/3d-systems/stock-price-history/"
       ]
     },
     {
@@ -7324,9 +7316,7 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Michael_Milken",
-        "https://en.wikipedia.org/wiki/Drexel_Burnham_Lambert",
-        "https://www.bbc.com/news/business-51555227",
-        "https://www.theguardian.com/us-news/2020/feb/18/michael-milken-pardon-trump-junk-bond-king"
+        "https://en.wikipedia.org/wiki/Drexel_Burnham_Lambert"
       ]
     },
     {
@@ -7351,10 +7341,7 @@
         "konzern"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Private_equity_in_the_2000s",
-        "https://www.theguardian.com/business/2007/feb/26/usnews",
-        "http://news.bbc.co.uk/2/hi/business/6396165.stm",
-        "http://news.bbc.co.uk/2/hi/business/6396893.stm"
+        "https://en.wikipedia.org/wiki/Private_equity_in_the_2000s"
       ]
     },
     {
@@ -7381,11 +7368,7 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Energy_Future_Holdings",
-        "https://en.wikipedia.org/wiki/Tribune_Media",
-        "https://www.theguardian.com/business/2014/apr/29/energy-future-holdings-bankruptcy-txu",
-        "http://news.bbc.co.uk/2/hi/business/7772237.stm",
-        "http://news.bbc.co.uk/2/hi/business/8027464.stm",
-        "https://www.bbc.com/news/business-27204733"
+        "https://en.wikipedia.org/wiki/Tribune_Media"
       ]
     },
     {
@@ -7401,7 +7384,7 @@
         "de": "China-Aktien 2007"
       },
       "detail": {
-        "de": "Der Shanghai Composite steigt von rund 1.000 Punkten im Sommer 2005 auf 6.124 am 16. Oktober 2007. Angetrieben wird er von der Vorfreude auf Olympia 2008 und von Millionen Privatleuten, die erstmals Aktien kaufen. Beim Börsengang im November 2007 ist der Ölkonzern PetroChina rechnerisch eine Billion Dollar wert, als erstes Unternehmen der Welt; handelbar ist nur ein winziger Teil der Aktien. Dann bremst Peking die Kredite, und die Weltfinanzkrise lässt die Exporte einbrechen. Ende Oktober 2008 steht der Index bei 1.728 Punkten, 72 Prozent unter dem Hoch. Das alte Hoch hat er bis heute nicht wieder erreicht."
+        "de": "Der Shanghai Composite steigt von rund 1.000 Punkten im Sommer 2005 auf rund 6.100 am 16. Oktober 2007. Angetrieben wird er von der Vorfreude auf Olympia 2008 und von Millionen Privatleuten, die erstmals Aktien kaufen. Beim Börsengang im November 2007 ist der Ölkonzern PetroChina rechnerisch eine Billion Dollar wert, als erstes Unternehmen der Welt; handelbar ist nur ein winziger Teil der Aktien. Dann bremst Peking die Kredite, und die Weltfinanzkrise lässt die Exporte einbrechen. Ende Oktober 2008 steht der Index bei rund 1.700 Punkten, 72 Prozent unter dem Hoch. Das alte Hoch hat er bis heute nicht wieder erreicht."
       },
       "tags": [
         "bubble",
@@ -7411,10 +7394,7 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Chinese_stock_bubble_of_2007",
-        "https://en.wikipedia.org/wiki/PetroChina",
-        "https://en.wikipedia.org/wiki/SSE_Composite_Index",
-        "http://news.bbc.co.uk/2/hi/business/7078738.stm",
-        "http://news.bbc.co.uk/2/hi/business/7044811.stm"
+        "https://en.wikipedia.org/wiki/PetroChina"
       ]
     },
     {
@@ -7430,7 +7410,7 @@
         "de": "China-Aktien 2015"
       },
       "detail": {
-        "de": "Von November 2014 bis zum 12. Juni 2015 steigt der Shanghai Composite von rund 2.400 auf 5.166 Punkte. Die Notenbank senkt die Zinsen, der Immobilienmarkt schwächelt, und die Staatspresse wirbt für Aktien: Bei 4.000 Punkten schreibt die Volkszeitung, das sei erst der Anfang. Studenten, Rentner und Bauern eröffnen Millionen neue Depots. Viele spekulieren mit geliehenem Geld, die amtlich erfassten Aktienkredite steigen auf mehr als 2 Billionen Yuan. Die Führung hofft, dass Staatsbetriebe so ihre Schulden loswerden. Deutung: Wenn die Partei selbst den Kauf empfiehlt, glauben die Anleger, sie werde die Kurse auch stützen."
+        "de": "Von November 2014 bis zum 12. Juni 2015 steigt der Shanghai Composite von rund 2.400 auf mehr als 5.100 Punkte. Die Notenbank senkt die Zinsen, der Immobilienmarkt schwächelt, und die Staatspresse wirbt für Aktien: Bei 4.000 Punkten schreibt die Volkszeitung, das sei erst der Anfang. Studenten, Rentner und Bauern eröffnen Millionen neue Depots. Viele spekulieren mit geliehenem Geld, die amtlich erfassten Aktienkredite steigen auf mehr als 2 Billionen Yuan. Die Führung hofft, dass Staatsbetriebe so ihre Schulden loswerden. Deutung: Wenn die Partei selbst den Kauf empfiehlt, glauben die Anleger, sie werde die Kurse auch stützen."
       },
       "tags": [
         "bubble",
@@ -7439,8 +7419,7 @@
       ],
       "src": [
         "https://www.bbc.com/news/business-33540763",
-        "https://en.wikipedia.org/wiki/2015%E2%80%932016_Chinese_stock_market_turbulence",
-        "https://en.wikipedia.org/wiki/SSE_Composite_Index"
+        "https://en.wikipedia.org/wiki/2015%E2%80%932016_Chinese_stock_market_turbulence"
       ]
     },
     {
@@ -7492,11 +7471,8 @@
         "katastrophe"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/WeWork",
-        "https://en.wikipedia.org/wiki/SoftBank_Group",
         "https://www.theguardian.com/business/2019/dec/20/why-wework-went-wrong",
-        "https://www.bbc.com/news/business-50131351",
-        "https://www.bbc.com/news/business-67343100"
+        "https://en.wikipedia.org/wiki/WeWork"
       ]
     },
     {
@@ -7539,7 +7515,7 @@
         "de": "Metaverse-Hype"
       },
       "detail": {
-        "de": "Am 28. Oktober 2021, mitten in den Enthüllungen der früheren Mitarbeiterin Frances Haugen, benennt Mark Zuckerberg seinen Konzern in Meta um. Die Zukunft liege im Metaverse, einer künstlichen Welt, die man mit einer Brille betritt, um zu arbeiten, zu spielen und einzukaufen. Er steckt mehr als 10 Milliarden Dollar im Jahr hinein. Microsoft, Disney und Nike richten eigene Abteilungen ein, für virtuelle Grundstücke zahlen Spekulanten Millionen. Die Beratungsfirma McKinsey sagt einen Markt von bis zu fünf Billionen Dollar bis 2030 voraus. Deutung: Der neue Name lenkt von den Skandalen ab, und kein Kunde hat nach dem Produkt gefragt."
+        "de": "Am 28. Oktober 2021, mitten in den Enthüllungen der früheren Mitarbeiterin Frances Haugen, benennt Mark Zuckerberg seinen Konzern in Meta um. Die Zukunft liege im Metaverse, einer künstlichen Welt, die man mit einer Brille betritt, um zu arbeiten, zu spielen und einzukaufen. Er steckt mehr als 10 Milliarden Dollar im Jahr hinein. Microsoft, Disney und Nike richten eigene Abteilungen ein, für virtuelle Grundstücke zahlen Spekulanten Millionen. Die Beratungsfirma McKinsey sagt einen Markt von bis zu fünf Billionen Dollar voraus. Deutung: Der neue Name lenkt von den Skandalen ab, und kein Kunde hat nach dem Produkt gefragt."
       },
       "tags": [
         "bubble",
@@ -7549,9 +7525,7 @@
       ],
       "src": [
         "https://www.bbc.com/news/technology-59083601",
-        "https://en.wikipedia.org/wiki/Metaverse",
-        "https://www.weforum.org/stories/2022/06/metaverse-5-trillion-mckinsey/",
-        "https://www.reuters.com/technology/metaverse-could-be-worth-5-trillion-by-2030-mckinsey-report-2022-06-15/"
+        "https://en.wikipedia.org/wiki/Metaverse"
       ]
     },
     {
@@ -7577,9 +7551,8 @@
         "technologie"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Meta_Platforms",
         "https://investor.atmeta.com/investor-news/press-release-details/2024/Meta-Reports-Fourth-Quarter-and-Full-Year-2023-Results-Initiates-Quarterly-Dividend/default.aspx",
-        "https://www.bbc.com/news/technology-64493246"
+        "https://en.wikipedia.org/wiki/Meta_Platforms"
       ]
     },
     {
@@ -7631,10 +7604,10 @@
         "technologie"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Amazon_Web_Services",
         "https://aws.amazon.com/about-aws/whats-new/2006/03/13/announcing-amazon-s3---simple-storage-service/",
         "https://aws.amazon.com/about-aws/whats-new/2006/08/24/announcing-amazon-elastic-compute-cloud-amazon-ec2---beta/",
-        "https://httpd.apache.org/ABOUT_APACHE.html"
+        "https://httpd.apache.org/ABOUT_APACHE.html",
+        "https://en.wikipedia.org/wiki/Amazon_Web_Services"
       ]
     },
     {
@@ -7685,9 +7658,7 @@
         "technologie"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/CFM_International_LEAP",
-        "https://www.ge.com/news/reports/new-manufacturing-milestone-30000-additive-fuel-nozzles",
-        "https://www.ge.com/additive/stories/new-manufacturing-milestone-30000-additive-fuel-nozzles"
+        "https://en.wikipedia.org/wiki/CFM_International_LEAP"
       ]
     },
     {
@@ -7711,10 +7682,8 @@
         "technologie"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Stablecoin",
         "https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023",
-        "https://www.bbc.com/news/technology-67932190",
-        "https://www.bbc.com/news/technology-67920923"
+        "https://en.wikipedia.org/wiki/Stablecoin"
       ]
     },
     {
@@ -7770,10 +7739,7 @@
       "src": [
         "https://www.federalreservehistory.org/essays/subprime-mortgage-crisis",
         "https://www.britannica.com/money/financial-crisis-of-2007-2008",
-        "https://www.pewresearch.org/social-trends/2011/07/26/wealth-gaps-rise-to-record-highs-between-whites-blacks-hispanics/",
-        "https://en.wikipedia.org/wiki/2010_United_States_foreclosure_crisis",
-        "http://news.bbc.co.uk/2/hi/business/8447205.stm",
-        "https://www.bbc.com/news/business-12182303"
+        "https://www.pewresearch.org/social-trends/2011/07/26/wealth-gaps-rise-to-record-highs-between-whites-blacks-hispanics/"
       ]
     },
     {
@@ -7880,9 +7846,8 @@
         "gesellschaft"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Tea_Party_movement",
         "https://www.bbc.com/news/world-us-canada-11317202",
-        "https://www.bbc.com/news/world-us-canada-10640587"
+        "https://en.wikipedia.org/wiki/Tea_Party_movement"
       ]
     },
     {
@@ -7907,10 +7872,7 @@
         "gesellschaft"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Occupy_Wall_Street",
-        "https://www.bbc.com/news/world-us-canada-15177506",
-        "https://www.theguardian.com/world/2011/nov/15/occupy-wall-street-zuccotti-timeline",
-        "https://www.aljazeera.com/news/2011/11/15/police-evict-occupy-wall-street-protesters"
+        "https://en.wikipedia.org/wiki/Occupy_Wall_Street"
       ]
     },
     {
@@ -8009,9 +7971,7 @@
       ],
       "src": [
         "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2008/04/03/bucharest-summit-declaration",
-        "https://nato.diplo.de/blob/2203130/1da0ef49a95e70b2d9ccc766c6e85d3f/erklaerung-der-staats--und-regierungschefs-2008-bukarest-data.pdf",
         "https://www.nato.int/cps/en/natolive/official_texts_8443.htm",
-        "https://www.nato.int/cps/en/natohq/official_texts_8443.htm",
         "https://en.wikipedia.org/wiki/2008_Bucharest_summit"
       ]
     },
@@ -8161,8 +8121,7 @@
       "src": [
         "https://www.bpb.de/themen/europa/ukraine-analysen/205903/analyse-faktencheck-die-umsetzung-der-minsker-vereinbarungen-zum-donbass-konflikt/",
         "https://www.bpb.de/themen/europa/ukraine-analysen/201876/kommentar-minsk-ii-neues-spiel-neues-glueck/",
-        "https://en.wikipedia.org/wiki/Minsk_agreements",
-        "https://www.osce.org/files/f/documents/a/a/123258.pdf"
+        "https://en.wikipedia.org/wiki/Minsk_agreements"
       ]
     },
     {
@@ -8188,6 +8147,32 @@
       "src": [
         "https://www.bpb.de/themen/europa/russland-analysen/nr-309/220437/analyse-russlands-syrienintervention/",
         "https://www.swp-berlin.org/publikation/der-russische-militaereinsatz-in-syrien"
+      ]
+    },
+    {
+      "id": "iran_atomabkommen_2015",
+      "yr": 2015,
+      "r": "iran",
+      "imp": 3,
+      "short": {
+        "de": "Wiener Atomabkommen mit dem Iran"
+      },
+      "karte": {
+        "de": "Atomabkommen mit Iran"
+      },
+      "detail": {
+        "de": "Zwölf Jahre lang wird über Irans Atomprogramm gestritten, am 14. Juli 2015 einigen sich in Wien der Iran, die USA, Russland, China, Großbritannien, Frankreich und Deutschland. Zuletzt haben sie mehr als zwei Wochen lang im Palais Coburg verhandelt. Der Iran gibt 98 Prozent seines angereicherten Urans ab, darf 15 Jahre lang nur auf 3,67 Prozent anreichern und lässt Kontrollen zu. Im Jänner 2016 fallen dafür Sanktionen. Um genug Material für eine Bombe zu gewinnen, bräuchte er nun ein Jahr statt zwei bis drei Monate. Raketen und verbündete Milizen kommen nicht vor. Israels Regierungschef Netanjahu spricht von einem historischen Fehler, in den USA sind die Republikaner dagegen. Deutung: Der Vertrag gewinnt Zeit, den Streit löst er nicht."
+      },
+      "tags": [
+        "vertrag",
+        "geopolitik"
+      ],
+      "src": [
+        "https://www.bbc.com/news/world-middle-east-33521655",
+        "https://www.armscontrol.org/factsheets/joint-comprehensive-plan-action-jcpoa-glance",
+        "https://www.consilium.europa.eu/en/policies/iran-jcpoa-restrictive-measures/",
+        "https://de.wikipedia.org/wiki/Joint_Comprehensive_Plan_of_Action",
+        "https://en.wikipedia.org/wiki/Joint_Comprehensive_Plan_of_Action"
       ]
     },
     {
@@ -8410,10 +8395,7 @@
       "src": [
         "https://news.un.org/story/2022/10/1129492",
         "https://www.aljazeera.com/news/2022/10/12/un-condemns-russias-move-to-annex-parts-of-ukraine",
-        "https://www.aljazeera.com/news/2022/9/21/putin-announces-partial-mobilisation-in-russia",
-        "https://en.wikipedia.org/wiki/2022_Russian_mobilization",
-        "https://www.bbc.com/news/world-europe-63052207",
-        "https://www.aljazeera.com/news/2022/9/30/putin-annexes-four-regions-of-ukraine"
+        "https://en.wikipedia.org/wiki/2022_Russian_mobilization"
       ]
     },
     {
@@ -8466,8 +8448,6 @@
       "src": [
         "https://um.fi/finland-and-nato",
         "https://www.armscontrol.org/act/2024-04/news-briefs/sweden-joins-nato",
-        "https://en.wikipedia.org/wiki/Finland%E2%80%93NATO_relations",
-        "https://www.nato.int/cps/en/natohq/news_213448.htm",
         "https://www.bbc.com/news/world-europe-65173043"
       ]
     },
@@ -8521,7 +8501,6 @@
       "src": [
         "https://orf.at/stories/3375806/",
         "https://www.zdfheute.de/politik/ausland/nordkorea-truppen-ukraine-krieg-russland-100.html",
-        "https://en.wikipedia.org/wiki/North_Korean_involvement_in_the_Russian_invasion_of_Ukraine",
         "https://en.wikipedia.org/wiki/North_Korean%E2%80%93Russian_Treaty_on_Comprehensive_Strategic_Partnership"
       ]
     },
@@ -8670,7 +8649,7 @@
         "de": "Russ. Kriegswirtschaft"
       },
       "detail": {
-        "de": "Nach den Sanktionen richtet Russland Haushalt und Industrie auf den Krieg aus. Für 2027 sind 17,1 Billionen Rubel für Verteidigung geplant, 35 Prozent aller Staatsausgaben. Das Wachstum der ersten Kriegsjahre kam aus Rüstungsaufträgen und Sold; der Preis sind Inflation, ein Leitzins von zeitweise 21 Prozent und Arbeitskräftemangel. 2026 stammen nur noch 19 Prozent der Einnahmen aus Öl und Gas, die Mehrwertsteuer wurde auf 22 Prozent erhöht. Die flüssige Reserve des Nationalen Wohlstandsfonds ist von 113,5 Milliarden Dollar vor dem Krieg auf rund 3,6 Billionen Rubel geschrumpft, beim laufenden Defizit Geld für wenige Monate (Zahlen des russischen Finanzministeriums). Deutung: Der Staat besteuert seine eigenen Kriegsausgaben. Endet der Krieg, bricht dieser Kreislauf ein, und das ist ein Grund, weiterzurüsten."
+        "de": "Nach den Sanktionen richtet Russland Haushalt und Industrie auf den Krieg aus. Für 2027 sind 17,1 Billionen Rubel für Verteidigung geplant, 35 Prozent aller Staatsausgaben. Das Wachstum der ersten Kriegsjahre kam aus Rüstungsaufträgen und Sold; der Preis sind Inflation, ein Leitzins von zeitweise 21 Prozent und Arbeitskräftemangel. 2026 stammen nur noch 19 Prozent der Einnahmen aus Öl und Gas, die Mehrwertsteuer wurde auf 22 Prozent erhöht. Die flüssige Reserve des Nationalen Wohlstandsfonds ist von rund 113 Milliarden Dollar vor dem Krieg auf rund 3,6 Billionen Rubel geschrumpft, beim laufenden Defizit Geld für wenige Monate (Zahlen des russischen Finanzministeriums). Deutung: Der Staat besteuert seine eigenen Kriegsausgaben. Endet der Krieg, bricht dieser Kreislauf ein, und das ist ein Grund, weiterzurüsten."
       },
       "tags": [
         "wirtschaft",
@@ -8682,8 +8661,7 @@
         "https://carnegieendowment.org/russia-eurasia/politika/2026/09/russia-budget-war-overview",
         "https://www.osw.waw.pl/en/node/33640?page=50",
         "https://sanctions.kse.ua/?p=13306",
-        "https://en.wikipedia.org/wiki/Russian_National_Wealth_Fund",
-        "https://www.bofit.fi/en/monitoring/weekly/2025/vw202503_2/"
+        "https://en.wikipedia.org/wiki/Russian_National_Wealth_Fund"
       ],
       "stand": "2026-11-20"
     },
@@ -8742,7 +8720,6 @@
         "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026",
         "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine",
         "https://www.aljazeera.com/news/2026/11/6/in-ukraine-russias-territorial-gains-dwindle-as-its-diesel-goes-unsold",
-        "https://en.wikipedia.org/wiki/Operation_Spiderweb",
         "https://www.bbc.com/news/articles/cq69qnvj6nlo"
       ],
       "stand": "2026-12-07"
@@ -8785,7 +8762,7 @@
         "de": "Kurze Waffenruhen"
       },
       "detail": {
-        "de": "Zweimal schweigen 2026 kurz die Waffen: 32 Stunden zum orthodoxen Osterfest ab 11. April und drei Tage vom 9. bis 11. Mai, verkündet von Trump. Beide Seiten werfen einander Verstöße vor, die Ukraine zählt zu Ostern 469. In der Nacht auf den 14. Mai folgt der bis dahin größte russische Luftangriff des Krieges. Die Feuerpausen zeigen, dass eine Waffenruhe technisch möglich ist und dass ihr nichts folgt, solange Moskau an seinen Forderungen festhält."
+        "de": "Zweimal schweigen 2026 kurz die Waffen: 32 Stunden zum orthodoxen Osterfest ab 11. April und drei Tage vom 9. bis 11. Mai, verkündet von Trump. Beide Seiten werfen einander Verstöße vor, die Ukraine zählt zu Ostern 469. In der Nacht auf den 14. Mai folgt der bis dahin größte russische Luftangriff des Krieges. Mitte Dezember stimmen Moskau und Kiew auf Drängen Trumps drei weiteren Pausen zu: vom 24. bis 26. Dezember, vom 31. Dezember bis 2. Jänner und vom 6. bis 8. Jänner. Die Feuerpausen zeigen, dass eine Waffenruhe technisch möglich ist. Gefolgt ist ihnen bisher nichts, weil Moskau an seinen Forderungen festhält."
       },
       "tags": [
         "krieg",
@@ -8795,8 +8772,12 @@
       "src": [
         "https://www.aljazeera.com/news/2026/4/11/russia-ukraine-orthodox-easter-ceasefire-begins",
         "https://www.theguardian.com/world/2026/apr/13/ukraine-war-briefing-easter-truce-expires-as-both-sides-accuse-the-other-of-violations",
-        "https://en.wikipedia.org/wiki/Decree_374/2026"
-      ]
+        "https://en.wikipedia.org/wiki/Decree_374/2026",
+        "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+        "https://www.ukrinform.net/rubric-polytics/4196821-zelensky-confirms-agreement-on-ceasefire-for-christmas-and-new-year-holidays.html",
+        "https://www.turkiyetoday.com/world/russia-ukraine-agree-to-3-holiday-ceasefires-covering-christmas-and-new-year-3234552"
+      ],
+      "stand": "2026-12-18"
     },
     {
       "id": "trilaterale_gespraeche_2026",
@@ -8811,7 +8792,7 @@
         "de": "Gespräche zu dritt"
       },
       "detail": {
-        "de": "2026 sitzen Russland, die Ukraine und die USA erstmals seit 2022 an einem Tisch: am 23./24. Jänner und 4./5. Februar in Abu Dhabi, am 17./18. Februar in Genf. Dann reißt der Faden für fast neun Monate. Am 10./11. November folgt eine vierte Runde in Abu Dhabi: Vereinbart wird ein großer Gefangenenaustausch, sonst nichts. Der Kern bleibt ungelöst: Russland verlangt den Rückzug der Ukraine aus dem Rest des Gebiets Donezk und lehnt europäische Truppen ab, Kiew verlangt belastbare Garantien. Anfang Dezember 2026 beraten Trumps Gesandte in Washington mit den Sicherheitsberatern Deutschlands, Frankreichs und Großbritanniens; die EU lockert ihre Bedingungen für Gespräche mit Moskau. Der Chef des US-Auslandsgeheimdienstes CIA erwartet ernsthafte russische Verhandlungen frühestens im Frühjahr 2027."
+        "de": "2026 sitzen Russland, die Ukraine und die USA erstmals seit 2022 an einem Tisch: am 23./24. Jänner und 4./5. Februar in Abu Dhabi, am 17./18. Februar in Genf. Dann reißt der Faden für fast neun Monate. Am 10./11. November folgt eine vierte Runde in Abu Dhabi: Vereinbart wird ein Austausch von mehr als 3.400 Gefangenen, sonst nichts. Der Kern bleibt ungelöst: Russland verlangt den Rückzug der Ukraine aus dem Rest des Gebiets Donezk und lehnt europäische Truppen ab, Kiew verlangt belastbare Garantien. Anfang Dezember 2026 beraten Trumps Gesandte in Washington mit den Sicherheitsberatern Deutschlands, Frankreichs und Großbritanniens; die EU lockert ihre Bedingungen für Gespräche mit Moskau. Mitte des Monats kommen drei kurze Waffenruhen für die Feiertage dazu. Der Chef des US-Auslandsgeheimdienstes CIA erwartet ernsthafte russische Verhandlungen frühestens im Frühjahr 2027."
       },
       "tags": [
         "geopolitik",
@@ -8896,7 +8877,7 @@
         "de": "Krimbrücke"
       },
       "detail": {
-        "de": "In mehreren Nächten Mitte November 2026 greift die Ukraine die Brücke über die Straße von Kertsch an. Am 17. November stürzt ein Straßenbogen ein, die Fahrbahn liegt im Wasser; der ukrainische Geheimdienst SBU veröffentlicht das Video. Ob Züge noch fahren, ist offen: Russland meldet eingleisigen Betrieb, bestätigt ist das nicht. Die Reparatur dauert nach Einschätzung von Fachleuten ein Jahr oder länger. Die Brücke, 2018 von Putin persönlich eröffnet, war Nachschubweg und Sinnbild der Annexion zugleich."
+        "de": "In mehreren Nächten Mitte November 2026 greift die Ukraine die Brücke über die Straße von Kertsch an. Am 17. November stürzt ein Straßenbogen ein, die Fahrbahn liegt im Wasser; der ukrainische Geheimdienst SBU veröffentlicht das Video. Die Reparatur dauert nach Einschätzung von Fachleuten ein Jahr oder länger. Am 18. und 20. Dezember folgen Angriffe auf die Bahnbrücke daneben. Nach Angaben des ukrainischen Generalstabs trägt sie nach mehr als 20 Treffern keine Züge mehr, unabhängig bestätigt ist das nicht. Die Brücke, 2018 von Putin persönlich eröffnet, war Nachschubweg und Sinnbild der Annexion zugleich."
       },
       "tags": [
         "krieg",
@@ -8905,8 +8886,11 @@
       "src": [
         "https://www.tagesspiegel.de/internationales/angriff-auf-putins-prestigeprojekt-ukraine-bringt-krim-brucke-teilweise-zum-einsturz--krisensitzung-einberufen-16292941.html",
         "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-17-2026",
-        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026"
-      ]
+        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026",
+        "https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says",
+        "https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula/"
+      ],
+      "stand": "2026-12-20"
     },
     {
       "id": "shenzhen_2026",
@@ -8972,7 +8956,7 @@
         "de": "Wie endet der Krieg?"
       },
       "detail": {
-        "de": "Stand 7. Dezember 2026 ist der Krieg nicht beendet. Russland hält rund ein Fünftel der Ukraine, kommt am Boden nicht mehr voran und verstärkt den Luftkrieg; verhandelt wird ohne Ergebnis. Dieser Knoten ist keine Tatsache, sondern ein Wegweiser: Die sechs Szenarien dahinter beschreiben mögliche Fortgänge, jeweils mit den Signalen, an denen man sie erkennt. Die Gewichte sind eine grobe Einschätzung vom 20. November 2026, auf Fünferschritte gerundet: Sie zeigen die Reihenfolge, keine Messung, ergeben zusammen 100 Prozent und ändern sich mit der Lage."
+        "de": "Stand 22. Dezember 2026 ist der Krieg nicht beendet. Russland hält rund ein Fünftel der Ukraine, kommt am Boden nicht mehr voran und verstärkt den Luftkrieg; verhandelt wird ohne Ergebnis, für die Feiertage sind drei kurze Waffenruhen vereinbart. Dieser Knoten ist keine Tatsache, sondern ein Wegweiser: Die sechs Szenarien dahinter beschreiben mögliche Fortgänge, jeweils mit den Signalen, an denen man sie erkennt. Die Gewichte sind eine grobe Einschätzung vom 20. November 2026, auf Fünferschritte gerundet: Sie zeigen die Reihenfolge, keine Messung, ergeben zusammen 100 Prozent und ändern sich mit der Lage."
       },
       "tags": [
         "szenario",
@@ -9156,8 +9140,7 @@
       "src": [
         "https://www.aljazeera.com/news/2005/8/15/indonesia-aceh-rebels-sign-truce",
         "https://www.crisisgroup.org/node/3368",
-        "https://www.nobelprize.org/prizes/peace/2008/ahtisaari/facts/",
-        "https://www.nobelprize.org/prizes/peace/2008/press-release/"
+        "https://www.nobelprize.org/prizes/peace/2008/ahtisaari/facts/"
       ]
     },
     {
@@ -9184,8 +9167,36 @@
         "https://www.britannica.com/topic/Presidents-Emergency-Plan-for-AIDS-Relief",
         "https://www.hiv.gov/federal-response/pepfar-global-aids/pepfar",
         "https://www.unaids.org/en/impact-US-funding-cuts/about",
-        "https://en.wikipedia.org/wiki/President%27s_Emergency_Plan_for_AIDS_Relief",
-        "https://www.kff.org/global-health-policy/fact-sheet/the-u-s-presidents-emergency-plan-for-aids-relief-pepfar/"
+        "https://www.kff.org/global-health-policy/fact-sheet/the-u-s-presidents-emergency-plan-for-aids-relief-pepfar/",
+        "https://en.wikipedia.org/wiki/President%27s_Emergency_Plan_for_AIDS_Relief"
+      ]
+    },
+    {
+      "id": "erdogan_2003",
+      "yr": 2003,
+      "r": "mittelost",
+      "imp": 3,
+      "short": {
+        "de": "Erdoğan kommt in der Türkei an die Macht"
+      },
+      "karte": {
+        "de": "Erdoğans Aufstieg"
+      },
+      "detail": {
+        "de": "Nach einer schweren Bankenkrise gewinnt die erst ein Jahr alte AKP im November 2002 mit 34 Prozent fast zwei Drittel der Sitze, weil nur eine weitere Partei die Zehnprozenthürde schafft. Im März 2003 wird Recep Tayyip Erdoğan Ministerpräsident, ein früherer Bürgermeister Istanbuls, der wegen eines Gedichts im Gefängnis saß. Er führt die Türkei durch einen langen Aufschwung, stärkt zunächst die Rechte der Kurden und verhandelt ab Oktober 2005 über einen Beitritt zur EU. Das Militär, das sich als Hüter der Trennung von Staat und Religion versteht, verliert seine Macht. Ab 2013 regiert er härter: Die Proteste um den Istanbuler Gezi-Park lässt er niederschlagen, Justiz und Medien bringt er unter Kontrolle. Die Verhandlungen mit der EU ruhen seit 2018."
+      },
+      "tags": [
+        "politik",
+        "religion",
+        "staat"
+      ],
+      "src": [
+        "https://www.bbc.com/news/world-europe-13746679",
+        "https://www.bbc.com/news/world-europe-17994865",
+        "https://www.consilium.europa.eu/en/policies/enlargement/turkiye/",
+        "https://de.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
+        "https://en.wikipedia.org/wiki/2002_Turkish_general_election",
+        "https://en.wikipedia.org/wiki/Accession_of_Turkey_to_the_European_Union"
       ]
     },
     {
@@ -9353,8 +9364,6 @@
       ],
       "src": [
         "https://www.cfr.org/article/ten-most-significant-world-events-2025",
-        "https://en.wikipedia.org/wiki/DeepSeek",
-        "https://www.bbc.com/news/articles/c0qw7z2v1pgo",
         "https://www.theguardian.com/business/2025/jan/27/tech-shares-asia-europe-fall-china-ai-deepseek"
       ]
     },
@@ -9740,7 +9749,7 @@
         "de": "Netanjahu abgewählt"
       },
       "detail": {
-        "de": "Bei der Wahl am 27. Oktober 2026 verliert Benjamin Netanjahus Lager die Mehrheit. Am 10. Dezember wählt das Parlament mit 58 zu 50 Stimmen den früheren Generalstabschef Gadi Eisenkot zum Regierungschef, mit Hilfe arabischer Abgeordneter und einer ultraorthodoxen Partei, die zuvor Netanjahu gestützt hatte. Eisenkot hatte 2024 das Kriegskabinett verlassen, sein Sohn fiel in Gaza. Er kündigt eine staatliche Untersuchung des 7. Oktober an. Seine Minderheitsregierung steht auf schwachen Beinen. Netanjahu, in 19 der vergangenen 30 Jahre Regierungschef, muss sich ohne Amt dem Korruptionsprozess stellen."
+        "de": "Bei der Wahl am 27. Oktober 2026 verliert Benjamin Netanjahus Lager die Mehrheit. Am 10. Dezember wählt das Parlament mit 58 zu 50 Stimmen den früheren Generalstabschef Gadi Eisenkot zum Regierungschef, mit Hilfe arabischer Abgeordneter und einer ultraorthodoxen Partei, die zuvor Netanjahu gestützt hatte. Eisenkot hatte 2024 das Kriegskabinett verlassen, sein Sohn fiel in Gaza. Er kündigt eine staatliche Untersuchung des 7. Oktober an. Seine Minderheitsregierung steht auf schwachen Beinen: Kurz vor Weihnachten enden Proteste der Rechten in Tel Aviv in schweren Ausschreitungen, Netanjahu ruft dazu auf, bis zum Sturz der Regierung weiterzumachen. Er war in 19 der vergangenen 30 Jahre Regierungschef und muss sich nun ohne Amt dem Korruptionsprozess stellen."
       },
       "tags": [
         "politik",
@@ -9750,8 +9759,11 @@
       "src": [
         "https://www.aljazeera.com/amp/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
         "https://www.bostonglobe.com/2026/12/10/world/israel-politics/?p1=SCMenu_Article",
-        "https://ynetnews.com/article/sy9fswug7e"
-      ]
+        "https://ynetnews.com/article/sy9fswug7e",
+        "https://www.tagesspiegel.de/internationales/dpa-gewaltsame-proteste-in-israel-netanjahu-ruft-zum-regierungssturz-auf-16433754.html",
+        "https://www.abendzeitung-muenchen.de/politik/netanjahu-ruft-zu-protesten-bis-zum-regierungssturz-auf-art-1180685"
+      ],
+      "stand": "2026-12-20"
     },
     {
       "id": "korea_kriegsrecht_2024",
@@ -9777,8 +9789,7 @@
         "https://tribune.com.pk/story/2519219/2024-a-year-for-the-history-books",
         "https://www.wionews.com/world/2024-the-year-that-witnessed-major-political-upheavals-8576228",
         "https://www.oneindia.com/international/major-world-events-in-2024-top-10-moments-that-shaped-the-year-global-natural-disaster-syria-4021587.html",
-        "https://en.wikipedia.org/wiki/2024_South_Korean_martial_law_crisis",
-        "https://www.bbc.com/news/articles/c4gpgvx8n4wo"
+        "https://en.wikipedia.org/wiki/2024_South_Korean_martial_law_crisis"
       ]
     },
     {
@@ -9794,7 +9805,7 @@
         "de": "Aufstand der Jungen"
       },
       "detail": {
-        "de": "Eine Generation, die sich über das Handy organisiert, bringt Gesetze und Regierungen zu Fall. In Kenia stürmt sie im Juni 2024 das Parlament und verhindert ein Steuergesetz. In Bangladesch wird aus dem Protest gegen eine Quote im Staatsdienst ein Aufstand mit Hunderten Toten; im August 2024 flieht Regierungschefin Sheikh Hasina nach Indien. 2025 fallen die Regierungen in Nepal und Madagaskar. 2026 erreicht die Welle Europa: In Serbien verliert nach fast zwei Jahren Studentenprotest die Regierung die Macht, in Frankreich münden Massenproteste im Oktober in die schwersten Unruhen seit Jahren mit Tausenden Festnahmen; kleinere Proteste gibt es in Deutschland und Italien. Die Auslöser wechseln, der Kern ähnelt sich: teures Leben, schlechte Aussichten, Eliten unter sich."
+        "de": "Eine Generation, die sich über das Handy organisiert, bringt Gesetze und Regierungen zu Fall. In Kenia stürmt sie im Juni 2024 das Parlament und verhindert ein Steuergesetz. In Bangladesch wird aus dem Protest gegen eine Quote im Staatsdienst ein Aufstand mit Hunderten Toten; im August 2024 flieht Regierungschefin Sheikh Hasina nach Indien. 2025 fallen die Regierungen in Nepal und Madagaskar. 2026 erreicht die Welle Europa: In Serbien verliert nach fast zwei Jahren Studentenprotest die Regierung die Macht, in Frankreich münden Massenproteste im Oktober in die schwersten Unruhen seit Jahren; kleinere Proteste gibt es in Deutschland und Italien. Die Auslöser wechseln, der Kern ähnelt sich: teures Leben, schlechte Aussichten, Eliten unter sich."
       },
       "tags": [
         "protest",
@@ -9809,6 +9820,64 @@
       "stand": "2026-12-17"
     },
     {
+      "id": "schattenkrieg_2024",
+      "yr": 2024,
+      "end_yr": 2026,
+      "r": "eu",
+      "imp": 2,
+      "short": {
+        "de": "Russlands Schattenkrieg: Sabotage in Europa"
+      },
+      "karte": {
+        "de": "Sabotage in Europa"
+      },
+      "detail": {
+        "de": "Seit 2024 häufen sich in Europa Brände, Anschläge und Störungen, hinter denen Ermittler russische Geheimdienste sehen. Im Mai 2024 brennen in Vilnius ein Möbelhaus und in Warschau ein Einkaufszentrum, im Juli gehen in Leipzig und Birmingham Luftfrachtpakete in Flammen auf. Die Täter werden oft über Telegram angeworben, für wenig Geld und ohne ihren Auftraggeber zu kennen. Im September 2025 dringen rund 20 Drohnen in Polens Luftraum ein, im November wird dort ein Bahngleis gesprengt. Am 12. Dezember 2026 explodiert in Serbien die Sprengstofffabrik Prva Iskra, mindestens 16 Menschen sterben, mehr als 1.700 werden verletzt. US-Geheimdienste halten den russischen Militärgeheimdienst GRU für verantwortlich; die serbischen Ermittler haben Sabotage bisher nicht bestätigt."
+      },
+      "tags": [
+        "geopolitik",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
+        "https://www.euronews.com/2026/12/20/us-intelligence-believes-russia-was-behind-deadly-serbia-explosives-factory-blast-report",
+        "https://www.abc.net.au/news/2026-12-21/us-intelligence-finds-russia-behind-serbia-factory-explosions/107523336",
+        "https://en.wikipedia.org/wiki/Russian_sabotage_operations_in_Europe",
+        "https://en.wikipedia.org/wiki/2025_Russian_drone_incursion_into_Poland",
+        "https://en.wikipedia.org/wiki/2025_Polish_railway_sabotage"
+      ],
+      "stand": "2026-12-21"
+    },
+    {
+      "id": "labour_2024",
+      "yr": 2024,
+      "end_yr": 2026,
+      "r": "uk",
+      "imp": 2,
+      "short": {
+        "de": "Großbritannien: Labour siegt, Starmer stürzt"
+      },
+      "karte": {
+        "de": "Starmer und Burnham"
+      },
+      "detail": {
+        "de": "Am 4. Juli 2024 beendet Labour nach 14 Jahren die Herrschaft der Konservativen und holt 411 von 650 Sitzen, mit nur 34 Prozent der Stimmen. Premier Keir Starmer verspricht Ruhe und Wachstum, spart aber zuerst am Heizgeld für Pensionisten und verliert binnen Monaten seinen Rückhalt. In den Umfragen führt seit 2025 die Partei Reform UK von Nigel Farage. Nach schweren Verlusten bei den Wahlen vom 7. Mai 2026 drängt ihn die eigene Partei hinaus, am 22. Juni kündigt er seinen Rücktritt an. Nachfolger wird am 20. Juli Andy Burnham, bis dahin Bürgermeister von Greater Manchester, der erst im Juni bei einer Nachwahl ins Parlament eingezogen ist. Er ist der sechste neue Regierungschef in den zehn Jahren seit dem Brexit-Votum."
+      },
+      "tags": [
+        "politik",
+        "wahl"
+      ],
+      "src": [
+        "https://www.politics.co.uk/people/andy-burnham/",
+        "https://www.irishtimes.com/world/uk/2026/05/18/keir-starmer-revolt-revives-brexit-row-so-how-could-the-uk-rejoin-the-eu/",
+        "https://en.wikipedia.org/wiki/2024_United_Kingdom_general_election",
+        "https://en.wikipedia.org/wiki/2026_Labour_Party_leadership_crisis",
+        "https://en.wikipedia.org/wiki/Premiership_of_Andy_Burnham",
+        "https://en.wikipedia.org/wiki/Keir_Starmer"
+      ],
+      "stand": "2026-12-18"
+    },
+    {
       "id": "serbien_2026",
       "yr": 2026,
       "end_yr": null,
@@ -9821,7 +9890,7 @@
         "de": "Vučić verliert die Macht"
       },
       "detail": {
-        "de": "Am 1. November 2024 stürzt in Novi Sad das Vordach des Bahnhofs ein, 16 Menschen sterben. Studierende machen Pfusch und Korruption verantwortlich, blockieren Universitäten und Straßen und geben fast zwei Jahre lang nicht nach. Bei der vorgezogenen Parlamentswahl am 25. Oktober 2026 verliert die nationalistische Regierung ihre Mehrheit. Nach 14 Jahren endet die Vorherrschaft von Aleksandar Vučić, der Serbien zwischen EU, Moskau und Peking gehalten hatte."
+        "de": "Am 1. November 2024 stürzt in Novi Sad das Vordach des Bahnhofs ein, 16 Menschen sterben. Studierende machen Pfusch und Korruption verantwortlich, blockieren Universitäten und Straßen und geben fast zwei Jahre lang nicht nach. Ende September 2026 tritt Präsident Aleksandar Vučić zurück, um selbst für das Parlament zu kandidieren. Bei der vorgezogenen Wahl am 25. Oktober verliert seine nationalistische Partei nach 14 Jahren die Macht an ein Bündnis der Studierenden. Vučić, der Serbien zwischen EU, Moskau und Peking gehalten hatte, führt sie nun in der Opposition. Am 21. Dezember wird sein früherer Ministerpräsident Miloš Vučević wegen Korruptionsverdachts festgenommen, am 27. Dezember wählt das Land einen neuen Präsidenten."
       },
       "tags": [
         "politik",
@@ -9829,8 +9898,12 @@
         "protest"
       ],
       "src": [
-        "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/"
-      ]
+        "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/",
+        "https://www.derstandard.at/story/3000000355376/korruptionsaffaere-in-serbien-ex-premier-vucevic-verhaftet",
+        "https://de.euronews.com/2026/12/21/vom-regierungschef-zum-schuldigen-serbiens-ex-premier-vucevic-festgenommen",
+        "https://en.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87"
+      ],
+      "stand": "2026-12-21"
     },
     {
       "id": "us_zwischenwahl_2026",
@@ -9974,7 +10047,7 @@
         "de": "El Fascher"
       },
       "detail": {
-        "de": "Nach 18 Monaten Belagerung erobert die RSF-Miliz am 26. Oktober 2025 El Fascher, die letzte Großstadt Darfurs in der Hand der Armee. Es folgen Massaker an der Zivilbevölkerung. Die RSF beherrscht damit fast ganz Darfur, eine Teilung des Landes wird möglich. Schätzungen reichen bis zu 400.000 Toten seit 2023, mehr als zwölf Millionen Menschen sind vertrieben. Es ist die größte Vertreibungskrise der Welt, die in Europa kaum vorkommt."
+        "de": "Nach 18 Monaten Belagerung erobert die RSF-Miliz am 26. Oktober 2025 El Fascher, die letzte Großstadt Darfurs in der Hand der Armee. Es folgen Massaker an der Zivilbevölkerung mit Tausenden, nach manchen Schätzungen mehr als 60.000 Toten. Die RSF beherrscht damit fast ganz Darfur, eine Teilung des Landes wird möglich. 2026 wird vor allem in der Region Kordofan und am Blauen Nil gekämpft; im November nimmt die Armee die Umgebung der Stadt El Obeid zurück. Eine Waffenruhe von außen lehnt Armeechef Burhan im Dezember ab. Schätzungen reichen bis zu 400.000 Toten seit 2023, mehr als zwölf Millionen Menschen sind vertrieben. Es ist die größte Vertreibungskrise der Welt, die in Europa kaum vorkommt."
       },
       "tags": [
         "krieg",
@@ -9982,7 +10055,99 @@
       ],
       "src": [
         "https://www.cfr.org/article/ten-most-significant-world-events-2025",
-        "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/574004/jahresrueckblick-2025/"
+        "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/574004/jahresrueckblick-2025/",
+        "https://moderndiplomacy.eu/2026/12/16/horn-of-africa-sudan-ethiopia-eritrea-red-sea-security/",
+        "https://www.geopoliticalmonitor.com/the-outer-war-how-sudans-conflict-became-a-regional-system",
+        "https://en.wikipedia.org/wiki/El_Fasher_massacre",
+        "https://en.wikipedia.org/wiki/Siege_of_El_Obeid"
+      ],
+      "stand": "2026-12-17"
+    },
+    {
+      "id": "iran_aufstand_2025",
+      "yr": 2025,
+      "end_yr": 2026,
+      "r": "iran",
+      "imp": 3,
+      "short": {
+        "de": "Iran: Das Regime schießt den Aufstand nieder"
+      },
+      "karte": {
+        "de": "Aufstand im Iran"
+      },
+      "detail": {
+        "de": "Am 28. Dezember 2025 schließen Händler im Basar von Teheran ihre Läden, weil die Währung verfällt. Binnen zwei Wochen wird in allen 31 Provinzen demonstriert, und es geht um das Ende der Islamischen Republik. Am 8. Jänner 2026 schaltet die Führung das Internet ab, in dieser und der folgenden Nacht schießen Sicherheitskräfte in die Menge. Der Staat nennt 3.117 Tote. Die Menschenrechtsorganisation HRANA belegt bis Anfang Februar 6.872 Fälle und prüft mehr als 11.000 weitere, andere Schätzungen gehen über 30.000 hinaus. Zehntausende werden verhaftet. US-Präsident Trump verspricht den Demonstranten Hilfe und schickt Kriegsschiffe. Das Regime behält die Macht, sieben Wochen später beginnt der Krieg."
+      },
+      "tags": [
+        "protest",
+        "revolution",
+        "politik"
+      ],
+      "src": [
+        "https://www.aljazeera.com/news/2026/1/21/at-least-3117-people-killed-during-iran-protests-state-media-reports",
+        "https://iranhr.net/en/articles/8529/",
+        "https://gulfnews.com/world/mena/unprecedented-mass-killing-in-iran-hrana-reports-6872-deaths-verified-11280-cases-under-investigation-50000-arrested-as-ngos-battle-to-quantify-scale-of-crackdown-1.500431041",
+        "https://en.wikipedia.org/wiki/2025%E2%80%932026_Iranian_protests",
+        "https://en.wikipedia.org/wiki/2026_Iran_massacres"
+      ]
+    },
+    {
+      "id": "takaichi_2025",
+      "yr": 2025,
+      "end_yr": 2026,
+      "r": "japan",
+      "imp": 3,
+      "short": {
+        "de": "Japan: Takaichi, Taiwan und Chinas Vergeltung"
+      },
+      "karte": {
+        "de": "Takaichi und China"
+      },
+      "detail": {
+        "de": "Am 21. Oktober 2025 wird Sanae Takaichi als erste Frau Regierungschefin Japans. Am 7. November sagt sie im Parlament, ein chinesischer Angriff auf Taiwan könne Japans Existenz bedrohen; dann dürfte die Armee eingreifen. So offen hat das kein Regierungschef vor ihr im Amt gesagt. Peking verlangt den Widerruf, rät seinen Bürgern von Reisen nach Japan ab, stoppt die Einfuhr von Fisch und verbietet im Jänner 2026 die Ausfuhr von Gütern, die sich militärisch nutzen lassen, darunter Seltene Erden. Takaichi nimmt nichts zurück und gewinnt die vorgezogene Wahl am 8. Februar 2026 mit 316 von 465 Sitzen, mehr als zwei Dritteln. Ein Jahr nach der Aussage ist der Streit nicht beigelegt. Deutung: Der Druck aus Peking hat ihr mehr genützt als geschadet."
+      },
+      "tags": [
+        "politik",
+        "geopolitik",
+        "wahl"
+      ],
+      "src": [
+        "https://www.internazionale.it/ultime-notizie-reuters/2026/11/19/how-japan-pm-s-taiwan-remarks-sparked-a-year-long-rift-with-china",
+        "https://www.dawn.com/news/1972224",
+        "https://jamestown.org/takaichi-and-japan-resist-chinese-pressure/",
+        "https://en.wikipedia.org/wiki/2026_Japanese_general_election",
+        "https://en.wikipedia.org/wiki/2025%E2%80%932026_China%E2%80%93Japan_diplomatic_crisis",
+        "https://en.wikipedia.org/wiki/Sanae_Takaichi"
+      ],
+      "stand": "2026-11-19"
+    },
+    {
+      "id": "deutschland_2025",
+      "yr": 2025,
+      "r": "eu",
+      "imp": 3,
+      "short": {
+        "de": "Deutschland: Merz wird Kanzler und lockert die Schuldenbremse"
+      },
+      "karte": {
+        "de": "Merz und die Schulden"
+      },
+      "detail": {
+        "de": "Im November 2024 zerbricht die deutsche Koalition aus SPD, Grünen und FDP am Streit über Geld. Die Wahl am 23. Februar 2025 gewinnen CDU und CSU unter Friedrich Merz mit 28,5 Prozent, die AfD verdoppelt sich auf 20,8. Im Wahlkampf hat Merz neue Schulden abgelehnt. Noch vor seinem Amtsantritt beschließt der alte Bundestag am 18. März auf sein Betreiben das Gegenteil: Verteidigung fällt weitgehend aus der Schuldenbremse, dazu kommen 500 Milliarden Euro Kredit für Bahn, Straßen, Netze und Klimaschutz. Am 6. Mai fällt Merz im ersten Wahlgang durch, was noch keinem designierten Kanzler passiert ist, im zweiten wird er gewählt. Er regiert mit der SPD. Die Wirtschaft kommt nicht in Schwung, und die Umfragewerte der AfD steigen weiter."
+      },
+      "tags": [
+        "politik",
+        "wahl",
+        "wirtschaft"
+      ],
+      "src": [
+        "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99.html",
+        "https://www.bundestag.de/dokumente/textarchiv/2025/kw12-de-sondersitzung-1056916",
+        "https://www.bpb.de/themen/parteien/parteien-in-deutschland/zahlen-und-fakten/",
+        "https://de.wikipedia.org/wiki/Bundestagswahl_2025",
+        "https://de.wikipedia.org/wiki/Friedrich_Merz",
+        "https://de.wikipedia.org/wiki/Sonderverm%C3%B6gen_Infrastruktur_und_Klimaneutralit%C3%A4t",
+        "https://de.wikipedia.org/wiki/Kabinett_Merz"
       ]
     },
     {
@@ -10082,6 +10247,277 @@
         "https://www.opb.org/article/2026/10/26/in-stunning-victory-brazils-lula-wins-fourth-presidential-term/",
         "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/"
       ]
+    },
+    {
+      "id": "jemen_2026",
+      "yr": 2026,
+      "r": "mittelost",
+      "imp": 2,
+      "short": {
+        "de": "Huthi und Saudi-Arabien: Der Krieg ist zurück"
+      },
+      "karte": {
+        "de": "Huthi gegen Saudis 2026"
+      },
+      "detail": {
+        "de": "Vier Jahre nach ihrem Beginn zerbricht im Juli 2026 die Waffenruhe zwischen den Huthi und Saudi-Arabien. Am 13. Juli fliegt eine ballistische Rakete auf den Süden des Königreichs, danach treffen Angriffe Raffinerien, Flughäfen und Häfen; saudische Flugzeuge bombardieren Sanaa. Im Dezember nehmen die Huthi das Stromnetz ins Visier: Am 16. Dezember beschädigt ein Geschoss ein Kraftwerk in der Region Jazan, drei Tage später fordern sie, alle saudischen Häfen am Roten Meer zu räumen. Am selben Tag sterben nach ihren Angaben in Sanaa sieben Menschen durch saudische Bomben. Heikel ist das für den Ölmarkt: Seit die Straße von Hormus weitgehend gesperrt ist, führt Saudi-Arabiens wichtigster Ausweg durch eine Pipeline ans Rote Meer."
+      },
+      "tags": [
+        "krieg",
+        "energie"
+      ],
+      "src": [
+        "https://www.malaymail.com/news/world/2026/12/21/houthis-claim-fresh-strikes-on-saudi-ports-and-energy-facilities-as-yemen-conflict-flares/247964",
+        "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
+        "https://www.thenationalnews.com/business/energy/2026/12/20/why-have-the-houthis-turned-their-weapons-towards-saudi-power-plants/",
+        "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+      ],
+      "stand": "2026-12-21"
+    },
+    {
+      "id": "libanon_2026",
+      "yr": 2026,
+      "r": "mittelost",
+      "imp": 2,
+      "short": {
+        "de": "Die Hisbollah zieht den Libanon in den Iran-Krieg"
+      },
+      "karte": {
+        "de": "Krieg im Libanon 2026"
+      },
+      "detail": {
+        "de": "Nach der Tötung von Irans Revolutionsführer Khamenei feuert die Hisbollah am 2. März 2026 Raketen auf Israel. Die Regierung in Beirut verbietet ihr daraufhin militärische Handlungen, durchsetzen kann sie das nicht. Israel marschiert ein und besetzt entlang der Grenze einen Streifen von 10 bis 12 Kilometern. Seit 16. April gilt eine Waffenruhe, ausgehandelt in den ersten direkten Gesprächen beider Staaten seit Jahrzehnten; israelische Luftangriffe gehen weiter. Im Juni lehnt die Hisbollah eine Vereinbarung ab, die ihre vollständige Feuereinstellung verlangt. Im Dezember ringen Staat und Miliz offen um die Macht: Nach fast drei Wochen Unruhen ruft die Hisbollah am 20. Dezember in Beirut zur bisher größten Kundgebung gegen die Regierung, danach sterben zwei Menschen durch Schüsse."
+      },
+      "tags": [
+        "krieg",
+        "nahostkonflikt"
+      ],
+      "src": [
+        "https://www.aljazeera.com/news/2026/6/4/israel-and-lebanon-agree-to-conditional-ceasefire",
+        "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
+        "https://en.wikipedia.org/wiki/2026_Lebanon_war",
+        "https://en.wikipedia.org/wiki/2026_Israel%E2%80%93Lebanon_ceasefire"
+      ],
+      "stand": "2026-12-20"
+    },
+    {
+      "id": "groenland_2026",
+      "yr": 2026,
+      "r": "eu",
+      "imp": 3,
+      "short": {
+        "de": "Grönland-Krise: Die USA drohen einem Verbündeten"
+      },
+      "karte": {
+        "de": "Grönland-Krise"
+      },
+      "detail": {
+        "de": "Anfang Jänner 2026 verlangt Donald Trump erneut Grönland, einen selbst verwalteten Teil Dänemarks, und droht mit Gewalt. Dänemarks Regierungschefin Mette Frederiksen warnt am 5. Jänner, ein amerikanischer Angriff wäre das Ende der NATO. Als acht europäische Länder zu Dänemark stehen, kündigt Trump am 17. Jänner Strafzölle von 10 Prozent gegen sie an. Vier Tage später, beim Weltwirtschaftsforum in Davos, nimmt er sie nach einem Gespräch mit NATO-Chef Mark Rutte zurück. Acht Monate wird verhandelt. Am 22. September unterschreiben Trump, Frederiksen und Grönlands Regierungschef Jens-Frederik Nielsen in New York ein Abkommen: Die USA dürfen mehr Militär stationieren, abgetreten wird die Insel nicht. Deutung: Europa rechnet seither damit, dass die USA auch Verbündete unter Druck setzen."
+      },
+      "tags": [
+        "geopolitik",
+        "vertrag"
+      ],
+      "src": [
+        "https://english.ahram.org.eg/News/577191.aspx",
+        "https://www.aljazeera.com/news/2026/1/21/trump-nixes-european-tariff-threats-over-greenland-after-nato-chief-talks",
+        "https://www.zdfheute.de/politik/ausland/groenland-trump-usa-nato-einigung-rutte-eu-davos-100.html",
+        "https://www.internazionale.it/ultime-notizie-reuters/2026/09/22/trump-s-push-for-greenland-hangs-over-danish-election",
+        "https://www.freitag.de/autoren/the-guardian/groenland-atmet-auf-die-bewohner-der-insel-hatten-mit-einem-us-angriff-gerechnet",
+        "https://en.wikipedia.org/wiki/Greenland_crisis"
+      ],
+      "stand": "2026-09-22"
+    },
+    {
+      "id": "kuba_2026",
+      "yr": 2026,
+      "r": "mittelamerika",
+      "imp": 2,
+      "short": {
+        "de": "Kuba: Die USA schneiden die Insel vom Öl ab"
+      },
+      "karte": {
+        "de": "Ölblockade gegen Kuba"
+      },
+      "detail": {
+        "de": "Seit dem Zugriff auf Maduro am 3. Jänner 2026 bekommt Kuba kein Öl mehr aus Venezuela, das bis dahin bis zur Hälfte seines Bedarfs deckte. Ende Jänner droht Trump jedem Land Zölle an, das die Insel beliefert, danach kommt auch aus Mexiko nichts mehr. Der Strom fällt tagelang aus, Treibstoff wird rationiert, Spitäler arbeiten im Notbetrieb. Im März bestätigt Präsident Miguel Díaz-Canel erstmals Gespräche mit Washington, Ende des Monats erreicht ein russischer Tanker die Insel. Im Dezember weist die Regierung die Bedingungen der USA als Bevormundung zurück. Rund elf Millionen Menschen leben seit fast einem Jahr mit dem Mangel. Deutung: Treffen soll die Blockade die Führung, sie trifft vor allem die Bevölkerung."
+      },
+      "tags": [
+        "geopolitik",
+        "energie"
+      ],
+      "src": [
+        "https://www.aljazeera.com/news/2026/2/8/from-blackouts-to-food-shortages-how-us-blockade-is-crippling-life-in-cuba",
+        "https://www.aljazeera.com/news/2026/3/13/cuban-president-diaz-canel-says-talks-held-with-us-amid-trump-threats",
+        "https://aljazeera.com/economy/2026/2/26/trump-u-turn-is-venezuela-oil-really-available-to-cuba-again",
+        "https://jamaica-gleaner.com/article/world-news/20261216/cuba-rejects-us-tutelage-condition-talks-washingtons-energy-blockade",
+        "https://en.wikipedia.org/wiki/2026_Cuban_crisis"
+      ],
+      "stand": "2026-12-16"
+    },
+    {
+      "id": "afd_sachsen_anhalt_2026",
+      "yr": 2026,
+      "r": "eu",
+      "imp": 3,
+      "short": {
+        "de": "Sachsen-Anhalt: Die AfD stellt erstmals den Regierungschef"
+      },
+      "karte": {
+        "de": "AfD regiert Bundesland"
+      },
+      "detail": {
+        "de": "Bei der Landtagswahl am 6. September 2026 kommt die AfD in Sachsen-Anhalt auf 43,8 Prozent, mehr als doppelt so viel wie fünf Jahre zuvor. Die CDU, die den Ministerpräsidenten stellt, halbiert sich auf 17,2 Prozent. Mit 39 von 83 Sitzen fehlen der AfD drei zur Mehrheit, eine Koalition kommt nicht zustande. Am 8. Dezember wählt der Landtag im zweiten Wahlgang dennoch den AfD-Politiker Ulrich Siegmund zum Ministerpräsidenten, mit 44 Stimmen, fünf mehr, als seine Fraktion hat. Zum ersten Mal seit 1945 führt damit in Deutschland ein Politiker vom äußersten rechten Rand eine Landesregierung. Der Verfassungsschutz des Landes stuft seine Partei als rechtsextremistisch ein. Über den Bundesrat redet sie nun auch bei Bundesgesetzen mit."
+      },
+      "tags": [
+        "politik",
+        "wahl"
+      ],
+      "src": [
+        "https://www.deutschland.de/de/topic/politik/sachsen-anhalt-ministerpraesident-siegmund-afd-wahl",
+        "https://www.t-online.de/themen/landtagswahl-sachsen-anhalt/",
+        "https://www.zdfheute.de/politik/deutschland/landtagswahl-sachsen-anhalt-wahlergebnisse-cdu-afd-schulze-siegmund-100.html",
+        "https://de.wikipedia.org/wiki/Landtagswahl_in_Sachsen-Anhalt_2026",
+        "https://en.wikipedia.org/wiki/2026_Saxony-Anhalt_state_election"
+      ],
+      "stand": "2026-12-08"
+    },
+    {
+      "id": "frankreich_2026",
+      "yr": 2026,
+      "r": "eu",
+      "imp": 2,
+      "short": {
+        "de": "Frankreich: Unruhen gegen das teure Leben"
+      },
+      "karte": {
+        "de": "Unruhen in Frankreich"
+      },
+      "detail": {
+        "de": "Im September 2026 gehen in Frankreich Schülerinnen und Schüler auf die Straße, bald wird daraus ein Protest gegen die hohen Lebenshaltungskosten. Am 17. Oktober demonstrieren Hunderttausende, und es kippt in Gewalt: Fast 2.500 Geschäfte und Betriebe werden beschädigt, mehr als 1.300 Menschen festgenommen, in Paris sterben zwei. Am letzten Samstag vor Weihnachten kommen trotz Verboten noch 73.000, rund 70.000 Polizisten und Gendarmen sind im Einsatz, die Innenstädte bleiben halb leer. Präsident Macron, der nicht mehr kandidieren darf, räumt Versäumnisse bei der Vorbereitung ein. Eine Mehrheit im Parlament hat seit 2024 keine Regierung. Im Frühjahr 2027 wählt das Land einen neuen Präsidenten."
+      },
+      "tags": [
+        "protest",
+        "gesellschaft",
+        "politik"
+      ],
+      "src": [
+        "https://de.euronews.com/2026/12/21/krawalle-frankreich-handler-weniger-weihnachtsumsatz",
+        "https://de.euronews.com/2026/10/20/frankreichs-krawallschaden-verdoppeln-sich-wer-zahlt-fur-tausende-zerstorter-laden",
+        "https://taz.de/Krawalle-in-Frankreich/!6223264/",
+        "https://en.wikipedia.org/wiki/2026_in_France"
+      ],
+      "stand": "2026-12-21"
+    },
+    {
+      "id": "klima_2026",
+      "yr": 2026,
+      "r": "global",
+      "imp": 3,
+      "short": {
+        "de": "Die USA kündigen den Klimavertrag, der Gipfel scheitert"
+      },
+      "karte": {
+        "de": "Klimagipfel scheitert"
+      },
+      "detail": {
+        "de": "Im Jänner 2026 ordnet Trump den Austritt der USA aus der Klimarahmenkonvention der Vereinten Nationen an, zusammen mit 65 weiteren Organisationen und Verträgen, darunter der Weltklimarat. Wirksam wird er 2027, dem Pariser Abkommen gehören die USA schon seit Jänner 2026 nicht mehr an. Zur Klimakonferenz im türkischen Antalya schicken sie im November keine Delegation. Am 22. November endet der Gipfel nach fast 50 Stunden Verspätung ohne gemeinsame Erklärung: Die EU, Kanada, Großbritannien und viele Inselstaaten lehnen einen Entwurf ab, in dem die fossilen Brennstoffe nicht vorkommen. Das Pariser Abkommen gilt für 194 Vertragsparteien weiter. Deutung: Sonne und Wind werden ausgebaut, weil sie billig sind. Die gemeinsame Politik dahinter zerfällt."
+      },
+      "tags": [
+        "klima",
+        "politik",
+        "vertrag"
+      ],
+      "src": [
+        "https://www.sciencemediacenter.de/angebote/cop31-ohne-abschlusserklaerung-26289",
+        "https://www.oceancare.org/stories_and_news/cop31-kein-deal-web-news/",
+        "https://enb.iisd.org/antalya-un-climate-change-conference-cop31-summary",
+        "https://fair-economics.de/cop-31-antalya-oder-der-klimagipfel-der-leeren-stuehle/",
+        "https://de.euronews.com/2026/11/09/cop31-in-antalya-startet-staaten-ringen-um-ambitionierte-klimaziele",
+        "https://en.wikipedia.org/wiki/2026_United_Nations_Climate_Change_Conference"
+      ],
+      "stand": "2026-11-23"
+    },
+    {
+      "id": "eu_beitritt_2026",
+      "yr": 2026,
+      "r": "eu",
+      "imp": 3,
+      "short": {
+        "de": "Ukraine und Moldau: Alle EU-Kapitel sind eröffnet"
+      },
+      "karte": {
+        "de": "EU verhandelt mit Kiew"
+      },
+      "detail": {
+        "de": "Vier Tage nach dem russischen Überfall beantragt die Ukraine am 28. Februar 2022 den Beitritt zur EU, Moldau folgt am 3. März. Im Juni 2022 werden beide Kandidaten, im Juni 2024 beginnen formell die Verhandlungen. Dann blockiert Viktor Orbán zwei Jahre lang jeden weiteren Schritt. Nach seiner Abwahl geht es schnell: Im Juni 2026 wird der erste von sechs Themenblöcken eröffnet, am 18. Dezember die letzten beiden. Damit wird über alle 33 Kapitel verhandelt, von der Justiz bis zur Landwirtschaft. Moldau will bis 2030 bereit sein und ist der Ukraine voraus. Am Ende muss jeder Mitgliedstaat zustimmen. Die EU verhandelt damit über die Aufnahme eines Landes, das im Krieg steht und rund ein Fünftel seines Gebiets nicht kontrolliert."
+      },
+      "tags": [
+        "vertrag",
+        "geopolitik",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://de.euronews.com/2026/12/18/ungarn-hebt-veto-auf-moldau-uberholt-ukraine-auf-dem-weg-in-die-eu",
+        "https://de.euronews.com/2026/11/20/ungarn-will-veto-gegen-eu-beitrittsgesprache-mit-ukraine-aufheben",
+        "https://www.consilium.europa.eu/en/policies/enlargement/ukraine/",
+        "https://dailynewshungary.com/hungary-drops-veto-ukraine-eu-accession-talks/",
+        "https://en.wikipedia.org/wiki/Accession_of_Ukraine_to_the_European_Union",
+        "https://en.wikipedia.org/wiki/Accession_of_Moldova_to_the_European_Union"
+      ],
+      "stand": "2026-12-18"
+    },
+    {
+      "id": "new_start_ende_2026",
+      "yr": 2026,
+      "r": "global",
+      "imp": 3,
+      "short": {
+        "de": "New START läuft aus: Keine Obergrenze mehr für Atomwaffen"
+      },
+      "karte": {
+        "de": "Ende von New START"
+      },
+      "detail": {
+        "de": "Am 5. Februar 2026 läuft New START aus, der letzte Vertrag, der die Atomwaffen der USA und Russlands begrenzt. Obama und Medwedew hatten ihn 2010 in Prag unterschrieben: höchstens 1.550 einsatzbereite strategische Sprengköpfe auf jeder Seite, dazu Kontrollen vor Ort. Im Februar 2023 setzt Putin die Teilnahme aus. Eine Verlängerung kommt nicht zustande: Trump will einen neuen Vertrag, an dem auch China beteiligt ist, und China lehnt ab. Es baut sein Arsenal schneller aus als jedes andere Land. Erstmals seit mehr als einem halben Jahrhundert gibt es damit keine vereinbarte Obergrenze für die beiden größten Arsenale. Zusammen besitzen die USA und Russland rund 90 Prozent aller Atomwaffen der Welt."
+      },
+      "tags": [
+        "vertrag",
+        "geopolitik"
+      ],
+      "src": [
+        "https://www.sipri.org/media/press-release/2025/nuclear-risks-grow-new-arms-race-looms-new-sipri-yearbook-out-now",
+        "https://www.armscontrol.org/factsheets/new-start-glance",
+        "https://de.wikipedia.org/wiki/New_START",
+        "https://en.wikipedia.org/wiki/New_START"
+      ]
+    },
+    {
+      "id": "horn_von_afrika_2026",
+      "yr": 2026,
+      "r": "aethiopien",
+      "imp": 2,
+      "short": {
+        "de": "Äthiopien, Eritrea, Sudan: Die Kriege wachsen zusammen"
+      },
+      "karte": {
+        "de": "Krieg am Horn v. Afrika"
+      },
+      "detail": {
+        "de": "Der Frieden von Pretoria hält nicht. 2026 kämpft Äthiopiens Armee wieder in Tigray und nimmt im Oktober die Regionalhauptstadt Mekele ein, seither führt sie im Norden faktisch einen Grenzkrieg gegen Eritrea, das 2020 noch an ihrer Seite stand. Äthiopien verlangt einen eigenen Zugang zum Roten Meer, den es 1993 mit der Unabhängigkeit Eritreas verloren hat. Zugleich wirft Sudans Regierung den Äthiopiern vor, die Miliz RSF an der Grenze aufmarschieren zu lassen; Addis Abeba bestreitet das und beschuldigt Khartum, Kämpfer aus Tigray zu bewaffnen. Ägypten, das mit Äthiopien um das Wasser des Nils streitet, stimmt sich mit dem Sudan und Eritrea ab. Mitte Dezember warnt UN-Generalsekretär António Guterres davor, dass der Krieg die ganze Region erfasst."
+      },
+      "tags": [
+        "krieg",
+        "geopolitik"
+      ],
+      "src": [
+        "https://moderndiplomacy.eu/2026/12/16/horn-of-africa-sudan-ethiopia-eritrea-red-sea-security/",
+        "https://sudantribune.com/article/322474",
+        "https://martinplaut.com/2026/12/17/eepa-situation-report-horn-of-africa-no-789-17-december-2026/",
+        "https://www.geopoliticalmonitor.com/the-outer-war-how-sudans-conflict-became-a-regional-system",
+        "https://en.wikipedia.org/wiki/Eritrea"
+      ],
+      "stand": "2026-12-18"
     },
     {
       "id": "erster_weltkrieg_1914",
@@ -10584,7 +11020,6 @@
         "https://www.bpb.de/shop/zeitschriften/apuz/32007/war-2008-das-neue-1931/",
         "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
         "https://www.federalreservehistory.org/essays/great-depression",
-        "https://www.fdic.gov/bank/historical/firstfifty/chapter3.pdf",
         "https://en.wikipedia.org/wiki/Great_Depression_in_the_United_States"
       ]
     },
@@ -10776,8 +11211,7 @@
       "src": [
         "https://www.federalreservehistory.org/essays/glass-steagall-act",
         "https://www.bpb.de/shop/zeitschriften/apuz/32007/war-2008-das-neue-1931/",
-        "https://www.federalreservehistory.org/essays/bank-holiday-of-1933",
-        "https://en.wikipedia.org/wiki/Fair_Labor_Standards_Act_of_1938"
+        "https://www.federalreservehistory.org/essays/bank-holiday-of-1933"
       ]
     },
     {
@@ -13804,16 +14238,14 @@
         "de": "Front National gegründet"
       },
       "detail": {
-        "de": "Am 5. Oktober 1972 entsteht in Paris eine Sammelpartei der extremen Rechten. Vorsitzender wird Jean-Marie Le Pen, der in Indochina und Algerien gedient hat; unter den Gründern sind ein früherer Angehöriger der Waffen-SS und Anhänger der Terrorgruppe OAS. 1974 erhält Le Pen 0,7 Prozent. Erst mit Arbeitslosigkeit und Zuwanderung als Themen steigt die Partei ab 1983 auf, 2002 erreicht er die Stichwahl um die Präsidentschaft. Seine Tochter Marine gibt ihr 2018 den Namen Rassemblement National. 2024 wird sie bei der EU-Wahl mit 31 Prozent stärkste Kraft in Frankreich."
+        "de": "Am 5. Oktober 1972 entsteht in Paris eine Sammelpartei der extremen Rechten. Vorsitzender wird Jean-Marie Le Pen, der in Indochina und Algerien gedient hat; unter den Gründern sind ein früherer Angehöriger der Waffen-SS und Anhänger der Terrorgruppe OAS. 1974 erhält Le Pen 0,75 Prozent. Erst mit Arbeitslosigkeit und Zuwanderung als Themen steigt die Partei ab 1983 auf, 2002 erreicht er die Stichwahl um die Präsidentschaft. Seine Tochter Marine gibt ihr 2018 den Namen Rassemblement National. 2024 wird sie bei der EU-Wahl mit 31 Prozent stärkste Kraft in Frankreich."
       },
       "tags": [
         "politik",
         "bewegung"
       ],
       "src": [
-        "https://de.wikipedia.org/wiki/Rassemblement_National",
-        "https://www.bbc.com/news/world-europe-37321548",
-        "https://www.france24.com/en/20180602-france-far-right-national-front-party-changes-name-rally-le-pen"
+        "https://de.wikipedia.org/wiki/Rassemblement_National"
       ]
     },
     {
@@ -13863,8 +14295,7 @@
       ],
       "src": [
         "https://www.kiplinger.com/article/investing/t031-c000-s001-diary-of-a-bear-market.html",
-        "https://en.wikipedia.org/wiki/Nifty_Fifty",
-        "https://jeremysiegel.com/index.cfm?fuseaction=Article.ViewArticle"
+        "https://en.wikipedia.org/wiki/Nifty_Fifty"
       ]
     },
     {
@@ -13958,9 +14389,8 @@
         "katastrophe"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Secondary_banking_crisis_of_1973%E2%80%931975",
-        "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/1978/the-secondary-banking-crisis-and-the-bank-of-englands-support-operations.pdf",
-        "https://www.bankofengland.co.uk/quarterly-bulletin/1978/q2/the-secondary-banking-crisis-and-the-bank-of-englands-support-operations"
+        "https://www.bankofengland.co.uk/quarterly-bulletin/1978/q2/the-secondary-banking-crisis-and-the-bank-of-englands-support-operations",
+        "https://en.wikipedia.org/wiki/Secondary_banking_crisis_of_1973%E2%80%931975"
       ]
     },
     {
@@ -14580,10 +15010,8 @@
         "staat"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Zia-ul-Haq%27s_Islamisation",
-        "https://www.crisisgroup.org/asia/south-asia/pakistan/pakistan-madrasas-extremism-and-military",
         "https://www.bbc.com/news/world-south-asia-12966786",
-        "https://www.hrw.org/reports/1999/pakistan/"
+        "https://en.wikipedia.org/wiki/Zia-ul-Haq%27s_Islamisation"
       ]
     },
     {
@@ -14607,9 +15035,9 @@
         "kalterkrieg"
       ],
       "src": [
-        "https://de.wikipedia.org/wiki/Ogadenkrieg",
         "https://www.bbc.com/news/world-africa-14094632",
-        "https://www.bbc.com/news/world-africa-13351397"
+        "https://www.bbc.com/news/world-africa-13351397",
+        "https://de.wikipedia.org/wiki/Ogadenkrieg"
       ]
     },
     {
@@ -14695,7 +15123,7 @@
         "de": "Zwentendorf"
       },
       "detail": {
-        "de": "Das Kernkraftwerk Zwentendorf an der Donau ist fertig gebaut, als die Österreicher am 5. November 1978 darüber abstimmen: 50,47 Prozent sagen Nein, der Vorsprung beträgt rund 30.000 Stimmen. Bundeskanzler Kreisky hatte sein Amt mit dem Ja verbunden, bleibt aber. Im Dezember verbietet das Parlament die Nutzung der Kernkraft. 1984 besetzen Umweltschützer die Hainburger Au und verhindern ein Donaukraftwerk. Aus beiden Kämpfen gehen die Grünen hervor. Das Nein zum Atomstrom ist nach Tschernobyl Konsens aller Parteien."
+        "de": "Das Kernkraftwerk Zwentendorf an der Donau ist fertig gebaut, als die Österreicher am 5. November 1978 darüber abstimmen: 50,47 Prozent sagen Nein, den Ausschlag geben rund 30.000 Stimmen. Bundeskanzler Kreisky hatte sein Amt mit dem Ja verbunden, bleibt aber. Im Dezember verbietet das Parlament die Nutzung der Kernkraft. 1984 besetzen Umweltschützer die Hainburger Au und verhindern ein Donaukraftwerk. Aus beiden Kämpfen gehen die Grünen hervor. Das Nein zum Atomstrom ist nach Tschernobyl Konsens aller Parteien."
       },
       "tags": [
         "energie",
@@ -14705,11 +15133,7 @@
         "bewegung"
       ],
       "src": [
-        "https://de.wikipedia.org/wiki/Kernkraftwerk_Zwentendorf",
-        "https://www.bmi.gv.at/411/Alle_Volksabstimmungen_der_Zweiten_Republik/start.aspx",
-        "https://www.parlament.gv.at/verstehen/historisches/1945-1995/zwentendorf",
-        "https://www.zwentendorf.com/de/geschichte.asp",
-        "https://www.hdgoe.at/zwentendorf"
+        "https://de.wikipedia.org/wiki/Kernkraftwerk_Zwentendorf"
       ]
     },
     {
@@ -14849,8 +15273,8 @@
         "wirtschaft"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Silver_Thursday",
-        "https://priceonomics.com/how-the-hunt-brothers-cornered-the-silver-market/"
+        "https://priceonomics.com/how-the-hunt-brothers-cornered-the-silver-market/",
+        "https://en.wikipedia.org/wiki/Silver_Thursday"
       ]
     },
     {
@@ -15129,6 +15553,34 @@
       ]
     },
     {
+      "id": "burma_1988",
+      "yr": 1988,
+      "end_yr": 1990,
+      "r": "südostasien",
+      "imp": 2,
+      "short": {
+        "de": "Burma: Die Armee schießt den Volksaufstand nieder"
+      },
+      "karte": {
+        "de": "Aufstand in Burma 1988"
+      },
+      "detail": {
+        "de": "Seit dem Putsch von General Ne Win 1962 herrscht in Burma das Militär, das reiche Land verarmt. 1987 erklärt die Regierung über Nacht große Geldscheine für wertlos, im März 1988 gehen die ersten Studierenden auf die Straße, am 8. August Hunderttausende im ganzen Land. Soldaten schießen in die Menge; die Schätzungen reichen von einigen Hundert bis zu 10.000 Toten. Aung San Suu Kyi, die Tochter des Staatsgründers, wird zur Stimme des Protests und kommt 1989 in Hausarrest. Im selben Jahr benennen die Generäle das Land in Myanmar um. Bei der Wahl im Mai 1990 gewinnt Suu Kyis Partei rund 80 Prozent der Sitze, die Armee gibt die Macht nicht ab. 1991 erhält sie den Friedensnobelpreis."
+      },
+      "tags": [
+        "protest",
+        "staat",
+        "politik"
+      ],
+      "src": [
+        "https://www.nobelprize.org/prizes/peace/1991/kyi/facts/",
+        "https://www.bbc.com/news/world-asia-pacific-12992883",
+        "https://en.wikipedia.org/wiki/8888_Uprising",
+        "https://en.wikipedia.org/wiki/1990_Myanmar_general_election",
+        "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi"
+      ]
+    },
+    {
       "id": "www_1989",
       "yr": 1989,
       "end_yr": 1993,
@@ -15338,6 +15790,34 @@
       "src": [
         "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
         "https://www.nobelprize.org/prizes/physics/2024/hinton/facts/"
+      ]
+    },
+    {
+      "id": "abe_2012",
+      "yr": 2012,
+      "end_yr": 2020,
+      "r": "japan",
+      "imp": 3,
+      "short": {
+        "de": "Abe: Geldflut und eine stärkere Armee"
+      },
+      "karte": {
+        "de": "Japan unter Abe"
+      },
+      "detail": {
+        "de": "Im Dezember 2012 wird Shinzo Abe zum zweiten Mal Regierungschef und bleibt fast acht Jahre; so lange hat in Japan niemand regiert. Mit den „Abenomics“ will er das Land aus der Deflation holen: Die Notenbank kauft Staatsanleihen und Aktien in gewaltigem Umfang, der Yen fällt, die Kurse steigen, die Löhne kaum. Nach außen rüstet er gegen China. 2014 legt seine Regierung Artikel 9 der Verfassung neu aus, seit 2015 darf die Armee auch Verbündeten beistehen. Den Text der Verfassung zu ändern gelingt ihm nicht. Am 8. Juli 2022, knapp zwei Jahre nach seinem Rücktritt, erschießt ihn ein Mann, dessen Familie durch Spenden an die Vereinigungskirche verarmt war. Der Mord bringt die Verbindungen der Regierungspartei LDP zu dieser Sekte ans Licht."
+      },
+      "tags": [
+        "politik",
+        "wirtschaft"
+      ],
+      "src": [
+        "https://www.bbc.com/news/world-asia-62089486",
+        "https://www.bbc.com/news/world-asia-pacific-15219730",
+        "https://de.wikipedia.org/wiki/Shinz%C5%8D_Abe",
+        "https://en.wikipedia.org/wiki/Shinzo_Abe",
+        "https://en.wikipedia.org/wiki/Abenomics",
+        "https://en.wikipedia.org/wiki/2015_Japanese_military_legislation"
       ]
     },
     {
@@ -15676,9 +16156,9 @@
         "geopolitik"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Winter_War",
         "https://finland.fi/life-society/main-outlines-of-finnish-history/",
-        "https://www.bbc.com/news/world-europe-17288360"
+        "https://www.bbc.com/news/world-europe-17288360",
+        "https://en.wikipedia.org/wiki/Winter_War"
       ]
     },
     {
@@ -15976,9 +16456,7 @@
         "politik"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Chicago_Boys",
         "https://www.memoriachilena.gob.cl/602/w3-article-31415.html",
-        "https://www.pbs.org/wgbh/commandingheights/shared/minitext/ess_chicagoboys.html",
         "https://www.pbs.org/wgbh/commandingheights/lo/countries/cl/cl_full.html"
       ]
     },
@@ -16151,6 +16629,33 @@
       ],
       "src": [
         "https://www.senate.gov/about/powers-procedures/investigations/watergate.htm"
+      ]
+    },
+    {
+      "id": "salt_1972",
+      "yr": 1972,
+      "r": "global",
+      "imp": 3,
+      "short": {
+        "de": "SALT I und ABM-Vertrag: Erste Grenzen für Atomraketen"
+      },
+      "karte": {
+        "de": "SALT I und ABM-Vertrag"
+      },
+      "detail": {
+        "de": "Am 26. Mai 1972 unterzeichnen Nixon und Breschnew in Moskau zwei Verträge, vorbereitet in zweieinhalb Jahren Verhandlungen in Helsinki und Wien. SALT I friert die Zahl der Abschussrampen für Raketen ein, die von einem Kontinent zum anderen reichen. Der ABM-Vertrag verbietet fast jede Raketenabwehr; wer sich nicht schützen kann, so die Überlegung, wird auch nicht als Erster angreifen. Weil offen bleibt, wie viele Sprengköpfe eine Rakete trägt, wachsen die Arsenale trotzdem weiter. Immerhin reden die beiden Großmächte nun regelmäßig über ihre gefährlichsten Waffen und überprüfen einander mit Satelliten. SALT II von 1979 ratifizieren die USA nach dem sowjetischen Einmarsch in Afghanistan nicht mehr. 2002 steigt George W. Bush aus dem ABM-Vertrag aus."
+      },
+      "tags": [
+        "vertrag",
+        "kalterkrieg",
+        "geopolitik"
+      ],
+      "src": [
+        "https://history.state.gov/milestones/1969-1976/salt",
+        "https://www.armscontrol.org/factsheets/abm-treaty-glance",
+        "https://de.wikipedia.org/wiki/Strategic_Arms_Limitation_Talks",
+        "https://en.wikipedia.org/wiki/Strategic_Arms_Limitation_Talks",
+        "https://en.wikipedia.org/wiki/Anti-Ballistic_Missile_Treaty"
       ]
     },
     {
@@ -16594,6 +17099,63 @@
       ]
     },
     {
+      "id": "jemen_krieg_2014",
+      "yr": 2014,
+      "end_yr": 2022,
+      "r": "mittelost",
+      "imp": 3,
+      "short": {
+        "de": "Jemen: Krieg der Huthi gegen Saudi-Arabien"
+      },
+      "karte": {
+        "de": "Krieg im Jemen"
+      },
+      "detail": {
+        "de": "Nach den Protesten des Arabischen Frühlings gibt Jemens Präsident Ali Abdullah Saleh 2012 nach 33 Jahren die Macht ab, eine stabile Ordnung folgt nicht. Im September 2014 nehmen die Huthi, eine schiitische Bewegung aus dem Norden, die Hauptstadt Sanaa ein. Ab März 2015 bombardiert ein Bündnis unter Führung Saudi-Arabiens das Land, die USA und Großbritannien liefern Waffen. Der Iran hilft den Huthi. Bis Ende 2021 sterben nach einer Schätzung der Vereinten Nationen rund 377.000 Menschen, mehr als die Hälfte an Hunger, Krankheiten und fehlender Hilfe. Im April 2022 beginnt eine Waffenruhe, die weit über ihr vereinbartes Ende hinaus hält. Die Huthi behalten den Norden, in dem die meisten Menschen leben."
+      },
+      "tags": [
+        "krieg",
+        "geopolitik",
+        "katastrophe"
+      ],
+      "src": [
+        "https://www.bbc.com/news/world-middle-east-29319423",
+        "https://www.bbc.com/news/world-middle-east-14704852",
+        "https://www.undp.org/yemen/publications/assessing-impact-war-yemen-pathways-recovery",
+        "https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/155118/jemen/",
+        "https://de.wikipedia.org/wiki/B%C3%BCrgerkrieg_im_Jemen_seit_2014",
+        "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      ]
+    },
+    {
+      "id": "modi_2014",
+      "yr": 2014,
+      "r": "indien",
+      "imp": 3,
+      "short": {
+        "de": "Modi: Die Hindu-Nationalisten regieren Indien allein"
+      },
+      "karte": {
+        "de": "Modi regiert Indien"
+      },
+      "detail": {
+        "de": "Im Mai 2014 gewinnt die BJP unter Narendra Modi 282 von 543 Sitzen, die erste absolute Mehrheit einer Partei seit 30 Jahren. Modi, von Jugend an im hinduistischen Kampfbund RSS, regierte in Gujarat, als dort 2002 bei Pogromen mehr als 1.000 Menschen starben, die meisten Muslime; Ermittler fanden später keine Beweise gegen ihn. Er wirbt mit Straßen, Toiletten und Wachstum. 2016 erklärt er über Nacht 86 Prozent des Bargelds für ungültig. Nach der Wiederwahl 2019 hebt er die Autonomie Kaschmirs auf und erleichtert Flüchtlingen aus den Nachbarländern die Einbürgerung, nur Muslimen nicht. 2024 verliert er die absolute Mehrheit und regiert mit Partnern weiter. Indien ist inzwischen das bevölkerungsreichste Land der Welt."
+      },
+      "tags": [
+        "politik",
+        "religion",
+        "wahl"
+      ],
+      "src": [
+        "https://www.bbc.com/news/world-south-asia-12557384",
+        "https://www.bbc.com/news/world-south-asia-12641776",
+        "https://en.wikipedia.org/wiki/2014_Indian_general_election",
+        "https://en.wikipedia.org/wiki/Narendra_Modi",
+        "https://en.wikipedia.org/wiki/2002_Gujarat_riots",
+        "https://en.wikipedia.org/wiki/2016_Indian_banknote_demonetisation"
+      ]
+    },
+    {
       "id": "transformer_2017",
       "yr": 2017,
       "r": "usa",
@@ -16614,6 +17176,63 @@
       ],
       "src": [
         "https://arxiv.org/abs/1706.03762"
+      ]
+    },
+    {
+      "id": "rohingya_2017",
+      "yr": 2017,
+      "end_yr": 2021,
+      "r": "südostasien",
+      "imp": 3,
+      "short": {
+        "de": "Myanmar: Vertreibung der Rohingya, Putsch der Generäle"
+      },
+      "karte": {
+        "de": "Rohingya und Putsch"
+      },
+      "detail": {
+        "de": "Im August 2017 brennt Myanmars Armee Hunderte Dörfer der muslimischen Rohingya nieder. Mehr als 700.000 Menschen fliehen nach Bangladesch, mindestens 6.700 werden nach einer Erhebung von Ärzte ohne Grenzen im ersten Monat getötet. UN-Ermittler sehen die Absicht zum Völkermord. Friedensnobelpreisträgerin Aung San Suu Kyi, seit 2016 an der Regierung, verteidigt die Armee vor dem Internationalen Gerichtshof in Den Haag. Am 1. Februar 2021 putschen die Generäle trotzdem und sperren sie ein. Auf friedliche Proteste lassen sie schießen, seither herrscht Bürgerkrieg mit Zehntausenden Toten. Um den Jahreswechsel 2025/26 lassen sie dort wählen, wo sie noch die Kontrolle haben. Rund eine Million Rohingya leben weiter in den Lagern von Bangladesch."
+      },
+      "tags": [
+        "staat",
+        "katastrophe",
+        "krieg",
+        "migration"
+      ],
+      "src": [
+        "https://www.bbc.com/news/world-asia-41566561",
+        "https://www.bbc.com/news/world-asia-55902070",
+        "https://www.msf.org/myanmarbangladesh-msf-surveys-estimate-least-6700-rohingya-were-killed-during-attacks-myanmar",
+        "https://en.wikipedia.org/wiki/Rohingya_genocide",
+        "https://en.wikipedia.org/wiki/2021_Myanmar_coup_d%27%C3%A9tat",
+        "https://en.wikipedia.org/wiki/Myanmar_civil_war_(2021%E2%80%93present)"
+      ]
+    },
+    {
+      "id": "uiguren_2017",
+      "yr": 2017,
+      "r": "china",
+      "imp": 3,
+      "short": {
+        "de": "China sperrt eine Million Uiguren in Lager"
+      },
+      "karte": {
+        "de": "Uiguren in Lagern"
+      },
+      "detail": {
+        "de": "Nach Anschlägen uigurischer Täter, 2014 mit 31 Todesopfern im Bahnhof von Kunming, ruft Xi Jinping zum Kampf gegen den Terror in Xinjiang auf. Ab 2017 sperrt China dort mehr als eine Million Uiguren und andere Muslime ohne Urteil in Lager. Verdächtig ist, wer betet, einen Bart trägt oder Verwandte im Ausland hat; Kameras mit Gesichtserkennung und eine zentrale Datenbank erfassen fast jeden. Durch Zwangsverhütung und Sterilisation bricht die Zahl der Geburten ein. Peking leugnet die Lager zuerst und nennt sie dann Berufsschulen. 2022 sieht das UN-Menschenrechtsbüro mögliche Verbrechen gegen die Menschlichkeit, mehrere westliche Parlamente sprechen von Völkermord. Die USA verbieten fast alle Einfuhren aus der Region."
+      },
+      "tags": [
+        "staat",
+        "religion",
+        "technologie"
+      ],
+      "src": [
+        "https://www.bbc.com/news/world-asia-china-22278037",
+        "https://www.ohchr.org/en/documents/country-reports/ohchr-assessment-human-rights-concerns-xinjiang-uyghur-autonomous-region",
+        "https://en.wikipedia.org/wiki/Persecution_of_Uyghurs_in_China",
+        "https://en.wikipedia.org/wiki/2014_Kunming_attack",
+        "https://de.wikipedia.org/wiki/Umerziehungslager_in_Xinjiang"
       ]
     },
     {
@@ -16641,6 +17260,35 @@
       ]
     },
     {
+      "id": "fridays_2018",
+      "yr": 2018,
+      "end_yr": 2019,
+      "r": "eu",
+      "imp": 2,
+      "short": {
+        "de": "Schulstreik für das Klima: Fridays for Future"
+      },
+      "karte": {
+        "de": "Schulstreik fürs Klima"
+      },
+      "detail": {
+        "de": "Am 20. August 2018 setzt sich die 15-jährige Greta Thunberg mit einem Schild vor das schwedische Parlament: Schulstreik für das Klima. Binnen Monaten folgen ihr Schülerinnen und Schüler auf allen Kontinenten, jeden Freitag. Am 20. September 2019 demonstrieren weltweit mehrere Millionen Menschen, allein in Deutschland nach Angaben der Veranstalter 1,4 Millionen. Bei der Europawahl im Mai 2019 gewinnen die Grünen in Deutschland, Frankreich und anderen Ländern stark dazu. Im Dezember 2019 stellt die neue Kommissionspräsidentin Ursula von der Leyen den „Grünen Deal“ vor, mit dem die EU bis 2050 klimaneutral werden will. Dann holt die Pandemie die Bewegung von der Straße. Deutung: Die Jugendlichen setzen das Thema auf die Tagesordnung, der Schwung hält nur wenige Jahre."
+      },
+      "tags": [
+        "klima",
+        "bewegung",
+        "protest"
+      ],
+      "src": [
+        "https://www.bbc.com/news/world-europe-49918719",
+        "https://www.consilium.europa.eu/en/policies/european-green-deal/",
+        "https://de.wikipedia.org/wiki/Fridays_for_Future",
+        "https://en.wikipedia.org/wiki/September_2019_climate_strikes",
+        "https://en.wikipedia.org/wiki/Greta_Thunberg",
+        "https://en.wikipedia.org/wiki/European_Green_Deal"
+      ]
+    },
+    {
       "id": "abraham_2020",
       "yr": 2020,
       "r": "israel",
@@ -16662,6 +17310,34 @@
       "src": [
         "https://www.swp-berlin.org/publications/products/aktuell/2021A50_AnnaeherungenNahost.pdf",
         "https://www.bpb.de/themen/naher-mittlerer-osten/israel/israel-2026/571921/israels-regionale-beziehungen-im-nahen-osten/"
+      ]
+    },
+    {
+      "id": "bergkarabach_2020",
+      "yr": 2020,
+      "end_yr": 2023,
+      "r": "russland",
+      "imp": 2,
+      "short": {
+        "de": "Aserbaidschan erobert Bergkarabach"
+      },
+      "karte": {
+        "de": "Bergkarabach fällt"
+      },
+      "detail": {
+        "de": "Um das armenisch besiedelte Bergkarabach kämpfen Armenien und Aserbaidschan seit 1988; ab 1994 halten die Armenier das Gebiet und weite Teile ringsum besetzt. Im Herbst 2020 schlägt Aserbaidschan mit türkischen und israelischen Drohnen in 44 Tagen zurück, rund 7.000 Menschen sterben. Russland vermittelt und schickt fast 2.000 Friedenssoldaten. Als Aserbaidschan das Gebiet ab Dezember 2022 abriegelt und am 19. September 2023 angreift, greifen sie nicht ein. Nach einem Tag ist alles vorbei, mehr als 100.000 Armenier fliehen, fast die ganze Bevölkerung. Armenien wendet sich von Moskau ab und sucht die Nähe der EU. Im August 2025 paraphieren beide Länder im Weißen Haus einen Friedensvertrag."
+      },
+      "tags": [
+        "krieg",
+        "geopolitik"
+      ],
+      "src": [
+        "https://www.bbc.com/news/world-europe-54324772",
+        "https://www.bbc.com/news/world-europe-18270325",
+        "https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/224129/nagorny-karabach/",
+        "https://en.wikipedia.org/wiki/Second_Nagorno-Karabakh_War",
+        "https://en.wikipedia.org/wiki/2023_Azerbaijani_offensive_in_Nagorno-Karabakh",
+        "https://de.wikipedia.org/wiki/Bergkarabachkonflikt"
       ]
     },
     {
@@ -16689,6 +17365,34 @@
       ]
     },
     {
+      "id": "iran_amini_2022",
+      "yr": 2022,
+      "end_yr": 2023,
+      "r": "iran",
+      "imp": 2,
+      "short": {
+        "de": "Iran: „Frau, Leben, Freiheit“"
+      },
+      "karte": {
+        "de": "Frauenprotest im Iran"
+      },
+      "detail": {
+        "de": "Am 16. September 2022 stirbt in Teheran die 22-jährige Kurdin Mahsa Amini in der Gewalt der Sittenpolizei, die sie wegen ihres Kopftuchs festgenommen hatte. Frauen verbrennen öffentlich ihre Kopftücher und schneiden sich die Haare ab, monatelang wird in allen 31 Provinzen protestiert. Die Parole „Frau, Leben, Freiheit“ kommt aus der kurdischen Bewegung. Sicherheitskräfte töten nach Zählung von Menschenrechtlern mindestens 551 Menschen, darunter Dutzende Kinder; Zehntausende werden festgenommen, mehrere Männer hingerichtet. Die Führung bleibt an der Macht, doch in den Städten gehen viele Frauen seither ohne Kopftuch auf die Straße. Deutung: Das Regime hat die Jugend verloren, und an Reformen glaubt danach kaum noch jemand."
+      },
+      "tags": [
+        "protest",
+        "gesellschaft",
+        "religion"
+      ],
+      "src": [
+        "https://www.ohchr.org/en/press-releases/2024/03/iran-institutional-discrimination-against-women-and-girls-enabled-human",
+        "https://iranhr.net/en/articles/6200/",
+        "https://www.bbc.com/news/world-middle-east-14541327",
+        "https://de.wikipedia.org/wiki/Proteste_im_Iran_ab_September_2022",
+        "https://en.wikipedia.org/wiki/Mahsa_Amini_protests"
+      ]
+    },
+    {
       "id": "haftbefehl_putin_2023",
       "yr": 2023,
       "r": "russland",
@@ -16710,6 +17414,63 @@
       "src": [
         "https://www.icc-cpi.int/news/situation-ukraine-icc-judges-issue-arrest-warrants-against-vladimir-vladimirovich-putin-and",
         "https://www.deutschland.de/de/topic/politik/internationaler-strafgerichtshof-und-deutschland"
+      ]
+    },
+    {
+      "id": "rotes_meer_2023",
+      "yr": 2023,
+      "end_yr": 2025,
+      "r": "mittelost",
+      "imp": 2,
+      "short": {
+        "de": "Huthi beschießen Schiffe im Roten Meer"
+      },
+      "karte": {
+        "de": "Rotes Meer unter Feuer"
+      },
+      "detail": {
+        "de": "Am 19. November 2023 landen Huthi-Kämpfer mit einem Hubschrauber auf dem Autotransporter Galaxy Leader und entführen ihn in den Jemen. Sie wollen Schiffe angreifen, bis Israel den Krieg in Gaza beendet. Bis Ende 2024 beschießen sie rund 100 Handelsschiffe mit Raketen und Drohnen, zwei sinken. Die großen Reedereien fahren um das Kap der Guten Hoffnung, was zehn bis vierzehn Tage länger dauert. Ägypten entgehen 2024 am Suezkanal rund sieben Milliarden Dollar, 60 Prozent der Einnahmen. Die USA und Großbritannien bombardieren ab Jänner 2024 Stellungen im Jemen. Im Mai 2025 vermittelt Oman eine Waffenruhe zwischen den USA und den Huthi, im Juli versenken diese zwei weitere Frachter. Deutung: Eine Miliz mit billigen Drohnen kann eine der wichtigsten Handelsstraßen der Welt sperren."
+      },
+      "tags": [
+        "krieg",
+        "wirtschaft",
+        "nahostkonflikt"
+      ],
+      "src": [
+        "https://www.bbc.com/news/world-middle-east-67614911",
+        "https://unctad.org/news/suez-and-panama-canal-disruptions-threaten-global-trade-and-development",
+        "https://en.wikipedia.org/wiki/Red_Sea_crisis",
+        "https://en.wikipedia.org/wiki/Houthi_attacks_on_commercial_vessels",
+        "https://en.wikipedia.org/wiki/Suez_Canal",
+        "https://de.wikipedia.org/wiki/Galaxy_Leader"
+      ]
+    },
+    {
+      "id": "libanon_2024",
+      "yr": 2023,
+      "end_yr": 2024,
+      "r": "mittelost",
+      "imp": 3,
+      "short": {
+        "de": "Israel zerschlägt die Führung der Hisbollah"
+      },
+      "karte": {
+        "de": "Krieg im Libanon 2024"
+      },
+      "detail": {
+        "de": "Einen Tag nach dem Überfall der Hamas eröffnet die Hisbollah am 8. Oktober 2023 das Feuer auf Israels Norden, auf beiden Seiten der Grenze fliehen Zehntausende. Im September 2024 schlägt Israel zurück: Am 17. und 18. September explodieren Tausende Pager und Funkgeräte, die der Geheimdienst präpariert hat, am 27. September tötet ein Luftangriff auf Beirut Parteichef Hassan Nasrallah. Dann rücken Truppen in den Südlibanon ein. Im Libanon sterben fast 4.000 Menschen, mehr als eine Million verlassen ihre Häuser. Am 27. November tritt eine Waffenruhe in Kraft. Die Hisbollah, jahrzehntelang die stärkste Miliz der Region, hat ihre Führung verloren und kann ihren Verbündeten nicht mehr helfen. Elf Tage später fällt in Syrien Assad."
+      },
+      "tags": [
+        "krieg",
+        "nahostkonflikt"
+      ],
+      "src": [
+        "https://www.bbc.com/news/world-middle-east-14647308",
+        "https://www.bbc.com/news/articles/cz04m913m49o",
+        "https://en.wikipedia.org/wiki/2024_Israeli_invasion_of_Lebanon",
+        "https://en.wikipedia.org/wiki/Israel%E2%80%93Hezbollah_conflict_(2023%E2%80%93present)",
+        "https://en.wikipedia.org/wiki/2024_Lebanon_electronic_device_attacks",
+        "https://en.wikipedia.org/wiki/2024_Israel%E2%80%93Lebanon_ceasefire_agreement"
       ]
     },
     {
@@ -16752,7 +17513,7 @@
         "de": "Eisenbahnmanie"
       },
       "detail": {
-        "de": "Jede Bahnlinie braucht in London ein eigenes Gesetz; allein 1846 beschließt das Parlament 272. Aktien gibt es gegen eine kleine Anzahlung, der Rest wird später fällig. Auch Pfarrer, Witwen und die Schwestern Brontë sind dabei. Im Herbst 1845 hebt die Bank von England die Zinsen an, die Kurse kippen, und die Aktionäre müssen trotzdem nachzahlen. Vom Sommer 1845 bis Ende 1849 verlieren Bahnaktien 64 Prozent. Rund ein Drittel der genehmigten Strecken wird nie gebaut, die anderen bilden bis heute das Rückgrat des britischen Netzes. Deutung: Wie bei der Glasfaser um 2000 war das Geld der Anleger weg und die Leitung lag im Boden."
+        "de": "Jede Bahnlinie braucht in London ein eigenes Gesetz; allein 1846 beschließt das Parlament mehr als 260. Aktien gibt es gegen eine kleine Anzahlung, der Rest wird später fällig. Auch Pfarrer, Witwen und die Schwestern Brontë sind dabei. Im Herbst 1845 hebt die Bank von England die Zinsen an, die Kurse kippen, und die Aktionäre müssen trotzdem nachzahlen. Vom Sommer 1845 bis Ende 1849 verlieren Bahnaktien 64 Prozent. Rund ein Drittel der genehmigten Strecken wird nie gebaut, die anderen bilden bis heute das Rückgrat des britischen Netzes. Deutung: Wie bei der Glasfaser um 2000 war das Geld der Anleger weg und die Leitung lag im Boden."
       },
       "tags": [
         "wirtschaft",
@@ -16762,10 +17523,7 @@
       ],
       "src": [
         "https://www-users.cse.umn.edu/~odlyzko/doc/mania06.pdf",
-        "https://en.wikipedia.org/wiki/Railway_Mania",
-        "https://cepr.org/voxeu/columns/british-railway-mania-1840s",
-        "https://www.dtc.umn.edu/~odlyzko/doc/mania06.pdf",
-        "http://www.dtc.umn.edu/~odlyzko/doc/mania02.pdf"
+        "https://en.wikipedia.org/wiki/Railway_Mania"
       ]
     },
     {
@@ -16791,8 +17549,7 @@
       "src": [
         "https://www.dhm.de/lemo/biografie/karl-marx",
         "https://www.britannica.com/topic/The-Communist-Manifesto",
-        "https://de.wikipedia.org/wiki/Manifest_der_Kommunistischen_Partei",
-        "https://www.dhm.de/lemo/bestand/objekt/manifest-der-kommunistischen-partei-1848.html"
+        "https://de.wikipedia.org/wiki/Manifest_der_Kommunistischen_Partei"
       ]
     },
     {
@@ -16818,8 +17575,7 @@
       "src": [
         "https://www.geschichtewiki.wien.gv.at/Revolution_1848",
         "https://www.dhm.de/lemo/kapitel/vormaerz-und-revolution/revolution-1848",
-        "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848",
-        "https://de.wikipedia.org/wiki/Ungarischer_Unabh%C3%A4ngigkeitskrieg"
+        "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848"
       ]
     },
     {
@@ -16871,8 +17627,7 @@
       "src": [
         "https://www.nobelprize.org/prizes/peace/1901/dunant/facts/",
         "https://www.nobelprize.org/prizes/peace/1901/dunant/biographical/",
-        "https://en.wikipedia.org/wiki/Battle_of_Solferino",
-        "https://www.icrc.org/en/doc/resources/documents/misc/57jnvr.htm"
+        "https://en.wikipedia.org/wiki/Battle_of_Solferino"
       ]
     },
     {
@@ -16899,9 +17654,7 @@
       "src": [
         "https://www.bpb.de/shop/zeitschriften/izpb/das-19-jahrhundert-315/142117/1850-bis-1880/",
         "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000006",
-        "https://de.wikipedia.org/wiki/Schlacht_bei_K%C3%B6niggr%C3%A4tz",
-        "https://www.geschichtewiki.wien.gv.at/Ausgleich_mit_Ungarn",
-        "https://www.parlament.gv.at/verstehen/historisches/1848-1918/ausgleich"
+        "https://de.wikipedia.org/wiki/Schlacht_bei_K%C3%B6niggr%C3%A4tz"
       ]
     },
     {
@@ -17249,7 +18002,6 @@
       ],
       "src": [
         "https://www.bpb.de/shop/zeitschriften/izpb/europa-zwischen-kolonialismus-und-dekolonisierung-338/280652/die-epoche-des-hochimperialismus/",
-        "https://en.wikipedia.org/wiki/Agadir_Crisis",
         "https://en.wikipedia.org/wiki/Rif_War"
       ]
     },
@@ -17346,9 +18098,9 @@
         "kolonialismus"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/French_conquest_of_Algeria",
         "https://www.britannica.com/place/Algeria/Colonial-rule",
         "https://www.bpb.de/shop/zeitschriften/izpb/europa-zwischen-kolonialismus-und-dekolonisierung-338/280652/die-epoche-des-hochimperialismus/",
+        "https://en.wikipedia.org/wiki/French_conquest_of_Algeria",
         "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_d%27Alger_(1830)"
       ]
     },
@@ -17375,9 +18127,7 @@
       ],
       "src": [
         "https://www.nam.ac.uk/explore/first-china-war-1839-1842",
-        "https://www.bpb.de/shop/zeitschriften/izpb/china-337/275525/geschichte-kulturelle-tradition-ideologie/",
-        "https://en.wikipedia.org/wiki/Treaty_of_Nanking",
-        "https://www.nationalarchives.gov.uk/education/resources/hong-kong-and-the-opium-wars/"
+        "https://www.bpb.de/shop/zeitschriften/izpb/china-337/275525/geschichte-kulturelle-tradition-ideologie/"
       ]
     },
     {
@@ -17650,12 +18400,8 @@
         "geopolitik"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Anglo-Egyptian_War",
-        "https://en.wikipedia.org/wiki/Urabi_revolt",
-        "https://www.britishbattles.com/egypt-1882/battle-of-tel-el-kebir/",
-        "https://www.nam.ac.uk/explore/egypt-1882",
-        "https://www.nam.ac.uk/explore/battle-tel-el-kebir",
-        "https://www.bbc.com/news/world-africa-13315719"
+        "https://www.bbc.com/news/world-africa-13315719",
+        "https://en.wikipedia.org/wiki/Anglo-Egyptian_War"
       ]
     },
     {
@@ -17854,8 +18600,8 @@
       ],
       "src": [
         "https://www.britannica.com/event/First-Sino-Japanese-War-1894-1895",
-        "https://en.wikipedia.org/wiki/Treaty_of_Shimonoseki",
         "https://visualizingcultures.mit.edu/throwing_off_asia_02/toa_essay01.html",
+        "https://en.wikipedia.org/wiki/Treaty_of_Shimonoseki",
         "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
       ]
     },
@@ -17951,12 +18697,10 @@
         "kolonialismus"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Convention_for_the_Extension_of_Hong_Kong_Territory",
-        "https://en.wikipedia.org/wiki/Kiautschou_Bay_Leased_Territory",
         "https://www.bbc.com/news/world-asia-china-40426827",
+        "https://www.bbc.com/news/world-asia-pacific-16526765",
         "https://www.dhm.de/archiv/ausstellungen/tsingtau/tsingtau.html",
-        "https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/kiautschou.html",
-        "https://www.bbc.com/news/world-asia-pacific-16526765"
+        "https://en.wikipedia.org/wiki/Convention_for_the_Extension_of_Hong_Kong_Territory"
       ]
     },
     {
@@ -18031,7 +18775,6 @@
         "wirtschaft"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/White_Highlands",
         "https://www.britannica.com/place/Kenya/The-East-Africa-Protectorate",
         "https://en.wikipedia.org/wiki/Uganda_Railway"
       ]
@@ -18086,8 +18829,7 @@
       "src": [
         "https://www.dekoder.org/de/gnose/russisch-japanischer-krieg/",
         "https://www.nobelprize.org/prizes/peace/1906/roosevelt/facts/",
-        "https://en.wikipedia.org/wiki/Russo-Japanese_War",
-        "https://avalon.law.yale.edu/19th_century/trparti.asp"
+        "https://en.wikipedia.org/wiki/Russo-Japanese_War"
       ]
     },
     {
@@ -18137,9 +18879,7 @@
         "kolonialismus"
       ],
       "src": [
-        "https://www.sahistory.org.za/people/mohandas-karamchand-gandhi",
-        "https://en.wikipedia.org/wiki/Satyagraha",
-        "https://www.sahistory.org.za/dated-event/gandhi-launches-first-satyagraha-campaign"
+        "https://www.sahistory.org.za/people/mohandas-karamchand-gandhi"
       ]
     },
     {
@@ -18190,8 +18930,7 @@
       "src": [
         "https://www.bpb.de/themen/asien/china/508602/china-vom-sturz-der-qing-dynastie-bis-zur-gegenwart/",
         "https://www.bpb.de/themen/asien/china/44251/politische-geschichte-chinas-1900-1949/",
-        "https://en.wikipedia.org/wiki/1911_Revolution",
-        "https://www.bbc.com/news/world-asia-pacific-13017882"
+        "https://en.wikipedia.org/wiki/1911_Revolution"
       ]
     },
     {
@@ -18314,8 +19053,7 @@
         "https://www.britannica.com/event/Monroe-Doctrine",
         "https://www.chathamhouse.org/2025/12/trump-corollary-us-security-strategy-brings-new-focus-latin-america-it-disordered-plan",
         "https://avalon.law.yale.edu/19th_century/monroe.asp",
-        "https://de.wikipedia.org/wiki/Monroe-Doktrin",
-        "https://en.wikipedia.org/wiki/Monroe_Doctrine"
+        "https://de.wikipedia.org/wiki/Monroe-Doktrin"
       ]
     },
     {
@@ -18367,8 +19105,7 @@
         "https://www.bpb.de/shop/zeitschriften/izpb/usa-geschichte-wirtschaft-gesellschaft-268/181023/von-den-kolonien-zur-geeinten-nation/",
         "https://www.battlefields.org/learn/articles/civil-war-casualties",
         "https://www.bpb.de/shop/zeitschriften/izpb/das-19-jahrhundert-315/142117/1850-bis-1880/",
-        "https://en.wikipedia.org/wiki/American_Civil_War",
-        "https://en.wikipedia.org/wiki/United_States_Colored_Troops"
+        "https://en.wikipedia.org/wiki/American_Civil_War"
       ]
     },
     {
@@ -18443,11 +19180,9 @@
         "konzern"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Porfiriato",
         "https://www.britannica.com/biography/Porfirio-Diaz",
-        "https://en.wikipedia.org/wiki/Porfirio_D%C3%ADaz",
-        "http://countrystudies.us/mexico/22.htm",
-        "http://countrystudies.us/mexico/23.htm"
+        "http://countrystudies.us/mexico/23.htm",
+        "https://en.wikipedia.org/wiki/Porfirio_D%C3%ADaz"
       ]
     },
     {
@@ -18498,8 +19233,7 @@
       "src": [
         "https://www.britannica.com/event/War-of-the-Pacific",
         "https://www.icj-cij.org/case/153",
-        "https://en.wikipedia.org/wiki/War_of_the_Pacific",
-        "https://www.memoriachilena.gob.cl/602/w3-article-3463.html"
+        "https://en.wikipedia.org/wiki/War_of_the_Pacific"
       ]
     },
     {
@@ -18572,9 +19306,7 @@
         "politik"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Lei_%C3%81urea",
         "https://www.slavevoyages.org/",
-        "https://pt.wikipedia.org/wiki/Lei_%C3%81urea",
         "https://en.wikipedia.org/wiki/Slavery_in_Brazil"
       ]
     },
@@ -18600,9 +19332,7 @@
       ],
       "src": [
         "https://www.nber.org/papers/w13403",
-        "https://en.wikipedia.org/wiki/Baring_crisis",
-        "https://en.wikipedia.org/wiki/Panic_of_1890",
-        "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2016/the-1890-baring-crisis.pdf"
+        "https://en.wikipedia.org/wiki/Baring_crisis"
       ]
     },
     {
@@ -18699,9 +19429,7 @@
       ],
       "src": [
         "https://www.britannica.com/topic/United-Fruit-Company",
-        "https://en.wikipedia.org/wiki/Banana_Massacre",
-        "https://en.wikipedia.org/wiki/Banana_republic",
-        "https://en.wikipedia.org/wiki/United_Fruit_Company"
+        "https://en.wikipedia.org/wiki/Banana_republic"
       ]
     },
     {
@@ -18748,10 +19476,7 @@
         "wirtschaft"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Venezuelan_crisis_of_1902%E2%80%931903",
-        "https://en.wikipedia.org/wiki/Drago_Doctrine",
-        "https://legal.un.org/riaa/cases/vol_IX/99-110.pdf",
-        "https://www.dipublico.org/3540/doctrina-drago/"
+        "https://legal.un.org/riaa/cases/vol_IX/99-110.pdf"
       ]
     },
     {
@@ -18767,7 +19492,7 @@
         "de": "Panamakanal"
       },
       "detail": {
-        "de": "Als Kolumbiens Senat im August 1903 einen Kanalvertrag mit den USA ablehnt, erklärt sich die Provinz Panama im November für unabhängig; ein US-Kriegsschiff verhindert, dass Bogotá Truppen schickt. Zwei Wochen später bekommt Washington einen zehn Meilen breiten Streifen auf unbegrenzte Zeit. Beim Bau sterben rund 5.600 Arbeiter, die meisten schwarze Karibier; Jahre zuvor waren unter einer französischen Gesellschaft schon rund 20.000 umgekommen. Am 15. August 1914 fährt das erste Schiff durch. 1999 geht der Kanal an Panama über. Anfang 2025 kündigt Trump an, ihn zurückzuholen."
+        "de": "Als Kolumbiens Senat im August 1903 einen Kanalvertrag mit den USA ablehnt, erklärt sich die Provinz Panama im November für unabhängig; ein US-Kriegsschiff verhindert, dass Bogotá Truppen schickt. Zwei Wochen später bekommt Washington einen zehn Meilen breiten Streifen auf unbegrenzte Zeit. Beim Bau sterben rund 5.600 Arbeiter, die meisten schwarze Karibier; Jahre zuvor waren unter einer französischen Gesellschaft schon rund 22.000 umgekommen. Am 15. August 1914 fährt das erste Schiff durch. 1999 geht der Kanal an Panama über. Anfang 2025 kündigt Trump an, ihn zurückzuholen."
       },
       "tags": [
         "geopolitik",
@@ -18815,7 +19540,7 @@
         "de": "Beben San Francisco"
       },
       "detail": {
-        "de": "Am 18. April 1906 bebt in San Francisco frühmorgens die Erde, danach brennt die Stadt drei Tage lang. Rund 3.000 Menschen sterben, mehr als die Hälfte der 400.000 Einwohner verliert ihr Dach. Versichert waren viele Häuser gegen Feuer, oft bei britischen Gesellschaften. Weil Zahlungen zwischen den Ländern in Gold erfolgen, fließen im Sommer und Herbst große Mengen aus London nach Kalifornien. Die Bank von England schützt ihren Vorrat: Sie hebt den Leitzins bis Oktober auf sechs Prozent und erschwert Kredite an amerikanische Firmen. In New York wird das Geld knapp."
+        "de": "Am 18. April 1906 bebt in San Francisco frühmorgens die Erde, danach brennt die Stadt drei Tage lang. Rund 3.000 Menschen sterben, mehr als die Hälfte der rund 410.000 Einwohner verliert ihr Dach. Versichert waren viele Häuser gegen Feuer, oft bei britischen Gesellschaften. Weil Zahlungen zwischen den Ländern in Gold erfolgen, fließen im Sommer und Herbst große Mengen aus London nach Kalifornien. Die Bank von England schützt ihren Vorrat: Sie hebt den Leitzins bis Oktober auf sechs Prozent und erschwert Kredite an amerikanische Firmen. In New York wird das Geld knapp."
       },
       "tags": [
         "katastrophe",
@@ -19048,8 +19773,7 @@
         "https://www.dekoder.org/de/gnose/die-reformen-alexanders-ii/",
         "https://www.bpb.de/themen/europa/russland/47916/gesellschaftliche-spannungen-und-sturz-des-zaren/",
         "https://www.dekoder.org/de/gnose/leibeigenschaft/",
-        "https://en.wikipedia.org/wiki/Emancipation_reform_of_1861",
-        "https://www.dekoder.org/de/gnose/leibeigenschaft-abschaffung-alexander-ii"
+        "https://en.wikipedia.org/wiki/Emancipation_reform_of_1861"
       ]
     },
     {
@@ -19249,9 +19973,9 @@
         "kolonialismus"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Anglo-Kuwaiti_Agreement_of_1899",
         "https://www.britannica.com/place/Kuwait/Early-settlers",
-        "https://www.bbc.com/news/world-middle-east-14647211"
+        "https://www.bbc.com/news/world-middle-east-14647211",
+        "https://en.wikipedia.org/wiki/Anglo-Kuwaiti_Agreement_of_1899"
       ]
     },
     {
@@ -19302,10 +20026,8 @@
       ],
       "src": [
         "https://www.britannica.com/biography/Ibn-Saud",
-        "https://en.wikipedia.org/wiki/Battle_of_Riyadh_(1902)",
-        "https://en.wikipedia.org/wiki/Ibn_Saud",
         "https://www.bbc.com/news/world-middle-east-14703523",
-        "https://en.wikipedia.org/wiki/Diriyah_Agreement"
+        "https://en.wikipedia.org/wiki/Ibn_Saud"
       ]
     },
     {
@@ -19379,8 +20101,7 @@
       "src": [
         "https://www.bpb.de/themen/europa/russland/47916/gesellschaftliche-spannungen-und-sturz-des-zaren/",
         "https://www.dekoder.org/de/gnose/blutsonntag-1905/",
-        "https://en.wikipedia.org/wiki/Bloody_Sunday_(1905)",
-        "https://www.dekoder.org/de/gnose/revolution-1905"
+        "https://en.wikipedia.org/wiki/Bloody_Sunday_(1905)"
       ]
     },
     {
@@ -19456,9 +20177,8 @@
       "src": [
         "https://www.proni.gov.uk/ulster-covenant-signatures",
         "https://www.bbc.co.uk/history/british/easterrising/",
-        "https://en.wikipedia.org/wiki/Ulster_Covenant",
         "https://en.wikipedia.org/wiki/Easter_Rising",
-        "https://www.nidirect.gov.uk/articles/about-ulster-covenant"
+        "https://en.wikipedia.org/wiki/Ulster_Covenant"
       ]
     },
     {
@@ -19484,8 +20204,7 @@
       "src": [
         "https://www.dekoder.org/de/gnose/polnisch-sowjetischer-krieg/",
         "https://www.britannica.com/event/Russo-Polish-War-1919-1920",
-        "https://en.wikipedia.org/wiki/National_Independence_Day_(Poland)",
-        "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/279840/vor-100-jahren-polen-erlangt-die-unabhaengigkeit/"
+        "https://en.wikipedia.org/wiki/National_Independence_Day_(Poland)"
       ]
     },
     {
@@ -19605,8 +20324,6 @@
       ],
       "src": [
         "https://www.thecanadianencyclopedia.ca/en/article/alexander-graham-bell",
-        "https://en.wikipedia.org/wiki/Bell_System",
-        "https://en.wikipedia.org/wiki/Bell_Labs",
         "https://en.wikipedia.org/wiki/Alexander_Graham_Bell"
       ]
     },
@@ -19630,9 +20347,9 @@
       ],
       "src": [
         "https://www.nobelprize.org/prizes/medicine/1905/koch/facts/",
+        "https://www.geschichtewiki.wien.gv.at/Ignaz_Philipp_Semmelweis",
         "https://en.wikipedia.org/wiki/Robert_Koch",
-        "https://en.wikipedia.org/wiki/Ignaz_Semmelweis",
-        "https://www.geschichtewiki.wien.gv.at/Ignaz_Philipp_Semmelweis"
+        "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
       ]
     },
     {
@@ -19657,7 +20374,6 @@
       ],
       "src": [
         "https://ethw.org/Milestones:Pearl_Street_Station,_1882",
-        "https://en.wikipedia.org/wiki/War_of_the_currents",
         "https://en.wikipedia.org/wiki/Pearl_Street_Station"
       ]
     },
@@ -19683,9 +20399,8 @@
       ],
       "src": [
         "https://eugenicsarchive.ca/",
-        "https://en.wikipedia.org/wiki/Eugenics",
-        "https://en.wikipedia.org/wiki/Law_for_the_Prevention_of_Hereditarily_Diseased_Offspring",
-        "https://encyclopedia.ushmm.org/content/en/article/the-biological-state-nazi-racial-hygiene-1933-1939"
+        "https://encyclopedia.ushmm.org/content/en/article/the-biological-state-nazi-racial-hygiene-1933-1939",
+        "https://en.wikipedia.org/wiki/Eugenics"
       ]
     },
     {
@@ -19760,9 +20475,6 @@
       "src": [
         "https://nzhistory.govt.nz/politics/womens-suffrage",
         "https://en.wikipedia.org/wiki/Women%27s_suffrage",
-        "https://nzhistory.govt.nz/politics/womens-suffrage/about-the-suffrage-petition",
-        "https://nzhistory.govt.nz/politics/womens-suffrage/petition",
-        "https://natlib.govt.nz/he-tohu/about/womens-suffrage-petition",
         "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand"
       ]
     },
@@ -19881,8 +20593,7 @@
         "gesundheit"
       ],
       "src": [
-        "https://www.unodc.org/unodc/en/frontpage/the-1912-hague-international-opium-convention.html",
-        "https://en.wikipedia.org/wiki/International_Opium_Convention"
+        "https://www.unodc.org/unodc/en/frontpage/the-1912-hague-international-opium-convention.html"
       ]
     },
     {
@@ -19909,8 +20620,7 @@
       "src": [
         "https://ourworldindata.org/how-many-people-does-synthetic-fertilizer-feed",
         "https://www.nobelprize.org/prizes/chemistry/1918/haber/facts/",
-        "https://en.wikipedia.org/wiki/Fritz_Haber",
-        "https://www.basf.com/global/en/who-we-are/history/chronology/1902-1924"
+        "https://en.wikipedia.org/wiki/Fritz_Haber"
       ]
     },
     {
@@ -20009,8 +20719,8 @@
         "geopolitik"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Treaty_of_Amritsar_(1846)",
         "https://www.britannica.com/place/Kashmir-region-Indian-subcontinent",
+        "https://en.wikipedia.org/wiki/Treaty_of_Amritsar_(1846)",
         "https://en.wikipedia.org/wiki/1931_Kashmir_agitation"
       ]
     },
@@ -20036,9 +20746,7 @@
       ],
       "src": [
         "https://www.geschichtewiki.wien.gv.at/Georg_Sch%C3%B6nerer",
-        "https://www.britannica.com/biography/Georg-Ritter-von-Schonerer",
-        "https://de.wikipedia.org/wiki/Linzer_Programm_(Deutschnationale)",
-        "https://www.geschichtewiki.wien.gv.at/Georg_von_Sch%C3%B6nerer"
+        "https://www.britannica.com/biography/Georg-Ritter-von-Schonerer"
       ]
     },
     {
@@ -20062,10 +20770,9 @@
         "staat"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/February_Manifesto",
-        "https://en.wikipedia.org/wiki/Russification_of_Finland",
         "https://finland.fi/life-society/main-outlines-of-finnish-history/",
-        "https://www.bbc.com/news/world-europe-17288360"
+        "https://www.bbc.com/news/world-europe-17288360",
+        "https://en.wikipedia.org/wiki/February_Manifesto"
       ]
     },
     {
@@ -20146,6 +20853,15 @@
       "src": [
         "https://sgadaria.expressions.syr.edu/wp-content/uploads/2012/03/Iraq-article_Gershkoff_Kushner.pdf"
       ]
+    },
+    {
+      "source": "9_11",
+      "target": "uiguren_2017",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach den Anschlägen von 2001 erklärte Peking den Widerstand der Uiguren zu einem Teil des weltweiten Terrors. Mit dieser Begründung rechtfertigt es bis heute die Lager."
+      },
+      "certainty": "plausibel"
     },
     {
       "source": "irak_2003",
@@ -20503,6 +21219,15 @@
       "certainty": "plausibel"
     },
     {
+      "source": "taiwan_blockade_2022",
+      "target": "takaichi_2025",
+      "type": "direkt",
+      "why": {
+        "de": "2022 fielen bei Chinas Manövern Raketen in Japans Wirtschaftszone. Seither gilt in Tokio ein Krieg um Taiwan als Gefahr für das eigene Land."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "taiwan_wahl_2024",
       "target": "trump_xi_2026",
       "type": "indirekt",
@@ -20584,6 +21309,33 @@
       "certainty": "plausibel"
     },
     {
+      "source": "jemen_krieg_2014",
+      "target": "saudi_iran_china",
+      "type": "direkt",
+      "why": {
+        "de": "Acht Jahre Krieg hatten Saudi-Arabien viel gekostet und die Huthi nicht besiegt; ihre Drohnen und Raketen trafen Ölanlagen und Flughäfen. Riad suchte einen Ausweg, und der führte über Teheran."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "jemen_krieg_2014",
+      "target": "rotes_meer_2023",
+      "type": "direkt",
+      "why": {
+        "de": "Im Krieg gegen Saudi-Arabien hatten die Huthi mit iranischer Hilfe gelernt, Raketen und Drohnen einzusetzen, und sie hielten die Küste am Roten Meer. Beides richteten sie nun gegen den Welthandel."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "jemen_krieg_2014",
+      "target": "jemen_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Die Waffenruhe von 2022 war nie ein Frieden. Die Huthi behielten den Norden und ihre Raketen, und über einen Friedensvertrag wurde vier Jahre lang nur geredet."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "inflation_2022",
       "target": "fpoe_2024",
       "type": "beschleunigt",
@@ -20625,6 +21377,15 @@
       "type": "indirekt",
       "why": {
         "de": "Nach Fukushima beschloss Deutschland, seine Kernkraftwerke bis 2022 abzuschalten. Gas sollte die Lücke überbrücken, und das billigste kam aus Russland."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "fukushima_2011",
+      "target": "abe_2012",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Umgang mit der Katastrophe kostete die regierende Demokratische Partei viel Ansehen. Im Dezember 2012 kam die LDP mit Abe zurück an die Macht."
       },
       "certainty": "plausibel"
     },
@@ -20746,6 +21507,15 @@
       "certainty": "plausibel"
     },
     {
+      "source": "zeitenwende_2022",
+      "target": "deutschland_2025",
+      "type": "direkt",
+      "why": {
+        "de": "Die 100 Milliarden Euro von 2022 waren bald verplant. Eine dauerhaft stärkere Armee ließ sich mit der Schuldenbremse nicht bezahlen, deshalb änderte der Bundestag das Grundgesetz."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "trump_2024",
       "target": "europa_ruestung",
       "type": "beschleunigt",
@@ -20762,6 +21532,15 @@
         "de": "Bei der Europawahl 2024 kam Péter Magyars neue Partei Tisza aus dem Stand auf fast 30 Prozent. Orbán hatte damit zum ersten Mal seit Langem einen Gegner, der ihn schlagen konnte."
       },
       "certainty": "belegt"
+    },
+    {
+      "source": "eu_wahl_2024",
+      "target": "frankreich_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach der Europawahl löste Macron das Parlament auf. Seither fehlt jeder Regierung eine Mehrheit, und auf das teure Leben findet keine eine Antwort."
+      },
+      "certainty": "plausibel"
     },
     {
       "source": "fpoe_2024",
@@ -21123,6 +21902,15 @@
       "type": "direkt",
       "why": {
         "de": "Die BJP hatte die Bombe im Wahlprogramm. Acht Wochen nach Amtsantritt ließ Regierungschef Vajpayee testen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "bjp_aufstieg_1996",
+      "target": "modi_2014",
+      "type": "direkt",
+      "why": {
+        "de": "1996 wurde die BJP erstmals stärkste Partei, brauchte aber Verbündete zum Regieren. Unter Modi gewann sie auch ärmere Hindus und kam ohne sie aus."
       },
       "certainty": "belegt"
     },
@@ -21648,6 +22436,15 @@
       "certainty": "plausibel"
     },
     {
+      "source": "inf_vertrag_1987",
+      "target": "new_start_ende_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "2019 war schon der INF-Vertrag gefallen. Danach blieb von der Rüstungskontrolle zwischen Washington und Moskau nur noch New START übrig."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "gorbatschow_1985",
       "target": "inf_vertrag_1987",
       "type": "direkt",
@@ -22014,6 +22811,15 @@
       "certainty": "belegt"
     },
     {
+      "source": "hisbollah_gruendung_1982",
+      "target": "libanon_2024",
+      "type": "direkt",
+      "why": {
+        "de": "Der Iran hatte die Hisbollah seit 1982 zu seiner stärksten Waffe gegen Israel aufgebaut. 2024 traf Israel ihre Kommandeure, Raketen und Verbindungen auf einmal."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "israel_libanon_1982",
       "target": "erste_intifada_1987",
       "type": "indirekt",
@@ -22365,6 +23171,24 @@
       "certainty": "plausibel"
     },
     {
+      "source": "people_power_1986",
+      "target": "burma_1988",
+      "type": "indirekt",
+      "why": {
+        "de": "1986 hatte Manila gezeigt, dass Menschen auf der Straße einen Diktator stürzen können, 1987 folgte Seoul. In Burma schoss die Armee."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "people_power_1986",
+      "target": "duterte_2016",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Demokratie von 1986 brachte die alten Familien zurück an die Macht, Armut und Verbrechen blieben. Duterte gewann mit der Wut darüber und dem Versprechen einer harten Hand."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "caracazo_1989",
       "target": "chavez_putschversuch_1992",
       "type": "direkt",
@@ -22505,6 +23329,15 @@
       "type": "indirekt",
       "why": {
         "de": "Nach Mubaraks Sturz gewann 2012 der Islamist Mursi die erste freie Präsidentenwahl. Ein Jahr später demonstrierten Millionen gegen ihn, und die Armee nahm das zum Anlass, die Macht zurückzuholen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "arabischer_fruehling",
+      "target": "jemen_krieg_2014",
+      "type": "direkt",
+      "why": {
+        "de": "Die Proteste von 2011 zwangen Präsident Saleh aus dem Amt. In das Machtvakuum danach stießen die Huthi, zeitweise im Bund mit Salehs eigenen Truppen."
       },
       "certainty": "belegt"
     },
@@ -22950,18 +23783,6 @@
       "certainty": "belegt"
     },
     {
-      "source": "telecommunications_act_1996",
-      "target": "facebook_2004",
-      "type": "indirekt",
-      "why": {
-        "de": "Ein Abschnitt des Gesetzes nimmt Plattformen die Haftung für das ab, was ihre Nutzer schreiben. Ohne ihn hätte Facebook jeden Beitrag vorab prüfen oder mit Klagen rechnen müssen."
-      },
-      "certainty": "plausibel",
-      "src": [
-        "https://www.eff.org/issues/cda230"
-      ]
-    },
-    {
       "source": "telekom_boom_1996",
       "target": "telekom_bust_2002",
       "type": "direkt",
@@ -23192,6 +24013,15 @@
       "type": "beschleunigt",
       "why": {
         "de": "Billiges Geld suchte nach dem nächsten Thema der Energiewende. Die Kurse der Wasserstofffirmen vervielfachten sich, obwohl kaum eine Gewinn machte."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "fridays_2018",
+      "target": "wasserstoff_hype_2020",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach den Protesten und den grünen Wahlerfolgen von 2019 versprach die EU, bis 2050 klimaneutral zu werden. Wasserstoff sollte dort helfen, wo Strom nicht reicht, und Anleger stürzten sich darauf."
       },
       "certainty": "plausibel"
     },
@@ -23856,6 +24686,15 @@
       "certainty": "belegt"
     },
     {
+      "source": "euromaidan_2013",
+      "target": "eu_beitritt_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "2013 gingen Hunderttausende in Kiew auf die Straße, weil ihr Präsident das Abkommen mit der EU platzen ließ. Der Beitritt ist das Ziel, für das der Maidan stand."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "krim_2014",
       "target": "donbas_krieg_2014",
       "type": "direkt",
@@ -24186,6 +25025,15 @@
       "certainty": "plausibel"
     },
     {
+      "source": "oval_office_2025",
+      "target": "deutschland_2025",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Der Eklat in Washington fiel fünf Tage nach der Wahl. Merz begründete seine Kehrtwende bei den Schulden damit, dass Europa sich selbst schützen müsse."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "trump_2024",
       "target": "alaska_2025",
       "type": "direkt",
@@ -24415,7 +25263,7 @@
       "target": "waffenruhen_2026",
       "type": "indirekt",
       "why": {
-        "de": "Die kurzen Feuerpausen waren das Einzige, was die Gesprächsrunden des Frühjahrs sichtbar hervorbrachten."
+        "de": "Die kurzen Feuerpausen und der Austausch von Gefangenen sind bisher das Einzige, was die Gespräche sichtbar hervorgebracht haben."
       },
       "certainty": "plausibel"
     },
@@ -24658,7 +25506,7 @@
       "target": "sz_abnutzung",
       "type": "indirekt",
       "why": {
-        "de": "Zwei Feuerpausen ohne Folgen zeigen das Muster: Unterbrechung ja, Ende nein."
+        "de": "Kurze Feuerpausen ohne Folgen zeigen das Muster: Der Krieg wird unterbrochen und geht dann weiter."
       },
       "certainty": "offen"
     },
@@ -25093,6 +25941,15 @@
       "certainty": "offen"
     },
     {
+      "source": "verlorenes_jahrzehnt_1991",
+      "target": "abe_2012",
+      "type": "direkt",
+      "why": {
+        "de": "Zwei Jahrzehnte fallende Preise und kaum Wachstum waren der Grund für Abes Programm. Mit sehr viel Geld wollte er erzwingen, was sich von selbst nicht einstellte."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "syrien_krieg",
       "target": "assad_sturz_2024",
       "type": "direkt",
@@ -25102,18 +25959,6 @@
       "certainty": "belegt",
       "src": [
         "https://kyivpost.com/post/44202"
-      ]
-    },
-    {
-      "source": "hamas_2023",
-      "target": "assad_sturz_2024",
-      "type": "indirekt",
-      "why": {
-        "de": "Israels Krieg gegen Hisbollah und Iran nach dem 7. Oktober schwächte genau die Verbündeten, die Assad bis dahin gehalten hatten."
-      },
-      "certainty": "belegt",
-      "src": [
-        "https://uk.investing.com/news/stock-market-news/recap-2024-trumps-triumph-bitcoins-comeback-and-geopolitical-turmoil-3852765"
       ]
     },
     {
@@ -25149,6 +25994,15 @@
       "type": "direkt",
       "why": {
         "de": "Die Angriffe von 2025 beschädigten das Atomprogramm, beendeten es aber nicht. Daraus entstand der Grund für den zweiten, größeren Krieg."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "israel_iran_2025",
+      "target": "iran_aufstand_2025",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Niederlage vom Juni 2025 nahm dem Regime den Ruf der Stärke, und im September kehrten die Sanktionen der Vereinten Nationen zurück. Die Währung stürzte ab, und daran entzündete sich der Aufstand."
       },
       "certainty": "plausibel"
     },
@@ -25243,6 +26097,15 @@
       ]
     },
     {
+      "source": "genz_proteste_2024",
+      "target": "frankreich_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Auch in Frankreich begannen junge Menschen, die sich über das Handy verabreden und keiner Partei folgen. Das Muster aus Nepal, Madagaskar und Serbien erreichte damit Westeuropa."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "orban_abgewaehlt",
       "target": "serbien_2026",
       "type": "beschleunigt",
@@ -25250,6 +26113,15 @@
         "de": "Ein halbes Jahr zuvor hatte Ungarn gezeigt, dass auch ein fest eingebauter Machtapparat abgewählt werden kann. Vučić verlor zugleich seinen engsten Verbündeten in der EU."
       },
       "certainty": "plausibel"
+    },
+    {
+      "source": "orban_abgewaehlt",
+      "target": "eu_beitritt_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Jeder Schritt braucht die Zustimmung aller Mitglieder, und Orbán hatte sie zwei Jahre lang verweigert. Sein Nachfolger Péter Magyar gab den Weg frei."
+      },
+      "certainty": "belegt"
     },
     {
       "source": "trump_2024",
@@ -25274,6 +26146,42 @@
       "src": [
         "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/"
       ]
+    },
+    {
+      "source": "iran_usa_2026",
+      "target": "jemen_2026",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Der Krieg gegen den Iran zog seine Verbündeten hinein. Während Teheran die Straße von Hormus sperrt, bedrohen die Huthi den anderen Weg für saudisches Öl."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "iran_usa_2026",
+      "target": "libanon_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Die Hisbollah begründete ihren Angriff mit der Tötung Khameneis, dem sie als geistlichem Führer folgte. Zwei Tage nach Beginn des Iran-Kriegs stand auch der Libanon im Krieg."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "iran_usa_2026",
+      "target": "frankreich_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Krieg am Golf verteuerte Treibstoff, Heizen und Lebensmittel. Das traf Haushalte, denen seit der Teuerung von 2022 wenig übrig bleibt."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "rotes_meer_2023",
+      "target": "jemen_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Zwei Jahre Angriffe auf Schiffe hatten gezeigt, dass amerikanische und israelische Bomben die Raketen der Huthi nicht ausschalten. Mit denselben Waffen setzen sie nun Saudi-Arabien unter Druck."
+      },
+      "certainty": "plausibel"
     },
     {
       "source": "zoll_2025",
@@ -25318,6 +26226,15 @@
       "certainty": "plausibel"
     },
     {
+      "source": "indien_liberalisierung_1991",
+      "target": "modi_2014",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Öffnung von 1991 brachte eine Mittelschicht hervor, die mehr Wachstum und weniger Korruption verlangte. Modi gewann sie mit dem Ruf des Machers aus Gujarat."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "zoll_2025",
       "target": "seltene_erden_2025",
       "type": "direkt",
@@ -25328,6 +26245,15 @@
       "src": [
         "https://www.cfr.org/article/ten-most-significant-world-events-2025"
       ]
+    },
+    {
+      "source": "zoll_2025",
+      "target": "groenland_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "2025 hatten Zolldrohungen die Europäer zu Zugeständnissen gebracht. Trump griff wieder zu diesem Mittel, nun um Land zu bekommen."
+      },
+      "certainty": "plausibel"
     },
     {
       "source": "china_werkbank_1990er",
@@ -25376,6 +26302,15 @@
       "src": [
         "https://www.cfr.org/article/ten-most-significant-world-events-2025"
       ]
+    },
+    {
+      "source": "sudan_buergerkrieg_2023",
+      "target": "horn_von_afrika_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Die RSF braucht Nachschub und Lager jenseits der Grenze, die Armee sucht Verbündete gegen sie. So wurde Äthiopien in den Krieg des Nachbarn hineingezogen."
+      },
+      "certainty": "plausibel"
     },
     {
       "source": "darfur_krieg_2003",
@@ -25836,6 +26771,15 @@
       "type": "direkt",
       "why": {
         "de": "Die BJP ist der parlamentarische Arm dieser Bewegung. Ihre Spitzenpolitiker von Vajpayee bis Modi kommen aus dem RSS."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "rss_1925",
+      "target": "modi_2014",
+      "type": "direkt",
+      "why": {
+        "de": "Modi arbeitete jahrelang hauptberuflich für den RSS. Mit ihm bekam der Bund, was er seit 1925 anstrebt: eine Regierung, die Indien als Land der Hindus versteht."
       },
       "certainty": "belegt"
     },
@@ -26920,6 +27864,15 @@
       "certainty": "belegt"
     },
     {
+      "source": "japan_verfassung_1947",
+      "target": "abe_2012",
+      "type": "direkt",
+      "why": {
+        "de": "Abe hielt die von den USA entworfene Friedensverfassung für überholt. Ändern konnte er sie nicht, also ließ er sie so auslegen, dass die Armee Verbündeten helfen darf."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "teilung_indiens_1947",
       "target": "indien_china_krieg_1962",
       "type": "indirekt",
@@ -26972,6 +27925,15 @@
       "src": [
         "https://bpb.de/internationales/weltweit/innerstaatliche-konflikte/54616/kaschmir"
       ]
+    },
+    {
+      "source": "modi_2014",
+      "target": "indien_pakistan_2025",
+      "type": "direkt",
+      "why": {
+        "de": "Modi hatte 2019 Kaschmirs Autonomie aufgehoben und versprochen, auf Terror hart zu antworten. Nach dem Anschlag von Pahalgam ließ er Ziele tief in Pakistan angreifen."
+      },
+      "certainty": "plausibel"
     },
     {
       "source": "gatt_1947",
@@ -28321,6 +29283,15 @@
       "certainty": "belegt"
     },
     {
+      "source": "kubakrise_1962",
+      "target": "salt_1972",
+      "type": "indirekt",
+      "why": {
+        "de": "1962 hatten beide Seiten gesehen, wie nah ein Atomkrieg aus Versehen ist. Auf den direkten Draht und das Verbot von Atomtests in der Luft folgte zehn Jahre später die erste Grenze für die Raketen selbst."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "indien_china_krieg_1962",
       "target": "indien_atomtest_1974",
       "type": "indirekt",
@@ -28669,6 +29640,15 @@
       "certainty": "plausibel"
     },
     {
+      "source": "iran_amini_2022",
+      "target": "iran_aufstand_2025",
+      "type": "direkt",
+      "why": {
+        "de": "2022 hatten viele Iraner die Angst verloren und die Hoffnung auf Reformen aufgegeben. Drei Jahre später ging es bald um das Ende der Islamischen Republik."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "kulturrevolution_1966",
       "target": "xi_2012",
       "type": "indirekt",
@@ -28683,6 +29663,15 @@
       "type": "indirekt",
       "why": {
         "de": "Die Schmach von 1967 traf auch die Könige, die mit dem Westen verbündet waren. Zwei Jahre später war einer von ihnen gestürzt."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "erdogan_2003",
+      "target": "tuerkei_putsch_2016",
+      "type": "direkt",
+      "why": {
+        "de": "Erdoğan hatte das Militär entmachtet und Polizei und Justiz mit Gülens Leuten besetzt, bis sich beide 2013 zerstritten. Nach seiner Darstellung schlugen diese Leute in der Putschnacht zurück."
       },
       "certainty": "plausibel"
     },
@@ -28756,6 +29745,15 @@
       ]
     },
     {
+      "source": "abe_2012",
+      "target": "takaichi_2025",
+      "type": "direkt",
+      "why": {
+        "de": "Takaichi war Abes politische Schülerin. Erst seit seiner Neuauslegung der Verfassung darf Japans Armee bei einem Angriff auf Taiwan überhaupt eingreifen."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "erdgas_oesterreich_1968",
       "target": "energiekrise_2022",
       "type": "indirekt",
@@ -28774,6 +29772,15 @@
       "certainty": "belegt"
     },
     {
+      "source": "tigray_krieg_2020",
+      "target": "horn_von_afrika_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Das Abkommen von 2022 ließ den Streit um Land in Tigray offen, und Eritrea saß gar nicht am Tisch. Aus dem Verbündeten von damals wurde der nächste Gegner."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "atomwaffensperrvertrag_1968",
       "target": "budapester_memorandum_1994",
       "type": "direkt",
@@ -28788,6 +29795,24 @@
       "type": "direkt",
       "why": {
         "de": "Die Krise begann, als Kontrolleure Unstimmigkeiten fanden und Pjöngjang 1993 den Austritt aus dem Vertrag ankündigte."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "atomwaffensperrvertrag_1968",
+      "target": "iran_atomabkommen_2015",
+      "type": "direkt",
+      "why": {
+        "de": "Der Iran gehört dem Sperrvertrag seit 1970 an und muss Kontrollen zulassen. Seine verheimlichten Anlagen brachen diese Pflicht, das Abkommen sollte ihn zu ihr zurückbringen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "atomwaffensperrvertrag_1968",
+      "target": "salt_1972",
+      "type": "direkt",
+      "why": {
+        "de": "Im Sperrvertrag hatten sich die Atommächte verpflichtet, über Abrüstung zu verhandeln. Am Tag der Unterzeichnung kündigten Washington und Moskau Gespräche über ihre strategischen Waffen an."
       },
       "certainty": "belegt"
     },
@@ -28973,6 +29998,33 @@
       "src": [
         "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/223801/vor-25-jahren-ende-des-warschauer-paktes/"
       ]
+    },
+    {
+      "source": "salt_1972",
+      "target": "helsinki_1975",
+      "type": "indirekt",
+      "why": {
+        "de": "Mit der Einigung über die Raketen begann eine Zeit der Entspannung. In ihr kam die Konferenz zustande, auf die Moskau seit Jahren gedrängt hatte."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "salt_1972",
+      "target": "nato_doppelbeschluss_1979",
+      "type": "indirekt",
+      "why": {
+        "de": "SALT zählte nur Raketen, die von einem Kontinent zum anderen reichen. Die Mittelstreckenwaffen in Europa blieben ungeregelt, und genau dort stellte Moskau die SS-20 auf."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "salt_1972",
+      "target": "new_start_ende_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Mit SALT I begann die Reihe der Verträge, die den beiden größten Atommächten Grenzen setzten. New START war der letzte davon."
+      },
+      "certainty": "belegt"
     },
     {
       "source": "ostpolitik_1969",
@@ -29161,6 +30213,33 @@
       "type": "direkt",
       "why": {
         "de": "Mit der Flucht Baschars endete nach 54 Jahren, was sein Vater mit dem Putsch von 1970 begonnen hatte."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "libanon_2024",
+      "target": "assad_sturz_2024",
+      "type": "direkt",
+      "why": {
+        "de": "Kämpfer der Hisbollah hatten Assads Truppen jahrelang gestützt. Nach dem Krieg im Libanon fehlten sie, und die Aufständischen begannen ihre Offensive an dem Tag, an dem dort die Waffenruhe in Kraft trat."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "libanon_2024",
+      "target": "israel_iran_2025",
+      "type": "direkt",
+      "why": {
+        "de": "Die Raketen der Hisbollah an Israels Grenze hatten einen Angriff auf den Iran bis dahin abgeschreckt. Als sie ausgeschaltet waren, wagte Israel ihn."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "libanon_2024",
+      "target": "libanon_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Die Waffenruhe von 2024 entwaffnete die Hisbollah nicht, und Israel griff weiter an. Der Krieg brach deshalb an derselben Grenze wieder aus."
       },
       "certainty": "belegt"
     },
@@ -29452,6 +30531,15 @@
       "type": "indirekt",
       "why": {
         "de": "Die USA ließen 1972 offen, was mit Taiwan geschehen soll. Als Präsident Lee Teng-hui 1995 ein US-Visum bekam, testete Peking die Grenzen dieser Unklarheit."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "nixon_china_1972",
+      "target": "salt_1972",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Nixons Besuch in Peking im Februar 1972 beunruhigte Moskau. Drei Monate später schloss Breschnew mit ihm ab, auch damit Washington und Peking nicht gemeinsam gegen ihn stehen."
       },
       "certainty": "plausibel"
     },
@@ -29789,6 +30877,15 @@
       "certainty": "plausibel"
     },
     {
+      "source": "iran_aufstand_2025",
+      "target": "iran_usa_2026",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Trump hatte den Demonstranten Hilfe zugesagt und Kriegsschiffe an den Golf geschickt. Nach dem Blutbad galt das Regime in Washington und Jerusalem als so schwach wie nie, sieben Wochen später griffen beide an."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "boersenkrach_1973",
       "target": "indexfonds_1976",
       "type": "indirekt",
@@ -30017,6 +31114,24 @@
       "certainty": "belegt"
     },
     {
+      "source": "burma_1988",
+      "target": "asean_erweiterung_1990er",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach der Niederschlagung mieden westliche Staaten die Generäle. Die ASEAN nahm sie 1997 auf, auch damit das Land nicht ganz an China fällt."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "burma_1988",
+      "target": "rohingya_2017",
+      "type": "direkt",
+      "why": {
+        "de": "Seit 1988 stellte sich der Armee in Myanmar keine Macht mehr dauerhaft entgegen. Schon 1991 trieb sie rund 250.000 Rohingya aus dem Land, und auch nach der Öffnung von 2011 behielt sie das letzte Wort."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "libanon_buergerkrieg_1975",
       "target": "israel_libanon_1982",
       "type": "direkt",
@@ -30226,6 +31341,15 @@
       "type": "indirekt",
       "why": {
         "de": "Irans erste Zentrifugen entstanden nach Plänen aus Khans Netzwerk. Ihre Nachfolger standen in den Anlagen, die 2025 bombardiert wurden."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "khan_1976",
+      "target": "iran_atomabkommen_2015",
+      "type": "indirekt",
+      "why": {
+        "de": "Baupläne und erste Zentrifugen kaufte der Iran vom Netzwerk des Pakistaners Khan. Aus ihnen wuchs das Anreicherungsprogramm, um das in Wien verhandelt wurde."
       },
       "certainty": "belegt"
     },
@@ -30806,6 +31930,15 @@
       "certainty": "belegt"
     },
     {
+      "source": "ipcc_1988",
+      "target": "fridays_2018",
+      "type": "indirekt",
+      "why": {
+        "de": "Im Oktober 2018 rechnete der Weltklimarat vor, was zwischen 1,5 und 2 Grad Erwärmung liegt. Diese Zahlen trugen die Jugendlichen auf die Straße."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "www_1989",
       "target": "netscape_ipo_1995",
       "type": "direkt",
@@ -30859,6 +31992,15 @@
       "type": "direkt",
       "why": {
         "de": "Auch das Abkommen von Paris steht unter dem Dach der Konvention von 1992. Beschlossen wurde es auf der 21. Konferenz ihrer Mitglieder."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "rio_1992",
+      "target": "klima_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Die Klimarahmenkonvention von Rio ist die Grundlage aller Klimagipfel. 1992 traten ihr die USA unter dem ersten Präsidenten Bush rasch bei, nun kündigen sie sie als erstes Land überhaupt."
       },
       "certainty": "belegt"
     },
@@ -31070,6 +32212,15 @@
       "certainty": "plausibel"
     },
     {
+      "source": "tuerkei_1923",
+      "target": "erdogan_2003",
+      "type": "indirekt",
+      "why": {
+        "de": "Atatürk hatte die Religion aus dem Staat verbannt, und das Militär wachte darüber. Viele Fromme fühlten sich davon ausgeschlossen, aus ihnen machte Erdoğan seine Mehrheit."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "erster_weltkrieg_1914",
       "target": "salzmarsch_1930",
       "type": "indirekt",
@@ -31230,6 +32381,15 @@
       "src": [
         "https://encyclopedia.ushmm.org/content/en/article/coining-a-word-and-championing-a-cause-the-story-of-raphael-lemkin"
       ]
+    },
+    {
+      "source": "voelkermord_armenier_1915",
+      "target": "bergkarabach_2020",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Erinnerung an 1915 prägt, wie Armenier auf die mit der Türkei verbündeten Aserbaidschaner blicken. Nachgeben galt als Gefahr für das eigene Überleben, Kompromisse scheiterten."
+      },
+      "certainty": "plausibel"
     },
     {
       "source": "erster_weltkrieg_1914",
@@ -31667,6 +32827,15 @@
       "certainty": "belegt"
     },
     {
+      "source": "tuerkei_putsch_2016",
+      "target": "nato_norderweiterung_2023",
+      "type": "indirekt",
+      "why": {
+        "de": "Ankara verlangte von Schweden, Anhänger Gülens und kurdische Aktivisten auszuliefern, die dorthin geflohen waren. Deshalb hielt es den Beitritt des Landes fast zwei Jahre lang auf."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "pearl_harbor_1941",
       "target": "zinsdeckel_1942",
       "type": "direkt",
@@ -32075,6 +33244,15 @@
       }
     },
     {
+      "source": "kuba_1959",
+      "target": "kuba_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Seit Castros Revolution und den Enteignungen gilt das US-Embargo. Die Ölblockade ist seine schärfste Form und hat dasselbe Ziel, ein Ende der Herrschaft der Kommunisten in Havanna."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "kennedy_1963",
       "target": "buergerrechte_1964",
       "type": "beschleunigt",
@@ -32435,6 +33613,15 @@
       "certainty": "offen"
     },
     {
+      "source": "eingefrorene_konflikte_1992",
+      "target": "eu_beitritt_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "In Transnistrien stehen seit 1992 russische Soldaten. Moldau sucht in der EU Schutz davor, noch einmal von Moskau erpresst zu werden."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "sowjetunion_zerfall_1991",
       "target": "lukaschenko_1994",
       "type": "direkt",
@@ -32633,6 +33820,24 @@
       "certainty": "belegt"
     },
     {
+      "source": "seltene_erden_2010",
+      "target": "abe_2012",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Streit um die Senkaku-Inseln und Chinas Lieferstopp zeigten Japan, wie verwundbar es ist. Abe trat 2012 mit dem Versprechen an, dem Nachbarn entschlossener zu begegnen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "seltene_erden_2010",
+      "target": "takaichi_2025",
+      "type": "indirekt",
+      "why": {
+        "de": "Schon 2010 hatte Peking Japan die Seltenen Erden gesperrt. Tokio baute danach andere Lieferanten auf und hielt dem Druck diesmal besser stand."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "deng_reformen_1978",
       "target": "sars_2003",
       "type": "indirekt",
@@ -32649,6 +33854,15 @@
         "de": "Teures Gas verteuerte Strom, Dünger und Lebensmittel. Im Oktober 2022 erreichte die Teuerung im Euroraum 10,6 Prozent."
       },
       "certainty": "belegt"
+    },
+    {
+      "source": "energiekrise_2022",
+      "target": "deutschland_2025",
+      "type": "indirekt",
+      "why": {
+        "de": "Teures Gas traf die deutsche Industrie besonders hart, 2023 und 2024 schrumpfte die Wirtschaft. Die Koalition fand keine gemeinsame Antwort darauf und zerbrach."
+      },
+      "certainty": "plausibel"
     },
     {
       "source": "volcker_zinsschock_1979",
@@ -33029,6 +34243,15 @@
       "certainty": "plausibel"
     },
     {
+      "source": "finanzkrise_2008",
+      "target": "deutschland_2025",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach den Milliarden für Banken und Konjunktur schrieb Deutschland 2009 die Schuldenbremse ins Grundgesetz. Am Streit darüber zerbrach 15 Jahre später eine Regierung."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "gaddafi_sturz_2011",
       "target": "boko_haram_2014",
       "type": "indirekt",
@@ -33150,6 +34373,15 @@
       ]
     },
     {
+      "source": "sowjetunion_zerfall_1991",
+      "target": "bergkarabach_2020",
+      "type": "indirekt",
+      "why": {
+        "de": "In der Sowjetunion gehörte das armenisch besiedelte Gebiet zu Aserbaidschan. Als sie zerfiel, wurde aus dem Streit zweier Teilrepubliken ein Krieg zwischen zwei Staaten."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "maastricht_1992",
       "target": "brexit_2016",
       "type": "indirekt",
@@ -33261,6 +34493,24 @@
       ]
     },
     {
+      "source": "paris_klima",
+      "target": "klima_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Paris setzt auf Freiwilligkeit, Strafen gibt es nicht. Als der zweitgrößte Verursacher von Treibhausgasen ausstieg, fehlte jedes Druckmittel gegen andere, die an Öl und Gas festhalten."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "paris_klima",
+      "target": "fridays_2018",
+      "type": "direkt",
+      "why": {
+        "de": "Thunberg verlangte nichts Neues: Die Staaten sollten halten, was sie 2015 in Paris zugesagt hatten. Daran maß die Bewegung jede Regierung."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "hongkong_uebergabe_1997",
       "target": "hongkong_2019",
       "type": "direkt",
@@ -33335,6 +34585,24 @@
       "type": "direkt",
       "why": {
         "de": "Facebook verdiente Milliarden, verlor aber junge Nutzer, und sein Ruf war nach mehreren Skandalen beschädigt. Mit dem neuen Namen und einer eigenen Welt wollte Zuckerberg von beidem loskommen und unabhängig von Apple und Google werden."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "facebook_2004",
+      "target": "rohingya_2017",
+      "type": "beschleunigt",
+      "why": {
+        "de": "In Myanmar war Facebook für die meisten das Internet. Militärs und Hetzer verbreiteten dort jahrelang Hass auf die Rohingya, das Rechenverfahren half ihnen, und der Konzern tat trotz Warnungen fast nichts."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "facebook_2004",
+      "target": "duterte_2016",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Auf den Philippinen ist Facebook für viele der einzige Zugang zum Internet. Dutertes Lager überzog es 2016 mit bezahlten Konten und Falschmeldungen, und Mitarbeiter des Konzerns schulten die Wahlkampfteams."
       },
       "certainty": "plausibel"
     },
@@ -33477,11 +34745,74 @@
       "certainty": "plausibel"
     },
     {
+      "source": "schattenkrieg_2024",
+      "target": "europa_ruestung",
+      "type": "indirekt",
+      "why": {
+        "de": "Brandsätze in Luftpaketen und zerstörte Kabel in der Ostsee machten den Krieg auch fern der Front spürbar. Das half den Regierungen, höhere Ausgaben für die Verteidigung durchzusetzen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "deutschland_2025",
+      "target": "europa_ruestung",
+      "type": "direkt",
+      "why": {
+        "de": "Seit der Ausnahme von der Schuldenbremse kann das größte Land der EU fast unbegrenzt in seine Armee investieren. Deutschland wurde damit zum wichtigsten Geldgeber der europäischen Aufrüstung."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "deutschland_2025",
+      "target": "afd_sachsen_anhalt_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Merz hatte einen Aufschwung und weniger Zuwanderung versprochen. Anderthalb Jahre später war die Unzufriedenheit mit seiner Regierung groß, und in Sachsen-Anhalt zahlte seine CDU dafür."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "schattenkrieg_2024",
+      "target": "eskalation_europa_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Auf Sabotage und Drohnen über Polen antworteten die Europäer vor allem mit Protestnoten. Für Moskau sank damit das Risiko, auch mit Raketen näher an die NATO heranzugehen."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "brexit_2016",
       "target": "koalition_der_willigen",
       "type": "indirekt",
       "why": {
         "de": "Seit dem Austritt sitzt London nicht mehr am Tisch der EU. Für die Sicherheit der Ukraine brauchte es einen neuen Rahmen, und Großbritannien führt ihn gemeinsam mit Frankreich an."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "groenland_2026",
+      "target": "koalition_der_willigen",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Streit um Grönland zeigte den Europäern, dass auf Zusagen aus Washington kein Verlass ist. Eigene Garantien für die Ukraine wurden damit dringender."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "labour_2024",
+      "target": "koalition_der_willigen",
+      "type": "direkt",
+      "why": {
+        "de": "Mit Labour kam eine Regierung, die wieder enger mit Europa zusammenarbeiten wollte. Starmer führte die Koalition ab März 2025 gemeinsam mit Macron."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "groenland_2026",
+      "target": "eu_handelsabkommen_2026",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Die angedrohten Strafzölle trafen Länder, die sich ein halbes Jahr zuvor mit Trump auf ein Handelsabkommen geeinigt hatten. Andere Partner wurden für Europa damit noch wichtiger."
       },
       "certainty": "plausibel"
     },
@@ -33495,6 +34826,51 @@
       "certainty": "plausibel"
     },
     {
+      "source": "trump_2024",
+      "target": "iran_usa_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Trump hatte 2018 das Atomabkommen gekündigt und 2025 erstmals iranische Anlagen bombardieren lassen. Im Februar 2026 gab er den Befehl zum großen Angriff."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "trump_2024",
+      "target": "groenland_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Schon 2019 wollte Trump die Insel kaufen. In der zweiten Amtszeit machte er daraus eine Forderung, die er mit Zöllen und der Armee unterstrich."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "trump_2024",
+      "target": "klima_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Trump nennt den Klimawandel einen Schwindel und hatte mehr Öl und Gas versprochen. Nach dem Pariser Abkommen kündigte er nun auch den Vertrag, auf dem alle Klimagipfel beruhen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "maduro_us_capture_2026",
+      "target": "groenland_2026",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Unmittelbar nach dem Zugriff in Caracas sprach Trump wieder davon, Grönland zu brauchen. Nach Venezuela hielten es die Europäer für möglich, dass er auch dort Soldaten einsetzt."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "maduro_us_capture_2026",
+      "target": "kuba_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Venezuela war seit Hugo Chávez Kubas wichtigster Öllieferant. Mit der Kontrolle über das venezolanische Öl bekam Washington das Mittel in die Hand, die Insel lahmzulegen."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "hamas_2023",
       "target": "somaliland_israel_2025",
       "type": "indirekt",
@@ -33505,6 +34881,24 @@
       "src": [
         "https://www.rusi.org/explore-our-research/publications/commentary/selective-diplomacy-israels-somaliland-move-and-its-regional-implications"
       ]
+    },
+    {
+      "source": "hamas_2023",
+      "target": "rotes_meer_2023",
+      "type": "direkt",
+      "why": {
+        "de": "Die Huthi stellten sich auf die Seite der Hamas und begründeten ihre Angriffe auf Schiffe mit dem Krieg in Gaza."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "hamas_2023",
+      "target": "libanon_2024",
+      "type": "direkt",
+      "why": {
+        "de": "Einen Tag nach dem 7. Oktober eröffnete die Hisbollah das Feuer, um Israels Truppen im Norden zu binden. Ein Jahr später antwortete Israel mit einem Feldzug gegen ihre gesamte Führung."
+      },
+      "certainty": "belegt"
     },
     {
       "source": "china_wto",
@@ -33529,6 +34923,15 @@
       ]
     },
     {
+      "source": "belt_road_2013",
+      "target": "uiguren_2017",
+      "type": "indirekt",
+      "why": {
+        "de": "Durch Xinjiang führen die Bahnlinien und Pipelines der Neuen Seidenstraße nach Zentralasien. Peking wollte die Region deshalb um jeden Preis ruhig haben."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "saudi_iran_china",
       "target": "iran_waffenstillstand",
       "type": "indirekt",
@@ -33547,6 +34950,15 @@
       "certainty": "plausibel"
     },
     {
+      "source": "inflation_2022",
+      "target": "labour_2024",
+      "type": "indirekt",
+      "why": {
+        "de": "Teure Energie und Lebensmittel trafen die Briten nach Jahren stagnierender Löhne. 2024 zahlten die Konservativen dafür, 2026 auch Starmer."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "brexit_2016",
       "target": "eu_wahl_2024",
       "type": "indirekt",
@@ -33556,11 +34968,29 @@
       "certainty": "plausibel"
     },
     {
+      "source": "brexit_2016",
+      "target": "labour_2024",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Brexit hatte mehr Wohlstand und weniger Zuwanderung versprochen und beides nicht gebracht. Das zerrieb die Konservativen und lastete auch auf der Regierung danach."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "yellow_vests_2018",
       "target": "eu_wahl_2024",
       "type": "indirekt",
       "why": {
         "de": "Der Aufstand der Gelbwesten zeigte, wie tief der Graben zwischen Paris und dem Land ist. Bei der Europawahl 2024 wurde die Partei von Le Pen in mehr als neun von zehn Gemeinden stärkste Kraft."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "yellow_vests_2018",
+      "target": "frankreich_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Gelbwesten hatten 2018 erlebt, dass die Regierung erst nachgibt, wenn es brennt. Am Grund der Wut, dem teuren Leben, hat sich seither wenig geändert."
       },
       "certainty": "plausibel"
     },
@@ -33788,6 +35218,15 @@
       "certainty": "belegt"
     },
     {
+      "source": "strafgerichtshof_1998",
+      "target": "duterte_2016",
+      "type": "direkt",
+      "why": {
+        "de": "Die Philippinen gehörten dem Gerichtshof von 2011 bis 2019 an. Für die Morde dieser Jahre ist er zuständig, deshalb kam Duterte 2025 nach Den Haag."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "ukraine_2022",
       "target": "haftbefehl_putin_2023",
       "type": "direkt",
@@ -33795,6 +35234,42 @@
         "de": "Aus den besetzten Gebieten brachten russische Behörden Tausende ukrainische Kinder nach Russland und gaben viele in russische Familien. Darauf stützt sich der Haftbefehl."
       },
       "certainty": "belegt"
+    },
+    {
+      "source": "ukraine_2022",
+      "target": "new_start_ende_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Seit dem Überfall redeten Moskau und Washington kaum noch über Abrüstung. Im Februar 2023 setzte Putin seine Teilnahme aus und begründete das mit der westlichen Hilfe für Kiew."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "ukraine_2022",
+      "target": "schattenkrieg_2024",
+      "type": "direkt",
+      "why": {
+        "de": "Europa liefert der Ukraine Waffen und Geld. Einen offenen Krieg mit der NATO vermeidet Russland, also trifft es die Unterstützer verdeckt."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "ukraine_2022",
+      "target": "eu_beitritt_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Der Krieg machte aus einem fernen Wunsch einen Antrag. Wenige Tage nach dem Überfall baten die Ukraine, Moldau und Georgien um Aufnahme, und die EU konnte schwer Nein sagen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "ukraine_2022",
+      "target": "bergkarabach_2020",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Russland brauchte seine Truppen in der Ukraine und gute Beziehungen zu Baku und Ankara. Seine Friedenssoldaten sahen 2023 zu, als Aserbaidschan angriff."
+      },
+      "certainty": "plausibel"
     },
     {
       "source": "haftbefehl_putin_2023",
@@ -33923,6 +35398,15 @@
       "certainty": "belegt"
     },
     {
+      "source": "afd_2013",
+      "target": "afd_sachsen_anhalt_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Die Partei von 2013 hat ihre Hochburgen im Osten. Der Landesverband gilt dem Verfassungsschutz seit 2023 als gesichert rechtsextremistisch, gewählt wurde er trotzdem."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "opec_1960",
       "target": "oelpreis_2014",
       "type": "direkt",
@@ -34026,10 +35510,10 @@
     },
     {
       "source": "obama_2008",
-      "target": "iran_abkommen_ende_2018",
-      "type": "indirekt",
+      "target": "iran_atomabkommen_2015",
+      "type": "direkt",
       "why": {
-        "de": "Obama hatte das Abkommen 2015 ohne Zustimmung des Kongresses geschlossen, weil er dort keine Mehrheit fand. Deshalb konnte sein Nachfolger es allein kündigen."
+        "de": "Obama hatte schon im Wahlkampf angekündigt, ohne Vorbedingungen mit dem Iran zu reden. Geheime Gespräche im Oman bereiteten den Weg, 2015 stand der Vertrag."
       },
       "certainty": "belegt"
     },
@@ -34052,6 +35536,15 @@
       "certainty": "plausibel"
     },
     {
+      "source": "iran_atomabkommen_2015",
+      "target": "iran_abkommen_ende_2018",
+      "type": "direkt",
+      "why": {
+        "de": "Weil im US-Kongress eine Mehrheit fehlte, blieb das Abkommen eine Zusage des Präsidenten. Der nächste Präsident konnte sie allein zurücknehmen."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "iran_abkommen_ende_2018",
       "target": "israel_iran_2025",
       "type": "indirekt",
@@ -34062,6 +35555,15 @@
       "src": [
         "https://www.swp-berlin.org/10.18449/2025A22/"
       ]
+    },
+    {
+      "source": "iran_abkommen_ende_2018",
+      "target": "iran_amini_2022",
+      "type": "indirekt",
+      "why": {
+        "de": "Die US-Sanktionen ließen die Währung verfallen, Arbeit und Aussichten schwanden. Zur Wut über die Sittenpolizei kam die Wut über ein Leben ohne Perspektive."
+      },
+      "certainty": "plausibel"
     },
     {
       "source": "camp_david_1978",
@@ -34080,6 +35582,24 @@
         "de": "Israel und die Herrscher am Golf sehen in Teheran seit 1979 denselben Gegner. Diese Furcht brachte sie zusammen."
       },
       "certainty": "plausibel"
+    },
+    {
+      "source": "iranische_revolution_1979",
+      "target": "jemen_krieg_2014",
+      "type": "indirekt",
+      "why": {
+        "de": "Seit 1979 stehen die schiitische Republik in Teheran und das sunnitische Königshaus in Riad gegeneinander. Der Iran half den Huthi, und Saudi-Arabien sah an seiner Südgrenze eine zweite Hisbollah entstehen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "iranische_revolution_1979",
+      "target": "iran_amini_2022",
+      "type": "direkt",
+      "why": {
+        "de": "Bald nach der Revolution machte Khomeini das Kopftuch zur Pflicht. Es wurde zum sichtbarsten Zeichen der neuen Ordnung, deshalb traf der Protest dagegen das ganze System."
+      },
+      "certainty": "belegt"
     },
     {
       "source": "trump_2016",
@@ -34149,6 +35669,24 @@
         "de": "Xi will Armee und Industrie an die Weltspitze bringen, auch mit künstlicher Intelligenz. Washington wollte ihm dafür nicht länger die Chips liefern."
       },
       "certainty": "plausibel"
+    },
+    {
+      "source": "uiguren_2017",
+      "target": "chip_sperren_2022",
+      "type": "indirekt",
+      "why": {
+        "de": "Im Oktober 2019 setzten die USA erstmals chinesische Firmen für Gesichtserkennung wegen Xinjiang auf eine schwarze Liste. Drei Jahre später dehnten sie die Sperren auf alle modernen Chips für China aus."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "xi_2012",
+      "target": "uiguren_2017",
+      "type": "direkt",
+      "why": {
+        "de": "Xi verlangte 2014 nach Anschlägen einen Kampf ohne Gnade und schickte 2016 einen Parteichef nach Xinjiang, der zuvor Tibet unter Kontrolle gebracht hatte. Wenige Monate später füllten sich die Lager."
+      },
+      "certainty": "belegt"
     },
     {
       "source": "chip_sperren_2022",
@@ -35171,6 +36709,15 @@
       "certainty": "belegt"
     },
     {
+      "source": "suezkanal_1869",
+      "target": "rotes_meer_2023",
+      "type": "indirekt",
+      "why": {
+        "de": "Seit 1869 führt der kürzeste Seeweg zwischen Europa und Asien durch das Rote Meer. Wer die schmale Durchfahrt vor dem Jemen beschießt, trifft den Handel zweier Kontinente."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "aceh_krieg_1873",
       "target": "aceh_1976",
       "type": "indirekt",
@@ -35838,6 +37385,15 @@
         "de": "Monroe hatte Europa das Eingreifen verboten. Roosevelt leitete daraus ab, dass dann eben die USA eingreifen müssten."
       },
       "certainty": "belegt"
+    },
+    {
+      "source": "monroe_1823",
+      "target": "groenland_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Regierung Trump beruft sich auf die Monroe-Doktrin und zählt Grönland zur eigenen Hälfte der Erde. Fremde Mächte sollen dort nichts zu sagen haben, auch wenn sie Verbündete sind."
+      },
+      "certainty": "plausibel"
     },
     {
       "source": "mexiko_krieg_1846",
@@ -37232,15 +38788,6 @@
       "certainty": "plausibel"
     },
     {
-      "source": "goldstandard_1873",
-      "target": "panik_1907",
-      "type": "indirekt",
-      "why": {
-        "de": "Jede Notenbank verteidigte ihren Goldvorrat. Als nach dem Erdbeben von 1906 Gold nach Kalifornien floss, erhöhte London die Zinsen und zog es wieder ab. In New York wurde das Geld knapp."
-      },
-      "certainty": "belegt"
-    },
-    {
       "source": "gruenderkrach_1873",
       "target": "salpeterkrieg_1879",
       "type": "indirekt",
@@ -37372,6 +38919,27 @@
       "type": "indirekt",
       "why": {
         "de": "Zwei Stromnetze nebeneinander lohnen sich nicht. Darum setzte sich bald nach Edison überall ein Versorger je Gebiet durch. Dieses Monopol brach die EU 1996 bei Erzeugung und Verkauf auf, beim Netz besteht es weiter."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "telecommunications_act_1996",
+      "target": "facebook_2004",
+      "type": "indirekt",
+      "why": {
+        "de": "Ein Abschnitt des Gesetzes nimmt Plattformen die Haftung für das ab, was ihre Nutzer schreiben. Ohne ihn hätte Facebook jeden Beitrag vorab prüfen oder mit Klagen rechnen müssen."
+      },
+      "certainty": "plausibel",
+      "src": [
+        "https://www.eff.org/issues/cda230"
+      ]
+    },
+    {
+      "source": "goldstandard_1873",
+      "target": "panik_1907",
+      "type": "indirekt",
+      "why": {
+        "de": "Jede Notenbank verteidigte ihren Goldvorrat. Als nach dem Erdbeben von 1906 Gold nach Kalifornien floss, erhöhte London die Zinsen und zog es wieder ab. In New York wurde das Geld knapp."
       },
       "certainty": "belegt"
     }
