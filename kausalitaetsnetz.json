@@ -14083,6 +14083,1106 @@
         "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
         "https://www.nobelprize.org/prizes/physics/2024/hinton/facts/"
       ]
+    },
+    {
+      "id": "voelkermord_armenier_1915",
+      "yr": 1915,
+      "end_yr": 1917,
+      "r": "mittelost",
+      "imp": 3,
+      "short": {
+        "de": "Völkermord an den Armeniern"
+      },
+      "karte": {
+        "de": "Völkermord an Armeniern"
+      },
+      "detail": {
+        "de": "Am 24. April 1915 lässt die jungtürkische Regierung in Konstantinopel armenische Abgeordnete, Schriftsteller und Geistliche verhaften. In den Monaten danach treibt sie die Armenier Anatoliens in die syrische Wüste, Männer werden oft gleich erschossen. Bis zu 1,5 Millionen Menschen sterben durch Massaker, Hunger und Durst. Berlin und Wien wissen durch ihre Diplomaten Bescheid und schweigen, um den Verbündeten zu halten. Die Türkei bestreitet bis heute einen geplanten Völkermord. Der Deutsche Bundestag nennt ihn 2016 so, US-Präsident Biden 2021. Der Jurist Raphael Lemkin, der 1944 das Wort Genozid prägt, hat auch dieses Verbrechen vor Augen."
+      },
+      "tags": [
+        "katastrophe",
+        "krieg",
+        "staat",
+        "religion"
+      ],
+      "src": [
+        "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview"
+      ]
+    },
+    {
+      "id": "fed_1914",
+      "yr": 1914,
+      "r": "usa",
+      "imp": 3,
+      "short": {
+        "de": "Die US-Notenbank Fed nimmt die Arbeit auf"
+      },
+      "karte": {
+        "de": "Gründung der Fed"
+      },
+      "detail": {
+        "de": "1907 bricht in New York eine Bankenpanik aus, die am Ende der Bankier J. P. Morgan mit eigenem und fremdem Geld stoppt. Danach gründen die USA als letzte große Wirtschaftsmacht eine Notenbank. Das Gesetz vom Dezember 1913 ist ein Kompromiss zwischen Banken und Farmern: zwölf regionale Banken unter einer Aufsicht in Washington. Am 16. November 1914 öffnen sie, dreieinhalb Monate nach Kriegsbeginn in Europa. Die Kriegsparteien verkaufen ihre US-Papiere und kaufen Waffen und Weizen auf Kredit; New York holt gegenüber London als Geldzentrum der Welt auf. In Krisen soll die Fed den Banken Geld leihen. Zwischen 1930 und 1933 tut sie das viel zu selten."
+      },
+      "tags": [
+        "wirtschaft",
+        "staat",
+        "gesetz"
+      ],
+      "src": [
+        "https://www.federalreservehistory.org/essays/federal-reserve-act-signed",
+        "https://www.federalreservehistory.org/essays/panic-of-1907"
+      ]
+    },
+    {
+      "id": "grippe_1918",
+      "yr": 1918,
+      "end_yr": 1920,
+      "r": "global",
+      "imp": 3,
+      "short": {
+        "de": "Die Spanische Grippe"
+      },
+      "karte": {
+        "de": "Spanische Grippe"
+      },
+      "detail": {
+        "de": "Im März 1918 erkranken Hunderte Rekruten in einem Militärlager in Kansas; ob das Virus von dort stammt, ist umstritten. Truppentransporte tragen es um die Welt. Die kriegführenden Staaten verschweigen die Seuche. Weil nur das neutrale Spanien offen berichtet, bekommt sie dessen Namen. In drei Wellen sterben geschätzt 50 Millionen Menschen, mehr als im Ersten Weltkrieg, auffallend viele davon zwischen 20 und 40. US-Städte, die Schulen und Theater früh schließen, haben weniger Tote. In Wien sterben im Oktober 1918 der Maler Egon Schiele und seine schwangere Frau Edith binnen drei Tagen."
+      },
+      "tags": [
+        "gesundheit",
+        "katastrophe",
+        "krieg"
+      ],
+      "src": [
+        "https://archive.cdc.gov/www_cdc_gov/flu/pandemic-resources/1918-pandemic-h1n1.html",
+        "https://www.geschichtewiki.wien.gv.at/Spanische_Grippe"
+      ]
+    },
+    {
+      "id": "rotes_wien_1919",
+      "yr": 1919,
+      "end_yr": 1934,
+      "r": "oesterreich",
+      "imp": 2,
+      "short": {
+        "de": "Rotes Wien: Eine Stadt baut Wohnungen"
+      },
+      "karte": {
+        "de": "Rotes Wien"
+      },
+      "detail": {
+        "de": "Im Mai 1919 gewinnen die Sozialdemokraten die erste Gemeinderatswahl mit gleichem Wahlrecht, Jakob Reumann wird Bürgermeister. Seit 1922 ist Wien ein eigenes Bundesland und hebt eigene Steuern ein. Stadtrat Hugo Breitner besteuert Luxus, Dienstboten und große Wohnungen. Mit dem Geld baut die Stadt bis 1934 mehr als 60.000 Wohnungen in Gemeindebauten wie dem Karl-Marx-Hof, dazu Kindergärten, Bäder und Ambulatorien. Das bürgerliche Lager spricht von Steuerbolschewismus. Nach den Kämpfen vom Februar 1934 setzt die Regierung den Bürgermeister ab. Bis heute lebt rund ein Viertel der Wienerinnen und Wiener in einer Gemeindewohnung."
+      },
+      "tags": [
+        "politik",
+        "gesellschaft",
+        "wahl"
+      ],
+      "src": [
+        "https://www.geschichtewiki.wien.gv.at/Rotes_Wien",
+        "https://www.dasrotewien.at/seite/kommunaler-wohnbau"
+      ]
+    },
+    {
+      "id": "voelkerbund_1920",
+      "yr": 1920,
+      "end_yr": 1946,
+      "r": "global",
+      "imp": 2,
+      "short": {
+        "de": "Völkerbund: Der erste Versuch, Kriege zu verhindern"
+      },
+      "karte": {
+        "de": "Völkerbund"
+      },
+      "detail": {
+        "de": "Am 10. Jänner 1920 tritt die Satzung des Völkerbunds in Kraft, Sitz wird Genf. Erstmals verpflichten sich Staaten, ihren Streit vor einem ständigen Rat auszutragen und Angreifer gemeinsam zu bestrafen. Die Idee stammt von US-Präsident Woodrow Wilson, doch der Senat in Washington lehnt den Beitritt ab. Der Bund hilft Flüchtlingen, bekämpft Seuchen und rettet Österreich 1922 mit einer Anleihe vor dem Bankrott. Gegen Großmächte ist er machtlos: Beschlüsse brauchen Einstimmigkeit, eigene Truppen gibt es nicht. Japan nimmt sich 1931 die Mandschurei, Italien 1935 Äthiopien. 1946 löst er sich auf."
+      },
+      "tags": [
+        "vertrag",
+        "geopolitik"
+      ],
+      "src": [
+        "https://www.ungeneva.org/en/about/league-of-nations/overview",
+        "https://www.dhm.de/lemo/kapitel/weimarer-republik/aussenpolitik/voelkerbund"
+      ]
+    },
+    {
+      "id": "trianon_1920",
+      "yr": 1920,
+      "r": "eu",
+      "imp": 2,
+      "short": {
+        "de": "Trianon: Ungarn verliert zwei Drittel seines Gebiets"
+      },
+      "karte": {
+        "de": "Trianon"
+      },
+      "detail": {
+        "de": "Am 4. Juni 1920 unterschreibt Ungarn bei Paris den Friedensvertrag von Trianon. Es verliert rund zwei Drittel seiner Fläche und mehr als die Hälfte seiner Einwohner. Gut drei Millionen ethnische Ungarn leben danach in Rumänien, der Tschechoslowakei und Jugoslawien. Das Burgenland kommt zu Österreich, die Gegend um Ödenburg stimmt 1921 für Ungarn. Reichsverweser Miklós Horthy macht die Rückgewinnung zum Staatsziel und verbündet sich dafür mit Hitler. Im Jahr 2010 erklärt die Regierung Orbán den 4. Juni zum Gedenktag und gibt den Ungarn jenseits der Grenze Pässe."
+      },
+      "tags": [
+        "vertrag",
+        "staat",
+        "politik"
+      ],
+      "src": [
+        "https://ww1.habsburger.net/de/kapitel/der-friedensvertrag-von-trianon",
+        "https://de.wikipedia.org/wiki/Vertrag_von_Trianon"
+      ]
+    },
+    {
+      "id": "prohibition_1920",
+      "yr": 1920,
+      "end_yr": 1933,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "Prohibition: Amerikas erster Drogenkrieg"
+      },
+      "karte": {
+        "de": "Prohibition"
+      },
+      "detail": {
+        "de": "Am 17. Jänner 1920 tritt in den USA das Verbot in Kraft, Alkohol herzustellen, zu transportieren und zu verkaufen. Fromme Protestanten und Frauenverbände haben es jahrzehntelang gefordert. Getrunken wird weiter, nun heimlich. Al Capone und andere Bandenchefs verdienen Millionen und kaufen Polizisten und Richter, Tausende sterben an gepanschtem Alkohol. In der Wirtschaftskrise fehlen dem Staat die Steuern, im Dezember 1933 endet das Verbot. Harry Anslinger, zuvor in der Prohibitionsbehörde, leitet seit 1930 die neue Behörde gegen Rauschgift und setzt 1937 ein Gesetz durch, das Cannabis praktisch verbietet."
+      },
+      "tags": [
+        "gesetz",
+        "gesellschaft",
+        "politik"
+      ],
+      "src": [
+        "https://www.archives.gov/education/lessons/volstead-act"
+      ]
+    },
+    {
+      "id": "mussolini_1922",
+      "yr": 1922,
+      "end_yr": 1943,
+      "r": "eu",
+      "imp": 3,
+      "short": {
+        "de": "Marsch auf Rom: Mussolini ergreift die Macht"
+      },
+      "karte": {
+        "de": "Mussolinis Marsch auf Rom"
+      },
+      "detail": {
+        "de": "Italien gehört zu den Siegern des Ersten Weltkriegs und fühlt sich trotzdem betrogen. Inflation, Streiks und besetzte Güter machen Bürgern und Grundbesitzern Angst. Benito Mussolinis Schwarzhemden überfallen Gewerkschaftshäuser und töten Gegner, Ende Oktober 1922 ziehen sie nach Rom. König Viktor Emanuel III. weigert sich, die Armee einzusetzen, und macht Mussolini zum Regierungschef. 1924 ermorden Faschisten den Abgeordneten Giacomo Matteotti, der Wahlbetrug angeprangert hat. Bis Ende 1926 sind Parteien und freie Presse verboten. Der Faschismus findet Nachahmer in ganz Europa, allen voran Hitler. 1943 lässt derselbe König Mussolini verhaften."
+      },
+      "tags": [
+        "politik",
+        "staat",
+        "terror",
+        "bewegung"
+      ],
+      "src": [
+        "https://www.dhm.de/lemo/biografie/benito-mussolini"
+      ]
+    },
+    {
+      "id": "hyperinflation_1923",
+      "yr": 1923,
+      "r": "eu",
+      "imp": 3,
+      "short": {
+        "de": "Hyperinflation: Das Geld der Deutschen wird wertlos"
+      },
+      "karte": {
+        "de": "Hyperinflation 1923"
+      },
+      "detail": {
+        "de": "Deutschland hat den Krieg mit Anleihen bezahlt statt mit Steuern und schuldet danach Reparationen. Als im Jänner 1923 französische und belgische Truppen das Ruhrgebiet besetzen, finanziert Berlin den Streik der Arbeiter mit der Notenpresse. Im November kostet ein Dollar 4,2 Billionen Mark, ein Brot Hunderte Milliarden. Löhne werden täglich ausgezahlt und sofort ausgegeben. Wer gespart hat, verliert alles; wer Schulden hat, ist sie los, auch der Staat. Am 15. November kommt die Rentenmark, und die Preise beruhigen sich. Österreich hat seine Hyperinflation im Jahr davor mit einer Anleihe des Völkerbunds beendet. Die Angst vor der Geldentwertung prägt die deutsche Politik bis in die Eurokrise."
+      },
+      "tags": [
+        "wirtschaft",
+        "katastrophe",
+        "politik"
+      ],
+      "src": [
+        "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/inflation",
+        "https://www.bpb.de/shop/zeitschriften/apuz/inflation-2023/516744/eine-globalgeschichte-der-inflation/"
+      ]
+    },
+    {
+      "id": "justizpalast_1927",
+      "yr": 1927,
+      "r": "oesterreich",
+      "imp": 2,
+      "short": {
+        "de": "Justizpalastbrand: 89 Tote in Wien"
+      },
+      "karte": {
+        "de": "Justizpalastbrand"
+      },
+      "detail": {
+        "de": "Am 30. Jänner 1927 erschießen rechte Frontkämpfer im burgenländischen Schattendorf einen Kriegsinvaliden und ein Kind. Ein Geschworenengericht spricht sie am 14. Juli frei. Am nächsten Morgen ziehen Wiener Arbeiter ohne Aufruf ihrer Partei vor den Justizpalast und zünden ihn an. Polizeipräsident Johann Schober lässt schießen, auch auf Fliehende. 84 Demonstranten und fünf Polizisten sterben. Bundeskanzler Ignaz Seipel lehnt jede Milde ab, die Sozialdemokraten brechen ihren Streik ab, die Heimwehren bekommen Zulauf und Geld. Elias Canetti, der dabei ist, verarbeitet den Tag in seinem Buch „Masse und Macht“. Von da an rechnen beide Lager mit einem Bürgerkrieg."
+      },
+      "tags": [
+        "protest",
+        "katastrophe",
+        "politik"
+      ],
+      "src": [
+        "https://www.geschichtewiki.wien.gv.at/Justizpalastbrand"
+      ]
+    },
+    {
+      "id": "abessinien_1935",
+      "yr": 1935,
+      "end_yr": 1941,
+      "r": "aethiopien",
+      "imp": 2,
+      "short": {
+        "de": "Italien überfällt Äthiopien, der Völkerbund versagt"
+      },
+      "karte": {
+        "de": "Italien in Äthiopien"
+      },
+      "detail": {
+        "de": "Am 3. Oktober 1935 marschieren italienische Truppen in Äthiopien ein, das als einziges großes Land Afrikas nie Kolonie war. Sie werfen Senfgas aus Flugzeugen ab und bombardieren auch Lazarette des Roten Kreuzes. Der Völkerbund verurteilt den Angriff und verhängt Sanktionen, nimmt Öl davon aber aus und lässt den Suezkanal offen. Im Mai 1936 fällt Addis Abeba. Kaiser Haile Selassie warnt in Genf, dass es nach seinem Volk andere treffen werde. Nach einem Attentat im Februar 1937 ermorden die Besatzer in der Hauptstadt binnen drei Tagen Tausende. 1941 befreien britische und äthiopische Truppen das Land."
+      },
+      "tags": [
+        "krieg",
+        "geopolitik",
+        "dekolonisierung"
+      ],
+      "src": [
+        "https://www.ungeneva.org/en/about/league-of-nations/overview",
+        "https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War"
+      ]
+    },
+    {
+      "id": "mexiko_oel_1938",
+      "yr": 1938,
+      "r": "mexiko",
+      "imp": 2,
+      "short": {
+        "de": "Mexiko verstaatlicht sein Öl"
+      },
+      "karte": {
+        "de": "Mexikos Öl"
+      },
+      "detail": {
+        "de": "Am 18. März 1938 enteignet Präsident Lázaro Cárdenas 17 ausländische Ölfirmen, die einen Gerichtsentscheid zugunsten streikender Arbeiter missachtet haben. Mexikaner spenden Schmuck und Hühner für die Entschädigung. Shell und Standard Oil rufen zum Boykott auf, mit Großbritannien brechen die Beziehungen ab; für kurze Zeit verkauft Mexiko sein Öl an Deutschland und Italien. Washington braucht im Weltkrieg einen ruhigen Nachbarn und einigt sich mit Mexiko auf rund 24 Millionen Dollar. Die Staatsfirma Pemex wird zum Stolz des Landes und später zu einem der am höchsten verschuldeten Ölkonzerne der Welt."
+      },
+      "tags": [
+        "energie",
+        "staat",
+        "konzern",
+        "wirtschaft"
+      ],
+      "src": [
+        "https://history.state.gov/milestones/1937-1945/mexican-oil"
+      ]
+    },
+    {
+      "id": "muenchen_1938",
+      "yr": 1938,
+      "r": "eu",
+      "imp": 3,
+      "short": {
+        "de": "Münchner Abkommen: Frieden auf Kosten der Tschechoslowakei"
+      },
+      "karte": {
+        "de": "Münchner Abkommen"
+      },
+      "detail": {
+        "de": "Nach dem „Anschluss“ Österreichs verlangt Hitler das Sudetenland, in dem rund drei Millionen Deutsche leben, und droht mit Krieg. In der Nacht auf den 30. September 1938 geben Großbritannien und Frankreich in München nach, Mussolini vermittelt. Die Tschechoslowakei sitzt nicht am Tisch. Sie verliert ihre Grenzbefestigungen und einen großen Teil ihrer Industrie. Premierminister Chamberlain verspricht in London Frieden für unsere Zeit. Im März 1939 besetzt Hitler Prag. Seither steht „München“ für den Fehler, einen Angreifer mit dem Land anderer zufriedenzustellen. Der Vergleich wird oft bemüht, auch für Kriege, auf die er nicht passt."
+      },
+      "tags": [
+        "vertrag",
+        "geopolitik"
+      ],
+      "src": [
+        "https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/muenchner-abkommen-1938",
+        "https://avalon.law.yale.edu/imt/munich1.asp"
+      ]
+    },
+    {
+      "id": "winterkrieg_1939",
+      "yr": 1939,
+      "end_yr": 1944,
+      "r": "eu",
+      "imp": 2,
+      "short": {
+        "de": "Winterkrieg: Finnland wehrt sich gegen Stalin"
+      },
+      "karte": {
+        "de": "Winterkrieg"
+      },
+      "detail": {
+        "de": "Am 30. November 1939 greift die Sowjetunion Finnland an, das Gebiete bei Leningrad nicht abtreten will. Knapp vier Millionen Finnen stehen gegen ein Reich von 170 Millionen. Auf Skiern und in weißen Umhängen reiben sie ganze Divisionen auf, doch nach 105 Tagen muss Helsinki rund ein Zehntel des Landes hergeben; mehr als 400.000 Menschen verlieren ihre Heimat. Ab 1941 kämpft Finnland an Hitlers Seite, um es zurückzuholen, und verliert wieder. Es bleibt unabhängig, zahlt Reparationen und richtet seine Außenpolitik jahrzehntelang nach Moskau. Diese erzwungene Neutralität endet 2023 mit dem Beitritt zur NATO."
+      },
+      "tags": [
+        "krieg",
+        "geopolitik"
+      ],
+      "src": [
+        "https://en.wikipedia.org/wiki/Winter_War"
+      ]
+    },
+    {
+      "id": "zinsdeckel_1942",
+      "yr": 1942,
+      "end_yr": 1951,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "Zinsdeckel: Die Notenbank finanziert den Krieg"
+      },
+      "karte": {
+        "de": "Zinsdeckel im Krieg"
+      },
+      "detail": {
+        "de": "Im April 1942 verpflichtet sich die US-Notenbank, die Zinsen auf Staatsanleihen festzuhalten: drei Achtel Prozent für kurze Laufzeiten, höchstens 2,5 Prozent für lange. Sie kauft, was der Markt nicht nimmt. So kostet der Weltkrieg den Staat wenig Zinsen, obwohl seine Schulden 1946 die Wirtschaftsleistung übersteigen. Preisstopps verdecken die Inflation; als sie fallen, steigen die Preise bis Anfang 1947 um fast 20 Prozent in einem Jahr. Im Koreakrieg beginnt es von vorne. Am 4. März 1951 befreit eine Vereinbarung mit dem Finanzministerium die Notenbank von dieser Pflicht. Deutung: Weil die Zinsen jahrelang unter der Inflation lagen, haben die Sparer einen Teil der Kriegsschulden bezahlt."
+      },
+      "tags": [
+        "wirtschaft",
+        "krieg",
+        "staat"
+      ],
+      "src": [
+        "https://www.federalreservehistory.org/essays/feds-role-during-wwii",
+        "https://www.federalreservehistory.org/essays/treasury-fed-accord"
+      ]
+    },
+    {
+      "id": "wolhynien_1943",
+      "yr": 1941,
+      "end_yr": 1947,
+      "r": "ukraine",
+      "imp": 2,
+      "short": {
+        "de": "Bandera und das Massaker von Wolhynien"
+      },
+      "karte": {
+        "de": "Bandera und Wolhynien"
+      },
+      "detail": {
+        "de": "1929 gründen Ukrainer im Exil in Wien die Organisation Ukrainischer Nationalisten, die in Polen mit Attentaten einen eigenen Staat erzwingen will. Nach dem deutschen Einmarsch ruft der Flügel von Stepan Bandera am 30. Juni 1941 in Lemberg die Unabhängigkeit aus und setzt auf Hitler. Der lässt Bandera verhaften und bis Herbst 1944 einsperren. Anhänger beteiligen sich an Pogromen gegen Juden. 1943 ermordet ihre Aufstandsarmee UPA in Wolhynien und Galizien Zehntausende polnische Zivilisten, nach polnischer Schätzung rund 100.000; polnische Vergeltung tötet Tausende Ukrainer. Bis in die 1950er kämpft sie gegen die Sowjetmacht. Millionen Ukrainer dienen im Krieg in der Roten Armee. Der Kreml nennt heute alle Banderisten, die sich ihm widersetzen."
+      },
+      "tags": [
+        "krieg",
+        "terror",
+        "bewegung",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://www.dekoder.org/de/gnose/stepan-bandera/"
+      ]
+    },
+    {
+      "id": "verstaatlichung_1946",
+      "yr": 1946,
+      "end_yr": 1947,
+      "r": "oesterreich",
+      "imp": 2,
+      "short": {
+        "de": "Österreich verstaatlicht Industrie und Strom"
+      },
+      "karte": {
+        "de": "Verstaatlichung"
+      },
+      "detail": {
+        "de": "Am 26. Juli 1946 verstaatlicht der Nationalrat rund 70 Unternehmen: die großen Banken, Stahl in Linz und Donawitz, Kohle, Erdöl, Elektroindustrie. Betriebe, die Deutschen gehört haben, sollen so nicht an die Besatzungsmächte fallen; in ihrer Zone hält sich Moskau nicht daran. Im März 1947 folgt der Strom: Der Verbund baut die großen Kraftwerke, Landesgesellschaften versorgen die Haushalte. Kaprun wird zum Symbol des Wiederaufbaus. Die Posten teilen ÖVP und SPÖ nach Proporz auf. 1985 steht die Voest nach Verlusten mit Ölspekulationen vor dem Ruin, ab 1987 wird schrittweise privatisiert."
+      },
+      "tags": [
+        "wirtschaft",
+        "staat",
+        "gesetz",
+        "energie",
+        "konzern"
+      ],
+      "src": [
+        "https://austria-forum.org/af/AEIOU/Verstaatlichung",
+        "https://austria-forum.org/af/AustriaWiki/Verstaatlichung_in_%C3%96sterreich"
+      ]
+    },
+    {
+      "id": "griechischer_buergerkrieg_1946",
+      "yr": 1946,
+      "end_yr": 1949,
+      "r": "eu",
+      "imp": 2,
+      "short": {
+        "de": "Bürgerkrieg in Griechenland"
+      },
+      "karte": {
+        "de": "Griech. Bürgerkrieg"
+      },
+      "detail": {
+        "de": "Gegen die deutschen Besatzer haben Griechenlands Kommunisten die stärkste Widerstandsarmee aufgebaut. Nach der Befreiung stützt London den König und die alte Rechte. Ab 1946 herrscht offener Bürgerkrieg. Jugoslawien, Albanien und Bulgarien helfen den Aufständischen, Stalin hält sich zurück, weil er das Land 1944 Churchill überlassen hat. Im Februar 1947 kann das bankrotte Großbritannien nicht mehr zahlen, US-Präsident Truman springt ein. Nach dem Bruch mit Stalin schließt Tito die Grenze, im Herbst 1949 sind die Kommunisten geschlagen. Zehntausende Menschen sind tot, nach manchen Schätzungen mehr als 100.000, viele Linke kommen auf Gefängnisinseln. Das Land bleibt jahrzehntelang gespalten."
+      },
+      "tags": [
+        "krieg",
+        "kalterkrieg",
+        "geopolitik"
+      ],
+      "src": [
+        "https://history.state.gov/milestones/1945-1952/truman-doctrine",
+        "https://en.wikipedia.org/wiki/Greek_Civil_War"
+      ]
+    },
+    {
+      "id": "taft_hartley_1947",
+      "yr": 1947,
+      "r": "usa",
+      "imp": 1,
+      "short": {
+        "de": "Taft-Hartley: Grenzen für die Gewerkschaften"
+      },
+      "karte": {
+        "de": "Taft-Hartley-Gesetz"
+      },
+      "detail": {
+        "de": "Nach dem Krieg streiken in den USA so viele Menschen wie nie zuvor, 1946 gewinnen die Republikaner den Kongress. Am 23. Juni 1947 setzen sie mit vielen Demokraten aus dem Süden gegen das Veto von Präsident Truman ein Gesetz durch. Solidaritätsstreiks sind nun verboten, Bundesbedienstete dürfen gar nicht streiken, und jeder Bundesstaat darf den Zwang zur Mitgliedschaft in der Betriebsgewerkschaft untersagen. Vor allem der Süden tut das, und Fabriken ziehen dorthin, wo die Löhne niedriger sind. Damals ist rund ein Drittel der Beschäftigten organisiert, 2024 ist es knapp ein Zehntel."
+      },
+      "tags": [
+        "gesetz",
+        "politik",
+        "wirtschaft"
+      ],
+      "src": [
+        "https://www.nlrb.gov/about-nlrb/who-we-are/our-history/1947-taft-hartley-passage-and-nlrb-structural-changes",
+        "https://www.nlrb.gov/about-nlrb/who-we-are/our-history/1947-taft-hartley-substantive-provisions"
+      ]
+    },
+    {
+      "id": "jeju_1948",
+      "yr": 1948,
+      "end_yr": 1954,
+      "r": "südkorea",
+      "imp": 2,
+      "short": {
+        "de": "Aufstand und Massaker auf Jeju"
+      },
+      "karte": {
+        "de": "Massaker auf Jeju"
+      },
+      "detail": {
+        "de": "Auf der Insel Jeju erschießt die Polizei am 1. März 1947 sechs Demonstranten. Am 3. April 1948 greifen linke Aufständische Polizeiwachen an, auch um die Wahl zu verhindern, die Koreas Teilung besiegelt. Armee, Polizei und rechte Jugendverbände brennen die Dörfer im Landesinneren nieder und erschießen ganze Familien, erst unter US-Militärverwaltung, dann unter Präsident Rhee. Bis 1954 sterben geschätzt 25.000 bis 30.000 Menschen, rund ein Zehntel der Inselbevölkerung. Jahrzehntelang ist es verboten, darüber zu reden. 2003 entschuldigt sich Präsident Roh Moo-hyun. Han Kang erzählt davon in ihrem Roman „Unmöglicher Abschied“ und erhält 2024 den Literaturnobelpreis."
+      },
+      "tags": [
+        "katastrophe",
+        "protest",
+        "terror",
+        "kalterkrieg"
+      ],
+      "src": [
+        "https://en.wikipedia.org/wiki/Jeju_uprising",
+        "https://www.nobelprize.org/prizes/literature/2024/bio-bibliography/"
+      ]
+    },
+    {
+      "id": "cocom_1949",
+      "yr": 1949,
+      "end_yr": 1994,
+      "r": "global",
+      "imp": 1,
+      "short": {
+        "de": "CoCom: Der Westen sperrt dem Osten die Technik"
+      },
+      "karte": {
+        "de": "CoCom-Sperrlisten"
+      },
+      "detail": {
+        "de": "Ende 1949 vereinbaren die USA und ihre Verbündeten, Waffen und kriegswichtige Technik nicht mehr in den Ostblock zu liefern, bald auch nicht nach China. In Paris führt ein Ausschuss namens CoCom geheime Listen, von Werkzeugmaschinen bis zu Rechnern. Der Osten kauft über Tarnfirmen ein, auch in Wien, und baut nach. 1987 fliegt auf, dass Firmen aus Japan und Norwegen Fräsen für leise U-Boot-Schrauben geliefert haben; vor dem Kapitol zertrümmern Abgeordnete ein Radio von Toshiba. 1994 löst sich CoCom auf. Das Nachfolgeabkommen von Wassenaar hat sein Büro in Wien. Seit 2022 ziehen die USA die Grenze neu, diesmal bei Chips für China."
+      },
+      "tags": [
+        "geopolitik",
+        "technologie",
+        "kalterkrieg",
+        "wirtschaft"
+      ],
+      "src": [
+        "https://en.wikipedia.org/wiki/Coordinating_Committee_for_Multilateral_Export_Controls",
+        "https://www.wassenaar.org/about-us/"
+      ]
+    },
+    {
+      "id": "mccarthy_1950",
+      "yr": 1950,
+      "end_yr": 1954,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "McCarthy: Die Jagd auf Kommunisten"
+      },
+      "karte": {
+        "de": "McCarthy"
+      },
+      "detail": {
+        "de": "Am 9. Februar 1950 behauptet der wenig bekannte Senator Joseph McCarthy, er habe eine Liste mit 205 Kommunisten im Außenministerium. Beweise legt er nicht vor. Die Angst ist da: China ist kommunistisch geworden, Moskau hat die Bombe, Spione sind aufgeflogen. Tausende verlieren auf bloßen Verdacht ihre Arbeit, darunter viele Chinakenner des Ministeriums; in Hollywood gibt es schwarze Listen. 1954 legt sich McCarthy vor laufenden Kameras mit der Armee an und verliert, der Senat rügt ihn. Sein Chefberater, der junge Anwalt Roy Cohn, vertritt ab 1973 einen Immobilienhändler namens Donald Trump."
+      },
+      "tags": [
+        "politik",
+        "kalterkrieg",
+        "gesellschaft"
+      ],
+      "src": [
+        "https://www.senate.gov/about/powers-procedures/investigations/mccarthy-and-army-mccarthy-hearings.htm"
+      ]
+    },
+    {
+      "id": "petrobras_1953",
+      "yr": 1953,
+      "r": "brasilien",
+      "imp": 2,
+      "short": {
+        "de": "Petrobras: „Das Öl gehört uns“"
+      },
+      "karte": {
+        "de": "Petrobras gegründet"
+      },
+      "detail": {
+        "de": "Unter der Losung „O petróleo é nosso“ streiten die Brasilianer jahrelang, ob ausländische Konzerne bei ihnen nach Öl bohren dürfen. Am 3. Oktober 1953 unterschreibt Präsident Getúlio Vargas das Gesetz, das der neuen Staatsfirma Petrobras ein Monopol gibt. Im August 1954 verlangen Militärs seinen Rücktritt, Vargas nimmt sich das Leben. Petrobras lernt, unter dem Meer zu bohren, und findet ab 2006 vor der Küste eines der größten Ölgebiete seit Jahrzehnten. Wer in Brasília regiert, besetzt die Posten im Konzern und vergibt seine Aufträge."
+      },
+      "tags": [
+        "energie",
+        "staat",
+        "konzern",
+        "politik"
+      ],
+      "src": [
+        "https://petrobras.com.br/en/quem-somos/trajetoria",
+        "https://en.wikipedia.org/wiki/Petrobras"
+      ]
+    },
+    {
+      "id": "solarzelle_1954",
+      "yr": 1954,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "Die Solarzelle: Strom aus Licht"
+      },
+      "karte": {
+        "de": "Solarzelle"
+      },
+      "detail": {
+        "de": "Am 25. April 1954 zeigen die Bell-Labore in New Jersey eine Zelle aus Silizium, die Sonnenlicht in Strom verwandelt; ein kleines Riesenrad dreht sich damit. Sechs Prozent des Lichts werden genutzt. Ein Watt kostet rund 300 Dollar, brauchbar ist das zunächst nur im Weltraum: 1958 fliegt der Satellit Vanguard 1 mit Solarzellen. Nach der Ölkrise fördern die USA und Japan die Technik. Das deutsche Erneuerbare-Energien-Gesetz schafft 2000 den ersten Massenmarkt, China baut die Fabriken dafür. Seit den 1970ern sind Module um mehr als 99 Prozent billiger geworden. Heute ist Sonnenstrom in vielen Ländern die billigste neue Energiequelle."
+      },
+      "tags": [
+        "technologie",
+        "energie",
+        "entdeckung"
+      ],
+      "src": [
+        "https://ourworldindata.org/cheap-renewables-growth",
+        "https://www.aps.org/archives/publications/apsnews/200904/physicshistory.cfm"
+      ]
+    },
+    {
+      "id": "afghanistan_1955",
+      "yr": 1955,
+      "r": "afghanistan",
+      "imp": 2,
+      "short": {
+        "de": "Kabul holt sich Waffen aus Moskau"
+      },
+      "karte": {
+        "de": "Kabul und Moskau"
+      },
+      "detail": {
+        "de": "Seit der Teilung Indiens beansprucht Afghanistan die Gebiete der Paschtunen in Pakistan. 1955 sperrt Pakistan im Streit darüber monatelang die Grenze. Ministerpräsident Mohammed Daoud hat in Washington um Waffen gebeten und eine Absage bekommen, weil Pakistan Verbündeter der USA ist. Im Dezember 1955 kommen Chruschtschow und Bulganin nach Kabul und bringen einen Kredit über 100 Millionen Dollar. Bald folgen Waffen; Moskau baut Straßen, Flugplätze und den Salang-Tunnel und bildet Offiziere aus. Die USA bauen ihrerseits Staudämme. Zwei Jahrzehnte lang lässt sich Kabul von beiden Seiten helfen. Über dieselben Straßen rollen 1979 die sowjetischen Panzer."
+      },
+      "tags": [
+        "geopolitik",
+        "kalterkrieg",
+        "vertrag"
+      ],
+      "src": [
+        "https://countrystudies.us/afghanistan/26.htm",
+        "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB57/essay.html"
+      ]
+    },
+    {
+      "id": "chicago_boys_1956",
+      "yr": 1956,
+      "r": "chile",
+      "imp": 1,
+      "short": {
+        "de": "Chicago Boys: Chiles Ökonomen lernen bei Friedman"
+      },
+      "karte": {
+        "de": "Chicago Boys"
+      },
+      "detail": {
+        "de": "1956 schließen die Universität von Chicago und die Katholische Universität in Santiago einen Vertrag, bezahlt aus US-Entwicklungshilfe. In den Jahren danach studieren rund hundert Chilenen bei Milton Friedman und Arnold Harberger. Sie kommen mit der Überzeugung zurück, dass freie Preise, offene Grenzen und ein kleiner Staat das Land voranbringen, und finden damit lange kein Gehör. Vor dem Putsch von 1973 schreiben sie heimlich ein Wirtschaftsprogramm, das wegen seines Umfangs „der Ziegel“ heißt. Ab 1975 setzen sie es unter Pinochet um: Privatisierung, niedrige Zölle, 1981 private Renten."
+      },
+      "tags": [
+        "wirtschaft",
+        "bewegung",
+        "politik"
+      ],
+      "src": [
+        "https://en.wikipedia.org/wiki/Chicago_Boys"
+      ]
+    },
+    {
+      "id": "sudan_1956",
+      "yr": 1955,
+      "end_yr": 1972,
+      "r": "sudan",
+      "imp": 2,
+      "short": {
+        "de": "Der Sudan wird unabhängig, der Süden greift zu den Waffen"
+      },
+      "karte": {
+        "de": "Sudan unabhängig"
+      },
+      "detail": {
+        "de": "Die Briten verwalten den arabisch geprägten, muslimischen Norden und den Süden jahrzehntelang getrennt und legen beide kurz vor ihrem Abzug zusammen. Fast alle hohen Posten im neuen Staat gehen an Männer aus dem Norden. Im August 1955 meutern Soldaten im südlichen Torit, am 1. Jänner 1956 ist der Sudan unabhängig. Das Versprechen eines Bundesstaats wird gebrochen, Arabisch und Islam sollen das Land einen. 1958 putscht zum ersten Mal die Armee. Rund eine halbe Million Menschen sterben im Süden, bis das Abkommen von Addis Abeba 1972 Autonomie gewährt. Elf Jahre später hebt Khartum sie wieder auf."
+      },
+      "tags": [
+        "krieg",
+        "dekolonisierung",
+        "staat"
+      ],
+      "src": [
+        "https://countrystudies.us/sudan/24.htm",
+        "https://en.wikipedia.org/wiki/First_Sudanese_Civil_War"
+      ]
+    },
+    {
+      "id": "pille_1960",
+      "yr": 1960,
+      "r": "global",
+      "imp": 3,
+      "short": {
+        "de": "Die Pille"
+      },
+      "karte": {
+        "de": "Die Pille"
+      },
+      "detail": {
+        "de": "Die Frauenrechtlerin Margaret Sanger sucht jahrzehntelang nach einem Verhütungsmittel, das Frauen allein anwenden können; die Erbin Katharine McCormick bezahlt die Forschung. Der Chemiker Carl Djerassi, 1938 als Jude aus Wien vertrieben, stellt 1951 in Mexiko einen der ersten Wirkstoffe her. Erprobt wird die Pille vor allem an armen Frauen in Puerto Rico, die kaum über Nebenwirkungen aufgeklärt werden. Im Mai 1960 kündigen die US-Behörden die Zulassung an, 1961 kommt sie in die Bundesrepublik, 1962 nach Österreich. Papst Paul VI. verbietet sie 1968 den Gläubigen. Frauen können Ausbildung und Beruf planen, in den Industrieländern sinken die Geburtenzahlen."
+      },
+      "tags": [
+        "gesundheit",
+        "gesellschaft",
+        "entdeckung"
+      ],
+      "src": [
+        "https://www.pbs.org/wgbh/americanexperience/features/pill-timeline/",
+        "https://www.pbs.org/wgbh/americanexperience/films/pill/"
+      ]
+    },
+    {
+      "id": "kennedy_1963",
+      "yr": 1963,
+      "r": "usa",
+      "imp": 3,
+      "short": {
+        "de": "Präsident Kennedy wird ermordet"
+      },
+      "karte": {
+        "de": "Kennedy ermordet"
+      },
+      "detail": {
+        "de": "Am 22. November 1963 wird John F. Kennedy in Dallas im offenen Wagen erschossen. Als Täter wird Lee Harvey Oswald verhaftet, ein früherer Marinesoldat, der in der Sowjetunion gelebt hat und für Castro wirbt. Zwei Tage später erschießt ihn der Nachtklubbesitzer Jack Ruby vor laufenden Kameras. Die Warren-Kommission kommt zum Schluss, Oswald habe allein gehandelt. Ein Ausschuss des Repräsentantenhauses hält 1979 eine Verschwörung für wahrscheinlich, sein wichtigster Beleg wird später entkräftet. Eine Mehrheit der Amerikaner glaubt bis heute nicht an einen Einzeltäter. Nachfolger Lyndon B. Johnson setzt die Bürgerrechtsgesetze durch und führt das Land tief in den Vietnamkrieg."
+      },
+      "tags": [
+        "politik",
+        "terror",
+        "gesellschaft"
+      ],
+      "src": [
+        "https://www.archives.gov/research/jfk/warren-commission-report/toc",
+        "https://www.archives.gov/research/jfk/select-committee-report/summary.html"
+      ]
+    },
+    {
+      "id": "einwanderung_usa_1965",
+      "yr": 1965,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "Die USA öffnen die Einwanderung"
+      },
+      "karte": {
+        "de": "US-Einwanderung"
+      },
+      "detail": {
+        "de": "Seit 1924 bevorzugen die USA Einwanderer aus Nordeuropa und sperren Asiaten fast ganz aus. Am 3. Oktober 1965 unterschreibt Präsident Johnson zu Füßen der Freiheitsstatue ein Gesetz, das die Quoten nach Herkunft abschafft; Vorrang haben nun Verwandte und Fachkräfte. Er versichert, das Gesetz sei nicht revolutionär. 1970 sind knapp fünf Prozent der Bewohner im Ausland geboren, 2024 rund 15 Prozent, die meisten stammen aus Lateinamerika und Asien. Erstmals gilt auch für die Länder Amerikas eine Obergrenze. Mexikaner, die bis 1964 mit Saisonverträgen legal auf den Feldern gearbeitet haben, kommen weiter, nun oft ohne Papiere."
+      },
+      "tags": [
+        "migration",
+        "gesetz",
+        "gesellschaft"
+      ],
+      "src": [
+        "https://history.house.gov/Historical-Highlights/1951-2000/Immigration-and-Nationality-Act-of-1965/",
+        "https://www.migrationpolicy.org/article/fifty-years-1965-immigration-and-nationality-act-continues-reshape-united-states"
+      ]
+    },
+    {
+      "id": "japan_korea_1965",
+      "yr": 1965,
+      "r": "südkorea",
+      "imp": 2,
+      "short": {
+        "de": "Südkorea und Japan schließen einen Grundlagenvertrag"
+      },
+      "karte": {
+        "de": "Vertrag Korea–Japan"
+      },
+      "detail": {
+        "de": "Am 22. Juni 1965 nehmen Südkorea und die frühere Kolonialmacht Japan diplomatische Beziehungen auf. Tokio gibt 300 Millionen Dollar und leiht 200 Millionen, nennt das aber Wirtschaftshilfe; eine Entschuldigung fehlt. Alle Ansprüche sollen damit erledigt sein. Gegen die Verhandlungen protestieren so viele, dass Präsident Park 1964 das Kriegsrecht über Seoul verhängt. Er steckt das Geld in Autobahn und Stahlwerk. Zwangsarbeiter und Frauen, die japanische Soldaten in Bordelle gezwungen hatten, gehen fast leer aus. 2018 spricht Südkoreas Oberstes Gericht Zwangsarbeitern Entschädigung zu, 2019 beschränkt Japan die Ausfuhr von Chemikalien für die Chipindustrie."
+      },
+      "tags": [
+        "vertrag",
+        "wirtschaft",
+        "geopolitik",
+        "kalterkrieg"
+      ],
+      "src": [
+        "https://worldjpn.net/documents/texts/docs/19650622.T1E.html",
+        "https://en.wikipedia.org/wiki/Treaty_on_Basic_Relations_between_Japan_and_the_Republic_of_Korea"
+      ]
+    },
+    {
+      "id": "hongkong_1967",
+      "yr": 1967,
+      "r": "china",
+      "imp": 1,
+      "short": {
+        "de": "Unruhen in Hongkong"
+      },
+      "karte": {
+        "de": "Hongkong 1967"
+      },
+      "detail": {
+        "de": "Die britische Kolonie ist seit 1949 durch Flüchtlinge aus China auf fast vier Millionen Menschen gewachsen, Löhne und Wohnungen sind elend. Im Mai 1967 wird aus einem Streik in einer Fabrik für Plastikblumen ein Aufstand, angefacht von Anhängern Maos. Sie legen Hunderte Bomben, 51 Menschen sterben. Peking könnte die Stadt in Tagen übernehmen und lässt es, weil sie Devisen bringt. Die Kolonialverwaltung zieht Lehren: In den 1970ern kommen Sozialwohnungen, neun Jahre Schulpflicht und eine Behörde gegen Korruption. Viele Bewohner beginnen, sich als Hongkonger zu verstehen."
+      },
+      "tags": [
+        "protest",
+        "politik",
+        "dekolonisierung",
+        "kalterkrieg"
+      ],
+      "src": [
+        "https://en.wikipedia.org/wiki/1967_Hong_Kong_riots",
+        "https://www.icac.org.hk/en/about/history/index.html"
+      ]
+    },
+    {
+      "id": "watergate_1974",
+      "yr": 1972,
+      "end_yr": 1974,
+      "r": "usa",
+      "imp": 3,
+      "short": {
+        "de": "Watergate: Ein Präsident tritt zurück"
+      },
+      "karte": {
+        "de": "Watergate"
+      },
+      "detail": {
+        "de": "In der Nacht auf den 17. Juni 1972 werden fünf Einbrecher in der Zentrale der Demokraten im Watergate-Gebäude ertappt. Die Spur führt ins Weiße Haus: Nixon lässt politische Gegner ausforschen und behindert die Ermittlungen. Zwei Reporter der Washington Post bleiben an der Geschichte, ein Senatsausschuss erfährt von heimlichen Tonbändern. Im Juli 1974 zwingt das Oberste Gericht Nixon einstimmig zur Herausgabe, am 9. August tritt er als bisher einziger US-Präsident zurück; Nachfolger Ford begnadigt ihn. Der Kongress setzt danach Geheimdiensten, Kriegsvollmachten und Spenden Grenzen und verbietet dem Präsidenten, beschlossenes Geld zurückzuhalten. Vieles davon wird später aufgeweicht."
+      },
+      "tags": [
+        "politik",
+        "staat",
+        "gesetz"
+      ],
+      "src": [
+        "https://www.senate.gov/about/powers-procedures/investigations/watergate.htm"
+      ]
+    },
+    {
+      "id": "zypern_1974",
+      "yr": 1974,
+      "r": "eu",
+      "imp": 2,
+      "short": {
+        "de": "Zypern: Putsch, Invasion und Teilung"
+      },
+      "karte": {
+        "de": "Teilung Zyperns"
+      },
+      "detail": {
+        "de": "Seit April 1967 herrschen in Athen Obristen, die Linke auf Inseln verbannen und foltern. Am 15. Juli 1974 lassen sie den Präsidenten Zyperns, Erzbischof Makarios, stürzen, um die Insel anzuschließen. Fünf Tage später landen türkische Truppen, nach eigener Darstellung zum Schutz der türkischen Minderheit. In Athen bricht die Junta binnen Tagen zusammen. Die Türkei besetzt gut ein Drittel der Insel; mindestens 160.000 griechische Zyprer fliehen nach Süden, Zehntausende türkische nach Norden. Bis heute trennt eine Pufferzone der Vereinten Nationen die Hauptstadt. 2004 lehnen die griechischen Zyprer einen Plan zur Wiedervereinigung ab und treten eine Woche später der EU bei."
+      },
+      "tags": [
+        "krieg",
+        "politik",
+        "geopolitik"
+      ],
+      "src": [
+        "https://unficyp.unmissions.org/en",
+        "https://en.wikipedia.org/wiki/Cyprus_problem"
+      ]
+    },
+    {
+      "id": "aceh_1976",
+      "yr": 1976,
+      "end_yr": 2005,
+      "r": "indonesien",
+      "imp": 1,
+      "short": {
+        "de": "Aceh: Aufstand um Gas und Selbstbestimmung"
+      },
+      "karte": {
+        "de": "Aufstand in Aceh"
+      },
+      "detail": {
+        "de": "Das fromme Aceh im Norden Sumatras hat den Niederländern jahrzehntelang widerstanden. Den Sonderstatus, den es im unabhängigen Indonesien bekommt, gibt es bald nur noch auf dem Papier. 1971 findet Mobil Oil dort eines der größten Gasfelder der Welt. Die Einnahmen gehen nach Jakarta, die Dörfer rundum bleiben arm. Am 4. Dezember 1976 ruft Hasan di Tiro die Unabhängigkeit aus. Suhartos Armee antwortet vor allem ab 1989 mit Folter, Entführungen und Massengräbern. Mehr als 12.000 Menschen sterben. Auch nach Suhartos Sturz geht der Krieg weiter, 2003 unter Kriegsrecht. Frieden bringt erst die Zeit nach dem Tsunami."
+      },
+      "tags": [
+        "krieg",
+        "bewegung",
+        "energie"
+      ],
+      "src": [
+        "https://www.c-r.org/accord/aceh-indonesia",
+        "https://www.hrw.org/reports/2001/aceh/"
+      ]
+    },
+    {
+      "id": "bergarbeiterstreik_1984",
+      "yr": 1984,
+      "end_yr": 1985,
+      "r": "uk",
+      "imp": 2,
+      "short": {
+        "de": "Thatcher besiegt die Bergarbeiter"
+      },
+      "karte": {
+        "de": "Bergarbeiterstreik"
+      },
+      "detail": {
+        "de": "Im März 1984 kündigt die staatliche Kohlebehörde an, 20 Zechen mit 20.000 Arbeitsplätzen zu schließen. Unter Arthur Scargill legen rund 140.000 Bergleute die Arbeit nieder, ohne Urabstimmung, was die Gewerkschaft spaltet. Die Regierung hat vorgesorgt und Kohle gehortet. In Orgreave prügelt berittene Polizei auf Streikende ein. Nach fast einem Jahr kehren sie geschlagen zurück. Rund 170 Zechen gibt es damals, 2015 schließt die letzte Grube unter Tage. In Yorkshire, Südwales und Nordostengland kommt kaum Ersatz. Deutung: Danach suchte in Großbritannien lange kaum eine Gewerkschaft den offenen Machtkampf mit der Regierung."
+      },
+      "tags": [
+        "protest",
+        "wirtschaft",
+        "energie",
+        "politik"
+      ],
+      "src": [
+        "http://news.bbc.co.uk/onthisday/hi/dates/stories/march/12/newsid_2540000/2540175.stm",
+        "http://news.bbc.co.uk/onthisday/hi/dates/stories/march/3/newsid_2515000/2515019.stm"
+      ]
+    },
+    {
+      "id": "lithium_ionen_1991",
+      "yr": 1991,
+      "r": "japan",
+      "imp": 2,
+      "short": {
+        "de": "Der Lithium-Ionen-Akku kommt auf den Markt"
+      },
+      "karte": {
+        "de": "Lithium-Ionen-Akku"
+      },
+      "detail": {
+        "de": "In den 1970ern entwickelt Stanley Whittingham beim Ölkonzern Exxon eine Batterie mit Lithium; sie fängt leicht Feuer, und mit sinkendem Ölpreis verliert Exxon das Interesse. John Goodenough findet 1980 in Oxford einen besseren Pluspol, Akira Yoshino 1985 in Japan einen sicheren Minuspol aus Kohlenstoff. 1991 bringt Sony den ersten Akku dieser Art auf den Markt, für Videokameras. Ohne ihn gäbe es keine flachen Mobiltelefone und keine Elektroautos mit großer Reichweite. Seit 1991 ist der Preis um rund 97 Prozent gefallen. Die drei Erfinder erhalten 2019 den Nobelpreis. Gebaut werden die meisten Zellen heute in China."
+      },
+      "tags": [
+        "technologie",
+        "entdeckung",
+        "konzern",
+        "energie"
+      ],
+      "src": [
+        "https://www.nobelprize.org/prizes/chemistry/2019/popular-information/",
+        "https://ourworldindata.org/battery-price-decline"
+      ]
+    },
+    {
+      "id": "eingefrorene_konflikte_1992",
+      "yr": 1991,
+      "end_yr": 1994,
+      "r": "russland",
+      "imp": 2,
+      "short": {
+        "de": "Transnistrien, Abchasien, Südossetien: Eingefrorene Kriege"
+      },
+      "karte": {
+        "de": "Eingefrorene Kriege"
+      },
+      "detail": {
+        "de": "Als die Sowjetunion zerfällt, sagen sich in Moldau und Georgien Gebiete los, mit Waffen und Kämpfern aus Russland. In Transnistrien greift im Sommer 1992 die 14. russische Armee ein. Aus Abchasien werden 1993 mehr als 200.000 Georgier vertrieben. Danach schickt Moskau Friedenstruppen, die bleiben, verteilt später Pässe und zahlt Renten. Frieden schließt niemand. Moldau und Georgien können ohne Moskau nicht mehr über ihre Zukunft entscheiden. 2008 wird aus dem Streit um Südossetien wieder Krieg. Deutung: Ab 2014 kehrt das Muster im Donbas wieder: ein kleiner Krieg, eine Waffenruhe zu russischen Bedingungen, ein Nachbar, der nicht mehr frei wählen kann."
+      },
+      "tags": [
+        "krieg",
+        "geopolitik",
+        "staat",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "https://www.dekoder.org/de/gnose/transnistrien/",
+        "https://www.dekoder.org/de/gnose/abchasien/",
+        "https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/54599/georgien/"
+      ]
+    },
+    {
+      "id": "lukaschenko_1994",
+      "yr": 1994,
+      "r": "belarus",
+      "imp": 2,
+      "short": {
+        "de": "Lukaschenko gewinnt die einzige freie Präsidentenwahl in Belarus"
+      },
+      "karte": {
+        "de": "Lukaschenko gewinnt"
+      },
+      "detail": {
+        "de": "Am 10. Juli 1994 siegt Alexander Lukaschenko, früher Leiter eines Staatsguts, mit rund 80 Prozent in der Stichwahl um die Präsidentschaft. Er verspricht, die Korruption auszurotten und die stillstehenden Betriebe wieder in Gang zu bringen. Binnen zwei Jahren holt er sowjetische Symbole und Russisch als Amtssprache zurück, entmachtet das Parlament und verlängert seine Amtszeit. 1999 und 2000 verschwinden mehrere Gegner spurlos. Mit Jelzin unterschreibt er einen Unionsvertrag; billiges russisches Öl und Gas hält die Staatswirtschaft am Leben. Internationale Beobachter haben seither keine Wahl mehr als frei anerkannt."
+      },
+      "tags": [
+        "politik",
+        "wahl",
+        "staat"
+      ],
+      "src": [
+        "https://www.dekoder.org/de/gnose/alexander-lukaschenko/"
+      ]
+    },
+    {
+      "id": "saro_wiwa_1995",
+      "yr": 1995,
+      "r": "nigeria",
+      "imp": 2,
+      "short": {
+        "de": "Nigeria hängt Ken Saro-Wiwa"
+      },
+      "karte": {
+        "de": "Ken Saro-Wiwa gehängt"
+      },
+      "detail": {
+        "de": "Seit 1958 fördert Shell im Gebiet der Ogoni im Nigerdelta Öl. Leckende Leitungen und brennende Gasfackeln verseuchen das Land, vom Gewinn sehen die Bewohner wenig. Der Schriftsteller Ken Saro-Wiwa bringt im Jänner 1993 rund 300.000 Menschen friedlich auf die Straße, Shell zieht sich aus dem Gebiet zurück. Die Militärs lassen Dörfer überfallen. Ein Sondergericht verurteilt Saro-Wiwa und acht Mitstreiter in einem Scheinprozess wegen Mordes, am 10. November 1995 werden sie gehängt. Der Commonwealth setzt Nigerias Mitgliedschaft aus. 2009 zahlt Shell den Familien 15,5 Millionen Dollar und weist jede Schuld zurück."
+      },
+      "tags": [
+        "protest",
+        "energie",
+        "konzern",
+        "umwelt",
+        "politik"
+      ],
+      "src": [
+        "https://www.amnesty.org/en/latest/news/2017/06/shell-complicit-arbitrary-executions-ogoni-nine-writ-dutch-court/"
+      ]
+    },
+    {
+      "id": "strommarkt_1996",
+      "yr": 1996,
+      "end_yr": 2001,
+      "r": "eu",
+      "imp": 2,
+      "short": {
+        "de": "Die EU öffnet den Strommarkt"
+      },
+      "karte": {
+        "de": "EU öffnet Strommarkt"
+      },
+      "detail": {
+        "de": "Jahrzehntelang versorgen Monopole ihre Gebiete mit Strom, oft im Besitz des Staates. Großbritannien privatisiert 1990 als Erstes. Im Dezember 1996 beschließt die EU eine Richtlinie: Netze bleiben Monopole unter Aufsicht, Erzeugung und Verkauf werden zum Geschäft. Österreich öffnet den Markt im Oktober 2001 für alle Kunden, seither gibt es die Regulierungsbehörde E-Control. An den neuen Strombörsen bekommt jedes Kraftwerk den Preis des teuersten, das gerade noch gebraucht wird, oft ist das ein Gaskraftwerk. Solange Gas billig ist, fällt das nicht auf. 2022 vervielfachen sich die Preise, obwohl Strom aus Wasser, Wind und Sonne nicht teurer geworden ist."
+      },
+      "tags": [
+        "energie",
+        "wirtschaft",
+        "gesetz"
+      ],
+      "src": [
+        "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:31996L0092",
+        "https://www.e-control.at/marktteilnehmer/strom/strommarkt"
+      ]
+    },
+    {
+      "id": "milosevic_sturz_2000",
+      "yr": 2000,
+      "r": "serbien",
+      "imp": 2,
+      "short": {
+        "de": "Serbien stürzt Milošević"
+      },
+      "karte": {
+        "de": "Milošević stürzt"
+      },
+      "detail": {
+        "de": "Im September 2000 verliert Slobodan Milošević die Präsidentenwahl gegen Vojislav Koštunica und will eine Stichwahl erzwingen. Die Studentengruppe Otpor hat monatelang mit Witz und einer geballten Faust als Zeichen gegen ihn mobilisiert, unterstützt auch mit Geld aus den USA. Am 5. Oktober ziehen Hunderttausende nach Belgrad, Parlament und Staatsfernsehen brennen, Polizei und Armee greifen kaum ein. Ministerpräsident Zoran Đinđić liefert Milošević 2001 an das Haager Tribunal aus und wird 2003 von Leuten aus dem alten Apparat und der Unterwelt ermordet. Milošević stirbt 2006 vor dem Urteil. Otpor-Mitglieder schulen später Aktivisten in Georgien und der Ukraine."
+      },
+      "tags": [
+        "revolution",
+        "protest",
+        "wahl"
+      ],
+      "src": [
+        "https://en.wikipedia.org/wiki/Overthrow_of_Slobodan_Milo%C5%A1evi%C4%87",
+        "https://www.icty.org/en/case/slobodan_milosevic"
+      ]
+    },
+    {
+      "id": "spacex_2008",
+      "yr": 2008,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "SpaceX: Eine private Rakete erreicht die Umlaufbahn"
+      },
+      "karte": {
+        "de": "SpaceX im All"
+      },
+      "detail": {
+        "de": "2002 gründet Elon Musk mit rund 100 Millionen Dollar aus dem Verkauf von PayPal eine Raketenfirma. Drei Starts scheitern, das Geld reicht noch für einen. Am 28. September 2008 erreicht die Falcon 1 als erste privat entwickelte Rakete mit flüssigem Treibstoff die Umlaufbahn. Zu Weihnachten folgt ein Auftrag der NASA über 1,6 Milliarden Dollar, der die Firma rettet. Ab Ende 2015 landen die ersten Stufen wieder auf der Erde und fliegen erneut, Starts werden viel billiger. Seit 2019 baut SpaceX mit Starlink das größte Satellitennetz der Welt. Damit entscheidet ein einzelner Unternehmer mit, wer es im Krieg benutzen darf."
+      },
+      "tags": [
+        "technologie",
+        "konzern"
+      ],
+      "src": [
+        "https://www.space.com/5905-spacex-successfully-launches-falcon-1-rocket-orbit.html"
+      ]
+    },
+    {
+      "id": "orban_2010",
+      "yr": 2010,
+      "r": "eu",
+      "imp": 2,
+      "short": {
+        "de": "Orbán gewinnt zwei Drittel und baut den Staat um"
+      },
+      "karte": {
+        "de": "Orbán gewinnt"
+      },
+      "detail": {
+        "de": "2006 wird bekannt, dass der sozialistische Regierungschef Ferenc Gyurcsány vor Parteifreunden zugegeben hat, das Volk belogen zu haben. 2008 braucht Ungarn in der Finanzkrise als erstes EU-Land Geld vom Währungsfonds, Hunderttausende können ihre Kredite in Schweizer Franken kaum mehr bezahlen. Im April 2010 gewinnt Viktor Orbán mit 53 Prozent der Stimmen zwei Drittel der Sitze. Er schreibt eine neue Verfassung, ändert das Wahlrecht zu seinen Gunsten und besetzt Gerichte und Medien mit Gefolgsleuten. 2014 nennt er sein Ziel einen illiberalen Staat. Er wird zum Vorbild für Rechte in Europa und den USA und bremst in der EU die Hilfe für die Ukraine."
+      },
+      "tags": [
+        "politik",
+        "wahl",
+        "staat"
+      ],
+      "src": [
+        "https://www.europarl.europa.eu/doceo/document/TA-8-2018-0340_DE.html"
+      ]
+    },
+    {
+      "id": "seltene_erden_2010",
+      "yr": 2010,
+      "r": "china",
+      "imp": 2,
+      "short": {
+        "de": "China entdeckt Seltene Erden als Druckmittel"
+      },
+      "karte": {
+        "de": "Seltene Erden 2010"
+      },
+      "detail": {
+        "de": "Deng Xiaoping soll 1992 gesagt haben, der Nahe Osten habe Öl und China habe Seltene Erden. Mit niedrigen Löhnen und wenig Rücksicht auf Abwässer unterbietet das Land alle anderen, 2002 stellt die US-Mine Mountain Pass die Förderung ein. 2010 kommen rund 97 Prozent der Weltmenge aus China. Im September rammt ein chinesischer Fischkutter bei den Senkaku-Inseln japanische Küstenwachschiffe, Japan nimmt den Kapitän fest. Kurz danach kommen dort wochenlang keine Seltenen Erden mehr an; Peking bestreitet einen Lieferstopp. Die Preise vervielfachen sich. 2014 verliert China vor der Welthandelsorganisation. Japan baut Vorräte auf und finanziert eine Mine in Australien, andere Länder tun wenig."
+      },
+      "tags": [
+        "geopolitik",
+        "wirtschaft",
+        "konzern"
+      ],
+      "src": [
+        "https://pubs.usgs.gov/of/2011/1042/",
+        "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds431_e.htm"
+      ]
     }
   ],
   "links": [
@@ -23568,15 +24668,6 @@
     },
     {
       "source": "friedman_doktrin_1970",
-      "target": "allende_pinochet_1973",
-      "type": "indirekt",
-      "why": {
-        "de": "Chilenische Schüler Friedmans hatten schon vor dem Putsch ein Wirtschaftsprogramm geschrieben. Unter Pinochet konnten sie es ohne Parlament und Gewerkschaften umsetzen."
-      },
-      "certainty": "plausibel"
-    },
-    {
-      "source": "friedman_doktrin_1970",
       "target": "reaganomics_1981",
       "type": "indirekt",
       "why": {
@@ -25583,15 +26674,6 @@
       "certainty": "belegt"
     },
     {
-      "source": "sowjetunion_zerfall_1991",
-      "target": "belarus_2020",
-      "type": "indirekt",
-      "why": {
-        "de": "Lukaschenko gewann 1994 mit der Sehnsucht nach sowjetischer Ordnung und stellte sie wieder her, samt einem Geheimdienst namens KGB. 26 Jahre später hatte eine neue Generation genug davon."
-      },
-      "certainty": "plausibel"
-    },
-    {
       "source": "covid_2020",
       "target": "belarus_2020",
       "type": "beschleunigt",
@@ -25757,11 +26839,1490 @@
       "certainty": "belegt"
     },
     {
-      "source": "breschnew_1964",
+      "source": "erster_weltkrieg_1914",
+      "target": "voelkermord_armenier_1915",
+      "type": "direkt",
+      "why": {
+        "de": "Nach einer schweren Niederlage gegen Russland Anfang 1915 stellte die Führung die Armenier pauschal als Verräter hin. Der Krieg lieferte den Vorwand und verhinderte, dass jemand eingriff."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview"
+      ]
+    },
+    {
+      "source": "voelkermord_armenier_1915",
+      "target": "tuerkei_1923",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Republik entstand in einem Land, aus dem die Armenier verschwunden waren. Manche Täter machten in ihr Karriere, der Besitz der Opfer blieb eingezogen, und die Tat wurde verschwiegen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "voelkermord_armenier_1915",
+      "target": "menschenrechte_1948",
+      "type": "indirekt",
+      "why": {
+        "de": "Raphael Lemkin nannte die straflosen Morde an den Armeniern als einen Anlass für seine Arbeit. Auf ihn geht die Völkermordkonvention zurück, die einen Tag vor der Erklärung beschlossen wurde."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://encyclopedia.ushmm.org/content/en/article/coining-a-word-and-championing-a-cause-the-story-of-raphael-lemkin"
+      ]
+    },
+    {
+      "source": "erster_weltkrieg_1914",
+      "target": "fed_1914",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Bei Kriegsausbruch schlossen die Börsen, in New York drohte eine neue Panik. Das Finanzministerium drängte darauf, die Notenbank rasch zu öffnen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "fed_1914",
+      "target": "boersenkrach_1929",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Fed erhöhte 1928 und 1929 die Zinsen und sah ab 1930 zu, wie Tausende Banken starben. Milton Friedman und später Notenbankchef Ben Bernanke gaben ihr die Hauptschuld an der Tiefe der Krise."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.federalreservehistory.org/essays/great-depression"
+      ]
+    },
+    {
+      "source": "fed_1914",
+      "target": "new_deal_1933",
+      "type": "indirekt",
+      "why": {
+        "de": "Zu den Reformen Roosevelts gehörte der Umbau der Notenbank, die versagt hatte. 1935 wanderte die Macht von den regionalen Banken nach Washington."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "erster_weltkrieg_1914",
+      "target": "grippe_1918",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Überfüllte Lager, Schützengräben und Truppentransporte trugen das Virus binnen Wochen über die Kontinente. Die Zensur verhinderte Warnungen."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://archive.cdc.gov/www_cdc_gov/flu/pandemic-resources/1918-pandemic-h1n1.html"
+      ]
+    },
+    {
+      "source": "grippe_1918",
+      "target": "covid_2020",
+      "type": "indirekt",
+      "why": {
+        "de": "Vergleiche von US-Städten im Jahr 1918 zeigten, dass frühe Schulschließungen und Versammlungsverbote Leben retten. Auf solchen Studien beruhten Pandemiepläne, nach denen 2020 gehandelt wurde."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://jamanetwork.com/journals/jama/fullarticle/208354"
+      ]
+    },
+    {
+      "source": "oesterreich_republik_1918",
+      "target": "rotes_wien_1919",
+      "type": "direkt",
+      "why": {
+        "de": "Die Republik brachte das gleiche Wahlrecht auch in die Gemeinden. Aus einer christlichsozialen Hochburg wurde binnen Monaten eine sozialdemokratische Stadt."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.geschichtewiki.wien.gv.at/Rotes_Wien"
+      ]
+    },
+    {
+      "source": "rotes_wien_1919",
+      "target": "februar_1934",
+      "type": "indirekt",
+      "why": {
+        "de": "Für die Christlichsozialen zeigte Wien, was ihnen im ganzen Land drohte. 1934 ließ die Regierung mit Artillerie auf die Gemeindebauten schießen."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.geschichtewiki.wien.gv.at/Rotes_Wien"
+      ]
+    },
+    {
+      "source": "rotes_wien_1919",
+      "target": "kreisky_1970",
+      "type": "indirekt",
+      "why": {
+        "de": "Kreisky, 1911 in Wien geboren, wurde im Roten Wien politisch groß. Dass Bildung, Wohnen und Gesundheit Sache der Gemeinschaft sind, übertrug er auf das ganze Land."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "versailles_1919",
+      "target": "voelkerbund_1920",
+      "type": "direkt",
+      "why": {
+        "de": "Die Satzung des Völkerbunds war Teil des Versailler Vertrags. Weil der US-Senat den Vertrag ablehnte, blieben auch die USA draußen."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.ungeneva.org/en/about/league-of-nations/overview"
+      ]
+    },
+    {
+      "source": "voelkerbund_1920",
+      "target": "un_gruendung_1945",
+      "type": "direkt",
+      "why": {
+        "de": "Die Gründer der Vereinten Nationen wollten die Fehler des Vorgängers vermeiden. Alle Großmächte sollten dabei sein und bekamen dafür ein Veto."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.ungeneva.org/en/about/league-of-nations/overview"
+      ]
+    },
+    {
+      "source": "erster_weltkrieg_1914",
+      "target": "trianon_1920",
+      "type": "direkt",
+      "why": {
+        "de": "Ungarn verlor den Krieg als Teil der Habsburgermonarchie. Ihre Nachbarn hatten die Gebiete schon ab Ende 1918 besetzt, der Vertrag bestätigte das."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://ww1.habsburger.net/de/kapitel/der-friedensvertrag-von-trianon"
+      ]
+    },
+    {
+      "source": "trianon_1920",
+      "target": "orban_2010",
+      "type": "indirekt",
+      "why": {
+        "de": "Auch nach 90 Jahren ließ sich mit dem Verlust Politik machen. Eines der ersten Gesetze der neuen Mehrheit gab den Ungarn in den Nachbarländern Pässe und damit später das Wahlrecht."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "erster_weltkrieg_1914",
+      "target": "prohibition_1920",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Im Krieg galt Getreide für Bier als Verschwendung und Bier als deutsch. Im Dezember 1917 schickte der Kongress das Verbot zur Abstimmung an die Bundesstaaten."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "prohibition_1920",
+      "target": "war_on_drugs_1971",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Denkweise und ein Teil des Personals der Prohibition gingen in den Kampf gegen Rauschgift über. Auch das Ergebnis kam wieder: Verbotene Ware machte Banden reich."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "erster_weltkrieg_1914",
+      "target": "mussolini_1922",
+      "type": "indirekt",
+      "why": {
+        "de": "Italien hatte rund 600.000 Tote, leere Kassen und weniger Land bekommen als versprochen. Aus enttäuschten Heimkehrern bildete Mussolini seine Kampfbünde."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "oktoberrevolution_1917",
+      "target": "mussolini_1922",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach Russland fürchteten Fabrikanten und Grundbesitzer 1919 und 1920 eine Revolution auch in Italien. Sie bezahlten die Schwarzhemden als Schutz vor den Linken."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "mussolini_1922",
+      "target": "hitler_1933",
+      "type": "indirekt",
+      "why": {
+        "de": "Hitler nahm sich den Marsch auf Rom zum Vorbild für seinen gescheiterten Putsch von 1923. Danach ging auch er den Weg, sich von Konservativen ernennen zu lassen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "mussolini_1922",
+      "target": "februar_1934",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Im August 1933 drängte Mussolini Dollfuß in Riccione zu einer autoritären Verfassung und zum Vorgehen gegen die Sozialdemokraten. Die Heimwehr bekam Waffen und Geld aus Rom."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "mussolini_1922",
+      "target": "spanischer_buergerkrieg_1936",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Italien schickte Franco mehr als 70.000 Soldaten, dazu Flugzeuge und U-Boote, mehr als jedes andere Land."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "mussolini_1922",
+      "target": "abessinien_1935",
+      "type": "direkt",
+      "why": {
+        "de": "Mussolini wollte ein neues Römisches Reich und Rache für die Niederlage, die Äthiopien Italien 1896 bei Adua zugefügt hatte."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "erster_weltkrieg_1914",
+      "target": "hyperinflation_1923",
+      "type": "indirekt",
+      "why": {
+        "de": "Das Kaiserreich hatte den Krieg auf Kredit geführt und erwartet, dass der Verlierer zahlt. Am Ende stand es selbst mit rund 150 Milliarden Mark Schulden da."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "versailles_1919",
+      "target": "hyperinflation_1923",
+      "type": "indirekt",
+      "why": {
+        "de": "Reparationen waren in Gold, Devisen und Kohle zu leisten. Als Berlin in Verzug kam, besetzten Franzosen und Belgier das Ruhrgebiet, und der Widerstand dagegen lief über die Notenpresse."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/inflation"
+      ]
+    },
+    {
+      "source": "hyperinflation_1923",
+      "target": "hitler_1933",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Inflation nahm der Mittelschicht ihr Erspartes und das Vertrauen in die Republik. Im November 1923 versuchte Hitler in München zum ersten Mal den Putsch."
+      },
+      "certainty": "umstritten",
+      "gegen": {
+        "de": "Groß wurde die NSDAP erst Jahre später, als die Preise fielen und Millionen arbeitslos waren. Viele Historiker halten die Sparpolitik ab 1930 für entscheidender als die Inflation von 1923."
+      }
+    },
+    {
+      "source": "hyperinflation_1923",
+      "target": "maastricht_1992",
+      "type": "indirekt",
+      "why": {
+        "de": "Bonn stimmte der gemeinsamen Währung nur zu, wenn die Zentralbank unabhängig ist und zuerst auf stabile Preise achtet. Dahinter stand die Erinnerung an zwei entwertete Währungen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "hyperinflation_1923",
+      "target": "austerity_eu_2010",
+      "type": "indirekt",
+      "why": {
+        "de": "In Deutschland gilt Inflation seit 1923 als das größte Übel. In der Eurokrise hielt Berlin am Sparen fest, auch als im Süden die Preise fielen und die Arbeitslosigkeit stieg."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "oesterreich_republik_1918",
+      "target": "justizpalast_1927",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach dem Krieg behielten beide Lager Waffen und eigene Verbände. Frontkämpfer, Heimwehren und Schutzbund marschierten durch die Orte des Gegners."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.geschichtewiki.wien.gv.at/Justizpalastbrand"
+      ]
+    },
+    {
+      "source": "justizpalast_1927",
+      "target": "februar_1934",
+      "type": "direkt",
+      "why": {
+        "de": "Nach 1927 wusste die Regierung, dass die Sozialdemokraten vor Gewalt zurückschrecken. Die Heimwehr, die danach groß wurde, kämpfte 1934 an der Seite des Heeres."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "abessinien_1935",
+      "target": "anschluss_1938",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Krieg zerbrach Italiens Verständigung mit London und Paris und trieb Mussolini zu Hitler. 1934 hatte er zum Schutz Österreichs noch Truppen an den Brenner geschickt, 1938 ließ er es fallen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "abessinien_1935",
+      "target": "zweiter_weltkrieg_1939",
+      "type": "indirekt",
+      "why": {
+        "de": "Hitler sah, dass die Westmächte einen Angriffskrieg hinnehmen. Im März 1936, während sie mit Italien beschäftigt waren, ließ er das Rheinland besetzen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "abessinien_1935",
+      "target": "aethiopien_derg_1974",
+      "type": "indirekt",
+      "why": {
+        "de": "Italien hatte Eritrea zu einem eigenen Land geformt, 1952 kam es zu Äthiopien. Der Krieg um seine Unabhängigkeit zermürbte erst den Kaiser und dann den Derg."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "mexiko_verfassung_1917",
+      "target": "mexiko_oel_1938",
+      "type": "direkt",
+      "why": {
+        "de": "Artikel 27 der Verfassung erklärte die Bodenschätze zum Eigentum der Nation. 21 Jahre lang hatten die Konzerne seine Anwendung verhindert."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://history.state.gov/milestones/1937-1945/mexican-oil"
+      ]
+    },
+    {
+      "source": "mexiko_oel_1938",
+      "target": "petrobras_1953",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Kampagne in Brasilien konnte auf Mexiko verweisen: Ein Land kann sein Öl selbst fördern."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "mexiko_oel_1938",
+      "target": "mossadegh_1953",
+      "type": "indirekt",
+      "why": {
+        "de": "Mexiko hatte gezeigt, dass eine Verstaatlichung gelingen kann. Für London war es ein Grund, in Iran nicht noch einmal nachzugeben."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "mexiko_oel_1938",
+      "target": "lateinamerika_schuldenkrise_1982",
+      "type": "indirekt",
+      "why": {
+        "de": "Pemex lieh sich in den 1970ern Milliarden auf künftige Öleinnahmen. Als der Preis 1981 fiel, konnte der Staat als Eigentümer nicht mehr zahlen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "anschluss_1938",
+      "target": "muenchen_1938",
+      "type": "direkt",
+      "why": {
+        "de": "Nach Österreich war die Tschechoslowakei von drei Seiten umschlossen. Dass der Einmarsch folgenlos geblieben war, ermutigte Hitler zur nächsten Forderung."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/muenchner-abkommen-1938"
+      ]
+    },
+    {
+      "source": "erster_weltkrieg_1914",
+      "target": "muenchen_1938",
+      "type": "indirekt",
+      "why": {
+        "de": "20 Jahre nach dem Massensterben wollten weder Franzosen noch Briten für ein fernes Land kämpfen. Beide hatten zudem spät mit dem Aufrüsten begonnen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "muenchen_1938",
+      "target": "hitler_stalin_pakt_1939",
+      "type": "indirekt",
+      "why": {
+        "de": "Stalin war nicht eingeladen und schloss daraus, dass der Westen Hitler nach Osten lenken will. Elf Monate später machte er sein eigenes Geschäft."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "muenchen_1938",
+      "target": "zweiter_weltkrieg_1939",
+      "type": "direkt",
+      "why": {
+        "de": "Hitler hielt seine Gegner danach für schwach und glaubte nicht, dass sie für Polen kämpfen. Waffen und Fabriken aus der Tschechoslowakei rüsteten seine Truppen aus."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "muenchen_1938",
+      "target": "suez_1956",
+      "type": "indirekt",
+      "why": {
+        "de": "Der britische Premierminister Eden sah in Nasser einen neuen Mussolini und wollte nicht noch einmal zu spät handeln."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "muenchen_1938",
+      "target": "vietnamkrieg_1964",
+      "type": "indirekt",
+      "why": {
+        "de": "Präsident Johnson begründete den Krieg damit, dass in München gelernt worden sei, wohin Nachgeben führt. Die Lehre aus 1938 wurde auf einen Bürgerkrieg in Asien übertragen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "muenchen_1938",
+      "target": "koalition_der_willigen",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Erinnerung an 1938 prägt, wie Tschechen, Polen und Balten auf Vorschläge blicken, einem Angreifer Land zu überlassen. Das stärkte 2025 den Willen, die Ukraine auch ohne Washington zu stützen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "hitler_stalin_pakt_1939",
+      "target": "winterkrieg_1939",
+      "type": "direkt",
+      "why": {
+        "de": "Das geheime Zusatzprotokoll schlug Finnland der sowjetischen Einflusszone zu. Drei Monate später holte sich Stalin seinen Teil."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "winterkrieg_1939",
+      "target": "barbarossa_1941",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Die hohen Verluste der Roten Armee bestärkten Hitler in dem Glauben, sie sei in wenigen Wochen zu schlagen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "winterkrieg_1939",
+      "target": "nato_norderweiterung_2023",
+      "type": "indirekt",
+      "why": {
+        "de": "Wegen 1939 hat Finnland auch nach dem Kalten Krieg nicht abgerüstet. Als Russland 2022 wieder einen Nachbarn überfiel, stieg die Zustimmung zur NATO binnen weniger Monate von rund einem Viertel auf drei Viertel."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "pearl_harbor_1941",
+      "target": "zinsdeckel_1942",
+      "type": "direkt",
+      "why": {
+        "de": "Vier Monate nach dem Kriegseintritt brauchte Washington so viel Geld wie nie zuvor, und zwar billig."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.federalreservehistory.org/essays/feds-role-during-wwii"
+      ]
+    },
+    {
+      "source": "zinsdeckel_1942",
+      "target": "volcker_zinsschock_1979",
+      "type": "indirekt",
+      "why": {
+        "de": "Mit der Vereinbarung von 1951 bekam die Notenbank ihre Unabhängigkeit zurück. Ohne sie hätte Volcker die Zinsen nicht gegen den Willen der Politik auf 20 Prozent treiben können."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.federalreservehistory.org/essays/treasury-fed-accord"
+      ]
+    },
+    {
+      "source": "zinsdeckel_1942",
+      "target": "zirp_aera_2008",
+      "type": "indirekt",
+      "why": {
+        "de": "Anleihen kaufen, um lange Zinsen zu drücken: Das Mittel stammt aus dem Weltkrieg. Ben Bernanke, der es ab 2008 einsetzte, hatte schon 2002 darauf verwiesen."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.federalreserve.gov/boarddocs/speeches/2002/20021121/default.htm"
+      ]
+    },
+    {
+      "source": "ukraine_volksrepublik_1917",
+      "target": "wolhynien_1943",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Volksrepublik war an Polen und an den Sowjets gescheitert. Ihre Veteranen schlossen daraus, dass nur Gewalt zu einem eigenen Staat führt, und gründeten die Organisation, aus der Bandera kam."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.dekoder.org/de/gnose/stepan-bandera/"
+      ]
+    },
+    {
+      "source": "barbarossa_1941",
+      "target": "wolhynien_1943",
+      "type": "direkt",
+      "why": {
+        "de": "Die deutschen Besatzer bewaffneten ukrainische Hilfspolizisten. Im Frühjahr 1943 liefen Tausende von ihnen mit ihren Waffen zur UPA über."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "wolhynien_1943",
+      "target": "ukraine_2022",
+      "type": "indirekt",
+      "why": {
+        "de": "Moskau rechtfertigt den Angriff damit, die Ukraine zu entnazifizieren, und beruft sich auf den Kult um Bandera. Bei der Parlamentswahl 2019 kam die extreme Rechte dort auf gut zwei Prozent."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "zweite_republik_1945",
+      "target": "verstaatlichung_1946",
+      "type": "direkt",
+      "why": {
+        "de": "Privates Geld für den Wiederaufbau fehlte, und auf deutsches Eigentum hatten die Besatzer Anspruch. Der Staat griff zu, bevor es andere taten."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://austria-forum.org/af/AEIOU/Verstaatlichung"
+      ]
+    },
+    {
+      "source": "verstaatlichung_1946",
+      "target": "erdgas_oesterreich_1968",
+      "type": "indirekt",
+      "why": {
+        "de": "Den Vertrag mit Moskau schloss die ÖMV, ein Unternehmen der Republik. Es war 1955 aus der sowjetischen Erdölverwaltung in Ostösterreich hervorgegangen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "verstaatlichung_1946",
+      "target": "zwentendorf_1978",
+      "type": "indirekt",
+      "why": {
+        "de": "Gebaut wurde das Kraftwerk vom Verbund und von Landesgesellschaften, die das Gesetz von 1947 geschaffen hatte. Damit war die Politik für den Bau und für den Streit darüber zuständig."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "verstaatlichung_1946",
+      "target": "haider_fpoe_uebernahme_1986",
+      "type": "indirekt",
+      "why": {
+        "de": "Haider griff den Proporz an, mit dem ÖVP und SPÖ die Posten verteilten. Die Krise der Voest von 1985 machte den Angriff glaubwürdig."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "zweiter_weltkrieg_1939",
+      "target": "griechischer_buergerkrieg_1946",
+      "type": "direkt",
+      "why": {
+        "de": "Unter der Besatzung verhungerten Zehntausende, Partisanen und Kollaborateure bekämpften einander. Als die Wehrmacht abzog, begann der Streit, wem das Land gehört."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "griechischer_buergerkrieg_1946",
+      "target": "kalter_krieg_1947",
+      "type": "direkt",
+      "why": {
+        "de": "Als London im Februar 1947 aufgab, bat Truman den Kongress um Geld für Griechenland und die Türkei. Daraus wurde die Zusage, allen bedrohten Völkern beizustehen."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://history.state.gov/milestones/1945-1952/truman-doctrine"
+      ]
+    },
+    {
+      "source": "griechischer_buergerkrieg_1946",
+      "target": "zypern_1974",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Sieg der Rechten schuf eine Armee, die sich als Wächterin gegen alles Linke sah. 1967 putschten ihre Obristen, 1974 griffen sie nach Zypern."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "new_deal_1933",
+      "target": "taft_hartley_1947",
+      "type": "direkt",
+      "why": {
+        "de": "Das Gesetz nahm einen Teil der Rechte zurück, die Roosevelt den Gewerkschaften 1935 gegeben hatte."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.nlrb.gov/about-nlrb/who-we-are/our-history/1947-taft-hartley-substantive-provisions"
+      ]
+    },
+    {
+      "source": "taft_hartley_1947",
+      "target": "patco_streik_1981",
+      "type": "direkt",
+      "why": {
+        "de": "Seit 1947 war es Bundesbediensteten verboten zu streiken. Darauf stützte sich Reagan, als er die Fluglotsen entließ."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "korea_teilung_1945",
+      "target": "jeju_1948",
+      "type": "direkt",
+      "why": {
+        "de": "Der Aufstand richtete sich gegen die Wahl vom Mai 1948, die nur im Süden stattfand und aus der Trennlinie zwei Staaten machte."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "jeju_1948",
+      "target": "gwangju_1980",
+      "type": "indirekt",
+      "why": {
+        "de": "Wer protestierte, galt als Kommunist und war damit rechtlos. Das Gesetz zur Nationalen Sicherheit vom Dezember 1948, erlassen unter dem Eindruck der Aufstände, gilt bis heute."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "jeju_1948",
+      "target": "korea_kriegsrecht_2024",
+      "type": "indirekt",
+      "why": {
+        "de": "Zwei Monate davor hatte Han Kang den Nobelpreis bekommen, deren Romane von Jeju und Gwangju erzählen. Was Soldaten unter Kriegsrecht anrichten, war dem Land gerade gegenwärtig."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "kalter_krieg_1947",
+      "target": "cocom_1949",
+      "type": "direkt",
+      "why": {
+        "de": "Eindämmung hieß auch, den Gegner technisch zurückzuhalten. Ab 1951 machte ein US-Gesetz Hilfe davon abhängig, dass sich die Empfänger an die Sperrlisten halten."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "cocom_1949",
+      "target": "sanktionen_2022",
+      "type": "indirekt",
+      "why": {
+        "de": "Listen für Güter, die sich zivil und militärisch nutzen lassen, gibt es seit CoCom. 2022 wurden sie binnen Tagen auf Russland angewandt."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "cocom_1949",
+      "target": "deepseek_2025",
+      "type": "indirekt",
+      "why": {
+        "de": "Die US-Sperren für Chips folgen demselben Gedanken: den Rivalen technisch zurückhalten. China lernte wie früher der Osten, mit schwächerer Technik auszukommen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "kalter_krieg_1947",
+      "target": "mccarthy_1950",
+      "type": "direkt",
+      "why": {
+        "de": "Truman hatte 1947 selbst die Überprüfung aller Bundesbediensteten angeordnet. McCarthy trieb das Misstrauen auf die Spitze."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "volksrepublik_china_1949",
+      "target": "mccarthy_1950",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Vier Monate nach Maos Sieg suchte Washington Schuldige. Die Republikaner fragten, wer China verloren habe."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "mccarthy_1950",
+      "target": "vietnamkrieg_1964",
+      "type": "indirekt",
+      "why": {
+        "de": "Johnson fürchtete, als der Präsident zu gelten, der Vietnam verliert, so wie Truman China. Viele Asienkenner, die hätten warnen können, waren aus dem Außenministerium gedrängt worden."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "mccarthy_1950",
+      "target": "trump_2016",
+      "type": "indirekt",
+      "why": {
+        "de": "Roy Cohn brachte Trump bei, nie nachzugeben, jeden Angriff härter zu erwidern und Niederlagen als Siege auszugeben. Als Präsident klagte Trump, ihm fehle ein Anwalt wie Cohn."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "petrobras_1953",
+      "target": "brasilien_putsch_1964",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Streit um Öl und Staat ging nach Vargas weiter. Sein politischer Erbe João Goulart verstaatlichte im März 1964 die privaten Raffinerien, zweieinhalb Wochen später putschte die Armee."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "petrobras_1953",
+      "target": "lava_jato_2014",
+      "type": "direkt",
+      "why": {
+        "de": "Der Skandal handelte von diesem Konzern. Regierungsparteien besetzten seine Spitze und ließen sich Anteile an den Aufträgen auszahlen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "transistor_1947",
+      "target": "solarzelle_1954",
+      "type": "direkt",
+      "why": {
+        "de": "Die Bell-Labore suchten nach besseren Bauteilen aus Silizium. Derselbe Übergang zwischen zwei Schichten, der den Transistor möglich macht, trennt in der Zelle die Ladungen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "solarzelle_1954",
+      "target": "cleantech_boom_2008",
+      "type": "indirekt",
+      "why": {
+        "de": "Solarfirmen waren der Kern des Booms. Das Geld kam, als ein halbes Jahrhundert Entwicklung die Technik fast bezahlbar gemacht hatte."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "teilung_indiens_1947",
+      "target": "afghanistan_1955",
+      "type": "indirekt",
+      "why": {
+        "de": "Mit Pakistan entstand ein Nachbar, dessen Grenze Kabul nie anerkannt hat. 1947 stimmte Afghanistan als einziges Land gegen seine Aufnahme in die Vereinten Nationen."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://countrystudies.us/afghanistan/26.htm"
+      ]
+    },
+    {
+      "source": "kalter_krieg_1947",
+      "target": "afghanistan_1955",
+      "type": "direkt",
+      "why": {
+        "de": "Washington rüstete Pakistan gegen Moskau auf und ließ Afghanistan außen vor. Die Lücke füllte die Sowjetunion."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://countrystudies.us/afghanistan/26.htm"
+      ]
+    },
+    {
+      "source": "afghanistan_1955",
       "target": "saur_revolution_1978",
       "type": "indirekt",
       "why": {
-        "de": "Moskau bildete seit den 1950ern Afghanistans Offiziere aus und lieferte die Waffen. Solche Offiziere putschten 1978, vermutlich ohne Moskau vorher zu fragen."
+        "de": "Ein großer Teil der afghanischen Offiziere wurde in der Sowjetunion ausgebildet. Aus ihren Reihen kamen die Putschisten von 1978, vermutlich ohne Moskau vorher zu fragen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "afghanistan_1955",
+      "target": "sowjet_afghanistan_1979",
+      "type": "indirekt",
+      "why": {
+        "de": "Moskau hatte 25 Jahre lang in das Land investiert und wollte es nicht verlieren. Die Straßen und Flugplätze, die es gebaut hatte, trugen den Einmarsch."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "mont_pelerin_1947",
+      "target": "chicago_boys_1956",
+      "type": "indirekt",
+      "why": {
+        "de": "Friedman und seine Kollegen suchten Länder, in denen sich ihre Lehre beweisen lässt. Lateinamerika setzte damals auf hohe Zölle und Staatsbetriebe."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "kalter_krieg_1947",
+      "target": "chicago_boys_1956",
+      "type": "indirekt",
+      "why": {
+        "de": "Bezahlt wurde das Programm aus US-Entwicklungshilfe. Washington wollte den Einfluss linker Ökonomen in Lateinamerika zurückdrängen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "chicago_boys_1956",
+      "target": "allende_pinochet_1973",
+      "type": "indirekt",
+      "why": {
+        "de": "Als die Armee die Macht übernahm, lag das Programm der Chicago-Schüler fertig da. Ohne Parlament und Gewerkschaften konnten sie es umsetzen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "chicago_boys_1956",
+      "target": "chile_proteste_2019",
+      "type": "indirekt",
+      "why": {
+        "de": "Private Renten, Schulen und Krankenkassen brachten Wachstum und große Ungleichheit. 2019 richtete sich die Wut gegen diese Ordnung."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "nasser_1952",
+      "target": "sudan_1956",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach dem Sturz des Königs gab Ägypten seinen Anspruch auf den Sudan auf. London hatte damit keinen Grund mehr zu bleiben."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "sudan_1956",
+      "target": "sudan_1983",
+      "type": "direkt",
+      "why": {
+        "de": "Der zweite Krieg begann, als Khartum die Autonomie aufhob, die den ersten beendet hatte. Viele Anführer waren schon im ersten dabei gewesen."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://countrystudies.us/sudan/24.htm"
+      ]
+    },
+    {
+      "source": "pille_1960",
+      "target": "mai_1968",
+      "type": "indirekt",
+      "why": {
+        "de": "Mit der Pille verlor die Sexualität einen Teil ihres Risikos. Das veränderte, was junge Leute von Ehe, Eltern und Obrigkeit hielten."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "pille_1960",
+      "target": "roe_wade_1973",
+      "type": "indirekt",
+      "why": {
+        "de": "1965 erklärte das Oberste Gericht das Verbot von Verhütungsmitteln für verfassungswidrig und leitete daraus ein Recht auf Privatsphäre ab. Darauf stützte sich acht Jahre später das Urteil zur Abtreibung."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.oyez.org/cases/1964/496"
+      ]
+    },
+    {
+      "source": "kuba_1959",
+      "target": "kennedy_1963",
+      "type": "indirekt",
+      "why": {
+        "de": "Oswald warb öffentlich für Castro, den die CIA zur selben Zeit ermorden lassen wollte. Das gilt als mögliches Motiv."
+      },
+      "certainty": "umstritten",
+      "src": [
+        "https://www.archives.gov/research/jfk/select-committee-report/summary.html"
+      ],
+      "gegen": {
+        "de": "Die Warren-Kommission konnte kein Motiv sicher feststellen. Auch der Ausschuss von 1979 fand keinen Beleg, dass Kubas Regierung beteiligt war."
+      }
+    },
+    {
+      "source": "kennedy_1963",
+      "target": "buergerrechte_1964",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Fünf Tage nach dem Mord bat Johnson den Kongress, Kennedys Gesetz als Denkmal für ihn zu beschließen. Bis dahin hatte der Süden es blockiert."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "kennedy_1963",
+      "target": "vietnamkrieg_1964",
+      "type": "indirekt",
+      "why": {
+        "de": "Johnson behielt Kennedys Berater, war in der Außenpolitik aber unsicherer und widersprach ihnen seltener. Ein Jahr später war das Land auf dem Weg in den offenen Krieg."
+      },
+      "certainty": "umstritten",
+      "gegen": {
+        "de": "Ob Kennedy abgezogen wäre, ist unter Historikern umstritten. Er hatte die Zahl der Militärberater auf rund 16.000 erhöht und zugleich einen ersten Teilabzug angeordnet."
+      }
+    },
+    {
+      "source": "buergerrechte_1964",
+      "target": "einwanderung_usa_1965",
+      "type": "direkt",
+      "why": {
+        "de": "Wer Diskriminierung nach Hautfarbe verbot, konnte Quoten nach Herkunft nicht mehr verteidigen. Dieselbe Mehrheit im Kongress schaffte beides ab."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://history.house.gov/Historical-Highlights/1951-2000/Immigration-and-Nationality-Act-of-1965/"
+      ]
+    },
+    {
+      "source": "einwanderung_usa_1965",
+      "target": "obama_2008",
+      "type": "indirekt",
+      "why": {
+        "de": "Obama gewann mit den Stimmen von Schwarzen, Latinos und Amerikanern asiatischer Herkunft. Weiße wählten mehrheitlich seinen Gegner McCain."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "einwanderung_usa_1965",
+      "target": "trump_2016",
+      "type": "indirekt",
+      "why": {
+        "de": "Trump machte die Angst vor dem Wandel, den das Gesetz ausgelöst hatte, zum Kern seines Wahlkampfs, von der Mauer bis zum Einreiseverbot für Muslime."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "park_putsch_1961",
+      "target": "japan_korea_1965",
+      "type": "direkt",
+      "why": {
+        "de": "Park brauchte Geld für seinen Fünfjahresplan und setzte den Vertrag gegen die Straße durch."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "erster_maerz_1919",
+      "target": "japan_korea_1965",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Vertrag schwieg über 35 Jahre Kolonialherrschaft und die Gewalt gegen den Widerstand. Deshalb kam der Streit darüber immer wieder."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "vietnamkrieg_1964",
+      "target": "japan_korea_1965",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Washington wollte im Vietnamkrieg zwei Verbündete, die miteinander reden, und drängte beide zum Abschluss."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "japan_korea_1965",
+      "target": "tigerstaaten_aufstieg_1980er",
+      "type": "indirekt",
+      "why": {
+        "de": "Mit dem Geld aus Japan entstanden Stahlwerk, Autobahn und Kraftwerke, auf denen Koreas Exportindustrie aufbaute."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "japan_korea_1965",
+      "target": "samsung_dram_1983",
+      "type": "indirekt",
+      "why": {
+        "de": "Erst nach dem Vertrag konnten koreanische Firmen mit japanischen zusammenarbeiten. Samsung begann 1969 mit Technik von Sanyo und NEC, Fernseher zu bauen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "volksrepublik_china_1949",
+      "target": "hongkong_1967",
+      "type": "indirekt",
+      "why": {
+        "de": "Hunderttausende flohen nach Maos Sieg in die Kolonie. Viele lebten noch 1967 in Hütten."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "kulturrevolution_1966",
+      "target": "hongkong_1967",
+      "type": "direkt",
+      "why": {
+        "de": "Die Roten Garden im Nachbarland waren das Vorbild. Linke Zeitungen und Gewerkschaften riefen zum Kampf gegen die Kolonialherren auf."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "hongkong_1967",
+      "target": "sino_britische_erklaerung_1984",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Unruhen zeigten London, dass die Stadt ohne Pekings Duldung nicht zu halten ist."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "hongkong_1967",
+      "target": "hongkong_2019",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Reformen danach schufen Stolz auf Rechtsstaat und saubere Verwaltung. Für beides gingen 2019 Millionen auf die Straße."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "nixon_1968",
+      "target": "watergate_1974",
+      "type": "direkt",
+      "why": {
+        "de": "Nixon sah sich von Feinden umgeben und führte Listen über sie. Für die Wiederwahl setzten seine Leute auch Einbruch und Abhören ein."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.senate.gov/about/powers-procedures/investigations/watergate.htm"
+      ]
+    },
+    {
+      "source": "vietnamkrieg_1964",
+      "target": "watergate_1974",
+      "type": "indirekt",
+      "why": {
+        "de": "1971 druckten Zeitungen geheime Akten, die jahrelange Lügen über den Krieg belegten. Nixon ließ daraufhin eine Truppe gegen Lecks aufstellen, deren Männer später den Einbruch planten."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "watergate_1974",
+      "target": "boersenkrach_1973",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Die Staatskrise kostete Vertrauen, während Öl und Inflation die Kurse drückten. Am Tag des Rücktritts lag der S&P 500 ein Drittel unter seinem Hoch."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "watergate_1974",
+      "target": "reagan_wahl_1980",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach Vietnam und Watergate misstrauten die Amerikaner ihrer Regierung. Reagan machte daraus ein Programm: Der Staat sei selbst das Problem."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "watergate_1974",
+      "target": "patriot_act",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach Watergate hatte der Kongress Abhören im Inland an ein eigenes Gericht gebunden. 2001 senkte er diese Schranken wieder."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "watergate_1974",
+      "target": "doge_2025",
+      "type": "indirekt",
+      "why": {
+        "de": "Seit 1974 darf der Präsident vom Kongress beschlossenes Geld nicht einfach zurückhalten. Trumps Leute hielten dieses Gesetz für verfassungswidrig und setzten sich darüber hinweg."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "zypern_1974",
+      "target": "griechenland_eg_1981",
+      "type": "direkt",
+      "why": {
+        "de": "Mit dem gescheiterten Griff nach Zypern fiel die Junta. Regierungschef Karamanlis stellte 1975 den Aufnahmeantrag, um die Demokratie abzusichern."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.bpb.de/themen/europaeische-union/dossier-europaeische-union/570681/bisherige-erweiterungsrunden/"
+      ]
+    },
+    {
+      "source": "zypern_1974",
+      "target": "eu_osterweiterung",
+      "type": "indirekt",
+      "why": {
+        "de": "Griechenland drohte, die ganze Erweiterung zu blockieren, falls das geteilte Zypern nicht dabei ist. So nahm die EU 2004 einen ungelösten Konflikt mit auf."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "suharto_neue_ordnung_1967",
+      "target": "aceh_1976",
+      "type": "direkt",
+      "why": {
+        "de": "Suharto zog Macht und Rohstofferlöse in Jakarta zusammen. Aceh lieferte Gas für Milliarden und bekam wenig davon."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.hrw.org/reports/2001/aceh/"
+      ]
+    },
+    {
+      "source": "aceh_1976",
+      "target": "aceh_frieden_2005",
+      "type": "direkt",
+      "why": {
+        "de": "Das Abkommen beendete diesen Krieg. Aceh darf seither 70 Prozent der Einnahmen aus Öl und Gas behalten."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.c-r.org/accord/aceh-indonesia"
+      ]
+    },
+    {
+      "source": "winter_unzufriedenheit_1978",
+      "target": "bergarbeiterstreik_1984",
+      "type": "indirekt",
+      "why": {
+        "de": "Thatcher hatte gesehen, wie Streiks 1974 die Konservativen und 1979 Labour die Macht kosteten. Auf den nächsten war sie vorbereitet."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "thatcher_1979",
+      "target": "bergarbeiterstreik_1984",
+      "type": "direkt",
+      "why": {
+        "de": "Thatcher wollte die Macht der Gewerkschaften brechen, und die Bergleute waren die stärkste."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "bergarbeiterstreik_1984",
+      "target": "blair_new_labour_1997",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Niederlage schwächte den linken Flügel der Labour-Partei. 1995 strich Blair das Bekenntnis zum Gemeineigentum aus dem Parteiprogramm."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "bergarbeiterstreik_1984",
+      "target": "brexit_2016",
+      "type": "indirekt",
+      "why": {
+        "de": "Viele Kohlereviere erholten sich nie. 2016 stimmten die meisten von ihnen mit klarer Mehrheit für den Austritt."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "oelkrise_1973",
+      "target": "lithium_ionen_1991",
+      "type": "indirekt",
+      "why": {
+        "de": "Aus Sorge um das Ende des billigen Öls bezahlte Exxon Forschung an Batterien. Dort entstand der erste Vorläufer."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.nobelprize.org/prizes/chemistry/2019/popular-information/"
+      ]
+    },
+    {
+      "source": "japan_industrienation_1985",
+      "target": "lithium_ionen_1991",
+      "type": "direkt",
+      "why": {
+        "de": "Japans Elektronikfirmen bauten Kameras und tragbare Geräte und brauchten leichte Akkus. Sie machten aus Laborarbeiten ein Produkt."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "lithium_ionen_1991",
+      "target": "iphone_2007",
+      "type": "indirekt",
+      "why": {
+        "de": "Erst der leichte Akku machte einen Rechner möglich, der einen Tag lang in der Hosentasche läuft."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "lithium_ionen_1991",
+      "target": "ev_boom_2020",
+      "type": "direkt",
+      "why": {
+        "de": "Zwischen 2010 und 2020 fiel der Preis der Akkus um fast 90 Prozent. Damit wurde das Elektroauto zum Massenprodukt."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://ourworldindata.org/battery-price-decline"
+      ]
+    },
+    {
+      "source": "lithium_ionen_1991",
+      "target": "ev_china_dominanz_2024",
+      "type": "indirekt",
+      "why": {
+        "de": "BYD begann 1995 als Hersteller von Akkus für Mobiltelefone. Wer die Zellen baut, hat beim Elektroauto den größten Kostenvorteil."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "sowjetunion_zerfall_1991",
+      "target": "eingefrorene_konflikte_1992",
+      "type": "direkt",
+      "why": {
+        "de": "Über Nacht wurden aus Verwaltungsgrenzen Staatsgrenzen. Minderheiten, die nicht zu den neuen Staaten gehören wollten, fanden in der russischen Armee einen Helfer."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "eingefrorene_konflikte_1992",
+      "target": "georgien_2008",
+      "type": "direkt",
+      "why": {
+        "de": "Der Krieg von 2008 begann in Südossetien, wo seit 1992 russische Soldaten als Friedenstruppe standen."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/54599/georgien/"
+      ]
+    },
+    {
+      "source": "eingefrorene_konflikte_1992",
+      "target": "donbas_krieg_2014",
+      "type": "indirekt",
+      "why": {
+        "de": "Örtliche Kämpfer, russische Waffen, eine ausgerufene Republik: Im Donbas wiederholte sich, was in Transnistrien gelungen war. Igor Girkin, der 2014 Slowjansk besetzte, hatte schon dort gekämpft."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "eingefrorene_konflikte_1992",
+      "target": "sz_vermitteltes_einfrieren",
+      "type": "indirekt",
+      "why": {
+        "de": "Transnistrien zeigt, dass eine Waffenruhe ohne Friedensvertrag Jahrzehnte halten kann und dass Moskau den Nachbarn damit weiter in der Hand hat."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "sowjetunion_zerfall_1991",
+      "target": "lukaschenko_1994",
+      "type": "direkt",
+      "why": {
+        "de": "Mit der Sowjetunion brachen die Absatzmärkte weg, die Löhne verloren ihren Wert. Die Enttäuschung trug einen Mann ins Amt, der die alte Ordnung zurückversprach."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://www.dekoder.org/de/gnose/alexander-lukaschenko/"
+      ]
+    },
+    {
+      "source": "lukaschenko_1994",
+      "target": "belarus_2020",
+      "type": "direkt",
+      "why": {
+        "de": "26 Jahre später hatte eine neue Generation genug von ihm. Als er sich wieder 80 Prozent zuschreiben ließ, glaubte sie ihm nicht."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "biafra_1967",
+      "target": "saro_wiwa_1995",
+      "type": "indirekt",
+      "why": {
+        "de": "Im Biafra-Krieg ging es auch um das Öl im Delta. Nach dem Sieg zog die Zentralregierung die Einnahmen an sich, die Fördergebiete gingen leer aus."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "saro_wiwa_1995",
+      "target": "nigeria_endsars_2020",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Polizeieinheit SARS entstand 1992 unter der Militärherrschaft. Auch nach dem Ende der Diktatur 1999 blieben Übergriffe der Sicherheitskräfte meist ohne Folgen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "thatcher_1979",
+      "target": "strommarkt_1996",
+      "type": "indirekt",
+      "why": {
+        "de": "Die britische Stromprivatisierung von 1990 wurde zum Vorbild für die Öffnung der Märkte in der EU."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "maastricht_1992",
+      "target": "strommarkt_1996",
+      "type": "indirekt",
+      "why": {
+        "de": "Der gemeinsame Markt sollte auch für Strom und Gas gelten. Gebietsmonopole passten nicht dazu."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:31996L0092"
+      ]
+    },
+    {
+      "source": "strommarkt_1996",
+      "target": "energiekrise_2022",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Weil das teuerste noch benötigte Kraftwerk den Preis bestimmt, wurde aus teurem Gas teurer Strom für alle, auch wo er aus Wasserkraft kam."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "milosevic_aufstieg_1987",
+      "target": "milosevic_sturz_2000",
+      "type": "direkt",
+      "why": {
+        "de": "Milošević war als Beschützer der Serben angetreten. 13 Jahre später hatte er vier Kriege geführt und keinen gewonnen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "kosovokrieg_1999",
+      "target": "milosevic_sturz_2000",
+      "type": "indirekt",
+      "why": {
+        "de": "Der verlorene Krieg ließ ein bombardiertes, verarmtes und isoliertes Land zurück. Ein Jahr später stimmten auch frühere Anhänger gegen ihn."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "milosevic_sturz_2000",
+      "target": "orange_revolution_2004",
+      "type": "indirekt",
+      "why": {
+        "de": "Mitglieder von Otpor schulten die ukrainische Gruppe Pora. Gewaltlosigkeit, Zelte und eigene Wahlbeobachtung hatten sich in Belgrad bewährt."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "milosevic_sturz_2000",
+      "target": "serbien_2026",
+      "type": "indirekt",
+      "why": {
+        "de": "Wieder standen Studierende an der Spitze. Präsident Vučić, gegen den sie protestierten, war unter Milošević Informationsminister gewesen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "mondlandung_1969",
+      "target": "spacex_2008",
+      "type": "indirekt",
+      "why": {
+        "de": "Ein Schlüsselteil des Triebwerks geht auf die Mondlandefähre zurück, die Startplätze und die ersten großen Aufträge kamen von der NASA."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "dotcom_blase_2000",
+      "target": "spacex_2008",
+      "type": "indirekt",
+      "why": {
+        "de": "PayPal hatte den Zusammenbruch der Internetfirmen überlebt und wurde 2002 verkauft. Musks Anteil bezahlte die ersten Raketen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "spacex_2008",
+      "target": "starshield_2026",
+      "type": "direkt",
+      "why": {
+        "de": "Aus der Raketenfirma wurde der Betreiber des Netzes, von dem die ukrainische Armee abhängt. In Europa gibt es nichts Vergleichbares."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "spacex_2008",
+      "target": "rekord_boersengaenge_2026",
+      "type": "direkt",
+      "why": {
+        "de": "18 Jahre nach dem ersten geglückten Start brachte Musk die Firma an die Börse."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "samtene_revolution_1989",
+      "target": "orban_2010",
+      "type": "indirekt",
+      "why": {
+        "de": "Im Juni 1989 verlangte der 26-jährige Orbán bei der Umbettung Imre Nagys den Abzug der Sowjettruppen. Das machte ihn bekannt und gab seiner Partei ihr Ansehen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "finanzkrise_2008",
+      "target": "orban_2010",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Krise traf Ungarn mit Krediten in Franken und harten Sparpaketen. Die regierenden Sozialisten verloren mehr als die Hälfte ihrer Stimmen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "orban_2010",
+      "target": "orban_abgewaehlt",
+      "type": "direkt",
+      "why": {
+        "de": "16 Jahre Machtkonzentration, Korruption und gesperrte EU-Gelder brachten am Ende eine Mehrheit gegen ihn zusammen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "deng_suedreise_1992",
+      "target": "seltene_erden_2010",
+      "type": "indirekt",
+      "why": {
+        "de": "Auf dieser Reise soll Deng den Vergleich mit dem Öl des Nahen Ostens gezogen haben. Peking behandelte die Metalle seither als strategischen Rohstoff."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "china_werkbank_1990er",
+      "target": "seltene_erden_2010",
+      "type": "direkt",
+      "why": {
+        "de": "Mit billiger Arbeit und schwachen Umweltregeln verdrängte China die anderen Anbieter vom Markt."
+      },
+      "certainty": "belegt",
+      "src": [
+        "https://pubs.usgs.gov/of/2011/1042/"
+      ]
+    },
+    {
+      "source": "seltene_erden_2010",
+      "target": "seltene_erden_2025",
+      "type": "direkt",
+      "why": {
+        "de": "15 Jahre nach der ersten Warnung kam noch immer fast alles aus China, was für Magnete gebraucht wird. Trumps Zölle trafen auf dieselbe Waffe."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "deng_reformen_1978",
+      "target": "sars_2003",
+      "type": "indirekt",
+      "why": {
+        "de": "Mit den Reformen durften Bauern auch Wildtiere züchten und verkaufen. Auf Märkten in Guangdong sprang das Virus 2002 vermutlich von Schleichkatzen auf Menschen über."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "energiekrise_2022",
+      "target": "inflation_2022",
+      "type": "direkt",
+      "why": {
+        "de": "Teures Gas verteuerte Strom, Dünger und Lebensmittel. Im Oktober 2022 erreichte die Teuerung im Euroraum 10,6 Prozent."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "volcker_zinsschock_1979",
+      "target": "zinswende_2022",
+      "type": "indirekt",
+      "why": {
+        "de": "Notenbankchef Powell berief sich 2022 auf Volcker. Er wollte nicht wie dessen Vorgänger zu früh nachgeben."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "zirp_aera_2008",
+      "target": "zinswende_2022",
+      "type": "direkt",
+      "why": {
+        "de": "Nach 13 Jahren mit Zinsen um null hatten Staaten, Firmen und Käufer von Wohnungen mit billigem Geld gerechnet. Deshalb traf sie der Anstieg so hart."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "zirp_aera_2008",
+      "target": "covid_schulden",
+      "type": "indirekt",
+      "why": {
+        "de": "Bei Zinsen nahe null kosteten neue Schulden fast nichts. Das machte es Regierungen 2020 leicht, so viel Geld auszugeben."
       },
       "certainty": "plausibel"
     }
