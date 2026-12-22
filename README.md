@@ -75,8 +75,8 @@ Knoten und Links in `kausalitaetsnetz.json`:
 - `gegen` (Kante, optional): die wichtigste belegte Gegenposition zur Kausalbehauptung. Wird im Panel unter der Begründung angezeigt.
 - `end_yr` (Knoten, optional): Endjahr bei Ereignissen über mehrere Jahre; das Panel zeigt dann `2014–2022`.
 - `stand` (Knoten, optional): Datum `JJJJ-MM-TT`, bis zu dem ein laufendes Ereignis nachgeführt ist. Das Panel zeigt „Stand: …“.
-- `art: "szenario"` (Knoten, optional): kein Ereignis, sondern ein möglicher Fortgang eines offenen Konflikts. Wird gestrichelt gezeichnet, trägt statt der Jahreszahl „offen“ und zählt nicht zur Jahresspanne im Titel. `yr` legt nur die Lage auf der Zeitachse fest.
-- `p` (Szenario, optional): Gewicht in Prozent — eine Einschätzung, keine Messung. Die Gewichte der Szenarien eines Konflikts ergeben zusammen 100; `stand` nennt das Datum der Einschätzung.
+- `art: "szenario"` (Knoten, optional): kein Ereignis, sondern Zukunft: eine offene Frage oder einer ihrer möglichen Ausgänge. Wird gestrichelt gezeichnet, trägt ein Fragezeichen hinter der Jahreszahl („2028?“) und zählt nicht zur Jahresspanne im Titel. `yr` ist das Jahr, in dem sich die Frage entscheidet.
+- `frage`, `p`, `dann` und `lehren`: siehe „Zukunft“ weiter unten.
 
 **Wichtigkeit (imp):**
 - `4` = Epochal (strukturell weltverändernd)
@@ -90,7 +90,7 @@ Knoten und Links in `kausalitaetsnetz.json`:
 - `belegt` = Mindestens eine Quelle beschreibt den Zusammenhang ausdrücklich als Ursache und Wirkung (Fachliteratur, Untersuchungsbericht, Qualitätsmedium), und es gibt keine ernsthafte Gegenposition.
 - `plausibel` = Zeitliche Abfolge und ein nachvollziehbarer Mechanismus, aber kein direkter Beleg für den Kausalzusammenhang.
 - `umstritten` = Es gibt eine ernsthafte, belegte Gegenposition. Dann ist `gegen` auszufüllen.
-- `offen` = Verbindung zu einem Szenario: beschreibt, was für oder gegen diesen Fortgang spricht. Wird gestrichelt gezeichnet.
+- `offen` = Verbindung in die Zukunft: von einem Ereignis zu einer offenen Frage, von der Frage zu ihren Ausgängen, von einem Ausgang zur nächsten Frage. Wird gestrichelt gezeichnet.
 
 **Wann zwei Ereignisse verbunden werden:** Die Begründung (`why`) nennt den Mechanismus: Was hat das eine am anderen verändert? Lässt sich das nicht in ein bis drei ganzen Sätzen sagen, gehört die Verbindung nicht ins Netz. Keine Ursache sind für sich allein:
 - zeitliche Nähe oder dieselbe politische Richtung,
@@ -103,7 +103,35 @@ Führt der Weg über ein Ereignis, das schon im Netz steht, gehört die Begründ
 
 **Fakt und Deutung:** `detail` beschreibt zuerst, was geschah (prüfbare Zahlen, Daten, Namen). Wertungen sind erlaubt und beginnen mit „Deutung:“. Angaben einer Kriegspartei stehen nie als Befund im Text, sondern als ihre Angabe („nach ukrainischen Angaben“, „Zahlen des russischen Finanzministeriums“).
 
-**Szenarien:** Wo ein Konflikt nicht abgeschlossen ist, führt ein Knoten „Offen: …“ zu den möglichen Fortgängen. Jedes Szenario nennt, was dafür und was dagegen spricht und an welchen Signalen man es erkennt. Derzeit ausgearbeitet: der Krieg Russlands gegen die Ukraine (`kriegsende_offen`, mit Gewichten) und der KI-Boom (`ki_ende_offen`, bewusst ohne Gewichte; die Szenarien nehmen frühere Blasen als Vorbild).
+**Zukunft:** Was noch nicht entschieden ist, steht als Knoten „Offen: …“ im Netz, höchstens fünf Jahre voraus. Von dort führen Linien zu den möglichen Ausgängen, je wahrscheinlicher, desto dicker. Die Frage trägt den Termin, die Lage und die Begründung der Zahlen:
+
+```json
+{
+  "id": "zf_us_wahl",
+  "yr": 2028,
+  "art": "szenario",
+  "short": { "de": "Offen: Wer gewinnt die US-Präsidentschaft 2028?" },
+  "stand": "2026-12-22",
+  "frage": {
+    "wann": { "de": "7. November 2028" },
+    "monat": "2028-11",
+    "lage": { "de": "Wie es im Moment aussieht" },
+    "warum": { "de": "Warum gerade diese Zahlen, je Gedanke ein Absatz" },
+    "gegen": { "de": "Der stärkste Einwand" },
+    "geschichte": [{ "knoten": "nixon_1968", "text": { "de": "Was der frühere Fall für heute heißt" } }],
+    "aendert": { "de": "Was die Zahl hebt oder senkt" },
+    "vorher": [{ "stand": "2026-12-19", "text": { "de": "Die alte Zahl und ihr Grund" } }]
+  }
+}
+```
+
+- `wann` ist der Termin in Worten, `monat` derselbe als `JJJJ-MM` (für die Reihenfolge). Steht kein Tag fest, sagt `wann` das: „voraussichtlich“, „spätestens“, „am ehesten“.
+- `etappen` (optional): Wahrscheinlichkeiten bis zu früheren Tagen, je `bis`, `p` und `text`.
+- `p` (Ausgang): Wahrscheinlichkeit in ganzen Prozent. Sie ist eine Einschätzung, keine Messung. Die Ausgänge einer Frage schließen einander aus und ergeben zusammen 100. Im Text jedes Ausgangs steht, an welchen Signalen man ihn erkennt.
+- `dann` (Verbindung von einem Ausgang zu einer anderen Frage): die Verteilung, die dort gilt, falls dieser Ausgang eintritt, zum Beispiel `"dann": { "zf_us_dem": 86, "zf_us_rep": 14 }`. Damit rechnet die Seite aus, was eine Annahme für alle anderen Fragen bedeutet. `p` gilt ohne Annahme und liegt deshalb immer zwischen den Werten für „tritt ein“ und „tritt nicht ein“; `pruefe.py` rechnet das nach.
+- `lehren` (neben `nodes` und `links`): was sich aus den früheren Ereignissen für die offenen Fragen lernen lässt, mit `titel`, `text`, den Ereignissen (`knoten`) und den Fragen (`fragen`).
+
+*Eine Zahl ändern:* `p` der Ausgänge anpassen, `stand` bei Frage und Ausgängen neu setzen, die alte Zahl mit Datum und Grund an `vorher` anhängen (alte Einträge bleiben, wie sie sind), `lage` und `warum` nachziehen, dann `pruefe.py` laufen lassen. *Ist eine Frage entschieden,* tritt ein gewöhnliches Ereignis an die Stelle der Frage und ihrer Ausgänge.
 
 **Blasen im Vergleich** (`blasen`, neben `nodes` und `links`): Grundlage der Ansicht „Blasen“.
 
@@ -142,10 +170,12 @@ Jede Ansicht hat eine eigene Adresse; der Knopf „Link kopieren“ im Panel kop
 - `&imp=alle` (oder `2`–`4`), `&raum=ostasien`, `&region=nepal`, `&thema=krieg` — Filter; `raum` ist eine ganze Weltregion (`afrika`, `nahost`, `russland`, `europa`, `usa`, `global`, `ostasien`, `suedasien`, `lateinamerika`), `region` ein einzelnes Land
 - `?imp=alle&thema=ukrainekrieg` — der ganze Strang Russland–Ukraine, vom Krimkrieg 1853 bis zu den Szenarien
 - `?imp=alle&thema=nahostkonflikt` — der Strang Israel und Palästina seit 1896; ebenso `kolonialismus` (die Kolonialreiche seit 1830), `dekolonisierung` und `kalterkrieg`
-- `?node=kriegsende_offen` — die Szenarien zum Kriegsende
+- `?ansicht=zukunft` — alle offenen Fragen bis 2031 mit Terminen und Wahrscheinlichkeiten
+- `?ansicht=zukunft&angenommen=zf_us_rep` — dieselbe Ansicht unter der Annahme, dass dieser Ausgang eintritt; mehrere durch Komma getrennt
+- `?imp=alle&thema=szenario` — die Zukunft im Netz
+- `?node=zf_us_wahl` — eine einzelne Frage; ebenso `kriegsende_offen` (Kriegsende) und `ki_ende_offen` (KI-Boom)
 - `?ansicht=blasen` — alle Blasen im Vergleich
 - `?imp=alle&thema=bubble` — der ganze Blasen-Strang im Netz
-- `?node=ki_ende_offen` — die Szenarien zum KI-Boom
 
 Die Zurück-Taste des Browsers führt zum vorigen Ereignis.
 
@@ -158,12 +188,13 @@ Die Zurück-Taste des Browsers führt zum vorigen Ereignis.
 - **Ereignis anklicken:** Das Netz ordnet sich neu. Ursachen stehen links, Folgen rechts, die Begründung jeder Verbindung im Kasten oder im Text daneben. Eine oder mehrere Ebenen lassen sich über den Spalten zuschalten.
 - **Zeitleiste:** dieselben Ereignisse untereinander — auch mit Tastatur und Vorleseprogramm bedienbar.
 - **Blasen:** alle Spekulationsblasen seit 1845 im Vergleich, entweder nach dem Jahr des Höchststands oder alle vom selben Startpunkt aus: wie tief es ging, wie lange es dauerte, wann das alte Hoch wieder erreicht war. Jede Zeile führt zu den Ereignissen.
+- **Zukunft:** die offenen Fragen der nächsten fünf Jahre nach Termin, mit den möglichen Ausgängen, ihrer Wahrscheinlichkeit, der Begründung und den Vergleichsfällen aus dem Netz. „Angenommen, das passiert“ zeigt, wie ein Ausgang die anderen Fragen verschiebt. Am Ende steht, was sich aus der Geschichte dafür lernen lässt.
 - **Kette:** kürzester Kausalweg zwischen zwei Ereignissen, Schritt für Schritt mit den Pfeiltasten.
 - **Zeitraffer:** das Netz wächst Jahr für Jahr.
 - **Suche:** Taste `/`; Treffer im Titel stehen vor Treffern im Text, Akzente spielen keine Rolle.
 - **Halbkreis-Knopf** oben rechts, auch am Handy: hell oder dunkel. Hell ist die Vorgabe; die Seite merkt sich die Wahl in diesem Browser.
 
-**Am Handy** ist die Zeitleiste der Anfang. Ein Ereignis zeigt darüber seine Ursachen, darunter seine Folgen; die Bögen am Rand verbinden, was zusammengehört. Netz, Blasen und Kette liegen in der Leiste unten. Im Netz verschiebt ein Finger die Zeit, zwei Finger dehnen sie.
+**Am Handy** ist die Zeitleiste der Anfang. Ein Ereignis zeigt darüber seine Ursachen, darunter seine Folgen; die Bögen am Rand verbinden, was zusammengehört. Netz, Blasen, Zukunft und Kette liegen in der Leiste unten. Im Netz verschiebt ein Finger die Zeit, zwei Finger dehnen sie.
 
 D3.js liegt in `vendor/` (ISC-Lizenz, siehe `vendor/D3-LICENSE`) und dient nur noch dem Verschieben und Dehnen der Zeitachse; die Lage der Ereignisse berechnet die Seite selbst, bei gleicher Fensterbreite immer gleich. Die Seite lädt nichts von fremden Servern.
 
@@ -171,7 +202,7 @@ D3.js liegt in `vendor/` (ISC-Lizenz, siehe `vendor/D3-LICENSE`) und dient nur n
 
 ## Prüfung
 
-`python3 werkzeuge/pruefe.py` prüft den Aufbau der Daten (Kennungen, Verbindungen, Pflichtfelder, Blasen-Vergleich), findet Kreise, in denen ein Ereignis am Ende seine eigene Ursache wäre, und nennt Knoten ohne Quelle sowie Texte und Begründungen, die in Stichworten oder in abweichender Schreibweise dastehen. Vor jeder Einreichung laufen lassen.
+`python3 werkzeuge/pruefe.py` prüft den Aufbau der Daten (Kennungen, Verbindungen, Pflichtfelder, Blasen-Vergleich), rechnet den Zukunftsteil nach (Summen, Reihenfolge der Termine, `dann` gegen `p`), findet Kreise, in denen ein Ereignis am Ende seine eigene Ursache wäre, und nennt Knoten ohne Quelle sowie Texte und Begründungen, die in Stichworten oder in abweichender Schreibweise dastehen. Vor jeder Einreichung laufen lassen.
 
 `node werkzeuge/test_oberflaeche.mjs chromium firefox` bedient die Seite in echten Browsern: am Bildschirm, am Handy, mit allen Direktlinks und jedem einzelnen Ereignis (Aufruf und Einrichtung stehen am Anfang der Datei). Beides läuft auf GitHub bei jedem Pull Request als Prüfung „daten-und-seite“.
 
@@ -181,7 +212,7 @@ D3.js liegt in `vendor/` (ISC-Lizenz, siehe `vendor/D3-LICENSE`) und dient nur n
 
 ### Zahlen
 
-`werkzeuge/zahlencheck.py` liest die Quellen eines Ereignisses und sucht darin jede Zahl, jedes Jahr und jedes Datum aus seinem Text, auch in englischer Schreibweise und gerundet. Es nennt, was in keiner Quelle steht, und dazu den nächstliegenden Wert, den es gefunden hat. Das ist ein Hinweis zum Nachsehen, kein Beweis: Eine Quelle kann für Skripte gesperrt sein oder die Zahl anders ausdrücken. Auf GitHub startet man es unter „Actions“ im Ablauf „Monatliche Linkprüfung“ mit dem Feld `zahlen` (Kennungen oder `geaendert` für alles, was von `main` abweicht).
+`werkzeuge/zahlencheck.py` liest die Quellen eines Ereignisses und sucht darin jede Zahl, jedes Jahr und jedes Datum aus seinem Text, auch in englischer Schreibweise und gerundet. Bei offenen Fragen gehört der Stand der Dinge (`lage`) dazu. Es nennt, was in keiner Quelle steht, und dazu den nächstliegenden Wert, den es gefunden hat. Das ist ein Hinweis zum Nachsehen, kein Beweis: Eine Quelle kann für Skripte gesperrt sein oder die Zahl anders ausdrücken. Auf GitHub startet man es unter „Actions“ im Ablauf „Monatliche Linkprüfung“ mit dem Feld `zahlen` (Kennungen oder `geaendert` für alles, was von `main` abweicht).
 
 ---
 

@@ -4,6 +4,7 @@ zahlencheck.py — steht jede Zahl eines Ereignistextes in mindestens einer sein
 
 Liest die Quellen der Ereignisse und sucht darin jede Zahl, jedes Jahr und jedes Datum aus dem Text.
 Deutsche und englische Schreibweise (1.200 / 1,200), Millionen/million und Rundungen werden erkannt.
+Bei offenen Fragen (Ansicht „Zukunft“) gehört auch der Stand der Dinge (frage.lage) dazu.
 Was fehlt, ist nicht unbedingt falsch: Die Quelle kann die Zahl anders ausdrücken oder für Skripte
 gesperrt sein. Die Liste zeigt, wo jemand nachsehen soll.
 
@@ -131,6 +132,11 @@ def angaben(text):
     return out
 
 
+def pruefbar(n):
+    """Der Text, dessen Angaben in den Quellen stehen sollen."""
+    return " ".join(t["de"] for t in (n["detail"], (n.get("frage") or {}).get("lage")) if t)
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--ids", default=""); p.add_argument("--gegen"); p.add_argument("--alles", action="store_true"); p.add_argument("--json")
@@ -139,8 +145,8 @@ def main():
     kn = [n for n in daten["nodes"] if n.get("src")]
     if a.ids.strip(): kn = [n for n in kn if n["id"] in a.ids.split()]
     if a.gegen:
-        alt = {n["id"]: (n["detail"]["de"], n.get("src")) for n in json.load(open(a.gegen, encoding="utf-8"))["nodes"]}
-        kn = [n for n in kn if alt.get(n["id"]) != (n["detail"]["de"], n.get("src"))]
+        alt = {n["id"]: (pruefbar(n), n.get("src")) for n in json.load(open(a.gegen, encoding="utf-8"))["nodes"]}
+        kn = [n for n in kn if alt.get(n["id"]) != (pruefbar(n), n.get("src"))]
     gruppen = collections.defaultdict(list)
     for u in dict.fromkeys(u for n in kn for u in n["src"]): gruppen[urllib.parse.urlparse(u).netloc].append(u)
     # große Websites auf mehrere Reihen verteilen, je Reihe eine Sekunde Pause
@@ -155,7 +161,7 @@ def main():
     gesamt = collections.Counter(); bericht = []
     for n in kn:
         zeilen = []; q = [seiten[u] for u in n["src"]]
-        for zeige, art, wert, weit in dict.fromkeys(angaben(n["detail"]["de"])):
+        for zeige, art, wert, weit in dict.fromkeys(angaben(pruefbar(n))):
             wo = []
             for i, (st, ti, (zahlen, tage, jahre), _) in enumerate(q, 1):
                 if art == "jahr": ok = "=" if wert in jahre else ""

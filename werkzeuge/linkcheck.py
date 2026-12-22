@@ -2,7 +2,7 @@
 """
 linkcheck.py — prüft alle Quellen-Links in kausalitaetsnetz.json
 
-Prüft Knotenquellen (nodes[].src) und Kantenquellen (links[].src).
+Prüft Knotenquellen (nodes[].src), Kantenquellen (links[].src) und die Quellen der Lehren (lehren[].src).
 Jede Adresse wird einmal abgerufen, mit 1 s Pause zwischen zwei Abrufen
 bei derselben Website.
 
@@ -41,6 +41,9 @@ def sammeln(daten):
         src = l.get("src") or []
         for u in (src if isinstance(src, list) else [src]):
             out.append(("Kante", f'{l["source"]} → {l["target"]}', "", u))
+    for l in daten.get("lehren", []):
+        for u in l.get("src") or []:
+            out.append(("Lehre", l["id"], (l.get("titel") or {}).get("de", ""), u))
     return out
 
 

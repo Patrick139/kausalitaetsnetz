@@ -26,6 +26,10 @@ const HIER = `http://127.0.0.1:${server.address().port}/`;
 const daten = JSON.parse(await readFile(join(WURZEL, 'kausalitaetsnetz.json'), 'utf8'));
 const EPOCHAL = daten.nodes.filter(n => n.imp === 4).length, AB3 = daten.nodes.filter(n => n.imp >= 3).length, ALLE = daten.nodes.length;
 const KURSE = daten.blasen.filter(b => b.rueckgang != null).length;
+// Zukunft: Fragen, ihre Ausgänge und eine Verbindung, deren Wirkung sich ohne Rechnung ablesen lässt (die Frage hängt nur von einer anderen ab)
+const FRAGEN = daten.nodes.filter(n => n.frage), AUSGAENGE = daten.nodes.filter(n => n.p != null), QUER = daten.links.filter(l => l.dann);
+const frageZu = id => daten.links.find(l => l.target === id && FRAGEN.some(q => q.id === l.source)).source;
+const PROBE = QUER.find(l => QUER.filter(k => k.target === l.target).every(k => frageZu(k.source) === frageZu(l.source)));
 const titel = id => daten.nodes.find(n => n.id === id).short.de;
 
 let gut = 0, schlecht = 0, wo = '';
@@ -47,6 +51,9 @@ const messen = {
     return {ereignisse: da.length, namen: k.length, klein, ueber, ohneEpochal: da.filter(e => e.classList.contains('imp4') && !mit.has(e.dataset.id)).map(e => e.dataset.id)};
   },
   quer: () => document.documentElement.scrollWidth - innerWidth,
+  // Zahlen in der Ansicht Zukunft: {Ausgang: Prozent}
+  zahlen: () => Object.fromEntries([...document.querySelectorAll('#zk-baum [data-annahme]')].map(e => [e.dataset.annahme, parseInt(e.textContent)])),
+  ueberstand: id => { const p = document.getElementById(id); return p.scrollWidth - p.clientWidth; },
   mitte: id => { const r = document.querySelector(`.node[data-id="${id}"] .kasten`).getBoundingClientRect(); return [r.left, r.right, r.top, r.bottom]; }
 };
 
@@ -154,6 +161,37 @@ async function bildschirm(browser) {
   pruefe('Zurück-Taste führt wieder zu den Blasen', (await s.frage()) === '?ansicht=blasen' && await s.isVisible('#blasen-panel'), (await s.frage()));
   await s.druck('#btn-netz');
 
+  await s.druck('#btn-zukunft'); await s.bild('zukunft');
+  const da = await s.evaluate(() => ['.zk-frage', '#zk-baum [data-aus]', '#zk-karte .zk-z', '.zk-lehre', '#zk-boegen path'].map(q => document.querySelectorAll(q).length));
+  pruefe('Zukunft: jede Frage, jeder Ausgang, jede Lehre', (await s.frage()) === '?ansicht=zukunft' && da[0] === FRAGEN.length && da[1] === AUSGAENGE.length && da[2] === FRAGEN.length && da[3] === daten.lehren.length && da[4] >= 5, da);
+  const daneben = await s.evaluate(() => { const o = document.getElementById('zk-boegen').getBoundingClientRect().top, y = id => { const r = document.querySelector(`.zk-z[data-zu="${id}"] .punkt`).getBoundingClientRect(); return r.top + r.height / 2 - o; };
+    return [...document.querySelectorAll('#zk-boegen path')].filter(p => { const w = p.getAttribute('d').match(/[\d.]+/g).map(Number); return Math.abs(w[1] - y(p.dataset.von)) > 2 || Math.abs(w.at(-1) - y(p.dataset.zu)) > 2; }).map(p => p.dataset.von + '>' + p.dataset.zu); });
+  pruefe('jeder Bogen beginnt und endet bei seiner Frage', !daneben.length, daneben);
+  let zahlen = await s.evaluate(messen.zahlen);
+  pruefe('ohne Annahme stehen die Zahlen aus den Daten da', AUSGAENGE.every(n => zahlen[n.id] === n.p), AUSGAENGE.filter(n => zahlen[n.id] !== n.p).map(n => n.id));
+  await s.druck(`[data-annahme="${PROBE.source}"]`); await s.bild('angenommen');
+  const wieErwartet = z => z[PROBE.source] === 100 && Object.entries(PROBE.dann).every(([id, p]) => z[id] === p);
+  pruefe('Annahme verschiebt die Frage, die davon abhängt', wieErwartet(await s.evaluate(messen.zahlen)) && await s.isVisible('#zk-annahme') && (await s.frage()) === '?ansicht=zukunft&angenommen=' + PROBE.source, (await s.frage()));
+  await s.auf(await s.frage());
+  pruefe('Annahme steht in der Adresse und bleibt nach dem Neuladen', wieErwartet(await s.evaluate(messen.zahlen)));
+  await s.druck('[data-weg]'); zahlen = await s.evaluate(messen.zahlen);
+  pruefe('Annahme zurückgenommen: alles wie zuvor', (await s.frage()) === '?ansicht=zukunft' && await s.isHidden('#zk-annahme') && AUSGAENGE.every(n => zahlen[n.id] === n.p));
+  const summen = await s.evaluate(() => [...document.querySelectorAll('#zk-baum [data-annahme]')].map(b => {
+    b.click();
+    const f = [...document.querySelectorAll('.zk-frage')].filter(q => { const w = [...q.querySelectorAll('[data-annahme]')].map(e => parseInt(e.textContent)), summe = w.reduce((x, y) => x + y, 0); return !(summe >= 98 && summe <= 102) || w.some(x => x < 0 || x > 100); }).map(q => q.dataset.frage);
+    b.click(); return f.length ? b.dataset.annahme + ': ' + f : '';
+  }).filter(Boolean));
+  pruefe('bei jeder Annahme ergeben die Ausgänge jeder Frage zusammen 100', !summen.length, summen);
+  const texte = await s.evaluate(() => [...document.querySelectorAll('.zk-mehr')].map(b => { b.click(); const t = b.nextElementSibling; return [t.textContent.length, /undefined|NaN|\[object/.test(t.innerHTML), t.querySelectorAll('[data-id], [data-knoten]').length]; }));
+  pruefe('jede Frage nennt Lage, Gründe und Vergleichsfälle', texte.length === FRAGEN.length && texte.every(t => t[0] > 600 && !t[1] && t[2] >= 1), texte);
+  await s.druck(`[data-aus="${PROBE.source}"] .zk-aus`);
+  pruefe('Ausgang öffnet das Ereignis mit seiner Wahrscheinlichkeit', (await s.frage()) === '?node=' + PROBE.source && new RegExp(`rund ${AUSGAENGE.find(n => n.id === PROBE.source).p}\\s%`).test(await s.textContent('#panel')), (await s.frage()));
+  await s.goBack(); await s.waitForTimeout(250);
+  pruefe('Zurück-Taste führt wieder in die Zukunft', (await s.frage()) === '?ansicht=zukunft' && await s.isVisible('#zukunft-panel'), (await s.frage()));
+  await s.druck('#zk-netz'); m = await s.evaluate(messen.namen); await s.bild('zukunft_netz');
+  pruefe('Zukunft im Netz: alle Fragen und Ausgänge, nichts übereinander', (await s.frage()) === '?imp=alle&thema=szenario' && m.ereignisse === FRAGEN.length + AUSGAENGE.length && !m.ueber.length, {...m, ohneEpochal: 0});
+  await s.druck('#btn-anfang');
+
   const grund = () => s.evaluate(() => getComputedStyle(document.body).backgroundColor), HELL = 'rgb(248, 245, 238)', DUNKEL = 'rgb(11, 15, 22)';
   pruefe('helles Design ist die Vorgabe', (await grund()) === HELL, await grund());
   await s.druck('#btn-design'); pruefe('Umschalter: dunkles Design', (await grund()) === DUNKEL, await grund());
@@ -166,19 +204,19 @@ async function bildschirm(browser) {
 
   wo = name + ' Adressen'; s = await neu(browser, 'pc');
   for(const [q, soll] of [['?node=trump_2016&ursachen=2&folgen=3', '?node=trump_2016&ursachen=2&folgen=3'], ['?von=trump_2016&nach=9_11', '?von=9_11&nach=trump_2016'], ['?imp=alle&thema=ukrainekrieg', '?imp=alle&thema=ukrainekrieg'], ['?region=usa', '?region=usa'], ['?imp=1', '?imp=alle'],
-    ['?node=gibtsnicht&imp=99&region=mond&thema=x&raum=y', ''], ['?von=9_11&nach=9_11', ''], ['?ansicht=blasen', '?ansicht=blasen'], ['?node=kriegsende_offen&folgen=99', '?node=kriegsende_offen&folgen=5']]) {
+    ['?node=gibtsnicht&imp=99&region=mond&thema=x&raum=y', ''], ['?von=9_11&nach=9_11', ''], ['?ansicht=blasen', '?ansicht=blasen'], ['?ansicht=zukunft&angenommen=gibtsnicht,trump_2016', '?ansicht=zukunft'], ['?node=kriegsende_offen&folgen=99', '?node=kriegsende_offen&folgen=5']]) {
     await s.auf(q); pruefe(`Adresse ${q}`, (await s.frage()) === soll, (await s.frage()));
   }
   await zu(s);
 
   wo = name + ' Erstbesuch'; s = await neu(browser, 'pc', {erstbesuch: true});
   await s.auf(''); await s.bild('hilfe');
-  pruefe('begrüßt mit Einstiegen', await s.isVisible('#help-overlay') && await s.locator('[data-start]').count() === 15);
+  pruefe('begrüßt mit Einstiegen', await s.isVisible('#help-overlay') && await s.locator('[data-start]').count() === 16);
   const unter = await s.locator('[data-start] small').allTextContents();
   pruefe('jeder Einstieg sagt, was kommt', unter.every(u => u.length > 12 && !/undefined|NaN|Infinity/.test(u)), unter);
   for(const [start, soll] of [['krise', '?node=finanzkrise_2008'], ['kette', '?von=9_11&nach=trump_2016'], ['ukraine', '?imp=alle&thema=ukrainekrieg'], ['ende', '?node=kriegsende_offen'], ['blasen', '?ansicht=blasen'], ['ki', '?node=ki_ende_offen'], ['glasfaser', '?von=telekom_boom_1996&nach=ki_ausverkauf_2026'],
     ['weltkrieg', '?von=berliner_kongress_1878&nach=zweiter_weltkrieg_1939'], ['herzl', '?von=herzl_1896&nach=hamas_2023'], ['oel', '?von=darcy_1901&nach=iran_usa_2026'], ['kongo', '?von=kongokonferenz_1884&nach=kongokriege_1996'],
-    ['schoenerer', '?von=schoenerer_1882&nach=fpoe_2024'], ['panik', '?von=panik_1907&nach=finanzkrise_2008'], ['klima', '?von=eisenbahn_1830&nach=paris_klima']]) {
+    ['schoenerer', '?von=schoenerer_1882&nach=fpoe_2024'], ['panik', '?von=panik_1907&nach=finanzkrise_2008'], ['klima', '?von=eisenbahn_1830&nach=paris_klima'], ['zukunft', '?ansicht=zukunft']]) {
     if(await s.isHidden('#help-overlay')) await s.druck('#btn-help');
     await s.druck(`[data-start="${start}"]`); pruefe(`Einstieg ${start}`, (await s.frage()) === soll && await s.isHidden('#help-overlay'), (await s.frage()));
   }
@@ -210,6 +248,13 @@ async function bildschirm(browser) {
     pruefe('nichts ragt seitlich hinaus', await s.evaluate(messen.quer) <= 0);
     if(art !== 'hoch') pruefe('Kopfzeile einzeilig', await s.evaluate(() => document.getElementById('kopf').offsetHeight) < 70, await s.evaluate(() => document.getElementById('kopf').offsetHeight));
     else if(q) pruefe('Tablet im Hochformat: Text unter dem Netz, Kästen breit genug', await s.evaluate(() => document.getElementById('panel').getBoundingClientRect().left === 0 && [...document.querySelectorAll('.node.box .kasten')].every(k => k.getBoundingClientRect().width > 120 && k.getBoundingClientRect().bottom < document.getElementById('panel').getBoundingClientRect().top)));
+    await zu(s);
+  }
+
+  for(const art of ['klein', 'tablet', 'hoch']) {
+    wo = `${name} ${art} Zukunft`; s = await neu(browser, art); await s.auf('?ansicht=zukunft'); await s.bild('zukunft');
+    pruefe('nichts ragt seitlich hinaus', await s.evaluate(messen.quer) <= 0 && await s.evaluate(messen.ueberstand, 'zukunft-panel') <= 0);
+    if(art !== 'hoch') pruefe('Kopfzeile einzeilig', await s.evaluate(() => document.getElementById('kopf').offsetHeight) < 70, await s.evaluate(() => document.getElementById('kopf').offsetHeight));
     await zu(s);
   }
 
@@ -272,6 +317,15 @@ async function handy(browser) {
   await s.druck('#tag-menu [data-tag="terror"]'); pruefe('Filter wirkt auf die Zeitleiste', (await s.frage()) === '?thema=terror' && await s.locator('.li-item').count() < 30, (await s.frage()));
   await s.druck('#btn-reset');
   await s.druck('#btn-blasen'); await s.bild('blasen'); pruefe('Blasen am Handy', await s.locator('.bl-kreis').count() === KURSE && await s.evaluate(() => { const p = document.getElementById('blasen-panel'); return p.scrollWidth - p.clientWidth; }) <= 0);
+  await s.druck('#btn-zukunft'); await s.bild('zukunft');
+  await s.evaluate(() => document.querySelectorAll('.zk-mehr').forEach(b => b.click()));
+  const zuKlein = await s.evaluate(() => [...document.querySelectorAll('.zk-z, .zk-p, .zk-aus, .zk-mehr, .zk-faeden button')].filter(e => { const r = e.getBoundingClientRect(); return r.height < 36 || r.width < 40; }).map(e => e.className + ' ' + e.textContent.slice(0, 20)));
+  pruefe('Zukunft am Handy: nichts ragt hinaus, alles groß genug für den Finger', await s.evaluate(messen.ueberstand, 'zukunft-panel') <= 0 && !zuKlein.length, zuKlein.slice(0, 5));
+  await s.druck(`.zk-z[data-zu="${PROBE.target}"]`); await s.waitForTimeout(200);
+  pruefe('Überblick springt zur Frage', await s.evaluate(id => { const r = document.querySelector(`[data-frage="${id}"]`).getBoundingClientRect(); return r.top > 40 && r.top < innerHeight / 2; }, PROBE.target));
+  await s.druck(`[data-frage="${PROBE.target}"] .zk-aus`); await s.bild('ausgang');
+  pruefe('Ausgang am Handy: Frage darüber, Wahrscheinlichkeit im Text', (await s.frage()).startsWith('?node=') && await s.evaluate(messen.ueberstand, 'panel') <= 0 && /rund \d+\s%/.test(await s.textContent('#panel')), (await s.frage()));
+  await s.druck('#zurueck'); pruefe('und zurück in die Zukunft', (await s.frage()) === '?ansicht=zukunft' && await s.isVisible('#zukunft-panel'), (await s.frage()));
   await s.druck('#btn-help'); pruefe('Hilfe am Handy', await s.isVisible('#help-start')); await s.druck('#help-close');
   await zu(s);
 
