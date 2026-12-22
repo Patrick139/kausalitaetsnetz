@@ -31,7 +31,10 @@ WORT = {w: i for i, ws in enumerate([
     "neun nine", "zehn ten", "elf eleven", "zwölf twelve", "dreizehn thirteen", "vierzehn fourteen", "fünfzehn fifteen",
     "sechzehn sixteen", "siebzehn seventeen", "achtzehn eighteen", "neunzehn nineteen", "zwanzig twenty"]) for w in ws.split()}
 WORT.update({"thirty": 30, "forty": 40, "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90, "hundred": 100, "hundert": 100})
-UNGEFAEHR = re.compile(r"(rund|etwa|fast|knapp|mehr als|über|gut|bis zu|mindestens|unter|weniger als|ungefähr|um|bis|nahe|beinahe|zeitweise|je)\s*$", re.I)
+# "mehr als 1.100" passt auch zu 1.133 oder 1.500, "fast 80" auch zu 78 und 72
+UNGEFAEHR = [(re.compile(m + r"\s*$", re.I), a, b) for m, a, b in (
+    (r"\b(mehr als|über|gut|mindestens)", 0.98, 1.6), (r"\b(fast|knapp|bis zu|unter|weniger als|beinahe)", 0.8, 1.02),
+    (r"\b(rund|etwa|ungefähr|um|bis|je)", 0.92, 1.08))]
 
 
 def holen(url):
@@ -78,7 +81,7 @@ def lesen(text):
     """Zahlen, Jahre und Tage einer Quelle."""
     t = text.lower()
     zahlen = set()
-    for m in re.finditer(r"(?<![\w.,])(\d[\d.,]*\d|\d)(?:st|nd|rd|th)?(?:[\s-]?([a-zäöü]+))?", t):
+    for m in re.finditer(r"(?<![\d.,])(\d[\d.,]*\d|\d)(?:st|nd|rd|th)?(?:[\s-]?([a-zäöü]+))?", t):
         for w in werte(m.group(1)):
             zahlen.add(w)
             s = m.group(2) or ""
@@ -103,17 +106,17 @@ def lesen(text):
 
 
 def angaben(text):
-    """Was im Ereignistext zu prüfen ist: [(Anzeige, Art, Wert, ungefähr)]."""
+    """Was im Ereignistext zu prüfen ist: [(Anzeige, Art, Wert, erlaubte Spanne bei ungefähren Angaben)]."""
     out, belegt = [], []
     def frei(a, b): return all(b <= x or a >= y for x, y in belegt)
     for m in re.finditer(rf"(\d{{1,2}})\.(?: (?:und|bis|auf den|auf|oder|/) (\d{{1,2}})\.)? ?({M})\b(?: (\d{{4}}))?", text, re.I):
         for d in (m.group(1), m.group(2)):
-            if d: out.append((f"{d}. {m.group(3)}", "tag", (int(d), MONATE[m.group(3).lower()]), False))
-        if m.group(4): out.append((m.group(4), "jahr", m.group(4), False))
+            if d: out.append((f"{d}. {m.group(3)}", "tag", (int(d), MONATE[m.group(3).lower()]), None))
+        if m.group(4): out.append((m.group(4), "jahr", m.group(4), None))
         belegt.append(m.span())
     for m in re.finditer(r"(?<![\w.,])(1[4-9]\d\d|20\d\d)(?:er\b|/(\d\d)\b)?(?![.,]?\d)", text):
         if frei(*m.span()):
-            out.append((m.group(1), "jahr", m.group(1), False)); belegt.append(m.span())
+            out.append((m.group(1), "jahr", m.group(1), None)); belegt.append(m.span())
     for m in re.finditer(r"(?<![\w.,])(\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?)(?: (Millionen|Million|Milliarden|Milliarde|Billionen|Billion)\b)?", text):
         if not frei(*m.span()): continue
         s = {"M": 1e6, "B": 1e12}.get((m.group(2) or " ")[0], 1.0)
@@ -123,7 +126,8 @@ def angaben(text):
         v = float(roh) * s
         rund = 0.5 * 10 ** -stellen * s
         if stellen == 0 and s == 1.0 and v >= 1000 and v % 100 == 0: rund = 50.0
-        out.append((m.group(0).strip(), "zahl", (v, rund), bool(UNGEFAEHR.search(text[:m.start()]))))
+        weit = next(((a, b) for r, a, b in UNGEFAEHR if r.search(text[:m.start()])), None)
+        out.append((m.group(0).strip(), "zahl", (v, rund), weit))
     return out
 
 
@@ -151,17 +155,19 @@ def main():
     gesamt = collections.Counter(); bericht = []
     for n in kn:
         zeilen = []; q = [seiten[u] for u in n["src"]]
-        for zeige, art, wert, ungefaehr in dict.fromkeys(angaben(n["detail"]["de"])):
+        for zeige, art, wert, weit in dict.fromkeys(angaben(n["detail"]["de"])):
             wo = []
             for i, (st, ti, (zahlen, tage, jahre), _) in enumerate(q, 1):
                 if art == "jahr": ok = "=" if wert in jahre else ""
                 elif art == "tag": ok = "=" if wert in tage else ""
                 else:
                     v, rund = wert
-                    ok = "=" if v in zahlen else "~" if any(abs(z - v) <= rund for z in zahlen) else "≈" if ungefaehr and any(abs(z - v) <= 0.08 * v for z in zahlen if z) else ""
+                    ok = "=" if v in zahlen else "~" if any(abs(z - v) <= rund for z in zahlen) else "≈" if weit and any(weit[0] * v <= z <= weit[1] * v for z in zahlen) else ""
                 if ok: wo.append(f"{ok}{i}")
             gesamt["gefunden" if wo else "fehlt"] += 1
-            if not wo: zeilen.append(f"    FEHLT  {'rund ' if ungefaehr else ''}{zeige}")
+            if not wo:
+                nah = sorted({z for x in q for z in x[2][0] if wert[0] and 0.5 * wert[0] <= z <= 2 * wert[0]}, key=lambda z: abs(z - wert[0]))[:4] if art == "zahl" else []
+                zeilen.append(f"    FEHLT  {zeige}" + (f"  (am nächsten: {', '.join(f'{z:,.10g}'.replace(',', ' ').replace('.', ',').replace(' ', '.') for z in nah)})" if nah else ""))
             elif a.alles: zeilen.append(f"    ok     {zeige}  [{' '.join(wo)}]")
             for w in wo: gesamt_q[(n["id"], int(w[1:]))] += 1
         bericht.append({"id": n["id"], "fehlt": [z.split("FEHLT  ")[1] for z in zeilen if "FEHLT  " in z],

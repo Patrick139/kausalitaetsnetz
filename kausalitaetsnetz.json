@@ -94,7 +94,6 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Patriot_Act",
-        "https://www.aclu.org/issues/national-security/privacy-and-surveillance/surveillance-under-patriot-act",
         "https://www.britannica.com/topic/USA-PATRIOT-Act"
       ]
     },
@@ -542,7 +541,8 @@
         "https://www.un.org/en/climatechange/paris-agreement",
         "https://www.bbc.com/news/world-europe-35087821",
         "https://www.un.org/en/academic-impact/nations-reach-historic-agreement-climate-change",
-        "https://www.umweltbundesamt.de/en/topics/climate-energy/the-15degc-goal-of-the-paris-agreement"
+        "https://www.umweltbundesamt.de/en/topics/climate-energy/the-15degc-goal-of-the-paris-agreement",
+        "https://en.wikipedia.org/wiki/United_States_withdrawal_from_the_Paris_Agreement"
       ]
     },
     {
@@ -670,7 +670,7 @@
         "https://www.brookings.edu/articles/europes-messy-russian-gas-divorce/",
         "https://www.iea.org/reports/gas-market-lessons-from-the-2022-2023-energy-crisis/anatomy-of-a-natural-gas-crisis",
         "https://en.wikipedia.org/wiki/2022%E2%80%932023_Russia%E2%80%93European_Union_gas_dispute",
-        "https://en.wikipedia.org/wiki/2022%E2%80%932023_global_energy_crisis"
+        "https://en.wikipedia.org/wiki/2021%E2%80%932023_global_energy_crisis"
       ]
     },
     {
@@ -746,7 +746,8 @@
       "src": [
         "https://www.britannica.com/biography/Donald-Trump",
         "https://www.bbc.com/news/election/2024/us/results",
-        "https://en.wikipedia.org/wiki/2024_United_States_presidential_election"
+        "https://en.wikipedia.org/wiki/2024_United_States_presidential_election",
+        "https://en.wikipedia.org/wiki/America_PAC"
       ]
     },
     {
@@ -877,7 +878,8 @@
         "https://www.nobelprize.org/prizes/medicine/2023/press-release/",
         "https://en.wikipedia.org/wiki/Pfizer%E2%80%93BioNTech_COVID-19_vaccine",
         "https://www.imperial.ac.uk/news/237591/vaccinations-have-prevented-almost-million-covid-19/",
-        "https://www.bbc.com/news/health-55145696"
+        "https://www.bbc.com/news/health-55145696",
+        "https://pubmed.ncbi.nlm.nih.gov/35753318/"
       ]
     },
     {
@@ -901,9 +903,9 @@
       ],
       "src": [
         "https://wfhresearch.com/",
-        "https://en.wikipedia.org/wiki/Impact_of_the_COVID-19_pandemic_on_the_workplace",
         "https://en.wikipedia.org/wiki/Remote_work",
-        "https://www.nber.org/papers/w28731"
+        "https://www.nber.org/papers/w28731",
+        "https://en.wikipedia.org/wiki/Impact_of_the_COVID-19_pandemic_on_workplaces"
       ]
     },
     {
@@ -956,8 +958,8 @@
       "src": [
         "https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung",
         "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
-        "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/269825/25-mai-2018-die-eu-datenschutz-grundverordnung-tritt-in-kraft/",
-        "https://en.wikipedia.org/wiki/General_Data_Protection_Regulation"
+        "https://en.wikipedia.org/wiki/General_Data_Protection_Regulation",
+        "https://gdpr-info.eu/art-83-gdpr/"
       ]
     },
     {
@@ -1055,8 +1057,10 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/2019%E2%80%9320_Australian_bushfire_season",
-        "https://www.wwf.org.au/news-and-insights/news/2020/3-billion-animals-impacted-by-australia-bushfire-crisis",
-        "https://naturaldisaster.royalcommission.gov.au/publications/royal-commission-national-natural-disaster-arrangements-report"
+        "https://en.wikipedia.org/wiki/Black_Summer",
+        "https://www.bbc.com/news/world-australia-53549936",
+        "https://en.wikipedia.org/wiki/2019%E2%80%932020_Australian_bushfire_season",
+        "https://www.bbc.com/news/world-australia-50951043"
       ]
     },
     {
@@ -1307,8 +1311,7 @@
       ],
       "src": [
         "https://www.cfr.org/article/ten-most-significant-world-events-2025",
-        "https://en.wikipedia.org/wiki/Department_of_Government_Efficiency",
-        "https://www.bbc.com/news/articles/cd7e7k5kk7po"
+        "https://en.wikipedia.org/wiki/Department_of_Government_Efficiency"
       ]
     },
     {
@@ -1385,7 +1388,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/Assassination_of_Jamal_Khashoggi",
         "https://www.bbc.com/news/world-europe-45812399",
-        "https://www.ohchr.org/en/documents/country-reports/ahrc41crp1-annex-report-special-rapporteur-extrajudicial-summary-or"
+        "https://www.ohchr.org/en/documents/country-reports/ahrc41crp1-annex-report-special-rapporteur-extrajudicial-summary-or",
+        "https://en.wikipedia.org/wiki/2034_FIFA_World_Cup"
       ]
     },
     {
@@ -1434,7 +1438,9 @@
       "src": [
         "https://www.imf.org/en/Publications/WEO/Issues/2022/10/11/world-economic-outlook-october-2022",
         "https://www.aljazeera.com/economy/2022/7/13/bbus-inflation-jumps-9-1-in-june-higher-than-forecast",
-        "https://en.wikipedia.org/wiki/2021%E2%80%932023_inflation"
+        "https://en.wikipedia.org/wiki/2021%E2%80%932023_inflation",
+        "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17112022-ap",
+        "https://en.wikipedia.org/wiki/2021%E2%80%932023_inflation_surge"
       ]
     },
     {
@@ -1459,7 +1465,6 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/2023_Ukrainian_counteroffensive",
-        "https://www.bbc.com/news/world-europe-67295906",
         "https://www.bbc.com/news/world-europe-66581217"
       ]
     },
@@ -1534,7 +1539,9 @@
       ],
       "src": [
         "https://www.ecb.europa.eu/press/key/date/2012/html/sp120726.en.html",
-        "https://cepr.org/voxeu/columns/eurozone-crisis-consensus-view-causes-and-few-possible-solutions"
+        "https://cepr.org/voxeu/columns/eurozone-crisis-consensus-view-causes-and-few-possible-solutions",
+        "https://en.wikipedia.org/wiki/Mario_Draghi",
+        "https://en.wikipedia.org/wiki/2008%E2%80%932014_Spanish_financial_crisis"
       ]
     },
     {
@@ -1722,7 +1729,7 @@
         "de": "Zeitenwende"
       },
       "detail": {
-        "de": "Drei Tage nach dem russischen Überfall, am 27. Februar 2022, spricht Bundeskanzler Olaf Scholz im Bundestag von einer „Zeitenwende“. Er kündigt 100 Milliarden Euro Sondervermögen für die Bundeswehr an und Ausgaben von mehr als 2 Prozent der Wirtschaftsleistung. Deutschland liefert erstmals Waffen in einen laufenden Krieg dieser Art, zuerst 5.000 Helme angekündigt, dann Panzerabwehrwaffen, nach langem Zögern 2023 auch Kampfpanzer. Jahrzehntelang hatte Berlin auf Handel mit Moskau gesetzt und an den Streitkräften gespart. Das Geld fließt langsam, die Beschaffung dauert Jahre. 2025 nimmt der Bundestag Verteidigungsausgaben weitgehend von der Schuldenbremse aus."
+        "de": "Drei Tage nach dem russischen Überfall, am 27. Februar 2022, spricht Bundeskanzler Olaf Scholz im Bundestag von einer „Zeitenwende“. Er kündigt 100 Milliarden Euro Sondervermögen für die Bundeswehr an und Ausgaben von mehr als 2 Prozent der Wirtschaftsleistung. Deutschland, das der Ukraine kurz zuvor nur Helme angeboten hatte, liefert nun Waffen, 2023 nach langem Zögern auch Kampfpanzer. Jahrzehntelang hatte Berlin auf Handel mit Moskau gesetzt und an den Streitkräften gespart. Das Geld fließt langsam, die Beschaffung dauert Jahre. 2025 nimmt der Bundestag Verteidigungsausgaben weitgehend von der Schuldenbremse aus."
       },
       "tags": [
         "politik",
@@ -1756,7 +1763,8 @@
         "https://de.wikipedia.org/wiki/Bundesregierung_Kurz_I",
         "https://de.wikipedia.org/wiki/Sebastian_Kurz",
         "https://de.wikipedia.org/wiki/Nationalratswahl_in_%C3%96sterreich_2017",
-        "https://de.wikipedia.org/wiki/BVT-Aff%C3%A4re"
+        "https://de.wikipedia.org/wiki/BVT-Aff%C3%A4re",
+        "https://www.bmi.gv.at/412/Nationalratswahlen/Nationalratswahl_2017/start.aspx"
       ]
     },
     {
@@ -1781,7 +1789,7 @@
       "src": [
         "https://en.wikipedia.org/wiki/2002%E2%80%932004_SARS_outbreak",
         "https://www.who.int/health-topics/severe-acute-respiratory-syndrome",
-        "https://www.cdc.gov/sars/index.html"
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa030781"
       ]
     },
     {
@@ -1851,8 +1859,9 @@
       "src": [
         "https://en.wikipedia.org/wiki/Wagner_Group_rebellion",
         "https://en.wikipedia.org/wiki/Yevgeny_Prigozhin",
-        "https://www.dekoder.org/de/gnose/gruppe-wagner-prigoshin",
-        "https://en.wikipedia.org/wiki/2023_Wagner_Group_plane_crash"
+        "https://en.wikipedia.org/wiki/2023_Wagner_Group_plane_crash",
+        "https://www.bbc.com/news/world-europe-64976080",
+        "https://www.dekoder.org/de/person/jewgeni-prigoshin"
       ]
     },
     {
@@ -1892,15 +1901,14 @@
         "de": "ÖVP, SPÖ und NEOS"
       },
       "detail": {
-        "de": "Am 3. März 2025, fünf Monate nach der Wahl, wird in Österreich eine Regierung aus ÖVP, SPÖ und NEOS vereidigt. So lange hat eine Regierungsbildung noch nie gedauert, und drei Parteien regierten zuletzt in den 1940er-Jahren gemeinsam. Kanzler wird Christian Stocker von der ÖVP, Vizekanzler Andreas Babler von der SPÖ, die Außenpolitik übernimmt Beate Meinl-Reisinger von den NEOS. Zusammengebracht hat sie vor allem der Wille, einen Kanzler Kickl zu verhindern. Sie erbt ein Budgetdefizit, für das die EU im Juli ein Verfahren eröffnet, und muss sparen, während die Wirtschaft kaum wächst. Die FPÖ liegt in den Umfragen danach weit vorn."
+        "de": "Am 3. März 2025, fünf Monate nach der Wahl, wird in Österreich eine Regierung aus ÖVP, SPÖ und NEOS vereidigt. So lange hat eine Regierungsbildung noch nie gedauert, und eine Koalition aus drei Parteien gab es zuletzt kurz nach dem Zweiten Weltkrieg. Kanzler wird Christian Stocker von der ÖVP, Vizekanzler Andreas Babler von der SPÖ, die Außenpolitik übernimmt Beate Meinl-Reisinger von den NEOS. Zusammengebracht hat sie vor allem der Wille, einen Kanzler Kickl zu verhindern. Sie erbt ein Budgetdefizit, für das die EU im Juli ein Verfahren eröffnet, und muss sparen, während die Wirtschaft kaum wächst. Die FPÖ liegt in den Umfragen danach weit vorn."
       },
       "tags": [
         "politik"
       ],
       "src": [
         "https://de.wikipedia.org/wiki/Bundesregierung_Stocker",
-        "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk0123",
-        "https://de.euronews.com/my-europe/2025/03/03/osterreich-neue-regierung-vereidigt"
+        "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk0123"
       ]
     },
     {
@@ -1926,7 +1934,9 @@
         "https://orf.at/stories/3404235/",
         "https://orf.at/stories/3395061/",
         "https://www.bundesregierung.de/breg-de/aktuelles/nato-gipfel-den-haag-2025-2355974",
-        "https://www.swp-berlin.org/publications/products/aktuell/2025A35_eu_finanzierung_verteidigung.pdf"
+        "https://www.swp-berlin.org/publications/products/aktuell/2025A35_eu_finanzierung_verteidigung.pdf",
+        "https://en.wikipedia.org/wiki/Readiness_2030",
+        "https://en.wikipedia.org/wiki/ReArm_Europe"
       ]
     },
     {
@@ -1950,7 +1960,9 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Assassination_of_Park_Chung_Hee",
-        "https://en.wikipedia.org/wiki/Park_Chung_Hee"
+        "https://en.wikipedia.org/wiki/Park_Chung_Hee",
+        "http://countrystudies.us/south-korea/21.htm",
+        "http://countrystudies.us/south-korea/22.htm"
       ]
     },
     {
@@ -1974,7 +1986,9 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Chun_Doo-hwan",
-        "https://en.wikipedia.org/wiki/Coup_d%27%C3%A9tat_of_May_Seventeenth"
+        "https://en.wikipedia.org/wiki/Coup_d%27%C3%A9tat_of_May_Seventeenth",
+        "http://countrystudies.us/south-korea/23.htm",
+        "http://countrystudies.us/south-korea/24.htm"
       ]
     },
     {
@@ -2077,7 +2091,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/1997_Asian_financial_crisis",
         "https://sgp.fas.org/crs/row/crs-asia2.htm",
-        "https://www.imf.org/en/News/Articles/2015/09/14/01/49/pr9755"
+        "https://www.imf.org/en/News/Articles/2015/09/14/01/49/pr9755",
+        "https://en.wikipedia.org/wiki/KOSPI"
       ]
     },
     {
@@ -2101,7 +2116,8 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Gold-collecting_campaign",
-        "https://www.forbes.com/2008/10/24/rebuild-korea-economy-oped-cx_rm_1024mehta.html"
+        "http://news.bbc.co.uk/1/hi/world/analysis/47496.stm",
+        "http://news.bbc.co.uk/2/hi/world/analysis/47496.stm"
       ]
     },
     {
@@ -2177,7 +2193,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/Chaebol",
         "https://en.wikipedia.org/wiki/Daewoo",
-        "https://www.imf.org/external/pubs/ft/wp/2001/wp0120.pdf"
+        "https://www.imf.org/external/pubs/ft/wp/2001/wp0120.pdf",
+        "https://www.bbc.com/news/world-asia-pacific-15292674"
       ]
     },
     {
@@ -2278,7 +2295,8 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Japanese_asset_price_bubble",
-        "https://internationalbanker.com/history-of-financial-crises/japans-lost-decade-1992/"
+        "https://internationalbanker.com/history-of-financial-crises/japans-lost-decade-1992/",
+        "https://en.wikipedia.org/wiki/Nikkei_225"
       ]
     },
     {
@@ -2398,7 +2416,10 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack",
-        "https://en.wikipedia.org/wiki/Aum_Shinrikyo"
+        "https://en.wikipedia.org/wiki/Aum_Shinrikyo",
+        "https://www.cfr.org/backgrounder/aum-shinrikyo",
+        "https://www.bbc.com/news/world-asia-35975069",
+        "https://wwwnc.cdc.gov/eid/article/5/4/99-0409_article"
       ]
     },
     {
@@ -2443,7 +2464,8 @@
       "src": [
         "https://www.britannica.com/biography/Mao-Zedong",
         "https://www.britannica.com/event/Cultural-Revolution",
-        "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_Mao_Zedong"
+        "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_Mao_Zedong",
+        "https://en.wikipedia.org/wiki/Mao_Zedong"
       ]
     },
     {
@@ -2593,7 +2615,9 @@
       "src": [
         "https://en.wikipedia.org/wiki/Economic_history_of_China_(1949%E2%80%93present)",
         "https://en.wikipedia.org/wiki/Migration_in_China",
-        "https://en.wikipedia.org/wiki/Reform_and_opening_up"
+        "https://en.wikipedia.org/wiki/Reform_and_opening_up",
+        "https://en.wikipedia.org/wiki/Foreign_trade_of_China",
+        "https://en.wikipedia.org/wiki/China_Compass"
       ]
     },
     {
@@ -2643,7 +2667,9 @@
       "src": [
         "https://en.wikipedia.org/wiki/Handover_of_Macau",
         "https://en.wikipedia.org/wiki/Macau",
-        "https://en.wikipedia.org/wiki/Gambling_in_Macau"
+        "https://en.wikipedia.org/wiki/Gambling_in_Macau",
+        "https://www.bbc.com/news/world-asia-pacific-16599919",
+        "https://www.bbc.com/news/world-asia-pacific-16599922"
       ]
     },
     {
@@ -2665,7 +2691,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/Alibaba_Group",
         "https://en.wikipedia.org/wiki/Jack_Ma",
-        "https://en.wikipedia.org/wiki/Ant_Group"
+        "https://en.wikipedia.org/wiki/Ant_Group",
+        "https://www.alibabagroup.com/en-US/about-alibaba"
       ]
     },
     {
@@ -2712,7 +2739,9 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Kaohsiung_Incident",
-        "https://en.wikipedia.org/wiki/Formosa_Incident"
+        "https://en.wikipedia.org/wiki/Formosa_Incident",
+        "https://en.wikipedia.org/wiki/Democratic_Progressive_Party",
+        "https://www.bbc.com/news/world-asia-16178545"
       ]
     },
     {
@@ -2759,7 +2788,8 @@
         "krieg"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Third_Taiwan_Strait_Crisis"
+        "https://en.wikipedia.org/wiki/Third_Taiwan_Strait_Crisis",
+        "https://www.globalsecurity.org/military/ops/taiwan_strait.htm"
       ]
     },
     {
@@ -2784,7 +2814,8 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/1996_Taiwanese_presidential_election",
-        "https://www.britannica.com/place/Taiwan"
+        "https://www.britannica.com/place/Taiwan",
+        "https://en.wikipedia.org/wiki/Lee_Teng-hui"
       ]
     },
     {
@@ -2809,7 +2840,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/Hong_Kong_Alliance_in_Support_of_Patriotic_Democratic_Movements_of_China",
         "https://en.wikipedia.org/wiki/Memorials_for_the_1989_Tiananmen_Square_protests_and_massacre",
-        "https://en.wikipedia.org/wiki/Operation_Yellowbird"
+        "https://en.wikipedia.org/wiki/Operation_Yellowbird",
+        "https://www.bbc.com/news/world-asia-pacific-16526765"
       ]
     },
     {
@@ -2859,7 +2891,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/1994_Hong_Kong_electoral_reform",
         "https://en.wikipedia.org/wiki/Chris_Patten",
-        "https://en.wikipedia.org/wiki/1995_Hong_Kong_legislative_election"
+        "https://en.wikipedia.org/wiki/1995_Hong_Kong_legislative_election",
+        "https://www.bbc.com/news/world-asia-pacific-16526765"
       ]
     },
     {
@@ -2910,7 +2943,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/Demolition_of_the_Babri_Masjid",
         "https://en.wikipedia.org/wiki/Ram_Rath_Yatra",
-        "https://en.wikipedia.org/wiki/Bharatiya_Janata_Party"
+        "https://en.wikipedia.org/wiki/Bharatiya_Janata_Party",
+        "https://www.bbc.co.uk/news/world-south-asia-11436552"
       ]
     },
     {
@@ -2934,7 +2968,8 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/1996_Indian_general_election",
-        "https://en.wikipedia.org/wiki/Bharatiya_Janata_Party"
+        "https://en.wikipedia.org/wiki/Bharatiya_Janata_Party",
+        "https://www.bbc.com/news/world-south-asia-12557384"
       ]
     },
     {
@@ -2958,7 +2993,8 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Pokhran-II",
-        "https://en.wikipedia.org/wiki/India%E2%80%93United_States_Civil_Nuclear_Agreement"
+        "https://en.wikipedia.org/wiki/India%E2%80%93United_States_Civil_Nuclear_Agreement",
+        "http://news.bbc.co.uk/onthisday/hi/dates/stories/may/11/newsid_3664000/3664259.stm"
       ]
     },
     {
@@ -2982,7 +3018,8 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Kargil_War",
-        "https://en.wikipedia.org/wiki/1999_Pakistani_coup_d%27%C3%A9tat"
+        "https://en.wikipedia.org/wiki/1999_Pakistani_coup_d%27%C3%A9tat",
+        "https://www.rand.org/pubs/monograph_reports/MR1450.html"
       ]
     },
     {
@@ -3030,7 +3067,8 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/United_States%E2%80%93Vietnam_relations",
-        "https://en.wikipedia.org/wiki/Vietnam%E2%80%93United_States_relations"
+        "https://en.wikipedia.org/wiki/Vietnam%E2%80%93United_States_relations",
+        "https://www.cfr.org/timeline/us-vietnam-relations"
       ]
     },
     {
@@ -3055,8 +3093,7 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Economy_of_Vietnam",
-        "https://en.wikipedia.org/wiki/1997_Asian_financial_crisis",
-        "https://en.wikipedia.org/wiki/United_States%E2%80%93Vietnam_Bilateral_Trade_Agreement"
+        "https://en.wikipedia.org/wiki/1997_Asian_financial_crisis"
       ]
     },
     {
@@ -3186,7 +3223,8 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/1999_Indonesian_legislative_election",
-        "https://en.wikipedia.org/wiki/Prabowo_Subianto"
+        "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+        "https://www.cartercenter.org/documents/290.pdf"
       ]
     },
     {
@@ -3210,7 +3248,8 @@
       ],
       "src": [
         "https://www.amnesty.org/en/latest/news/2022/04/five-things-to-know-about-martial-law-in-the-philippines/",
-        "https://en.wikipedia.org/wiki/Martial_law_under_Ferdinand_Marcos"
+        "https://en.wikipedia.org/wiki/Martial_law_under_Ferdinand_Marcos",
+        "https://en.wikipedia.org/wiki/Human_rights_abuses_of_the_Marcos_dictatorship"
       ]
     },
     {
@@ -3231,7 +3270,8 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Assassination_of_Ninoy_Aquino",
-        "https://en.wikipedia.org/wiki/Ninoy_Aquino"
+        "https://en.wikipedia.org/wiki/Ninoy_Aquino",
+        "http://news.bbc.co.uk/onthisday/hi/dates/stories/august/21/newsid_2534000/2534141.stm"
       ]
     },
     {
@@ -3327,7 +3367,6 @@
         "wirtschaft"
       ],
       "src": [
-        "https://www.apec.org/about-us/about-apec/history",
         "https://en.wikipedia.org/wiki/APEC"
       ]
     },
@@ -3377,7 +3416,9 @@
       "src": [
         "https://en.wikipedia.org/wiki/Chagai-I",
         "https://en.wikipedia.org/wiki/Pakistan_and_weapons_of_mass_destruction",
-        "https://en.wikipedia.org/wiki/Abdul_Qadeer_Khan"
+        "https://en.wikipedia.org/wiki/Abdul_Qadeer_Khan",
+        "http://news.bbc.co.uk/onthisday/hi/dates/stories/may/28/newsid_2495000/2495045.stm",
+        "https://www.armscontrol.org/factsheets/nuclear-weapons-who-has-what-glance"
       ]
     },
     {
@@ -3456,7 +3497,8 @@
       "src": [
         "https://www.britannica.com/biography/Mikhail-Gorbachev",
         "https://www.rferl.org/a/gorbachev-obituary-dead-91-soviet-union/32011310.html",
-        "https://www.nobelprize.org/prizes/peace/1990/gorbachev/biographical/"
+        "https://www.nobelprize.org/prizes/peace/1990/gorbachev/biographical/",
+        "https://en.wikipedia.org/wiki/Mikhail_Gorbachev"
       ]
     },
     {
@@ -3509,7 +3551,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/Polish_Round_Table_Agreement",
         "https://en.wikipedia.org/wiki/1989_Polish_parliamentary_election",
-        "https://de.wikipedia.org/wiki/Runder_Tisch_(Polen)"
+        "https://de.wikipedia.org/wiki/Runder_Tisch_(Polen)",
+        "https://www.bbc.com/news/world-europe-17754512"
       ]
     },
     {
@@ -3559,7 +3602,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/Revolutions_of_1989",
         "https://en.wikipedia.org/wiki/Velvet_Revolution",
-        "https://en.wikipedia.org/wiki/Romanian_revolution"
+        "https://en.wikipedia.org/wiki/Romanian_revolution",
+        "https://history.state.gov/milestones/1989-1992/fall-of-communism"
       ]
     },
     {
@@ -3613,7 +3657,8 @@
         "https://www.britannica.com/event/the-collapse-of-the-Soviet-Union",
         "https://www.bbc.com/news/world-europe-38289333",
         "https://www.bbc.com/news/av/world-europe-38294498",
-        "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union"
+        "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union",
+        "https://en.wikipedia.org/wiki/Ethnic_Russians_in_post-Soviet_states"
       ]
     },
     {
@@ -3637,7 +3682,8 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Slobodan_Milo%C5%A1evi%C4%87",
-        "https://en.wikipedia.org/wiki/Gazimestan_speech"
+        "https://en.wikipedia.org/wiki/Gazimestan_speech",
+        "https://www.icty.org/en/about/what-former-yugoslavia/conflicts"
       ]
     },
     {
@@ -3662,7 +3708,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/Ten-Day_War",
         "https://en.wikipedia.org/wiki/Croatian_War_of_Independence",
-        "https://en.wikipedia.org/wiki/Battle_of_Vukovar"
+        "https://en.wikipedia.org/wiki/Battle_of_Vukovar",
+        "https://www.icty.org/en/about/what-former-yugoslavia/conflicts"
       ]
     },
     {
@@ -3766,7 +3813,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/Schengen_Area",
         "https://de.wikipedia.org/wiki/Schengener_Abkommen",
-        "https://en.wikipedia.org/wiki/Schengen_Agreement"
+        "https://en.wikipedia.org/wiki/Schengen_Agreement",
+        "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en"
       ]
     },
     {
@@ -3791,7 +3839,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/1995_enlargement_of_the_European_Union",
         "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_en",
-        "https://de.wikipedia.org/wiki/EU-Erweiterung_1995"
+        "https://de.wikipedia.org/wiki/EU-Erweiterung_1995",
+        "https://en.wikipedia.org/wiki/Finland%E2%80%93Russia_border"
       ]
     },
     {
@@ -3890,7 +3939,9 @@
       "src": [
         "https://en.wikipedia.org/wiki/1997_United_Kingdom_general_election",
         "https://en.wikipedia.org/wiki/New_Labour",
-        "https://en.wikipedia.org/wiki/Premiership_of_Tony_Blair"
+        "https://en.wikipedia.org/wiki/Premiership_of_Tony_Blair",
+        "https://www.gov.uk/government/history/past-prime-ministers/tony-blair",
+        "http://news.bbc.co.uk/onthisday/hi/dates/stories/may/2/newsid_2480000/2480505.stm"
       ]
     },
     {
@@ -3938,9 +3989,9 @@
       ],
       "src": [
         "https://de.wikipedia.org/wiki/Zehn-Punkte-Programm",
-        "https://www.dhm.de/lemo/kapitel/deutsche-einheit/friedliche-revolution/zehn-punkte-programm.html",
         "https://www.bundesregierung.de/breg-de/aktuelles/kohl-stellt-zehn-punkte-programm-vor-354022",
-        "https://www.chronik-der-mauer.de/material/178898/rede-von-bundeskanzler-helmut-kohl-im-bundestag-10-punkte-programm-28-november-1989"
+        "https://www.chronik-der-mauer.de/material/178898/rede-von-bundeskanzler-helmut-kohl-im-bundestag-10-punkte-programm-28-november-1989",
+        "https://www.hdg.de/lemo/bestand/objekt/dokument-zehn-punkte-programm.html"
       ]
     },
     {
@@ -3964,8 +4015,8 @@
       ],
       "src": [
         "https://de.wikipedia.org/wiki/Treuhandanstalt",
-        "https://www.dhm.de/lemo/kapitel/deutsche-einheit/baustelle-deutsche-einheit/treuhandanstalt.html",
-        "https://www.bpb.de/themen/deutsche-einheit/lange-wege-der-deutschen-einheit/47190/privatisierungsstrategien/"
+        "https://www.bpb.de/themen/deutsche-einheit/lange-wege-der-deutschen-einheit/47190/privatisierungsstrategien/",
+        "https://www.hdg.de/lemo/kapitel/deutsche-einheit/baustelle-deutsche-einheit/treuhandanstalt.html"
       ]
     },
     {
@@ -4015,7 +4066,7 @@
       "src": [
         "https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_en",
         "https://en.wikipedia.org/wiki/1986_enlargement_of_the_European_Communities",
-        "https://de.wikipedia.org/wiki/EU-Erweiterung_1986"
+        "https://www.cvce.eu/en/education/unit-content/-/unit/02bb76df-d066-4c08-a58a-d4686a3e68ff"
       ]
     },
     {
@@ -4058,7 +4109,6 @@
       ],
       "src": [
         "https://de.wikipedia.org/wiki/J%C3%B6rg_Haider",
-        "https://www.geschichtewiki.wien.gv.at/J%C3%B6rg_Haider",
         "https://de.wikipedia.org/wiki/Freiheitliche_Partei_%C3%96sterreichs",
         "https://hdgoe.at/joerg-haider"
       ]
@@ -4085,8 +4135,7 @@
       "src": [
         "https://de.wikipedia.org/wiki/Volksabstimmung_in_%C3%96sterreich_%C3%BCber_den_Beitritt_zur_Europ%C3%A4ischen_Union",
         "https://www.geschichtewiki.wien.gv.at/Europ%C3%A4ische_Union",
-        "https://hdgoe.at/eu-beitritt",
-        "https://www.parlament.gv.at/verstehen/historisches/demokratiegeschichte"
+        "https://hdgoe.at/eu-beitritt"
       ]
     },
     {
@@ -4138,7 +4187,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/The_End_of_History_and_the_Last_Man",
         "https://en.wikipedia.org/wiki/1990s_United_States_boom",
-        "https://en.wikipedia.org/wiki/Peace_dividend"
+        "https://en.wikipedia.org/wiki/Peace_dividend",
+        "https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions"
       ]
     },
     {
@@ -4187,7 +4237,8 @@
       ],
       "src": [
         "https://www.britannica.com/biography/Ronald-Reagan",
-        "https://millercenter.org/president/reagan/campaigns-and-elections"
+        "https://millercenter.org/president/reagan/campaigns-and-elections",
+        "https://en.wikipedia.org/wiki/1980_United_States_presidential_election"
       ]
     },
     {
@@ -4212,7 +4263,8 @@
       "src": [
         "https://www.britannica.com/topic/Economic-Recovery-Tax-Act",
         "https://www.history.com/this-day-in-history/reagan-signs-economic-recovery-tax-act-erta",
-        "https://taxfoundation.org/research/all/federal/retrospective-1981-reagan-tax-cut/"
+        "https://taxfoundation.org/research/all/federal/retrospective-1981-reagan-tax-cut/",
+        "https://en.wikipedia.org/wiki/Reaganomics"
       ]
     },
     {
@@ -4262,7 +4314,9 @@
       ],
       "src": [
         "https://www.history.com/news/aids-epidemic-ronald-reagan",
-        "https://www.nlm.nih.gov/exhibition/againsttheodds/exhibit/action_on_aids/fighting_discrimination.html"
+        "https://www.nlm.nih.gov/exhibition/againsttheodds/exhibit/action_on_aids/fighting_discrimination.html",
+        "https://en.wikipedia.org/wiki/Ronald_Reagan_and_AIDS",
+        "https://en.wikipedia.org/wiki/History_of_HIV/AIDS"
       ]
     },
     {
@@ -4285,7 +4339,8 @@
         "krieg"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/1983_Beirut_barracks_bombings"
+        "https://en.wikipedia.org/wiki/1983_Beirut_barracks_bombings",
+        "http://news.bbc.co.uk/onthisday/hi/dates/stories/october/23/newsid_2489000/2489117.stm"
       ]
     },
     {
@@ -4405,7 +4460,8 @@
       "src": [
         "https://www.federalreservehistory.org/people/alan-greenspan",
         "https://en.wikipedia.org/wiki/Alan_Greenspan",
-        "https://en.wikipedia.org/wiki/Greenspan_put"
+        "https://en.wikipedia.org/wiki/Greenspan_put",
+        "https://en.wikipedia.org/wiki/Federal_funds_rate"
       ]
     },
     {
@@ -4421,7 +4477,7 @@
         "de": "US-Sparkassenkrise"
       },
       "detail": {
-        "de": "Anfang der 1980er-Jahre erlauben neue Gesetze den amerikanischen Spar- und Darlehenskassen riskante Geschäfte, während der Staat weiter für die Einlagen haftet. Viele stecken das Geld in Bürobauten, Ramschanleihen und Freunde. Als die Preise fallen, brechen von 1986 bis 1995 mehr als tausend Institute zusammen, rund ein Drittel aller Sparkassen. 1989 gründet der Staat eine Auffanggesellschaft. Die Rettung kostet rund 160 Milliarden Dollar, den größten Teil davon Steuergeld. Anders als nach 2008 kommen Hunderte Verantwortliche ins Gefängnis."
+        "de": "Anfang der 1980er-Jahre erlauben neue Gesetze den amerikanischen Spar- und Darlehenskassen riskante Geschäfte, während der Staat weiter für die Einlagen haftet. Viele stecken das Geld in Bürobauten, Ramschanleihen und Freunde. Als die Preise fallen, brechen von 1986 bis 1995 mehr als tausend Institute zusammen, rund ein Drittel aller Sparkassen. 1989 gründet der Staat eine Auffanggesellschaft. Die Steuerzahler kostet die Rettung bis zu 124 Milliarden Dollar. Anders als nach 2008 kommen Hunderte Verantwortliche ins Gefängnis."
       },
       "tags": [
         "wirtschaft",
@@ -4532,7 +4588,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/Telecommunications_Act_of_1996",
         "https://en.wikipedia.org/wiki/Section_230",
-        "https://en.wikipedia.org/wiki/IHeartMedia"
+        "https://en.wikipedia.org/wiki/IHeartMedia",
+        "https://www.eff.org/issues/cda230"
       ]
     },
     {
@@ -4709,7 +4766,8 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/United_States_v._Microsoft_Corp.",
-        "https://en.wikipedia.org/wiki/Browser_wars"
+        "https://en.wikipedia.org/wiki/Browser_wars",
+        "https://www.justice.gov/atr/us-v-microsoft-courts-findings-fact"
       ]
     },
     {
@@ -4731,7 +4789,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/History_of_Google",
         "https://en.wikipedia.org/wiki/Google",
-        "https://en.wikipedia.org/wiki/United_States_v._Google_LLC_(2020)"
+        "https://en.wikipedia.org/wiki/United_States_v._Google_LLC_(2020)",
+        "https://about.google/company-info/our-story/"
       ]
     },
     {
@@ -4756,7 +4815,9 @@
       "src": [
         "https://en.wikipedia.org/wiki/Dot-com_bubble",
         "https://en.wikipedia.org/wiki/Pets.com",
-        "https://www.britannica.com/money/dot-com-bubble"
+        "https://www.britannica.com/money/dot-com-bubble",
+        "https://en.wikipedia.org/wiki/Nasdaq_Composite",
+        "https://en.wikipedia.org/wiki/Federal_funds_rate"
       ]
     },
     {
@@ -4782,7 +4843,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/Crack_epidemic_in_the_United_States",
         "https://en.wikipedia.org/wiki/Anti-Drug_Abuse_Act_of_1986",
-        "https://en.wikipedia.org/wiki/Fair_Sentencing_Act"
+        "https://en.wikipedia.org/wiki/Fair_Sentencing_Act",
+        "https://www.brennancenter.org/our-work/analysis-opinion/history-mass-incarceration"
       ]
     },
     {
@@ -4829,7 +4891,7 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Iran_hostage_crisis",
-        "https://www.pbs.org/wgbh/americanexperience/features/carter-hostage-crisis/"
+        "https://history.state.gov/departmenthistory/short-history/iraniancrises"
       ]
     },
     {
@@ -4853,7 +4915,8 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/1979_Ba%27ath_Party_Purge",
-        "https://en.wikipedia.org/wiki/Saddam_Hussein"
+        "https://en.wikipedia.org/wiki/Saddam_Hussein",
+        "http://news.bbc.co.uk/2/hi/middle_east/1100529.stm"
       ]
     },
     {
@@ -4952,7 +5015,9 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Operation_Cyclone",
-        "https://en.wikipedia.org/wiki/Allegations_of_CIA_assistance_to_Osama_bin_Laden"
+        "https://en.wikipedia.org/wiki/Allegations_of_CIA_assistance_to_Osama_bin_Laden",
+        "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB57/us.html",
+        "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB57/essay.html"
       ]
     },
     {
@@ -5049,7 +5114,9 @@
       "src": [
         "https://en.wikipedia.org/wiki/Taliban",
         "https://en.wikipedia.org/wiki/Islamic_Emirate_of_Afghanistan_(1996%E2%80%932001)",
-        "https://en.wikipedia.org/wiki/Death_of_Mohammad_Najibullah"
+        "https://en.wikipedia.org/wiki/Mohammad_Najibullah",
+        "https://www.cfr.org/backgrounder/taliban-afghanistan",
+        "https://www.bbc.com/news/world-south-asia-11451718"
       ]
     },
     {
@@ -5174,7 +5241,9 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Assassination_of_Yitzhak_Rabin",
-        "https://en.wikipedia.org/wiki/1996_Israeli_general_election"
+        "https://en.wikipedia.org/wiki/1996_Israeli_general_election",
+        "https://www.nobelprize.org/prizes/peace/1994/rabin/facts/",
+        "http://news.bbc.co.uk/onthisday/hi/dates/stories/november/4/newsid_2514000/2514437.stm"
       ]
     },
     {
@@ -5221,7 +5290,8 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Algerian_Civil_War",
-        "https://en.wikipedia.org/wiki/1991_Algerian_parliamentary_election"
+        "https://en.wikipedia.org/wiki/1991_Algerian_parliamentary_election",
+        "https://www.bbc.com/news/world-africa-14118856"
       ]
     },
     {
@@ -5377,7 +5447,7 @@
       "src": [
         "https://en.wikipedia.org/wiki/2014_Iguala_mass_kidnapping",
         "https://en.wikipedia.org/wiki/Iguala_mass_kidnapping",
-        "https://www.aljazeera.com/news/2022/8/19/mexico-says-disappearance-of-43-students-in-2014-was-state-crime"
+        "https://www.bbc.com/news/world-latin-america-35539727"
       ]
     },
     {
@@ -5716,7 +5786,8 @@
       ],
       "src": [
         "https://www.britannica.com/event/1973-Chilean-coup-d-etat",
-        "https://history.state.gov/milestones/1969-1976/allende"
+        "https://history.state.gov/milestones/1969-1976/allende",
+        "https://en.wikipedia.org/wiki/Military_dictatorship_of_Chile"
       ]
     },
     {
@@ -5742,7 +5813,6 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Operation_Condor",
-        "https://nsarchive.gwu.edu/briefing-book/southern-cone/2016-05-27/operation-condor-condemned-life",
         "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB514/",
         "https://www.theguardian.com/news/2020/sep/03/operation-condor-the-illegal-state-network-that-terrorised-south-america"
       ]
@@ -5770,7 +5840,9 @@
       "src": [
         "https://www.britannica.com/event/Dirty-War-Argentina",
         "https://www.britannica.com/biography/Jorge-Rafael-Videla",
-        "https://en.wikipedia.org/wiki/National_Commission_on_the_Disappearance_of_Persons"
+        "https://en.wikipedia.org/wiki/National_Commission_on_the_Disappearance_of_Persons",
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process",
+        "https://en.wikipedia.org/wiki/Mothers_of_Plaza_de_Mayo"
       ]
     },
     {
@@ -5807,7 +5879,7 @@
         "de": "Schuldenkrise"
       },
       "detail": {
-        "de": "Am 12. August 1982 meldet Mexiko, dass es seine Auslandsschulden nicht mehr bedienen kann. In den 1970er-Jahren hatten Banken den Ländern Lateinamerikas viel Geld zu niedrigen Zinsen geliehen; seit dem Zinsschock der US-Notenbank sind diese Dollar-Schulden unbezahlbar. Bis Oktober 1983 müssen 27 Länder umschulden, darunter Brasilien, Argentinien und Venezuela. Der IWF gibt Kredite gegen Sparprogramme, Privatisierungen und offene Märkte. Einkommen sinken, in vielen Ländern galoppiert die Inflation, die 1980er-Jahre gelten als „verlorenes Jahrzehnt“. Erst ab 1989 erlassen die Banken im Rahmen des Brady-Plans einen Teil der Schulden."
+        "de": "Im August 1982 meldet Mexiko, dass es seine Auslandsschulden nicht mehr bedienen kann. In den 1970er-Jahren hatten Banken den Ländern Lateinamerikas viel Geld zu niedrigen Zinsen geliehen; seit dem Zinsschock der US-Notenbank sind diese Dollar-Schulden unbezahlbar. Bis Oktober 1983 müssen 27 Länder umschulden, darunter Brasilien, Argentinien und Venezuela. Der IWF gibt Kredite gegen Sparprogramme, Privatisierungen und offene Märkte. Einkommen sinken, in vielen Ländern galoppiert die Inflation, die 1980er-Jahre gelten als „verlorenes Jahrzehnt“. Erst ab 1989 erlassen die Banken im Rahmen des Brady-Plans einen Teil der Schulden."
       },
       "tags": [
         "wirtschaft",
@@ -5841,7 +5913,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/Trial_of_the_Juntas",
         "https://en.wikipedia.org/wiki/National_Commission_on_the_Disappearance_of_Persons",
-        "https://en.wikipedia.org/wiki/1983_Argentine_general_election"
+        "https://en.wikipedia.org/wiki/1983_Argentine_general_election",
+        "https://www.hrw.org/reports/2001/argentina/"
       ]
     },
     {
@@ -5865,7 +5938,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/1985_Brazilian_presidential_election",
         "https://en.wikipedia.org/wiki/Diretas_J%C3%A1",
-        "https://en.wikipedia.org/wiki/Tancredo_Neves"
+        "https://en.wikipedia.org/wiki/Tancredo_Neves",
+        "https://www.bbc.com/news/world-latin-america-19359111"
       ]
     },
     {
@@ -5889,7 +5963,8 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/1988_Chilean_presidential_referendum",
-        "https://www.britannica.com/biography/Augusto-Pinochet"
+        "https://www.britannica.com/biography/Augusto-Pinochet",
+        "https://en.wikipedia.org/wiki/Augusto_Pinochet"
       ]
     },
     {
@@ -5913,7 +5988,8 @@
         "politik"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Caracazo"
+        "https://en.wikipedia.org/wiki/Caracazo",
+        "https://www.bbc.com/news/world-latin-america-19652436"
       ]
     },
     {
@@ -5926,7 +6002,7 @@
         "de": "Mercosur gegründet"
       },
       "detail": {
-        "de": "Am 26. März 1991 gründen Argentinien, Brasilien, Paraguay und Uruguay mit dem Vertrag von Asunción den Gemeinsamen Markt des Südens (Mercosur). Zwei Nachbarn, die noch in den 1970er-Jahren heimlich an Atomprogrammen gegeneinander arbeiteten, werden zu Handelspartnern. Eine echte Zollunion wird daraus nie, zu ungleich sind die Mitglieder. Venezuela, 2012 aufgenommen, ist seit 2016 suspendiert, Bolivien kam 2024 dazu. Mit der EU verhandelt der Mercosur seit 1999 über Freihandel; seit 1. Mai 2026 wird das Abkommen vorläufig angewendet, auch weil beide Seiten nach Trumps Zöllen neue Partner suchen."
+        "de": "Am 26. März 1991 gründen Argentinien, Brasilien, Paraguay und Uruguay mit dem Vertrag von Asunción den Gemeinsamen Markt des Südens (Mercosur). Argentinien und Brasilien, deren Militärs einander lange als Gegner sahen, werden zu Handelspartnern. Eine echte Zollunion wird daraus nie, zu ungleich sind die Mitglieder. Venezuela, 2012 aufgenommen, ist seit 2016 suspendiert, Bolivien kam 2024 dazu. Mit der EU verhandelt der Mercosur seit 1999 über Freihandel; seit 1. Mai 2026 wird das Abkommen vorläufig angewendet, auch weil beide Seiten nach Trumps Zöllen neue Partner suchen."
       },
       "tags": [
         "vertrag",
@@ -5960,8 +6036,8 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/February_1992_Venezuelan_coup_attempt",
-        "https://en.wikipedia.org/wiki/1992_Venezuelan_coup_attempts",
-        "https://en.wikipedia.org/wiki/Hugo_Ch%C3%A1vez"
+        "https://en.wikipedia.org/wiki/Hugo_Ch%C3%A1vez",
+        "https://www.bbc.com/news/world-latin-america-19652436"
       ]
     },
     {
@@ -5986,7 +6062,8 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Zapatista_uprising",
-        "https://en.wikipedia.org/wiki/Zapatista_Army_of_National_Liberation"
+        "https://en.wikipedia.org/wiki/Zapatista_Army_of_National_Liberation",
+        "https://www.bbc.com/news/world-latin-america-25550654"
       ]
     },
     {
@@ -6011,7 +6088,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/Plano_Real",
         "https://en.wikipedia.org/wiki/Hyperinflation_in_Brazil",
-        "https://en.wikipedia.org/wiki/Fernando_Henrique_Cardoso"
+        "https://en.wikipedia.org/wiki/Fernando_Henrique_Cardoso",
+        "https://www.npr.org/sections/money/2010/10/04/130329523/how-fake-money-saved-brazil"
       ]
     },
     {
@@ -6064,7 +6142,8 @@
         "https://en.wikipedia.org/wiki/1998%E2%80%932002_Argentine_great_depression",
         "https://en.wikipedia.org/wiki/December_2001_riots_in_Argentina",
         "https://en.wikipedia.org/wiki/Corralito",
-        "https://www.imf.org/external/np/pdr/lessons/100803.htm"
+        "https://www.imf.org/external/np/pdr/lessons/100803.htm",
+        "https://www.bbc.com/news/world-latin-america-18712378"
       ]
     },
     {
@@ -6222,7 +6301,9 @@
       "src": [
         "https://en.wikipedia.org/wiki/2011_military_intervention_in_Libya",
         "https://en.wikipedia.org/wiki/First_Libyan_Civil_War",
-        "https://en.wikipedia.org/wiki/Killing_of_Muammar_Gaddafi"
+        "https://en.wikipedia.org/wiki/Killing_of_Muammar_Gaddafi",
+        "https://www.bbc.com/news/world-africa-13755445",
+        "https://www.nato.int/cps/en/natohq/topics_71652.htm"
       ]
     },
     {
@@ -6300,7 +6381,7 @@
       "src": [
         "https://en.wikipedia.org/wiki/2023_Nigerien_coup_d%27%C3%A9tat",
         "https://en.wikipedia.org/wiki/Alliance_of_Sahel_States",
-        "https://www.aljazeera.com/news/2024/9/16/us-military-completes-withdrawal-from-niger"
+        "https://en.wikipedia.org/wiki/Niger_Air_Base_201"
       ]
     },
     {
@@ -6327,7 +6408,9 @@
         "https://www.aljazeera.com/news/2026/5/1/rebel-checkpoints-reported-mali-capital-town-seized",
         "https://orf.at/stories/3428082/",
         "https://www.ecoi.net/de/dokument/2136851.html",
-        "https://fr.allafrica.com/stories/202612020242.html"
+        "https://fr.allafrica.com/stories/202612020242.html",
+        "https://www.chathamhouse.org/2026/04/mali-attacks-show-security-cannot-be-delivered-military-means-alone",
+        "https://www.aljazeera.com/video/newsfeed/2026/4/28/armed-group-announces-siege-on-mali-capital"
       ]
     },
     {
@@ -6430,7 +6513,8 @@
       ],
       "src": [
         "https://www.hrw.org/world-report/2011/country-chapters/kenya",
-        "https://en.wikipedia.org/wiki/2007%E2%80%932008_Kenyan_crisis"
+        "https://en.wikipedia.org/wiki/2007%E2%80%932008_Kenyan_crisis",
+        "https://en.wikipedia.org/wiki/Waki_Commission"
       ]
     },
     {
@@ -6455,8 +6539,7 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Marikana_massacre",
-        "https://www.sahistory.org.za/article/marikana-massacre-16-august-2012",
-        "https://www.amnesty.org/en/latest/news/2022/08/south-africa-marikana/"
+        "https://www.sahistory.org.za/article/marikana-massacre-16-august-2012"
       ]
     },
     {
@@ -6482,7 +6565,9 @@
         "https://en.wikipedia.org/wiki/Jacob_Zuma",
         "https://en.wikipedia.org/wiki/Zondo_Commission",
         "https://en.wikipedia.org/wiki/2021_South_African_unrest",
-        "https://en.wikipedia.org/wiki/2024_South_African_general_election"
+        "https://en.wikipedia.org/wiki/2024_South_African_general_election",
+        "https://www.bbc.com/news/world-africa-43066443",
+        "https://www.bbc.com/news/world-africa-22513410"
       ]
     },
     {
@@ -6506,10 +6591,10 @@
         "wirtschaft"
       ],
       "src": [
-        "https://www.afro.who.int/news/only-7-african-countries-likely-meet-key-covid-19-vaccination-goal",
         "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_Africa",
         "https://en.wikipedia.org/wiki/COVID-19_vaccination_in_Africa",
-        "https://ourworldindata.org/covid-vaccinations"
+        "https://ourworldindata.org/covid-vaccinations",
+        "https://en.wikipedia.org/wiki/COVAX"
       ]
     },
     {
@@ -6558,7 +6643,9 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/First_Chechen_War",
-        "https://en.wikipedia.org/wiki/Khasavyurt_Accord"
+        "https://en.wikipedia.org/wiki/Khasavyurt_Accord",
+        "https://www.dekoder.org/de/gnose/erster-tschetschenienkrieg",
+        "https://www.bbc.com/news/world-europe-18190473"
       ]
     },
     {
@@ -6582,7 +6669,8 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/1998_Russian_financial_crisis",
-        "https://www.dekoder.org/de/gnose/wirtschaftskrise-default-1998-rubel"
+        "https://files.stlouisfed.org/files/htdocs/publications/review/02/11/ChiodoOwyang.pdf",
+        "https://www.dekoder.org/de/gnose/krise-1998"
       ]
     },
     {
@@ -6634,7 +6722,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/Mikhail_Khodorkovsky",
         "https://en.wikipedia.org/wiki/Yukos",
-        "https://www.dekoder.org/de/gnose/chodorkowski-yukos-affaere"
+        "https://www.bbc.com/news/world-europe-12082222",
+        "https://www.dekoder.org/de/gnose/michail-chodorkowski"
       ]
     },
     {
@@ -6682,9 +6771,10 @@
         "politik"
       ],
       "src": [
-        "https://www.auswaertiges-amt.de/de/newsroom/2756256-2756256",
         "https://www.gov.uk/government/news/joint-statement-by-the-uk-sweden-france-germany-and-the-netherlands-on-alexei-navalnys-death",
-        "https://en.wikipedia.org/wiki/Death_and_funeral_of_Alexei_Navalny"
+        "https://en.wikipedia.org/wiki/Death_and_funeral_of_Alexei_Navalny",
+        "https://en.wikipedia.org/wiki/Assassination_of_Boris_Nemtsov",
+        "https://www.diplomatie.gouv.fr/en/presse-et-ressources/decouvrir-et-informer/actualites/le-royaume-uni-la-suede-la-france-l-allemagne-et-les-pays-bas-estiment-qu-alexei-navalny-a-ete"
       ]
     },
     {
@@ -6709,7 +6799,6 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/2024_Russian_presidential_election",
-        "https://www.dekoder.org/de/article/praesidentschaftswahl-2024-manipulation",
         "https://www.bbc.com/news/world-europe-68505228"
       ]
     },
@@ -6735,9 +6824,7 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/Kursk_campaign",
-        "https://en.wikipedia.org/wiki/2024_Kursk_offensive",
-        "https://www.bbc.com/news/articles/cz9w5rwnpjro",
-        "https://www.aljazeera.com/news/2025/3/13/russia-says-it-has-recaptured-sudzha-in-kursk-from-ukraine"
+        "https://en.wikipedia.org/wiki/2024_Kursk_offensive"
       ]
     },
     {
@@ -6780,7 +6867,7 @@
         "de": "Telekom-Boom"
       },
       "detail": {
-        "de": "Nach dem Gesetz von 1996 leihen sich US-Firmen wie WorldCom, Global Crossing und Qwest Hunderte Milliarden Dollar und verlegen Glasfaser durch Städte und Ozeane. Alle berufen sich auf den Satz, der Datenverkehr im Internet verdopple sich alle 100 Tage. In Wahrheit verdoppelt er sich etwa einmal im Jahr. Jeder baut, als bekäme er den ganzen Markt. Ausrüster wie Lucent und Nortel leihen ihren Kunden das Geld für die eigenen Geräte. WorldCom ist an der Börse zeitweise mehr als 180 Milliarden Dollar wert. Der größte Teil der neuen Leitungen bleibt jahrelang ungenutzt."
+        "de": "Nach dem Gesetz von 1996 leihen sich US-Firmen wie WorldCom, Global Crossing und Qwest Hunderte Milliarden Dollar und verlegen Glasfaser durch Städte und Ozeane. Alle berufen sich auf den Satz, der Datenverkehr im Internet verdopple sich alle 100 Tage. In Wahrheit verdoppelt er sich etwa einmal im Jahr. Jeder baut, als bekäme er den ganzen Markt. Ausrüster wie Lucent und Nortel leihen ihren Kunden das Geld für die eigenen Geräte. WorldCom gehört an der Börse zeitweise zu den wertvollsten Firmen der USA. Der größte Teil der neuen Leitungen bleibt jahrelang ungenutzt."
       },
       "tags": [
         "bubble",
@@ -6793,8 +6880,8 @@
         "https://en.wikipedia.org/wiki/Telecoms_crash",
         "https://en.wikipedia.org/wiki/Dark_fibre",
         "https://en.wikipedia.org/wiki/MCI_Inc.",
-        "https://www.dtc.umn.edu/~odlyzko/doc/internet.size.pdf",
-        "https://en.wikipedia.org/wiki/Global_Crossing"
+        "https://en.wikipedia.org/wiki/Global_Crossing",
+        "https://firstmonday.org/ojs/index.php/fm/article/view/620"
       ]
     },
     {
@@ -6851,9 +6938,9 @@
       "src": [
         "https://en.wikipedia.org/wiki/Dark_fibre",
         "https://en.wikipedia.org/wiki/Telecoms_crash",
-        "https://www.cnet.com/tech/services-and-software/google-wants-dark-fiber/",
         "https://en.wikipedia.org/wiki/YouTube",
-        "https://en.wikipedia.org/wiki/Netflix"
+        "https://en.wikipedia.org/wiki/Netflix",
+        "https://en.wikipedia.org/wiki/Skype"
       ]
     },
     {
@@ -6911,7 +6998,8 @@
         "https://energy.mit.edu/publication/venture-capital-cleantech/",
         "https://en.wikipedia.org/wiki/Clean_technology",
         "https://en.wikipedia.org/wiki/American_Recovery_and_Reinvestment_Act_of_2009",
-        "https://en.wikipedia.org/wiki/2000s_energy_crisis"
+        "https://en.wikipedia.org/wiki/2000s_energy_crisis",
+        "https://obamawhitehouse.archives.gov/the-press-office/2016/02/25/fact-sheet-recovery-act-made-largest-single-investment-clean-energy"
       ]
     },
     {
@@ -6968,7 +7056,10 @@
         "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath",
         "https://www.federalreserve.gov/newsevents/pressreleases/monetary20081216b.htm",
         "https://www.cbo.gov/publication/58457",
-        "https://www.boj.or.jp/en/mopo/outline/bpreview/ref.htm"
+        "https://www.boj.or.jp/en/mopo/outline/bpreview/ref.htm",
+        "https://en.wikipedia.org/wiki/Zero_interest-rate_policy",
+        "https://en.wikipedia.org/wiki/Quantitative_easing",
+        "https://en.wikipedia.org/wiki/Federal_funds_rate"
       ]
     },
     {
@@ -7081,7 +7172,8 @@
         "https://en.wikipedia.org/wiki/Non-fungible_token",
         "https://en.wikipedia.org/wiki/Everydays:_the_First_5000_Days",
         "https://en.wikipedia.org/wiki/Crypto.com_Arena",
-        "https://en.wikipedia.org/wiki/Bitcoin_in_El_Salvador"
+        "https://en.wikipedia.org/wiki/Bitcoin_in_El_Salvador",
+        "https://www.bbc.com/news/technology-56371912"
       ]
     },
     {
@@ -7109,8 +7201,10 @@
       "src": [
         "https://en.wikipedia.org/wiki/Bankruptcy_of_FTX",
         "https://en.wikipedia.org/wiki/Terra_(blockchain)",
-        "https://www.bbc.com/news/technology-68677487",
-        "https://en.wikipedia.org/wiki/Sam_Bankman-Fried"
+        "https://en.wikipedia.org/wiki/Sam_Bankman-Fried",
+        "https://en.wikipedia.org/wiki/Cryptocurrency_bubble",
+        "https://en.wikipedia.org/wiki/History_of_bitcoin",
+        "https://www.bbc.com/news/business-68677487"
       ]
     },
     {
@@ -7126,7 +7220,7 @@
         "de": "E-Auto-Boom"
       },
       "detail": {
-        "de": "2020 verachtfacht sich die Aktie von Tesla auf 705 Dollar, im Dezember kommt das Unternehmen in den S&P 500. Nun suchen alle das nächste Tesla. Rivian geht im November 2021 fast ohne Umsatz an die Börse und ist wenige Tage später bis zu 153 Milliarden Dollar wert, mehr als Volkswagen. Nikola, das noch keinen einzigen Lastwagen verkauft hat, überholt an der Börse kurz Ford; ein Werbefilm zeigt ein Fahrzeug, das bergab rollt. Firmen wie Lordstown, Canoo und Fisker kommen über Börsenmäntel an Geld. In China fördert der Staat zur selben Zeit Hersteller wie BYD, die Fabriken und Batterien schon haben."
+        "de": "2020 verachtfacht sich die Aktie von Tesla fast, im Dezember kommt das Unternehmen in den S&P 500. Nun suchen alle das nächste Tesla. Rivian geht im November 2021 fast ohne Umsatz an die Börse und ist wenige Tage später mehr als 100 Milliarden Dollar wert, mehr als Volkswagen. Nikola, das noch keinen einzigen Lastwagen verkauft hat, überholt an der Börse kurz Ford; ein Werbefilm zeigt ein Fahrzeug, das bergab rollt. Firmen wie Lordstown, Canoo und Fisker kommen über Börsenmäntel an Geld. In China fördert der Staat zur selben Zeit Hersteller wie BYD, die Fabriken und Batterien schon haben."
       },
       "tags": [
         "bubble",
@@ -7138,8 +7232,7 @@
       "src": [
         "https://en.wikipedia.org/wiki/Rivian",
         "https://en.wikipedia.org/wiki/Nikola_Corporation",
-        "https://en.wikipedia.org/wiki/Tesla,_Inc.",
-        "https://www.bbc.com/news/business-59311441"
+        "https://en.wikipedia.org/wiki/Tesla,_Inc."
       ]
     },
     {
@@ -7214,7 +7307,7 @@
         "de": "Wasserstoff-Absturz"
       },
       "detail": {
-        "de": "Mit den steigenden Zinsen ab 2022 zerfällt der Hype. Plug Power, im Jänner 2021 noch 75 Dollar wert, macht 2023 bei rund 900 Millionen Dollar Umsatz einen Verlust von 1,4 Milliarden und fällt bis Mai 2025 auf weniger als einen Dollar. Nel, ITM Power und Ballard verlieren ebenfalls den größten Teil ihres Werts. Shell schließt 2024 seine Wasserstofftankstellen für Autos in Kalifornien. In Europa werden Dutzende Projekte abgesagt, weil niemand den teuren grünen Wasserstoff abnimmt. Übrig bleiben Stahl, Chemie und Schifffahrt, wo Strom allein nicht reicht. Deutung: Gescheitert ist nicht die Technik, gescheitert ist der Versuch, sie überall einzusetzen."
+        "de": "Mit den steigenden Zinsen ab 2022 zerfällt der Hype. Plug Power, im Jänner 2021 noch 75 Dollar wert, macht 2023 einen Verlust von rund 1,4 Milliarden, viel mehr als der ganze Umsatz, und fällt bis Mai 2025 auf weniger als einen Dollar. Nel, ITM Power und Ballard verlieren ebenfalls den größten Teil ihres Werts. Shell schließt 2024 seine Wasserstofftankstellen für Autos in Kalifornien. In Europa werden Dutzende Projekte abgesagt, weil niemand den teuren grünen Wasserstoff abnimmt. Übrig bleiben Stahl, Chemie und Schifffahrt, wo Strom allein nicht reicht. Deutung: Gescheitert ist nicht die Technik, gescheitert ist der Versuch, sie überall einzusetzen."
       },
       "tags": [
         "bubble",
@@ -7282,7 +7375,9 @@
         "https://en.wikipedia.org/wiki/Cannabis_in_Canada",
         "https://en.wikipedia.org/wiki/Tilray",
         "https://en.wikipedia.org/wiki/Canopy_Growth_Corporation",
-        "https://en.wikipedia.org/wiki/Cronos_Group"
+        "https://en.wikipedia.org/wiki/Altria",
+        "https://www.thecanadianencyclopedia.ca/en/article/cannabis-legalization-in-canada",
+        "https://www.justice.gc.ca/eng/cj-jp/cannabis/"
       ]
     },
     {
@@ -7448,8 +7543,7 @@
       "src": [
         "https://en.wikipedia.org/wiki/Energy_Future_Holdings",
         "https://en.wikipedia.org/wiki/Tribune_Media",
-        "https://en.wikipedia.org/wiki/Chrysler_Chapter_11_reorganization",
-        "https://en.wikipedia.org/wiki/Caesars_Entertainment_(1998%E2%80%932020)"
+        "https://en.wikipedia.org/wiki/Chrysler_Chapter_11_reorganization"
       ]
     },
     {
@@ -7555,7 +7649,7 @@
       "src": [
         "https://en.wikipedia.org/wiki/WeWork",
         "https://en.wikipedia.org/wiki/Adam_Neumann",
-        "https://www.bbc.com/news/business-50140227"
+        "https://en.wikipedia.org/wiki/SoftBank_Group"
       ]
     },
     {
@@ -7582,8 +7676,8 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/GameStop_short_squeeze",
-        "https://www.bbc.com/news/business-55862841",
-        "https://en.wikipedia.org/wiki/Melvin_Capital"
+        "https://en.wikipedia.org/wiki/Melvin_Capital",
+        "https://www.sec.gov/files/staff-report-equity-options-market-struction-conditions-early-2021.pdf"
       ]
     },
     {
@@ -7639,8 +7733,7 @@
       "src": [
         "https://en.wikipedia.org/wiki/Reality_Labs",
         "https://en.wikipedia.org/wiki/Horizon_Worlds",
-        "https://en.wikipedia.org/wiki/Meta_Platforms",
-        "https://www.bbc.com/news/technology-64966449"
+        "https://en.wikipedia.org/wiki/Meta_Platforms"
       ]
     },
     {
@@ -7669,7 +7762,8 @@
         "https://en.wikipedia.org/wiki/Collapse_of_Silicon_Valley_Bank",
         "https://en.wikipedia.org/wiki/2023_United_States_banking_crisis",
         "https://en.wikipedia.org/wiki/Acquisition_of_Credit_Suisse_by_UBS",
-        "https://www.fdic.gov/bank-failures/failed-bank-list/silicon-valley.html"
+        "https://www.federalreserve.gov/publications/review-of-the-federal-reserves-supervision-and-regulation-of-silicon-valley-bank.htm",
+        "https://www.finma.ch/en/news/2023/12/20231219-mm-cs-bericht/"
       ]
     },
     {
@@ -7751,7 +7845,6 @@
       ],
       "src": [
         "https://en.wikipedia.org/wiki/3D_printing",
-        "https://www.ge.com/news/reports/manufacturing-milestone-30000-additive-fuel-nozzles",
         "https://en.wikipedia.org/wiki/CFM_International_LEAP",
         "https://en.wikipedia.org/wiki/Applications_of_3D_printing"
       ]
@@ -7779,9 +7872,8 @@
       "src": [
         "https://en.wikipedia.org/wiki/Coinbase",
         "https://en.wikipedia.org/wiki/Stablecoin",
-        "https://en.wikipedia.org/wiki/Bitcoin_ETF",
-        "https://en.wikipedia.org/wiki/Spot_bitcoin_ETF",
-        "https://www.bbc.com/news/technology-67942225"
+        "https://en.wikipedia.org/wiki/Cryptocurrency",
+        "https://en.wikipedia.org/wiki/IShares_Bitcoin_Trust"
       ]
     },
     {
@@ -7811,7 +7903,8 @@
         "https://www.cnbc.com/2024/01/05/how-byd-grew-from-a-phone-battery-maker-to-ev-giant-taking-on-tesla.html",
         "https://www.clearygottlieb.com/news-and-insights/publication-listing/definitive-duties-adopted-by-the-eu-on-chinese-battery-electric-vehicles-to-counteract-subsidies-to-apply-by-october-30",
         "https://en.wikipedia.org/wiki/BYD_Auto",
-        "https://en.wikipedia.org/wiki/Electric_vehicle_industry_in_China"
+        "https://en.wikipedia.org/wiki/Electric_vehicle_industry_in_China",
+        "https://www.bbc.com/news/business-67860232"
       ]
     },
     {
@@ -7867,7 +7960,9 @@
         "https://fred.stlouisfed.org/series/WFRBST01134",
         "https://www.epi.org/publication/swa-wages-2019/",
         "https://www.urban.org/urban-wire/homeownership-among-young-adults-has-fallen-and-its-worse-you-think",
-        "https://en.wikipedia.org/wiki/Great_Wealth_Transfer"
+        "https://en.wikipedia.org/wiki/Great_Wealth_Transfer",
+        "https://en.wikipedia.org/wiki/Capital_in_the_Twenty-First_Century",
+        "https://en.wikipedia.org/wiki/Wealth_inequality_in_the_United_States"
       ]
     },
     {
@@ -7924,7 +8019,8 @@
         "https://en.wikipedia.org/wiki/Quadriga_Fintech_Solutions",
         "https://en.wikipedia.org/wiki/Cryptocurrency_and_crime",
         "https://en.wikipedia.org/wiki/Celsius_Network",
-        "https://en.wikipedia.org/wiki/Three_Arrows_Capital"
+        "https://en.wikipedia.org/wiki/Three_Arrows_Capital",
+        "https://www.bbc.com/news/stories-50435014"
       ]
     },
     {
