@@ -8935,9 +8935,9 @@
     {
       "id": "kriegsende_offen",
       "yr": 2027,
-      "end_yr": null,
       "r": "ukraine",
       "imp": 3,
+      "art": "szenario",
       "short": {
         "de": "Offen: Wie endet der Krieg?"
       },
@@ -8945,19 +8945,101 @@
         "de": "Wie endet der Krieg?"
       },
       "detail": {
-        "de": "Stand 22. Dezember 2026 ist der Krieg nicht beendet. Russland hält rund ein Fünftel der Ukraine, kommt am Boden nicht mehr voran und verstärkt den Luftkrieg; verhandelt wird ohne Ergebnis, für die Feiertage sind drei kurze Waffenruhen vereinbart. Dieser Knoten ist keine Tatsache, sondern ein Wegweiser: Die sechs Szenarien dahinter beschreiben mögliche Fortgänge, jeweils mit den Signalen, an denen man sie erkennt. Die Gewichte sind eine grobe Einschätzung vom 20. November 2026, auf Fünferschritte gerundet: Sie zeigen die Reihenfolge, keine Messung, ergeben zusammen 100 Prozent und ändern sich mit der Lage."
+        "de": "Russland hält rund ein Fünftel der Ukraine und kommt am Boden nicht mehr voran; verhandelt wird ohne Ergebnis. Die sechs Ausgänge dahinter beschreiben, wie es weitergehen kann, jeweils mit den Signalen, an denen man sie erkennt. Die Gewichte gelten bis Ende 2031. Mit rund 50 Prozent ist der Krieg bis Ende 2027 beendet oder eingefroren."
       },
       "tags": [
         "szenario",
         "geopolitik",
         "ukrainekrieg"
       ],
+      "stand": "2026-12-22",
       "src": [
         "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026",
-        "https://www.dawn.com/news/2049541/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief"
+        "https://www.dawn.com/news/2049541/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief",
+        "https://de.nachrichten.yahoo.com/immer-h%C3%B6here-kriegsverluste-russland-verfehlt-130935577.html",
+        "https://meduza.io/en/news/2026/11/26/russian-lawmakers-advance-bill-to-automatically-transfer-6-6-trillion-rubles-in-pension-savings-to-long-term-savings-program"
       ],
-      "stand": "2026-11-20",
-      "art": "szenario"
+      "frage": {
+        "wann": {
+          "de": "am ehesten Ende 2027"
+        },
+        "monat": "2027-12",
+        "lage": {
+          "de": "Im November standen nach Angaben westlicher Dienste rund 70.000 tote und schwer verwundete russische Soldaten 30.200 neuen Verträgen gegenüber. Die russische Ölverarbeitung ist laut Internationaler Energieagentur so niedrig wie seit dem Ende der Sowjetunion nicht, für lange Anleihen zahlt Moskau rund 17 Prozent. Gegen ein schnelles Ende spricht, dass die Duma 6,6 Billionen Rubel an Pensionsersparnissen in ein staatliches Sparprogramm lenkt und der Kreml an seinen Forderungen festhält. Für die Feiertage sind drei kurze Waffenruhen vereinbart."
+        },
+        "warum": {
+          "de": "So wie jetzt, mit Angriffen bezahlter Vertragssoldaten und ohne Mobilmachung, hält Russland noch sechs bis zwölf Monate durch. Zuerst fehlen die Männer, dann das Geld. Danach bleiben Mobilmachung und Notenpresse; beides verlängert den Krieg um ein bis zwei Jahre und gefährdet das Regime.\nDeshalb liegt das erzwungene Einfrieren mit 31 Prozent vorn. Mit dem vermittelten zusammen sind es 52 Prozent für eine Waffenruhe an der Front. Ein Friedensvertrag, der die Gebietsfrage löst, kommt in keinem der sechs Ausgänge vor."
+        },
+        "gegen": {
+          "de": "Ein Waffenstillstand im Jahr 2027 ist so gut wie sicher: Russland leiht niemand mehr Geld, die Ukraine zerstört, was es ausführen könnte, und Europa knickt nicht mehr ein. Frieden wird es trotzdem nicht, der Krieg schläft ein."
+        },
+        "etappen": [
+          {
+            "bis": "2027-06-30",
+            "p": 30,
+            "text": {
+              "de": "Der Krieg ist beendet oder eingefroren."
+            }
+          },
+          {
+            "bis": "2027-12-31",
+            "p": 50,
+            "text": {
+              "de": "Der Krieg ist beendet oder eingefroren."
+            }
+          },
+          {
+            "bis": "2028-12-31",
+            "p": 68,
+            "text": {
+              "de": "Der Krieg ist beendet oder eingefroren."
+            }
+          }
+        ],
+        "geschichte": [
+          {
+            "knoten": "koreakrieg_1950",
+            "text": {
+              "de": "Ab Mitte 1951 stand die Front, gestorben wurde noch zwei Jahre. Der Waffenstillstand kam im Juli 1953, wenige Monate nach Stalins Tod, und gilt bis heute ohne Friedensvertrag. Eine feste Front allein beendet keinen Krieg."
+            }
+          },
+          {
+            "knoten": "iran_irak_krieg_1980",
+            "text": {
+              "de": "Nach acht Jahren lag die Front fast dort, wo sie begonnen hatte. Der Iran nahm die Waffenruhe an, weil er nicht mehr konnte. Das ist das Muster des erzwungenen Einfrierens."
+            }
+          },
+          {
+            "knoten": "oktoberrevolution_1917",
+            "text": {
+              "de": "Damals brach zuerst die Herrschaft und dann die Front. Niederlagen, Hunger und eine erschöpfte Armee kamen zusammen. Solange eines davon fehlt, bleibt der Bruch die Ausnahme."
+            }
+          },
+          {
+            "knoten": "sowjet_rueckzug_afghanistan_1989",
+            "text": {
+              "de": "Gorbatschow wollte den Krieg seit seinem Antritt 1985 beenden, der letzte Soldat ging im Februar 1989. Auch ein neuer Mann im Kreml braucht Jahre."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Eine Mobilmachung, ausgesetzte Anleiheauktionen oder Öl über ein Quartal unter 55 Dollar machen das erzwungene Einfrieren und den Bruch wahrscheinlicher. Bleiben Abfangraketen für Kiew aus, gewinnen Moskaus Bedingungen Gewicht. Ein Dokument, das die Kontaktlinie nennt, spricht für das vermittelte Einfrieren."
+        },
+        "vorher": [
+          {
+            "stand": "2026-11-20",
+            "text": {
+              "de": "Erzwungenes Einfrieren 25, vermitteltes 25, Weiterlaufen 15, Moskaus Bedingungen 15, Bruch im Regime 10, Ausweitung 10. Ende bis Dezember 2027: 45."
+            }
+          },
+          {
+            "stand": "2026-12-12",
+            "text": {
+              "de": "Erzwungenes Einfrieren 28, vermitteltes 23, Weiterlaufen 15, Moskaus Bedingungen 12, Bruch im Regime 12, Ausweitung 10. Grund: Die Lücke bei den Soldaten hat sich verdoppelt."
+            }
+          }
+        ]
+      }
     },
     {
       "id": "sz_erzwungenes_einfrieren",
@@ -8972,16 +9054,16 @@
         "de": "Russland muss einfrieren"
       },
       "detail": {
-        "de": "Russland friert den Krieg von sich aus ein, weil Geld oder Soldaten nicht mehr reichen. Dafür spricht: Die Bodenoffensive ist erschöpft, die Verluste liegen seit Juli 2026 über der Rekrutierung, die flüssige Reserve des Wohlstandsfonds deckt das laufende Defizit nur noch für Monate. Dagegen: In Rubel kann der Staat weiterzahlen, eine neue Mobilmachung bleibt möglich, die Forderungen des Kremls sind unverändert. Signale: russisches Öl über ein Quartal unter 55 Dollar, Defizit über Plan, eine Mobilmachung, weitere Monate ohne Geländegewinn."
+        "de": "Russland friert den Krieg von sich aus ein, weil Geld oder Soldaten nicht mehr reichen. Dafür spricht: Die Bodenoffensive ist erschöpft, die Verluste liegen seit Juli 2026 über der Rekrutierung, die flüssige Reserve des Wohlstandsfonds deckt das laufende Defizit nur noch für Monate. Dagegen: In Rubel kann der Staat weiterzahlen, 2027 auch mit den Pensionsersparnissen der Russen; eine neue Mobilmachung bleibt möglich, die Forderungen des Kremls sind unverändert. Signale: russisches Öl über ein Quartal unter 55 Dollar, Defizit über Plan, eine Mobilmachung, weitere Monate ohne Geländegewinn."
       },
       "tags": [
         "szenario",
         "geopolitik",
         "ukrainekrieg"
       ],
-      "stand": "2026-11-20",
+      "stand": "2026-12-22",
       "art": "szenario",
-      "p": 25
+      "p": 31
     },
     {
       "id": "sz_vermitteltes_einfrieren",
@@ -9003,9 +9085,9 @@
         "geopolitik",
         "ukrainekrieg"
       ],
-      "stand": "2026-11-20",
+      "stand": "2026-12-22",
       "art": "szenario",
-      "p": 25
+      "p": 21
     },
     {
       "id": "sz_abnutzung",
@@ -9030,7 +9112,7 @@
       "src": [
         "https://www.dawn.com/news/2049541/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief"
       ],
-      "stand": "2026-11-20",
+      "stand": "2026-12-22",
       "art": "szenario",
       "p": 15
     },
@@ -9054,9 +9136,9 @@
         "geopolitik",
         "ukrainekrieg"
       ],
-      "stand": "2026-11-20",
+      "stand": "2026-12-22",
       "art": "szenario",
-      "p": 15
+      "p": 11
     },
     {
       "id": "sz_regimebruch",
@@ -9078,9 +9160,9 @@
         "geopolitik",
         "ukrainekrieg"
       ],
-      "stand": "2026-11-20",
+      "stand": "2026-12-22",
       "art": "szenario",
-      "p": 10
+      "p": 12
     },
     {
       "id": "sz_eskalation",
@@ -9102,7 +9184,7 @@
         "geopolitik",
         "ukrainekrieg"
       ],
-      "stand": "2026-11-20",
+      "stand": "2026-12-22",
       "art": "szenario",
       "p": 10
     },
@@ -9531,9 +9613,9 @@
     {
       "id": "ki_ende_offen",
       "yr": 2027,
-      "end_yr": null,
       "r": "global",
       "imp": 3,
+      "art": "szenario",
       "short": {
         "de": "Offen: Wie endet der KI-Boom?"
       },
@@ -9541,7 +9623,7 @@
         "de": "Wie endet der KI-Boom?"
       },
       "detail": {
-        "de": "Stand Dezember 2026 ist nicht entschieden, ob der KI-Boom platzt, ausläuft oder sich trägt. Dieser Knoten ist keine Tatsache, sondern ein Wegweiser: Die vier Szenarien dahinter nehmen frühere Blasen als Vorbild und nennen die Signale, an denen man sie erkennt. Sie stehen bewusst ohne Gewichte da und schließen einander nicht ganz aus. Zu beobachten sind vor allem die Investitionspläne der Cloudkonzerne für 2027, die Vertragspreise für Speicherchips, die Zinsen und der erste Zahlungsausfall eines großen Betreibers von Rechenzentren."
+        "de": "Ende 2026 sind die Kurse eingebrochen, die Investitionen nicht. Ob der Ausbau platzt, ausläuft oder sich doch rechnet, ist nicht entschieden. Die vier Ausgänge dahinter nehmen frühere Blasen als Vorbild. Am ehesten fällt die Entscheidung zwischen Februar und September 2027, wenn die großen Cloudkonzerne ihre Budgets nennen und Kredite fällig werden. Gezählt wird bis Ende 2031."
       },
       "tags": [
         "szenario",
@@ -9549,8 +9631,85 @@
         "wirtschaft",
         "technologie"
       ],
-      "stand": "2026-12-21",
-      "art": "szenario"
+      "stand": "2026-12-22",
+      "src": [
+        "https://global.morningstar.com/en-nd/markets/ai-investment-nearly-doubled-this-year-investors-are-bracing-slowdown-2027",
+        "https://www.scmp.com/tech/tech-trends/article/3378294/investors-reassess-nvidia-valuation-after-shares-tumble-50-all-time-high",
+        "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
+      ],
+      "frage": {
+        "wann": {
+          "de": "am ehesten Februar bis September 2027"
+        },
+        "monat": "2027-09",
+        "lage": {
+          "de": "Nvidia steht Mitte Dezember rund 50 Prozent unter dem Rekord. Die Cloudkonzerne investieren weiter: Morningstar erwartet für 2027 rund 1.200 Milliarden Dollar, um 30 Prozent mehr als 2026. Im Kredit zeigen sich Risse. Oracle gab in einem Quartal 24 Milliarden Dollar mehr aus, als hereinkam. Wer sich gegen einen Ausfall des Rechenzentrumsbetreibers CoreWeave versichert, zahlt dafür nach Bloomberg-Daten vom 15. Dezember knapp 13 Prozent der Summe im Jahr.\nVon 26 Anzeichen, die sich aus früheren Blasen ableiten lassen, sind nach eigener Zählung 15 eingetreten, sechs in Bewegung und fünf nicht. Das wichtigste fehlt: Noch hat kein großer Käufer gekürzt."
+        },
+        "warum": {
+          "de": "In einer Auszählung von 46 Blasen seit 1637 platzten 18, weil Geld knapper wurde; bei 16 ist der Auslöser umstritten, 12 hatten einen anderen. Geld wird gerade knapper.\nFür „wie 2001“ spricht, wer die Verluste trägt: vor allem Aktionäre, Fonds und Versicherer mit langem Atem, kaum Banken, von denen Sparer ihr Geld täglich abziehen können. Das ergibt 50 Prozent. „Wie 2008“ bekommt 15, weil auch diesmal Kredite gebündelt, weiterverkauft und schwer zu durchschauen sind. 25 Prozent bleiben dafür, dass die Nachfrage den Ausbau trägt: Rechenleistung ist knapp, und die Umsätze wachsen noch. 10 entfallen auf ein langes Siechtum wie in Japan."
+        },
+        "etappen": [
+          {
+            "bis": "2027-06-30",
+            "p": 50,
+            "text": {
+              "de": "Mindestens einer der großen Cloudkonzerne kürzt seine Investitionspläne."
+            }
+          },
+          {
+            "bis": "2027-06-30",
+            "p": 40,
+            "text": {
+              "de": "Die Vertragspreise für gewöhnlichen Arbeitsspeicher (DRAM) fallen zum ersten Mal in diesem Zyklus."
+            }
+          },
+          {
+            "bis": "2027-12-31",
+            "p": 40,
+            "text": {
+              "de": "Oracle verliert bei S&P oder Moody’s die Note für sichere Schuldner."
+            }
+          },
+          {
+            "bis": "2027-12-31",
+            "p": 35,
+            "text": {
+              "de": "Ein börsennotierter Vermieter von Rechenleistung zahlt nicht mehr oder muss umschulden."
+            }
+          }
+        ],
+        "geschichte": [
+          {
+            "knoten": "eisenbahnmanie_1845",
+            "text": {
+              "de": "Die Bahnaktien verloren 64 Prozent, die Strecken blieben und trugen ein Jahrhundert Wirtschaft. Dass eine Technik sich durchsetzt, rettet ihre ersten Aktionäre nicht."
+            }
+          },
+          {
+            "knoten": "telekom_bust_2002",
+            "text": {
+              "de": "Nach 2000 gingen die Erbauer der Glasfasernetze pleite, die Käufer der Netze verdienten daran. Das ist das Muster „wie 2001“."
+            }
+          },
+          {
+            "knoten": "ltcm_1998",
+            "text": {
+              "de": "Im Herbst 1998 sah der Einbruch wie das Ende aus. Nach drei Zinssenkungen stieg die Technologiebörse Nasdaq noch 17 Monate lang auf mehr als das Dreifache. Dieser Ausgang steckt in „Nachfrage trägt“, und er braucht sinkende Zinsen."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Kürzt Microsoft, Amazon, Alphabet oder Meta die Investitionen, steigt „wie 2001“ auf mindestens 65 Prozent. Fällt ein großer Schuldner aus und eine Bank meldet daraus hohe Verluste, wandert Gewicht zu „wie 2008“. Zinssenkungen ohne Krise helfen der Nachfrage."
+        },
+        "vorher": [
+          {
+            "stand": "2026-12-21",
+            "text": {
+              "de": "Bis dahin standen die vier Ausgänge ohne Gewichte da."
+            }
+          }
+        ]
+      }
     },
     {
       "id": "sz_ki_telekom",
@@ -9572,8 +9731,9 @@
         "bubble",
         "wirtschaft"
       ],
-      "stand": "2026-12-21",
-      "art": "szenario"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 50
     },
     {
       "id": "sz_ki_kredit",
@@ -9595,8 +9755,9 @@
         "bubble",
         "wirtschaft"
       ],
-      "stand": "2026-12-21",
-      "art": "szenario"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 15
     },
     {
       "id": "sz_ki_japan",
@@ -9618,8 +9779,9 @@
         "bubble",
         "wirtschaft"
       ],
-      "stand": "2026-12-21",
-      "art": "szenario"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 10
     },
     {
       "id": "sz_ki_traegt",
@@ -9641,8 +9803,9 @@
         "bubble",
         "wirtschaft"
       ],
-      "stand": "2026-12-21",
-      "art": "szenario"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 25
     },
     {
       "id": "assad_sturz_2024",
@@ -20734,6 +20897,2069 @@
         "https://en.wikipedia.org/wiki/Kingdom_of_Yugoslavia",
         "https://www.britannica.com/place/Yugoslavia-former-federated-nation-1929-2003"
       ]
+    },
+    {
+      "id": "zf_hormus",
+      "yr": 2027,
+      "r": "iran",
+      "imp": 3,
+      "art": "szenario",
+      "short": {
+        "de": "Offen: Wird die Straße von Hormus wieder frei?"
+      },
+      "karte": {
+        "de": "Hormus wieder frei?"
+      },
+      "detail": {
+        "de": "Durch die Meerenge zwischen Iran und Oman fuhr bis Februar 2026 rund ein Fünftel des weltweit verbrauchten Öls. Seit dem Krieg ist sie gesperrt oder umkämpft. An ihr hängen der Ölpreis, die Zinsen und ein Teil der russischen Kriegskasse. Gezählt wird der Stand am 31. Dezember 2027: Fährt wieder mindestens die Hälfte der Schiffe von vor dem Krieg durch?"
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "energie",
+        "wirtschaft"
+      ],
+      "stand": "2026-12-22",
+      "src": [
+        "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+        "https://www.stuttgarter-zeitung.de/politik/strasse-von-hormus-vier-tanker-laut-iran-in-brand-geraten-79829830.html",
+        "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+      ],
+      "frage": {
+        "wann": {
+          "de": "offen, Frist Ende 2027"
+        },
+        "monat": "2027-03",
+        "lage": {
+          "de": "Zweimal ging die Meerenge schon auf, nach der Waffenruhe vom April und nach dem vorläufigen Abkommen vom Juni. Beides hielt nicht, das Abkommen zerfiel am 8. Juli, und seit dem Herbst ist sie wieder weitgehend gesperrt: Mitte November zählte der Internationale Währungsfonds zwei Durchfahrten am Tag statt 85 vor dem Krieg. Der Ölpreis sank bis 15. Dezember auf 83 Dollar. Am 17. Dezember traf der Iran binnen 24 Stunden mindestens acht Tanker, seither kostet ein Fass wieder rund 90. Irans Außenminister sagte am selben Tag, es gebe Botschaften, aber keine ernsthaften Verhandlungen."
+        },
+        "warum": {
+          "de": "Für eine Öffnung sprechen die Kosten auf beiden Seiten. Die Blockade nimmt dem Iran seine Öleinnahmen, und in den USA hat die Teuerung die Partei des Präsidenten im November beide Kammern des Kongresses gekostet. Zweimal in einem Jahr war man sich schon einig, und ein Jahr ist eine lange Frist.\nDagegen spricht, dass keine der beiden Einigungen hielt und der Streit derselbe ist: Atomprogramm, Sanktionen, Blockade der Häfen. Das ergibt 50 Prozent. Für einen Umbruch in Teheran bleiben acht: Das Regime ist geschwächt, hat aber Krieg, Blockade und den Tod des Revolutionsführers überstanden."
+        },
+        "geschichte": [
+          {
+            "knoten": "sechstagekrieg_1967",
+            "text": {
+              "de": "Der Suezkanal blieb nach dem Sechstagekrieg acht Jahre gesperrt, bis Juni 1975. Der Welthandel fand sich mit dem Umweg um Afrika ab und baute größere Tanker. Eine Sperre endet nicht schon deshalb, weil sie allen schadet."
+            }
+          },
+          {
+            "knoten": "iran_irak_krieg_1980",
+            "text": {
+              "de": "Im Tankerkrieg ab 1984 beschossen beide Seiten Hunderte Schiffe. Ruhig wurde es erst mit der Waffenruhe von 1988. Geleitschutz allein reicht also nicht, es braucht eine Einigung."
+            }
+          },
+          {
+            "knoten": "oelkrise_1973",
+            "text": {
+              "de": "Das Ölembargo von 1973 endete nach fünf Monaten, der Preis blieb viermal so hoch wie davor. Auch wenn Hormus aufgeht, kommt der alte Ölpreis nicht am selben Tag zurück."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Für eine Öffnung sprächen Minenräumung unter Aufsicht Dritter, ein Treffen der Außenminister oder wieder mehr als zehn Durchfahrten am Tag. Dagegen sprächen neue Angriffe auf das iranische Festland oder auf Ölanlagen am Golf."
+        }
+      }
+    },
+    {
+      "id": "zf_hormus_frei",
+      "yr": 2027,
+      "r": "iran",
+      "imp": 2,
+      "art": "szenario",
+      "p": 50,
+      "short": {
+        "de": "Szenario: Hormus geht auf"
+      },
+      "karte": {
+        "de": "Hormus geht auf"
+      },
+      "detail": {
+        "de": "USA und Iran einigen sich, oder eine Waffenruhe hält lange genug, dass Versicherer und Reeder zurückkommen. Öl wird billiger, die Teuerung lässt nach, die Notenbanken bekommen Luft. Dem russischen Haushalt fehlt dann die Stütze durch den hohen Ölpreis. Signale: geräumte Minen, sinkende Versicherungsprämien, mehr als zehn Durchfahrten am Tag."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "energie",
+        "wirtschaft"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_hormus_zu",
+      "yr": 2027,
+      "r": "iran",
+      "imp": 2,
+      "art": "szenario",
+      "p": 42,
+      "short": {
+        "de": "Szenario: Hormus bleibt umkämpft"
+      },
+      "karte": {
+        "de": "Hormus bleibt umkämpft"
+      },
+      "detail": {
+        "de": "Es bleibt bei Minen, Drohnen und beschlagnahmten Tankern, dazwischen kurze Pausen. Öl bleibt teuer, Umwege und Vorräte werden zur Gewohnheit. Das hält die Zinsen oben und hilft Russland. Signale: neue Pipelines an der Meerenge vorbei, weitere Minentreffer, eine verlängerte Blockade der Häfen."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "energie",
+        "wirtschaft"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_hormus_umbruch",
+      "yr": 2027,
+      "r": "iran",
+      "imp": 2,
+      "art": "szenario",
+      "p": 8,
+      "short": {
+        "de": "Szenario: Umbruch in Teheran"
+      },
+      "karte": {
+        "de": "Umbruch in Teheran"
+      },
+      "detail": {
+        "de": "Das Regime zerbricht oder wird von den eigenen Revolutionsgarden abgelöst. Was danach kommt, ist offen: eine Regierung, die öffnet, oder ein Bürgerkrieg an der wichtigsten Ölstraße der Welt. Dafür spricht die Not im Land. Dagegen spricht, dass Angriffe von außen das Regime bisher eher zusammenhielten. Signale: Streiks auf den Ölfeldern, Risse bei den Garden."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "energie",
+        "wirtschaft"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_frankreich",
+      "yr": 2027,
+      "r": "eu",
+      "imp": 3,
+      "art": "szenario",
+      "short": {
+        "de": "Offen: Wer wird Präsident in Frankreich?"
+      },
+      "karte": {
+        "de": "Frankreich wählt"
+      },
+      "detail": {
+        "de": "Am 18. April 2027 ist der erste Wahlgang, am 2. Mai die Stichwahl. Emmanuel Macron darf nach zwei Amtszeiten nicht mehr antreten. Frankreich hat Atomwaffen, kann jeden EU-Beitritt verhindern und führt mit Großbritannien die Unterstützer der Ukraine an. Von den Wahlen des Jahres 2027 wirkt diese in Europa am stärksten."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22",
+      "src": [
+        "https://www.info.gouv.fr/actualite/election-presidentielle-2027",
+        "https://votons-2027.fr/sondages",
+        "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2027_French_presidential_election",
+        "https://taz.de/Krawalle-in-Frankreich/!6223264/"
+      ],
+      "frage": {
+        "wann": {
+          "de": "18. April und 2. Mai 2027"
+        },
+        "monat": "2027-05",
+        "lage": {
+          "de": "Marine Le Pen liegt im ersten Wahlgang bei 30 bis 32 Prozent. Um den zweiten Platz kämpfen der Linke Jean-Luc Mélenchon (13 bis 19,5) und der Konservative David Lisnard (14 bis 18), der Mitte Oktober noch bei 4 stand. Gegen Mélenchon gewänne Le Pen mit 66 zu 34. Gegen Lisnard steht es laut Ifop (16. Dezember) 51 zu 49. Ein Berufungsgericht hat die Sperre gegen ihre Kandidatur im Juli verkürzt, sie darf antreten. Seit September wird im ganzen Land gegen die hohen Lebenshaltungskosten demonstriert, im Oktober schlug das in Gewalt um."
+        },
+        "warum": {
+          "de": "Die Zahl ist gerechnet. Zweiter wird mit 45 Prozent Mélenchon, dann gewinnt Le Pen in gut neun von zehn Fällen. Zweiter wird mit 43 Prozent Lisnard; dann gewinnt sie nur in gut einem Drittel, weil sie 2017 und 2022 in der Stichwahl vier bis sieben Punkte unter ihren Umfragen blieb. Dazu kommen 7 Prozent für einen anderen Zweiten und 5 für einen Ausfall vor der Wahl. Zusammen sind das 60 Prozent.\nEnde November waren es 65. Gesunken ist die Zahl, weil Lisnard aufholt."
+        },
+        "gegen": {
+          "de": "Le Pen tritt zum vierten Mal an und ist dreimal gescheitert. Ihre Werte messen vor allem Ärger. Am Ende wählt eine Mehrheit keine Kandidatin, die Putin und Trump nahesteht, und wer Veränderung will, nimmt den Unverbrauchten: Lisnard."
+        },
+        "geschichte": [
+          {
+            "knoten": "front_national_1972",
+            "text": {
+              "de": "Dreimal stand ein Kandidat dieser Partei in der Stichwahl, dreimal verlor er: 2002 mit 18 Prozent, 2017 mit 34, 2022 mit 41. Die Abwehr gegen sie hält, wird aber jedes Mal schwächer."
+            }
+          },
+          {
+            "knoten": "mitterrand_1981",
+            "text": {
+              "de": "François Mitterrand verlor 1965 und 1974 und gewann 1981 im dritten Anlauf. Wiederholtes Scheitern schließt einen Sieg nicht aus."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Liegt Lisnard oder ein anderer in Umfragen zweier verschiedener Institute vor Mélenchon, fällt Le Pen unter 50 Prozent; bisher ist es eines. Ein gemeinsamer Kandidat der Linken würde die Rechnung ebenfalls ändern."
+        },
+        "vorher": [
+          {
+            "stand": "2026-11-28",
+            "text": {
+              "de": "Le Pen 65 Prozent, alle anderen zusammen 35."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "zf_fr_lepen",
+      "yr": 2027,
+      "r": "eu",
+      "imp": 2,
+      "art": "szenario",
+      "p": 60,
+      "short": {
+        "de": "Szenario: Le Pen wird Präsidentin"
+      },
+      "karte": {
+        "de": "Le Pen gewinnt"
+      },
+      "detail": {
+        "de": "In der einzigen Atommacht der EU regiert erstmals eine Partei der äußersten Rechten. Gemeinsame Schulden, die Nutzung des russischen Vermögens und der Beitritt der Ukraine bekommen einen Gegner mit Veto. Bremsen können sie das Parlament, die Gerichte und die Zinsen auf Frankreichs Schulden. Signale: Mélenchon bleibt in fast allen Umfragen Zweiter."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_fr_lisnard",
+      "yr": 2027,
+      "r": "eu",
+      "imp": 2,
+      "art": "szenario",
+      "p": 30,
+      "short": {
+        "de": "Szenario: Lisnard wird Präsident"
+      },
+      "karte": {
+        "de": "Lisnard gewinnt"
+      },
+      "detail": {
+        "de": "Der konservative Bürgermeister von Cannes, der den Staat verkleinern will, holt Mélenchon ein und gewinnt die Stichwahl knapp. Für die Ukraine und die EU änderte sich weniger als unter Le Pen. Signale: Lisnard liegt in Umfragen zweier Institute vor Mélenchon, die Partei des früheren Premiers Édouard Philippe schwenkt zu ihm."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_fr_mitte",
+      "yr": 2027,
+      "r": "eu",
+      "imp": 2,
+      "art": "szenario",
+      "p": 5,
+      "short": {
+        "de": "Szenario: Philippe oder Glucksmann gewinnt"
+      },
+      "karte": {
+        "de": "Philippe oder Glucksmann"
+      },
+      "detail": {
+        "de": "Édouard Philippe oder Raphaël Glucksmann erreicht die Stichwahl und sammelt dort alle gegen Le Pen. Beide liegen Mitte Dezember zwischen 5 und 15 Prozent. Dafür müsste Lisnards Aufstieg abreißen oder die Linke Mélenchon verlassen. Signale: Rückzüge zugunsten eines der beiden."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_fr_melenchon",
+      "yr": 2027,
+      "r": "eu",
+      "imp": 2,
+      "art": "szenario",
+      "p": 5,
+      "short": {
+        "de": "Szenario: Mélenchon wird Präsident"
+      },
+      "karte": {
+        "de": "Mélenchon gewinnt"
+      },
+      "detail": {
+        "de": "Die Linke hält den zweiten Platz und gewinnt die Stichwahl gegen alle Umfragen. Dafür müssten viele Konservative lieber einen Linken wählen als Le Pen, und danach sieht nichts aus. Sein Programm bedeutet höhere Ausgaben, höhere Steuern und Streit mit Brüssel über beides. Signale: Umfragen, in denen er gegen Le Pen über 42 Prozent kommt."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_zinsen",
+      "yr": 2027,
+      "r": "global",
+      "imp": 3,
+      "art": "szenario",
+      "short": {
+        "de": "Offen: Was beendet die Zinserhöhungen?"
+      },
+      "karte": {
+        "de": "Was stoppt die Zinsen?"
+      },
+      "detail": {
+        "de": "Die Notenbanken erhöhen wieder, weil der Krieg am Golf die Preise treibt. Irgendwann hören sie auf. Die Frage ist, wodurch: weil die Teuerung nachlässt oder weil etwas bricht. Gemessen wird bis Ende 2028 an der Europäischen Zentralbank und der US-Notenbank."
+      },
+      "tags": [
+        "szenario",
+        "wirtschaft"
+      ],
+      "stand": "2026-12-22",
+      "src": [
+        "https://de.euronews.com/2026/12/17/ezb-erhoht-zinsen-zum-dritten-mal-2026-energieschock-treibt-inflation",
+        "https://www.fxstreet.com/news/economists-unanimously-expect-ecb-rate-hike-next-week-reuters-poll-202612091403",
+        "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+      ],
+      "frage": {
+        "wann": {
+          "de": "2027 und 2028"
+        },
+        "monat": "2027-06",
+        "lage": {
+          "de": "Die EZB hat 2026 dreimal erhöht, auf 2,75 Prozent, und erwartet für 2026 und 2027 je 3,1 Prozent Teuerung. Die US-Notenbank steht nach zwei Schritten bei 4 bis 4,25 Prozent; in der Mitte ihrer eigenen Schätzungen liegt der Leitzins Ende 2027 bei 4,6. Der amerikanische Staat zahlt für zehn Jahre rund 5 Prozent. Riskante US-Firmen zahlen Mitte Dezember 3,9 Punkte mehr als der Staat, im März waren es in der Spitze 3,5."
+        },
+        "warum": {
+          "de": "Grundlage ist eine Auszählung von 70 großen Erhöhungsphasen (mindestens ein Prozentpunkt) in sechs Währungsräumen seit 1914. Auf 35 folgte eine Rezession, in den USA auf 14 von 20. Lief die Notenbank der Teuerung hinterher, waren es 15 von 22. In der Mitte aller Fälle lagen 19 Monate zwischen der ersten Erhöhung und der Rezession; ab Juni 2026 gerechnet ist das der Jahreswechsel 2027/28.\nDazu kommt, was diesmal zusätzlich wackelt: der KI-Ausbau auf Kredit und hohe Staatsschulden. Das ergibt etwas mehr als die Hälfte für einen Bruch. Gegen mehr spricht, dass die laufende Phase noch klein ist, 0,75 Punkte in Europa und 0,5 in den USA, und dass der Auslöser verschwindet, wenn Hormus aufgeht."
+        },
+        "geschichte": [
+          {
+            "knoten": "volcker_zinsschock_1979",
+            "text": {
+              "de": "Paul Volcker brach die Teuerung mit Zinsen bis 20 Prozent. Der Preis waren zwei Rezessionen und die Schuldenkrise Lateinamerikas. So sieht der Bruch aus."
+            }
+          },
+          {
+            "knoten": "ltcm_1998",
+            "text": {
+              "de": "Ein großer Hedgefonds brach zusammen, die US-Notenbank senkte in sieben Wochen dreimal, und das billige Geld trug den letzten Rausch der Dotcom-Blase. Senkungen nach einem Schreck können die nächste Blase füttern."
+            }
+          },
+          {
+            "knoten": "zinswende_2022",
+            "text": {
+              "de": "2022 und 2023 stiegen die US-Zinsen um mehr als fünf Punkte. Einzelne Banken brachen, eine Rezession blieb aus. So sieht die sanfte Landung aus; in den USA gelang sie bei großen Erhöhungen nur in 6 von 20 Fällen."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Für die sanfte Landung sprächen Öl dauerhaft unter 70 Dollar, eine Teuerung unter 3 Prozent oder ein Kriegsende in der Ukraine. Für den Bruch sprächen der Ausfall eines großen KI-Schuldners, mehr als 5 Punkte Aufschlag für riskante Firmen oder eine Regierungskrise in einem hoch verschuldeten Euroland."
+        }
+      }
+    },
+    {
+      "id": "zf_zins_bruch",
+      "yr": 2027,
+      "r": "global",
+      "imp": 2,
+      "art": "szenario",
+      "p": 55,
+      "short": {
+        "de": "Szenario: Etwas bricht, dann sinken die Zinsen rasch"
+      },
+      "karte": {
+        "de": "Bruch, dann Senkungen"
+      },
+      "detail": {
+        "de": "Eine Rezession oder eine Finanzkrise zwingt mindestens eine der beiden Notenbanken zu raschen Senkungen. Die Arbeitslosigkeit steigt, hoch verschuldete Firmen fallen aus, Regierungen verlieren Wahlen. Signale: Banken vergeben weniger Kredit, die Arbeitslosigkeit steigt drei Monate in Folge, eine Zinssenkung außer der Reihe."
+      },
+      "tags": [
+        "szenario",
+        "wirtschaft"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_zins_sanft",
+      "yr": 2027,
+      "r": "global",
+      "imp": 2,
+      "art": "szenario",
+      "p": 30,
+      "short": {
+        "de": "Szenario: Sanfte Landung ohne Rezession"
+      },
+      "karte": {
+        "de": "Sanfte Landung"
+      },
+      "detail": {
+        "de": "Der Ölpreis fällt, die Teuerung geht zurück, die Notenbanken senken in kleinen Schritten. Das hängt stark an Hormus. Für die KI-Firmen wäre es die beste Nachricht: billigeres Geld, bevor die Anschlusskredite fällig werden. Signale: Teuerung unter 3 Prozent, sinkende Renditen bei steigender Beschäftigung."
+      },
+      "tags": [
+        "szenario",
+        "wirtschaft"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_zins_hoch",
+      "yr": 2027,
+      "r": "global",
+      "imp": 2,
+      "art": "szenario",
+      "p": 15,
+      "short": {
+        "de": "Szenario: Die Zinsen bleiben bis Ende 2028 oben"
+      },
+      "karte": {
+        "de": "Zinsen bleiben oben"
+      },
+      "detail": {
+        "de": "Ende 2028 steht keiner der beiden Leitzinsen unter dem Stand vom Dezember 2026, weil Öl teuer bleibt oder Zölle und Aufrüstung die Preise treiben. Das kennt man aus den 1970er-Jahren. Firmen und Staaten schulden zu immer höheren Zinsen um, der Schaden entsteht langsam. Signale: weitere Erhöhungen 2028, zehnjährige US-Anleihen über 6 Prozent."
+      },
+      "tags": [
+        "szenario",
+        "wirtschaft"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_polen",
+      "yr": 2027,
+      "r": "eu",
+      "imp": 3,
+      "art": "szenario",
+      "short": {
+        "de": "Offen: Wer regiert Polen nach der Wahl 2027?"
+      },
+      "karte": {
+        "de": "Polen wählt"
+      },
+      "detail": {
+        "de": "Polen ist das größte Land an der Ostflanke der NATO und gibt fast fünf Prozent seiner Wirtschaftsleistung für Verteidigung aus. Gewählt wird laut Verfassung in den letzten 30 Tagen der vierjährigen Amtszeit des Parlaments, also zwischen Mitte Oktober und Mitte November 2027."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22",
+      "src": [
+        "https://wiadomosci.wp.pl/koalicja-rzadzaca-z-wiekszoscia-konfederacja-ze-spadkiem-nagly-zwrot-w-nowym-sondazu-7364068182362528a",
+        "https://tvn24.pl/polska/sondaz-partyjny-ibris-dla-rzeczpospolitej-grudzien-2026-st9388474",
+        "https://www.sejm.gov.pl/prawo/konst/polski/4.htm"
+      ],
+      "frage": {
+        "wann": {
+          "de": "Mitte Oktober bis Mitte November 2027"
+        },
+        "monat": "2027-10",
+        "lage": {
+          "de": "Zwei Umfragen desselben Monats, zwei Sieger: Anfang Dezember haben die vier Parteien der Rechten zusammen eine knappe Mehrheit der Sitze, am 18. und 19. Dezember kommt das Lager von Ministerpräsident Donald Tusk auf 235 von 460. Die Rechte besteht aus PiS, Konfederacja, der Partei von Grzegorz Braun und der Abspaltung des früheren Regierungschefs Mateusz Morawiecki. Präsident Karol Nawrocki steht auf ihrer Seite und blockiert Gesetze mit seinem Veto."
+        },
+        "warum": {
+          "de": "Die Umfragen ergeben einen Münzwurf. Den Ausschlag gibt die Erfahrung: Seit 1989 haben die Polen nur zwei Regierungen bestätigt, 2011 und 2019. Gegen mehr als 52 Prozent spricht, dass die Rechte alle vier Parteien braucht, auch die radikale von Braun, und dass Tusks Lager zuletzt zulegte."
+        },
+        "geschichte": [
+          {
+            "knoten": "orban_abgewaehlt",
+            "text": {
+              "de": "In Ungarn verlor 2026 eine Rechte, die 16 Jahre lang Staat und Medien umgebaut hatte. In Polen steht sie gerade in der Opposition und hat den Vorteil, für die Teuerung nicht verantwortlich zu sein."
+            }
+          },
+          {
+            "knoten": "dreierkoalition_2025",
+            "text": {
+              "de": "Auch in Österreich regieren Parteien, die vor allem der gemeinsame Gegner zusammenhält. Seither führt dieser Gegner die Umfragen an. Tusks Lager steht vor demselben Problem."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Treten PiS und Morawiecki wieder gemeinsam an, steigt die Rechte. Rutscht eine der vier Parteien unter fünf Prozent, sinkt sie, weil deren Stimmen verfallen."
+        }
+      }
+    },
+    {
+      "id": "zf_pl_rechts",
+      "yr": 2027,
+      "r": "eu",
+      "imp": 2,
+      "art": "szenario",
+      "p": 52,
+      "short": {
+        "de": "Szenario: Die Rechte gewinnt in Polen die Mehrheit"
+      },
+      "karte": {
+        "de": "Rechte Mehrheit in Polen"
+      },
+      "detail": {
+        "de": "PiS, Konfederacja und ihre Abspaltungen regieren gemeinsam oder dulden einander. An der Abwehr gegen Russland ändert das wenig. Schwieriger wird es für die Ukraine in der EU: Polens Bauern und die Konfederacja sind gegen einen raschen Beitritt. Signale: PiS und Morawiecki finden wieder zusammen."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_pl_tusk",
+      "yr": 2027,
+      "r": "eu",
+      "imp": 2,
+      "art": "szenario",
+      "p": 48,
+      "short": {
+        "de": "Szenario: Tusks Lager regiert Polen weiter"
+      },
+      "karte": {
+        "de": "Tusk regiert weiter"
+      },
+      "detail": {
+        "de": "Bürgerkoalition, Linke und Bauernpartei behalten gemeinsam eine knappe Mehrheit, weil die Rechte zerstritten ist. Das Veto des Präsidenten bleibt. Signale: Tusks Partei hält sich über 30 Prozent, eine der kleinen rechten Parteien fällt unter fünf."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_vermoegen",
+      "yr": 2027,
+      "r": "eu",
+      "imp": 3,
+      "art": "szenario",
+      "short": {
+        "de": "Offen: Nutzt die EU das eingefrorene russische Geld?"
+      },
+      "karte": {
+        "de": "Russlands Geld nutzen?"
+      },
+      "detail": {
+        "de": "Seit 2022 liegen in der EU rund 210 Milliarden Euro der russischen Zentralbank fest, der größte Teil beim Verwahrer Euroclear in Brüssel. Zinserträge daraus gehen schon an die Ukraine. Die Frage ist, ob die EU bis Ende 2027 beschließt, das Vermögen selbst zu nutzen, als Darlehen oder als Entschädigung."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "wirtschaft",
+        "ukrainekrieg"
+      ],
+      "stand": "2026-12-22",
+      "src": [
+        "https://www.consilium.europa.eu/en/meetings/european-council/2025/12/18/",
+        "https://www.mpg.de/25928053/frozen-assets-schwierige-kompromissfindung-im-europaischen-rat",
+        "https://time.news/eu-leaders-approve-ukraine-talks-clusters-defer-e45-billion-loan/",
+        "https://news.un.org/en/story/2022/02/1111632"
+      ],
+      "frage": {
+        "wann": {
+          "de": "bis 31. Dezember 2027"
+        },
+        "monat": "2027-12",
+        "lage": {
+          "de": "Im Dezember 2025 wurde die Sperre unbefristet, ein Darlehen aus dem Vermögen scheiterte an Belgien. Die EU borgte stattdessen 90 Milliarden Euro selbst, für 2026 und 2027. Das reicht nicht: Beim Gipfel am 16. Dezember 2026 ging es um weitere 45 Milliarden, entschieden wird bei einem Sondertreffen am 21. Jänner. Ein neuer Vorstoß, das Vermögen zu nutzen, ist nicht bekannt."
+        },
+        "warum": {
+          "de": "Für die Nutzung spricht das Geld, das ab 2028 fehlt: Jede neue gemeinsame Schuld kostet die Regierungen Stimmen, das russische Vermögen kostet keine. Deutschland und Großbritannien waren schon 2025 dafür. Dagegen stehen Belgiens Angst vor Klagen, Frankreichs Nein zu einer Enteignung und die Gewohnheit der EU, erst alle anderen Wege zu gehen.\nBis Ende 2027 sind es deshalb 30 Prozent, bis Ende 2030 rund 60. Dass Russland das Geld zurückbekommt, ist mit unter 10 Prozent der unwahrscheinlichste Fall."
+        },
+        "gegen": {
+          "de": "Europa braucht immer lange, und am Ende kommt es doch: 2027 wird das Vermögen genutzt, und zurückgegeben wird es nie."
+        },
+        "etappen": [
+          {
+            "bis": "2030-12-31",
+            "p": 60,
+            "text": {
+              "de": "Das Vermögen wird für die Ukraine genutzt."
+            }
+          }
+        ],
+        "geschichte": [
+          {
+            "knoten": "golfkrieg_1991",
+            "text": {
+              "de": "Nach dem Überfall auf Kuwait zahlte der Irak gut 52 Milliarden Dollar Entschädigung aus seinen Öleinnahmen, die letzte Rate 2022. Möglich war das, weil der UN-Sicherheitsrat es beschloss. Dort hat Russland ein Veto; Europa müsste allein entscheiden."
+            }
+          },
+          {
+            "knoten": "versailles_1919",
+            "text": {
+              "de": "Nach 1919 scheiterten die Reparationen daran, dass der Verlierer zahlen sollte und nicht wollte. Diesmal liegt das Geld schon in Brüssel. Das spricht dafür, dass es irgendwann genutzt wird."
+            }
+          },
+          {
+            "knoten": "us_geiselkrise_1979",
+            "text": {
+              "de": "1979 froren die USA rund 12 Milliarden Dollar des Iran ein. Gut ein Jahr später war das Geld Teil der Abmachung, mit der die Geiseln freikamen. Auch das russische Vermögen kann zum Einsatz in einer Verhandlung werden."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Scheitert der Kredit über 45 Milliarden am 21. Jänner, steigt die Zahl. Gewinnt Le Pen, sinkt sie. Eine Waffenruhe kann in beide Richtungen wirken."
+        }
+      }
+    },
+    {
+      "id": "zf_vm_nein",
+      "yr": 2027,
+      "r": "eu",
+      "imp": 2,
+      "art": "szenario",
+      "p": 70,
+      "short": {
+        "de": "Szenario: Das russische Geld bleibt nur eingefroren"
+      },
+      "karte": {
+        "de": "Geld bleibt eingefroren"
+      },
+      "detail": {
+        "de": "Das Vermögen liegt weiter fest, die Zinserträge fließen nach Kiew, und die EU borgt für die Ukraine selbst. Bequem ist das, solange sich Mehrheiten für neue Schulden finden. Signale: ein weiterer gemeinsamer Kredit, ein belgisches Nein, Gespräche über eine Waffenruhe mit dem Vermögen als Einsatz."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "wirtschaft",
+        "ukrainekrieg"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_vm_ja",
+      "yr": 2027,
+      "r": "eu",
+      "imp": 2,
+      "art": "szenario",
+      "p": 30,
+      "short": {
+        "de": "Szenario: Die EU nutzt das russische Vermögen"
+      },
+      "karte": {
+        "de": "EU nutzt Russlands Geld"
+      },
+      "detail": {
+        "de": "Die EU beschließt ein Darlehen aus dem Vermögen oder zieht es ein. Kiew wäre auf Jahre finanziert. Moskau würde klagen und das Eigentum westlicher Firmen in Russland beschlagnahmen. Signale: eine Haftungszusage aller EU-Staaten für Belgien, ein Gesetzesvorschlag der Kommission, ein Nein zu neuen gemeinsamen Schulden."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "wirtschaft",
+        "ukrainekrieg"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_taiwan_wahl",
+      "yr": 2028,
+      "r": "taiwan",
+      "imp": 3,
+      "art": "szenario",
+      "short": {
+        "de": "Offen: Wer gewinnt die Präsidentenwahl in Taiwan?"
+      },
+      "karte": {
+        "de": "Taiwan wählt"
+      },
+      "detail": {
+        "de": "Taiwan wählt alle vier Jahre, zuletzt im Jänner 2024. Peking hält Präsident Lai Ching-te für einen Separatisten und spricht nicht mit ihm. Die Wahl entscheidet mit, ob China es danach eher mit Gesprächen oder mit Druck versucht."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22",
+      "src": [
+        "https://www.cfr.org/articles/taiwans-ruling-party-emerges-stronger-from-local-elections",
+        "https://web.cec.gov.tw/english/"
+      ],
+      "frage": {
+        "wann": {
+          "de": "voraussichtlich Jänner 2028"
+        },
+        "monat": "2028-01",
+        "lage": {
+          "de": "Die Regierungspartei DPP ist aus den Kommunalwahlen vom 28. November 2026 gestärkt hervorgegangen. Lai tritt so gut wie sicher wieder an. Im Parlament hat seine Partei seit 2024 keine Mehrheit."
+        },
+        "warum": {
+          "de": "Seit der ersten Direktwahl 1996 hat jeder Präsident, der noch einmal antrat, gewonnen: 1996, 2004, 2012 und 2020. Die Kommunalwahlen sprechen ebenfalls für die DPP. Dagegen steht, dass Lai 2024 nur 40 Prozent bekam und gewann, weil zwei Oppositionelle einander die Stimmen nahmen. Einigen sie sich diesmal, wird es eng."
+        },
+        "geschichte": [
+          {
+            "knoten": "taiwan_strasse_krise_1995",
+            "text": {
+              "de": "Vor der Wahl von 1996 feuerte Peking Raketen vor Taiwans Küste, um Präsident Lee zu schaden. Er gewann mit 54 Prozent. Drohungen haben bisher dem geholfen, den sie treffen sollten."
+            }
+          },
+          {
+            "knoten": "hongkong_2019",
+            "text": {
+              "de": "Anfang 2019 lag Präsidentin Tsai in den Umfragen zurück. Dann ging die Polizei in Hongkong hart gegen die Proteste vor, und Tsai gewann im Jänner 2020 mit 57 Prozent."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Ein gemeinsamer Kandidat von KMT und Volkspartei würde die Zahl unter 60 drücken. Ein Korruptionsfall in der DPP oder ein Einbruch der Chipindustrie ebenfalls."
+        }
+      }
+    },
+    {
+      "id": "zf_tw_dpp",
+      "yr": 2028,
+      "r": "taiwan",
+      "imp": 2,
+      "art": "szenario",
+      "p": 70,
+      "short": {
+        "de": "Szenario: Lai wird in Taiwan wiedergewählt"
+      },
+      "karte": {
+        "de": "Lai wiedergewählt"
+      },
+      "detail": {
+        "de": "Die DPP stellt zum vierten Mal in Folge den Präsidenten. Peking verliert die Hoffnung, die Insel über Wahlen zu gewinnen, und verstärkt den militärischen und wirtschaftlichen Druck. Signale: getrennte Kandidaten der Opposition, bessere Umfragen nach chinesischen Manövern."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_tw_opposition",
+      "yr": 2028,
+      "r": "taiwan",
+      "imp": 2,
+      "art": "szenario",
+      "p": 30,
+      "short": {
+        "de": "Szenario: Taiwans Opposition gewinnt"
+      },
+      "karte": {
+        "de": "Opposition in Taiwan"
+      },
+      "detail": {
+        "de": "Ein Kandidat von KMT oder Volkspartei gewinnt und spricht wieder mit Peking. Die Manöver werden weniger, die Abhängigkeit vom Festland wächst. Signale: ein gemeinsamer Kandidat, Streit über die Kosten der Aufrüstung."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_us_wahl",
+      "yr": 2028,
+      "r": "usa",
+      "imp": 3,
+      "art": "szenario",
+      "short": {
+        "de": "Offen: Wer gewinnt die US-Präsidentschaft 2028?"
+      },
+      "karte": {
+        "de": "US-Wahl 2028"
+      },
+      "detail": {
+        "de": "Gewählt wird am 7. November 2028, dem Dienstag nach dem ersten Montag im November; am 20. Jänner 2029 beginnt die neue Amtszeit. Donald Trump darf nach zwei Wahlsiegen nicht mehr antreten. Von diesem Ausgang hängen Handel, Bündnisse und Amerikas Haltung zu Russland und China ab."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22",
+      "src": [
+        "https://www.usnews.com/news/world/articles/2026-11-12/vance-rubio-ossoff-and-buttigieg-lead-2028-white-house-hopefuls-reuters-ipsos-poll-finds",
+        "https://emersoncollegepolling.com/december-2026-national-poll/",
+        "https://www.archives.gov/electoral-college/key-dates"
+      ],
+      "frage": {
+        "wann": {
+          "de": "7. November 2028"
+        },
+        "monat": "2028-11",
+        "lage": {
+          "de": "Trumps Zustimmung liegt bei 32 Prozent (Reuters/Ipsos, November) bis 35 Prozent (Emerson, Dezember); in der Emerson-Reihe ist das der tiefste Wert beider Amtszeiten. Ab 3. Jänner haben die Demokraten die Mehrheit in beiden Kammern, am 17. Dezember überstimmte der Kongress erstmals ein Veto. Gefragt, welche Partei 2028 ihre Stimme bekommt, nennen 49 Prozent die Demokraten und 37 die Republikaner. Bei den Republikanern führen Marco Rubio und J. D. Vance, bei den Demokraten Jon Ossoff und Pete Buttigieg."
+        },
+        "warum": {
+          "de": "Zuerst zählt die Erfahrung. Seit 1945 hat die Partei eines unbeliebten Präsidenten, der nicht mehr antrat, jede Wahl verloren: 1952, 1968, 2008 und nach Bidens Rückzug 2024. Dazu kommen zwölf Punkte Vorsprung in der Parteifrage und ein Kongress, der zwei Jahre lang öffentlich nachfragt. Das ergibt 80 Prozent.\nDie übrigen 20 verteilen sich auf vier Gefahren. In zwei Jahren können sich Wirtschaft und Krieg drehen. Die Demokraten können jemanden aufstellen, der hinter der eigenen Partei liegt. Eine Krise kann den Regierenden helfen. Und es kann in die Wahl selbst eingegriffen werden.\nDieser letzte Punkt ist mit etwa fünf der 20 eingerechnet. Versucht wurde schon vieles: Wahlkreise neu schneiden, Wählerlisten säubern, Briefwahl einschränken, ein Ergebnis nicht anerkennen. Dagegen hält, dass die Bundesstaaten die Wahl durchführen und nicht das Weiße Haus, dass die Gerichte 2020 standhielten und dass im Jänner 2029 der neu gewählte Kongress die Stimmen der Wahlleute zählt."
+        },
+        "gegen": {
+          "de": "Umfragen zwei Jahre vor der Wahl sagen wenig. Michael Dukakis lag noch im Juli 1988 17 Punkte vorn und verlor, Hillary Clinton führte Anfang 2015. Rubio kann sich von Trump absetzen, und die Demokraten haben noch keinen Kandidaten."
+        },
+        "geschichte": [
+          {
+            "knoten": "nixon_1968",
+            "text": {
+              "de": "Der unbeliebte Präsident Johnson gab auf, sein Vize verlor knapp. Unbeliebtheit vererbt sich an den Kandidaten derselben Partei."
+            }
+          },
+          {
+            "knoten": "obama_2008",
+            "text": {
+              "de": "Bushs Zustimmung lag unter 30 Prozent, und im September brach Lehman zusammen. Danach war die Wahl entschieden. Eine Finanzkrise im Wahljahr trifft die Partei, die regiert."
+            }
+          },
+          {
+            "knoten": "j6_kapitol_2021",
+            "text": {
+              "de": "2020 erkannte Trump seine Niederlage nicht an. Mehr als 60 Klagen scheiterten, Wahlleiter beider Parteien blieben beim Ergebnis. Der Versuch zeigt die Gefahr, das Scheitern die Grenze."
+            }
+          },
+          {
+            "knoten": "jim_crow_1877",
+            "text": {
+              "de": "1876 waren die Ergebnisse dreier Südstaaten umstritten. Eine Kommission sprach sie und damit das Amt dem Kandidaten zu, der im ganzen Land weniger Stimmen hatte. Entscheidend ist, wer in den Bundesstaaten zählt; deshalb zählen die Wahlen dort hier mit."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Steigt Trumps Zustimmung über 42 Prozent, sinkt die Zahl unter 70. Eine Rezession 2027 oder 2028 hebt sie. Stellen die Demokraten jemanden auf, der in den Umfragen hinter der Partei liegt, sinkt sie."
+        },
+        "vorher": [
+          {
+            "stand": "2026-11-04",
+            "text": {
+              "de": "Demokraten zuerst 60 Prozent, am selben Tag 75: Die erste Zahl verglich mit Wahlen, bei denen der Präsident selbst wieder antrat."
+            }
+          },
+          {
+            "stand": "2026-12-19",
+            "text": {
+              "de": "Demokraten 80 Prozent, nach neuen Umfragen und dem ersten überstimmten Veto."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "zf_us_dem",
+      "yr": 2028,
+      "r": "usa",
+      "imp": 2,
+      "art": "szenario",
+      "p": 80,
+      "short": {
+        "de": "Szenario: Die Demokraten gewinnen die US-Präsidentschaft"
+      },
+      "karte": {
+        "de": "Demokraten gewinnen"
+      },
+      "detail": {
+        "de": "Ossoff, Buttigieg oder jemand, den heute keiner nennt, zieht im Jänner 2029 ins Weiße Haus ein. In der NATO wäre Amerika wieder berechenbarer. In die Zeit vor 2016 führt kein Weg zurück: Zölle und der Blick nach Asien bleiben. Signale: Trumps Zustimmung bleibt unter 40 Prozent, die Wirtschaft schwächelt, die Vorwahlen verlaufen ohne Bruch."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_us_rep",
+      "yr": 2028,
+      "r": "usa",
+      "imp": 2,
+      "art": "szenario",
+      "p": 20,
+      "short": {
+        "de": "Szenario: Die Republikaner behalten die US-Präsidentschaft"
+      },
+      "karte": {
+        "de": "Republikaner gewinnen"
+      },
+      "detail": {
+        "de": "Rubio oder Vance gewinnt, weil sich die Wirtschaft erholt, weil die Demokraten den falschen Kandidaten wählen oder weil in die Wahl eingegriffen wird. Trumps Umbau von Behörden und Gerichten würde dauerhaft, die NATO müsste sich auf weniger Amerika einstellen. Signale: Zustimmung über 42 Prozent, neue Wahlgesetze in umkämpften Staaten, Streit um Wählerlisten vor Gericht."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_deutschland",
+      "yr": 2029,
+      "r": "eu",
+      "imp": 3,
+      "art": "szenario",
+      "short": {
+        "de": "Offen: Regiert die AfD nach der nächsten Bundestagswahl?"
+      },
+      "karte": {
+        "de": "Deutschland wählt"
+      },
+      "detail": {
+        "de": "Nach dem Grundgesetz wird 46 bis 48 Monate nach dem ersten Zusammentritt des Bundestags gewählt, also zwischen Ende Jänner und Ende März 2029, außer die Koalition zerbricht vorher. Die Frage hat zwei Teile: Wird die AfD stärkste Partei, und regiert sie dann?"
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22",
+      "src": [
+        "https://www.wahlrecht.de/umfragen/insa.htm",
+        "https://www.wahlrecht.de/umfragen/allensbach.htm",
+        "https://www.deutschland.de/de/topic/politik/sachsen-anhalt-ministerpraesident-siegmund-afd-wahl",
+        "https://dejure.org/gesetze/GG/39.html"
+      ],
+      "frage": {
+        "wann": {
+          "de": "Ende Jänner bis Ende März 2029"
+        },
+        "monat": "2029-03",
+        "lage": {
+          "de": "INSA misst am 19. Dezember 2026 für die AfD 29 Prozent, für die Union 20, SPD 15, Grüne 13, Linke 10. Allensbach sieht den Abstand kleiner, 27 zu 22. Ohne die AfD hätten nur Union, SPD und Grüne gemeinsam eine Mehrheit. In Sachsen-Anhalt führt seit 8. Dezember erstmals ein AfD-Politiker eine Landesregierung; mindestens fünf Stimmen für ihn kamen aus anderen Fraktionen."
+        },
+        "warum": {
+          "de": "Erster Schritt: Bleibt die AfD vorn? Fünf bis neun Punkte Vorsprung bei gut zwei Jahren Frist ergeben rund 60 Prozent. Zweiter Schritt: Regiert sie dann mit, oder stützt sie eine Minderheitsregierung? Alle anderen Parteien schließen das aus; dass sie dabei bleiben, ist mit drei zu eins angesetzt. Höher nicht, weil der Ausschluss in Sachsen-Anhalt im Dezember schon einmal gebrochen ist. Ein Viertel von 60 sind 15 Prozent."
+        },
+        "geschichte": [
+          {
+            "knoten": "hitler_1933",
+            "text": {
+              "de": "1928 hatte die NSDAP 2,6 Prozent, nach drei Jahren Wirtschaftskrise 37. An die Macht brachten sie Konservative, die glaubten, sie lenken zu können. Der Vergleich gilt diesem Weg, nicht den Parteien."
+            }
+          },
+          {
+            "knoten": "fpoe_2000",
+            "text": {
+              "de": "In Österreich galt die FPÖ seit 1986 als unberührbar, bis ein Konservativer 2000 mit ihr Kanzler werden konnte. Ein Ausschluss hält so lange, wie keiner der anderen davon profitiert, ihn zu brechen."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Zerbricht die Koalition, wird früher gewählt, mit der AfD als Favoritin. Ein Aufschwung oder ein neuer Kanzler hilft der Union."
+        }
+      }
+    },
+    {
+      "id": "zf_de_vorn",
+      "yr": 2029,
+      "r": "eu",
+      "imp": 2,
+      "art": "szenario",
+      "p": 45,
+      "short": {
+        "de": "Szenario: Die AfD wird stärkste Kraft, regiert aber nicht"
+      },
+      "karte": {
+        "de": "AfD vorn, regiert nicht"
+      },
+      "detail": {
+        "de": "Union, SPD und Grüne regieren gegen die stärkste Partei. Das Bündnis verbindet wenig außer dem Gegner, und die AfD wirbt damit, man habe sie ausgeschlossen. So läuft es in Österreich seit 2025. Signale: Die Union bekräftigt den Ausschluss vor der Wahl."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_de_andere",
+      "yr": 2029,
+      "r": "eu",
+      "imp": 2,
+      "art": "szenario",
+      "p": 40,
+      "short": {
+        "de": "Szenario: In Deutschland liegt eine andere Partei vorn"
+      },
+      "karte": {
+        "de": "Andere Partei vor AfD"
+      },
+      "detail": {
+        "de": "Die Union oder eine Partei links davon überholt die AfD. Dafür müsste die Wirtschaft wieder wachsen oder ein neuer Kopf ziehen. Zwei Jahre sind in Umfragen eine lange Zeit. Signale: Union über 26 Prozent, sinkende Energiepreise."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_de_regiert",
+      "yr": 2029,
+      "r": "eu",
+      "imp": 2,
+      "art": "szenario",
+      "p": 15,
+      "short": {
+        "de": "Szenario: Die AfD regiert in Deutschland mit"
+      },
+      "karte": {
+        "de": "AfD regiert mit"
+      },
+      "detail": {
+        "de": "Die Union geht ein Bündnis ein oder lässt sich als Minderheitsregierung von der AfD stützen. Deutschland würde Hilfe für die Ukraine, gemeinsame EU-Schulden und die Erweiterung der EU bremsen. Signale: gemeinsame Abstimmungen im Bundestag, ein AfD-Ministerpräsident, der geräuschlos regiert."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_uk",
+      "yr": 2029,
+      "r": "uk",
+      "imp": 3,
+      "art": "szenario",
+      "short": {
+        "de": "Offen: Wer regiert Großbritannien nach der nächsten Wahl?"
+      },
+      "karte": {
+        "de": "Großbritannien wählt"
+      },
+      "detail": {
+        "de": "Spätestens im August 2029 müssen die Briten neu wählen. Nach 14 Jahren Konservativen und dem Brexit regiert seit 2024 Labour, seit Juli 2026 mit Andy Burnham als Premierminister. Von dieser Wahl hängt ab, ob sich das Land wieder an die EU bindet."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22",
+      "src": [
+        "https://yougov.com/en-gb/articles/56219-voting-intention-20-21-december-2026-lab-27-con-22-ref-22-ld-12-grn-10",
+        "https://www.ipsos.com/en-uk/labour-maintains-steady-lead-vote-intention-dissatisfaction-burnham-rises",
+        "https://www.opinium.com/resource-center/voting-intention-9th-december-2026/",
+        "https://www.parliament.uk/about/how/elections-and-voting/general/"
+      ],
+      "frage": {
+        "wann": {
+          "de": "spätestens August 2029"
+        },
+        "monat": "2029-08",
+        "lage": {
+          "de": "In den Umfragen vom Dezember 2026 liegt Labour bei 27 bis 31 Prozent, Reform UK und Konservative liegen jeweils zwischen 20 und 23. Burnhams persönliche Werte sind im Dezember erstmals negativ. Der Leitzins steht bei 4 Prozent, für Mitte 2027 erwartet die Bank of England rund 5 Prozent Teuerung."
+        },
+        "warum": {
+          "de": "Im britischen Wahlrecht gewinnt den Wahlkreis, wer vorn liegt. Solange zwei Parteien rechts der Mitte gleich stark sind, genügen Labour weniger als 30 Prozent. Dagegen sprechen zweieinhalb Jahre Frist, das teure Leben und eine einfache Rechnung: Zusammen kommen Reform und Konservative auf mehr als 40 Prozent. Ein Bündnis der beiden würde alles drehen. Daraus werden 55 zu 45."
+        },
+        "geschichte": [
+          {
+            "knoten": "thatcher_1979",
+            "text": {
+              "de": "1983 gewann Margaret Thatcher mit 42 Prozent der Stimmen 397 von 650 Sitzen, weil sich die Linke gespalten hatte. Heute ist die Rechte gespalten, und dasselbe Wahlrecht arbeitet für Labour."
+            }
+          },
+          {
+            "knoten": "brexit_2016",
+            "text": {
+              "de": "Aus Angst vor der Konkurrenz von rechts versprach David Cameron 2013 das Brexit-Referendum. Auch ohne Wahlsieg bestimmt eine starke Rechte, worüber geredet wird."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Ein Wahlbündnis von Reform und Konservativen drückt Labour unter 40 Prozent. Eine Reform des Wahlrechts würde die Rechnung ganz ändern."
+        }
+      }
+    },
+    {
+      "id": "zf_uk_labour",
+      "yr": 2029,
+      "r": "uk",
+      "imp": 2,
+      "art": "szenario",
+      "p": 55,
+      "short": {
+        "de": "Szenario: Labour regiert Großbritannien weiter"
+      },
+      "karte": {
+        "de": "Labour regiert weiter"
+      },
+      "detail": {
+        "de": "Labour gewinnt, allein oder mit den Liberaldemokraten. Dann ist auch der Weg für einen neuen Kurs zu Europa frei, denn das Versprechen von 2024, Zollunion und Binnenmarkt fernzubleiben, gilt nur bis zu dieser Wahl. Signale: Reform und Konservative treten überall gegeneinander an."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_uk_rechts",
+      "yr": 2029,
+      "r": "uk",
+      "imp": 2,
+      "art": "szenario",
+      "p": 45,
+      "short": {
+        "de": "Szenario: Reform oder Konservative übernehmen in London"
+      },
+      "karte": {
+        "de": "Rechts übernimmt London"
+      },
+      "detail": {
+        "de": "Eine der beiden Parteien zieht davon, oder sie sprechen sich ab. Den Premierminister stellt, wer dann stärker ist. Eine Annäherung an die EU wäre vorbei. Signale: Absprachen in den Wahlkreisen, Überläufer nur noch in eine Richtung."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_oesterreich",
+      "yr": 2029,
+      "r": "oesterreich",
+      "imp": 3,
+      "art": "szenario",
+      "short": {
+        "de": "Offen: Stellt die FPÖ den nächsten Kanzler?"
+      },
+      "karte": {
+        "de": "Österreich wählt"
+      },
+      "detail": {
+        "de": "Im Herbst 2029 endet die Amtszeit des Nationalrats. Seit 2024 ist die FPÖ stärkste Partei, regiert wird von ÖVP, SPÖ und NEOS. Die Frage ist, ob sie beim nächsten Mal den Kanzler stellt."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22",
+      "src": [
+        "https://de.wikipedia.org/wiki/29._Nationalratswahl_in_%C3%96sterreich",
+        "https://www.bmi.gv.at/412/"
+      ],
+      "frage": {
+        "wann": {
+          "de": "Herbst 2029"
+        },
+        "monat": "2029-10",
+        "lage": {
+          "de": "Das Lazarsfeld-Institut misst vom 7. bis 10. Dezember 2026 für die FPÖ 40 Prozent, ÖVP 18, SPÖ 16, Grüne 13, NEOS 5. Die FPÖ allein käme auf 80 Mandate, die drei Regierungsparteien zusammen auf 77. Für die Mehrheit braucht es 92. Als Kanzler wünschen sich 35 Prozent Herbert Kickl und 13 Prozent Christian Stocker."
+        },
+        "warum": {
+          "de": "Mit diesen Zahlen genügt der FPÖ ein Partner, und die ÖVP hat 2000, 2017 und in mehreren Bundesländern mit ihr regiert. Gegen mehr als die Hälfte sprechen fast drei Jahre Frist und die Geschichte der Partei: 2016 führte sie alle Umfragen an, 2017 wurde sie Dritte. Auch Anfang 2025 hätte sie den Kanzler stellen können und scheiterte am Verhandlungstisch.\nDaraus werden 50 Prozent für einen Kanzler der FPÖ, 30 für Platz eins ohne Kanzler und 20 dafür, dass sie nicht mehr Erste wird."
+        },
+        "geschichte": [
+          {
+            "knoten": "fpoe_2000",
+            "text": {
+              "de": "In der Regierung stürzte die FPÖ in weniger als drei Jahren von 27 auf 10 Prozent. Ihre Stärke kam bisher immer aus der Opposition."
+            }
+          },
+          {
+            "knoten": "kurz_2017",
+            "text": {
+              "de": "Sebastian Kurz holte die ÖVP in einem halben Jahr vom dritten auf den ersten Platz. Ein neuer Kopf kann Umfragen drehen, die unverrückbar wirken."
+            }
+          },
+          {
+            "knoten": "creditanstalt_1931",
+            "text": {
+              "de": "Als 1931 die Creditanstalt zusammenbrach, folgten Massenarbeitslosigkeit und das Ende der Ersten Republik. Die Krise nach 2008 lief milder, doch auch da wuchs die FPÖ: von 11 Prozent 2006 auf über 20 im Jahr 2013."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Ein neuer Kopf an der Spitze der ÖVP oder sinkende Teuerung senkt die Zahl für die FPÖ. Zerbricht die Koalition und wird früher gewählt, steigt sie."
+        }
+      }
+    },
+    {
+      "id": "zf_at_kanzler",
+      "yr": 2029,
+      "r": "oesterreich",
+      "imp": 2,
+      "art": "szenario",
+      "p": 50,
+      "short": {
+        "de": "Szenario: Die FPÖ stellt den Kanzler"
+      },
+      "karte": {
+        "de": "FPÖ stellt den Kanzler"
+      },
+      "detail": {
+        "de": "Kickl oder sein Nachfolger regiert, am ehesten mit der ÖVP als kleinem Partner. Österreich würde Sanktionen gegen Russland, neues Geld für die Ukraine und deren Beitritt bremsen, soweit ein einzelnes Land das kann. Signale: Die ÖVP schließt eine Koalition unter Kickl nicht mehr aus."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_at_vorn",
+      "yr": 2029,
+      "r": "oesterreich",
+      "imp": 2,
+      "art": "szenario",
+      "p": 30,
+      "short": {
+        "de": "Szenario: Die FPÖ liegt vorn, stellt aber nicht den Kanzler"
+      },
+      "karte": {
+        "de": "FPÖ vorn ohne Kanzler"
+      },
+      "detail": {
+        "de": "Die anderen tun sich noch einmal zusammen, diesmal vielleicht zu viert. Das geht nur, solange sie gemeinsam eine Mehrheit haben und die ÖVP Nein sagt. Signale: Absagen der ÖVP vor der Wahl, weniger als 75 Mandate für die FPÖ."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_at_andere",
+      "yr": 2029,
+      "r": "oesterreich",
+      "imp": 2,
+      "art": "szenario",
+      "p": 20,
+      "short": {
+        "de": "Szenario: In Österreich wird eine andere Partei Erste"
+      },
+      "karte": {
+        "de": "FPÖ nicht mehr Erste"
+      },
+      "detail": {
+        "de": "ÖVP oder SPÖ überholt die FPÖ. Dafür bräuchte es einen neuen Kopf wie 2017 oder einen Skandal wie Ibiza 2019. Signale: FPÖ unter 30 Prozent, ein Wechsel an der Spitze der ÖVP."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wahl"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_russland",
+      "yr": 2030,
+      "r": "russland",
+      "imp": 3,
+      "art": "szenario",
+      "short": {
+        "de": "Offen: Wer führt Russland nach dem März 2030?"
+      },
+      "karte": {
+        "de": "Russland nach 2030"
+      },
+      "detail": {
+        "de": "Im Frühjahr 2030 endet Putins fünfte Amtszeit, sechs Jahre nach der letzten Wahl. Frei gewählt wird in Russland nicht mehr. Gefragt ist, wer das Land nach diesem Termin führt."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "ukrainekrieg"
+      ],
+      "stand": "2026-12-22",
+      "src": [
+        "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/312075/verfassungsreferendum-in-russland/",
+        "https://www.bbc.com/news/world-europe-68505228",
+        "https://en.wikipedia.org/wiki/2024_Russian_presidential_election"
+      ],
+      "frage": {
+        "wann": {
+          "de": "voraussichtlich März 2030"
+        },
+        "monat": "2030-03",
+        "lage": {
+          "de": "Putin ist 74 und bestimmt seit 2000 über Russland. Seit der Verfassungsänderung von 2020 darf er bis 2036 Präsident bleiben. Bei der letzten Wahl ließ er sich 87 Prozent zuschreiben. Ein Nachfolger ist nicht aufgebaut; seine bekanntesten Gegner sind tot, in Haft oder im Ausland."
+        },
+        "warum": {
+          "de": "Drei Dinge können ihn vorher aus dem Amt bringen. Gesundheit: Bei einem gut betreuten Mann Mitte siebzig sind das über drei Jahre rund zehn Prozent. Ein Bruch des Regimes am Krieg: zwölf Prozent, übernommen aus der Frage nach dem Kriegsende. Eine geordnete Übergabe: wenige Prozent, weil Putin damit die eigene Sicherheit aus der Hand gäbe. Zusammen sind das 30 Prozent, 70 bleiben für Putin."
+        },
+        "geschichte": [
+          {
+            "knoten": "stalins_tod_1953",
+            "text": {
+              "de": "Stalin starb im Amt. Nach drei Wochen ließen die Nachfolger mehr als eine Million Häftlinge frei, nach knapp fünf Monaten schwiegen in Korea die Waffen. Ein Tod an der Spitze kann in Moskau mehr ändern als jede Wahl."
+            }
+          },
+          {
+            "knoten": "gorbatschow_1985",
+            "text": {
+              "de": "Zwischen 1982 und 1985 starben drei Generalsekretäre im Amt, erst der vierte brachte die Wende. Ein Nachfolger aus dem Apparat ändert zunächst meist wenig."
+            }
+          },
+          {
+            "knoten": "prigozhin_2023",
+            "text": {
+              "de": "Der Aufstand von 2023 endete nach einem Tag, weil kein Teil der Armee mitging. Ohne Risse in Armee und Geheimdienst gibt es keinen Bruch."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Lange Abwesenheiten, ein auffällig aufgebauter Kronprinz oder Verhaftungen an der Spitze der Geheimdienste senken die Zahl für Putin. Eine Waffenruhe, die sich als Sieg verkaufen lässt, hebt sie."
+        }
+      }
+    },
+    {
+      "id": "zf_ru_putin",
+      "yr": 2030,
+      "r": "russland",
+      "imp": 2,
+      "art": "szenario",
+      "p": 70,
+      "short": {
+        "de": "Szenario: Putin bleibt an der Macht"
+      },
+      "karte": {
+        "de": "Putin bleibt"
+      },
+      "detail": {
+        "de": "Putin lässt sich 2030 für weitere sechs Jahre bestätigen. Der Apparat hat keinen Grund, ihn zu stürzen, solange Geld und Gewalt reichen. Für Europa heißt das: aufgerüstet bleiben, auch nach einer Waffenruhe. Signale: frühe Werbung für eine sechste Amtszeit, keine auffälligen Beförderungen."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "ukrainekrieg"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_ru_nachfolger",
+      "yr": 2030,
+      "r": "russland",
+      "imp": 2,
+      "art": "szenario",
+      "p": 18,
+      "short": {
+        "de": "Szenario: In Moskau folgt jemand aus dem Apparat"
+      },
+      "karte": {
+        "de": "Nachfolger von innen"
+      },
+      "detail": {
+        "de": "Putin stirbt, wird krank oder übergibt. Es folgt jemand aus Regierung, Sicherheitsrat oder Geheimdienst, der zuerst die eigene Macht sichert. Das kann die Stunde für ein Abkommen sein. Signale: lange Abwesenheiten, ein neuer Ministerpräsident mit eigenem Profil."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "ukrainekrieg"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_ru_bruch",
+      "yr": 2030,
+      "r": "russland",
+      "imp": 2,
+      "art": "szenario",
+      "p": 12,
+      "short": {
+        "de": "Szenario: Putins System zerbricht"
+      },
+      "karte": {
+        "de": "Putins System zerbricht"
+      },
+      "detail": {
+        "de": "Eine Mobilmachung, eine Niederlage oder leere Kassen spalten Armee und Geheimdienst. Was folgt, kann eine Öffnung sein wie nach 1985 oder Zerfall und Machtkämpfe in einem Land mit Atomwaffen. Signale: ausbleibender Sold, Verhaftungen an der Spitze der Geheimdienste."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "ukrainekrieg"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_uk_eu",
+      "yr": 2030,
+      "r": "uk",
+      "imp": 3,
+      "art": "szenario",
+      "short": {
+        "de": "Offen: Kehrt Großbritannien in Richtung EU um?"
+      },
+      "karte": {
+        "de": "Briten zurück zur EU?"
+      },
+      "detail": {
+        "de": "Zehn Jahre nach dem Brexit-Referendum reden beide Seiten wieder über mehr Nähe. Gefragt ist, ob Großbritannien und die EU bis Ende 2030 förmliche Verhandlungen über eine Zollunion, den Binnenmarkt oder den Wiederbeitritt beginnen. Kleinere Abkommen zählen nicht."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wirtschaft",
+        "vertrag"
+      ],
+      "stand": "2026-12-22",
+      "src": [
+        "https://en.wikipedia.org/wiki/Potential_re-accession_of_the_United_Kingdom_to_the_European_Union",
+        "https://www.irishtimes.com/world/uk/2026/05/18/keir-starmer-revolt-revives-brexit-row-so-how-could-the-uk-rejoin-the-eu/"
+      ],
+      "frage": {
+        "wann": {
+          "de": "bis 31. Dezember 2030"
+        },
+        "monat": "2030-12",
+        "lage": {
+          "de": "Premierminister Burnham hält den Brexit für schädlich und legt Zollunion, Binnenmarkt und Wiederbeitritt als Möglichkeiten auf den Tisch. Beim Gipfel am 20. November 2026 einigten sich beide Seiten auf ein Lebensmittelabkommen, ein Jugendprogramm und verknüpfte Emissionshandelssysteme. Bis zur nächsten Wahl bindet Labour das Versprechen von 2024: keine Zollunion, kein Binnenmarkt, keine Freizügigkeit."
+        },
+        "warum": {
+          "de": "Drei Dinge müssen nacheinander klappen: Labour gewinnt die nächste Wahl (55 Prozent), schreibt das Ziel ins Programm, und die EU verhandelt, obwohl sie den Binnenmarkt nicht in Teilen abgeben will. Nach einem Sieg von Labour stehen die Chancen bei der Hälfte, sonst bei rund fünf Prozent. Das ergibt 30."
+        },
+        "gegen": {
+          "de": "Großbritannien hat die Wende schon eingeleitet. Ohne Annäherung an die EU und ohne Zuwanderung kommt das Wachstum nicht zurück, und das merken die Briten."
+        },
+        "geschichte": [
+          {
+            "knoten": "uk_eg_1973",
+            "text": {
+              "de": "Auch der Beitritt brauchte drei Anläufe in zwölf Jahren. Zweimal, 1963 und 1967, sagte Paris Nein. Wer zurückwill, muss wieder Frankreich überzeugen."
+            }
+          },
+          {
+            "knoten": "suez_1956",
+            "text": {
+              "de": "Nach der Niederlage am Suezkanal suchte London Halt in Europa und stellte fünf Jahre später den ersten Antrag. Wenn auf Washington kein Verlass ist, rückt Europa näher."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Nimmt Labour die Zollunion ins Wahlprogramm, steigt die Zahl auf mindestens 45. Wird Zuwanderung wieder das erste Thema, sinkt sie."
+        }
+      }
+    },
+    {
+      "id": "zf_ue_nein",
+      "yr": 2030,
+      "r": "uk",
+      "imp": 2,
+      "art": "szenario",
+      "p": 70,
+      "short": {
+        "de": "Szenario: Zwischen London und Brüssel bleibt es bei kleinen Schritten"
+      },
+      "karte": {
+        "de": "Nur kleine Schritte"
+      },
+      "detail": {
+        "de": "Es bleibt bei Abkommen über Lebensmittel, Energie und Jugend. Sie helfen, bringen der Wirtschaft aber nur Zehntelprozente. Signale: Zuwanderung ist wieder das erste Thema, Labour wiederholt sein Versprechen von 2024."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wirtschaft",
+        "vertrag"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_ue_ja",
+      "yr": 2030,
+      "r": "uk",
+      "imp": 2,
+      "art": "szenario",
+      "p": 30,
+      "short": {
+        "de": "Szenario: London verhandelt über Zollunion, Binnenmarkt oder Beitritt"
+      },
+      "karte": {
+        "de": "London will zurück"
+      },
+      "detail": {
+        "de": "London und Brüssel verhandeln wieder über die großen Fragen. Eine Zollunion nähme dem Handel die meisten Papiere ab, der Binnenmarkt brächte auch die Freizügigkeit zurück. Signale: Labour nimmt das Ziel ins Wahlprogramm, die EU bietet einen Fahrplan an."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "wirtschaft",
+        "vertrag"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_klima",
+      "yr": 2030,
+      "r": "global",
+      "imp": 3,
+      "art": "szenario",
+      "short": {
+        "de": "Offen: Wird ein Jahr noch heißer als 2024?"
+      },
+      "karte": {
+        "de": "Neuer Hitzerekord?"
+      },
+      "detail": {
+        "de": "2024 war das wärmste Jahr seit Beginn der Messungen und das erste, das mehr als 1,5 Grad über der Zeit vor der Industrialisierung lag. Gefragt ist, ob bis Ende 2030 ein Jahr noch wärmer wird."
+      },
+      "tags": [
+        "szenario",
+        "klima",
+        "umwelt"
+      ],
+      "stand": "2026-12-22",
+      "src": [
+        "https://www.rte.ie/news/world/2026/0528/1575628-climate-change-un/"
+      ],
+      "frage": {
+        "wann": {
+          "de": "bis 31. Dezember 2030"
+        },
+        "monat": "2030-12",
+        "lage": {
+          "de": "Der Sommer 2026 brachte Europa Rekordhitze und Zehntausende Tote. Ein El Niño, die warme Phase des tropischen Pazifiks, macht 2027 zum Favoriten für den nächsten Weltrekord."
+        },
+        "warum": {
+          "de": "Diese Zahl ist keine eigene Schätzung. Die Weltorganisation für Meteorologie rechnete im Mai 2026 mit 86 Prozent, dass mindestens ein Jahr zwischen 2026 und 2030 wärmer wird als 2024. Klimamodelle treffen auf fünf Jahre besser als jede politische Prognose, weil die Treibhausgase schon in der Luft sind."
+        },
+        "etappen": [
+          {
+            "bis": "2030-12-31",
+            "p": 91,
+            "text": {
+              "de": "Mindestens ein Jahr zwischen 2026 und 2030 liegt mehr als 1,5 Grad über der Zeit vor der Industrialisierung."
+            }
+          },
+          {
+            "bis": "2030-12-31",
+            "p": 75,
+            "text": {
+              "de": "Auch der Schnitt dieser fünf Jahre liegt darüber."
+            }
+          }
+        ],
+        "geschichte": [
+          {
+            "knoten": "exxon_1977",
+            "text": {
+              "de": "Exxons eigene Forscher sagten die Erwärmung schon in den 1970er- und 1980er-Jahren so genau voraus wie die unabhängige Wissenschaft. Bei dieser Frage haben die Modelle seit fast fünfzig Jahren recht."
+            }
+          },
+          {
+            "knoten": "brotpreise_2010",
+            "text": {
+              "de": "Hitze verbrannte Russlands Getreide, Moskau stoppte die Ausfuhr, in Kairo stieg der Brotpreis. Über das Essen wird Hitze politisch, zuerst in armen Ländern, die Getreide einführen."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Ein großer Vulkanausbruch wie 1991 am Pinatubo kühlt die Erde für ein bis zwei Jahre um bis zu ein halbes Grad."
+        }
+      }
+    },
+    {
+      "id": "zf_kl_rekord",
+      "yr": 2030,
+      "r": "global",
+      "imp": 2,
+      "art": "szenario",
+      "p": 86,
+      "short": {
+        "de": "Szenario: Ein Jahr bis 2030 bricht den Hitzerekord von 2024"
+      },
+      "karte": {
+        "de": "Neuer Hitzerekord"
+      },
+      "detail": {
+        "de": "Mindestens ein Jahr wird wärmer als 2024. Das heißt mehr Hitzetote in den Städten, schlechtere Ernten, Niedrigwasser auf den Flüssen und höhere Preise für Lebensmittel. Signale: ein kräftiger El Niño, Rekordtemperaturen im Meer."
+      },
+      "tags": [
+        "szenario",
+        "klima",
+        "umwelt"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_kl_keiner",
+      "yr": 2030,
+      "r": "global",
+      "imp": 2,
+      "art": "szenario",
+      "p": 14,
+      "short": {
+        "de": "Szenario: 2024 bleibt bis 2030 das heißeste Jahr"
+      },
+      "karte": {
+        "de": "2024 bleibt Rekord"
+      },
+      "detail": {
+        "de": "Kein Jahr bis 2030 ist wärmer als 2024. Möglich wäre das durch einen großen Vulkanausbruch oder mehrere kühle Jahre im Pazifik hintereinander. Am Trend änderte es nichts. Signale: eine lange La Niña, Schwefel hoch in der Atmosphäre."
+      },
+      "tags": [
+        "szenario",
+        "klima",
+        "umwelt"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_taiwan",
+      "yr": 2031,
+      "r": "taiwan",
+      "imp": 3,
+      "art": "szenario",
+      "short": {
+        "de": "Offen: Greift China Taiwan an?"
+      },
+      "karte": {
+        "de": "Greift China an?"
+      },
+      "detail": {
+        "de": "China beansprucht Taiwan und schließt Gewalt nicht aus. Auf der Insel entstehen fast alle der besten Chips der Welt. Gefragt ist, was bis Ende 2031 geschieht."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "krieg"
+      ],
+      "stand": "2026-12-22",
+      "src": [
+        "https://www.news1.kr/en/world/1000019960",
+        "https://toda.org/global-outlooks/taiwan-after-the-summit/",
+        "https://www.uscc.gov/sites/default/files/2026-11/Chapter_9--Taiwan_A_Crucial_Window_for_a_Critical_Partner.pdf"
+      ],
+      "frage": {
+        "wann": {
+          "de": "bis 31. Dezember 2031"
+        },
+        "monat": "2031-12",
+        "lage": {
+          "de": "US-Geheimdienste sehen keinen Plan für eine Invasion im Jahr 2027. Eine Kommission des US-Kongresses hält die nächsten zwei Jahre dennoch für entscheidend und warnt vor einer Quarantäne oder Blockade. China übt seit 2022 regelmäßig, die Insel einzukreisen. Zwei Treffen von Trump und Xi haben 2026 am Streit nichts geändert."
+        },
+        "warum": {
+          "de": "Eine Landung über 130 Kilometer Meer wäre schwieriger als die in der Normandie, und ein Krieg schnitte China von Kunden, Öl und Chips ab. Deshalb stehen dafür nur fünf Prozent. Eine Blockade oder eine Zollkontrolle aller Schiffe ist billiger, lässt sich abbrechen und wurde schon geübt: 15 Prozent. Am wahrscheinlichsten bleibt, was seit 2022 geschieht: Manöver, Störungen, Druck ohne Angriff."
+        },
+        "geschichte": [
+          {
+            "knoten": "kubakrise_1962",
+            "text": {
+              "de": "Auch die USA nannten ihre Seeblockade Kubas 1962 eine Quarantäne, um nicht von Krieg reden zu müssen. Um Taiwan geht es heute um dasselbe Wort."
+            }
+          },
+          {
+            "knoten": "berlin_blockade_1948",
+            "text": {
+              "de": "Stalin sperrte 1948 die Wege nach Berlin und gab nach elf Monaten auf, weil der Westen die Stadt aus der Luft versorgte. Taiwan hat 23 Millionen Einwohner und führt fast seine ganze Energie ein; eine Luftbrücke würde nicht reichen."
+            }
+          },
+          {
+            "knoten": "ukraine_2022",
+            "text": {
+              "de": "Noch im Februar 2022 hielten viele Fachleute den Angriff auf die Ukraine für zu teuer, um wahr zu sein. Fünf Prozent sind deshalb keine Entwarnung."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Für einen Angriff sprächen Einberufungen, Vorräte an Blutkonserven, der Abzug chinesischer Devisen aus dem Westen oder Sperrgebiete über Monate. Dagegen sprächen Gespräche zwischen Peking und Taipeh."
+        }
+      }
+    },
+    {
+      "id": "zf_tn_druck",
+      "yr": 2031,
+      "r": "taiwan",
+      "imp": 2,
+      "art": "szenario",
+      "p": 80,
+      "short": {
+        "de": "Szenario: China droht Taiwan weiter, ohne anzugreifen"
+      },
+      "karte": {
+        "de": "Druck ohne Angriff"
+      },
+      "detail": {
+        "de": "Kampfflugzeuge, Küstenwache, gekappte Kabel, Zölle, Wahlbeeinflussung: China hält die Insel unter Spannung, ohne zu schießen. Für die Welt ist das der günstigste Ausgang, für Taiwan ein Dauerzustand. Signale: Manöver bleiben kurz und angekündigt."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "krieg"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_tn_blockade",
+      "yr": 2031,
+      "r": "taiwan",
+      "imp": 2,
+      "art": "szenario",
+      "p": 15,
+      "short": {
+        "de": "Szenario: China blockiert Taiwan oder verhängt eine Quarantäne"
+      },
+      "karte": {
+        "de": "Blockade Taiwans"
+      },
+      "detail": {
+        "de": "China lässt nur noch Schiffe durch, die es kontrolliert hat, oder sperrt die Insel ganz. Die besten Chips fehlen binnen Wochen, von Rechenzentren bis zu Autos. Die USA müssten entscheiden, ob sie Geleitschutz fahren. Der Schock hätte die Größe der Ölkrise von 1973. Signale: Zollkontrollen auf See, Warnungen an Reedereien und Versicherer."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "krieg"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_tn_invasion",
+      "yr": 2031,
+      "r": "taiwan",
+      "imp": 2,
+      "art": "szenario",
+      "p": 5,
+      "short": {
+        "de": "Szenario: China greift Taiwan militärisch an"
+      },
+      "karte": {
+        "de": "Invasion Taiwans"
+      },
+      "detail": {
+        "de": "China bombardiert die Insel und versucht zu landen. Ein Krieg zwischen zwei Atommächten wäre möglich, der Schaden für die Weltwirtschaft größer als durch Covid. Dagegen sprechen das Risiko zu scheitern und Russlands Erfahrung in der Ukraine. Signale: Truppen und Fähren sammeln sich über Monate."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "krieg"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_beitritt",
+      "yr": 2031,
+      "r": "ukraine",
+      "imp": 3,
+      "art": "szenario",
+      "short": {
+        "de": "Offen: Wird die Ukraine EU-Mitglied?"
+      },
+      "karte": {
+        "de": "Ukraine in die EU?"
+      },
+      "detail": {
+        "de": "Vier Tage nach dem russischen Angriff hat die Ukraine 2022 den Beitritt beantragt, seit Juni 2024 wird verhandelt. Gefragt ist, ob sie bis Ende 2031 volles Mitglied ist. Jeder EU-Staat muss zustimmen."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "vertrag",
+        "ukrainekrieg"
+      ],
+      "stand": "2026-12-22",
+      "src": [
+        "https://de.euronews.com/2026/12/18/ungarn-hebt-veto-auf-moldau-uberholt-ukraine-auf-dem-weg-in-die-eu",
+        "https://en.wikipedia.org/wiki/Accession_of_Ukraine_to_the_European_Union",
+        "https://www.euronews.com/2026/06/04/exclusive-inside-the-deal-that-lifted-hungarys-veto-on-ukraines-eu-accession",
+        "https://www.bpb.de/themen/europaeische-union/dossier-europaeische-union/570681/bisherige-erweiterungsrunden/"
+      ],
+      "frage": {
+        "wann": {
+          "de": "bis 31. Dezember 2031"
+        },
+        "monat": "2031-12",
+        "lage": {
+          "de": "Seit 18. Dezember 2026 verhandelt die EU mit der Ukraine und Moldau über alle 33 Kapitel. Möglich wurde das, weil Ungarns neue Regierung das Veto Viktor Orbáns aufhob; über den Beitritt selbst will sie das Volk abstimmen lassen. Moldau ist weiter als die Ukraine."
+        },
+        "warum": {
+          "de": "Vom Beginn der Verhandlungen bis zum Beitritt brauchten die ersten Länder der Erweiterung von 2004 sechs Jahre, Kroatien fast acht. Für die Ukraine hieße das 2030 bis 2032, ohne Krieg und ohne Streit ums Agrargeld.\nDazu kommt die Einstimmigkeit. Bis 2031 wählen Frankreich, Polen, Deutschland und Österreich, und überall haben Gegner eines raschen Beitritts gute Aussichten. Rechnet man die Zahlen dieser Seite zusammen, bekommt nur mit rund acht Prozent keines der vier Länder eine solche Regierung. 20 Prozent für den Beitritt setzen also voraus, dass mindestens eine von ihnen am Ende doch zustimmt."
+        },
+        "geschichte": [
+          {
+            "knoten": "eu_osterweiterung",
+            "text": {
+              "de": "Damals kamen zehn Länder auf einmal, weil der politische Wille größer war als die Bedenken. So einen Moment gäbe es am ehesten nach einer Waffenruhe."
+            }
+          },
+          {
+            "knoten": "uk_eg_1973",
+            "text": {
+              "de": "Ein einziges Nein genügte: De Gaulle hielt Großbritannien zehn Jahre draußen."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Eine Mitgliedschaft in Stufen macht ein Ja leichter, zählt hier aber erst mit vollem Stimmrecht. Die erste Weiche stellt Frankreich im Mai 2027: Gewinnt Le Pen, sinkt die Zahl deutlich."
+        }
+      }
+    },
+    {
+      "id": "zf_bt_weiter",
+      "yr": 2031,
+      "r": "ukraine",
+      "imp": 2,
+      "art": "szenario",
+      "p": 65,
+      "short": {
+        "de": "Szenario: Über den Beitritt der Ukraine wird noch verhandelt"
+      },
+      "karte": {
+        "de": "Es wird noch verhandelt"
+      },
+      "detail": {
+        "de": "Es geht Kapitel für Kapitel weiter, ohne Datum. Die Ukraine bekommt Teile des Binnenmarkts, Geld und Garantien, aber keinen Platz am Tisch. Für beide Seiten ist das bequem und auf Dauer gefährlich: Ein Land im Wartesaal bleibt angreifbar. Signale: Übergangslösungen, die niemand mehr so nennt."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "vertrag",
+        "ukrainekrieg"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_bt_ja",
+      "yr": 2031,
+      "r": "ukraine",
+      "imp": 2,
+      "art": "szenario",
+      "p": 20,
+      "short": {
+        "de": "Szenario: Die Ukraine ist EU-Mitglied"
+      },
+      "karte": {
+        "de": "Ukraine in der EU"
+      },
+      "detail": {
+        "de": "Die Ukraine tritt bei, vermutlich mit langen Übergangsfristen beim Agrargeld. Voraussetzung ist eine Waffenruhe, die hält, und das Ja aller Staaten. Signale: ein genanntes Beitrittsdatum, ein neuer Rahmen für die EU-Landwirtschaft, eine angesetzte Volksabstimmung in Frankreich."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "vertrag",
+        "ukrainekrieg"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_bt_eis",
+      "yr": 2031,
+      "r": "ukraine",
+      "imp": 2,
+      "art": "szenario",
+      "p": 15,
+      "short": {
+        "de": "Szenario: Der EU-Beitritt der Ukraine liegt auf Eis"
+      },
+      "karte": {
+        "de": "Beitritt liegt auf Eis"
+      },
+      "detail": {
+        "de": "Ein oder mehrere Staaten blockieren offen, oder Kiew scheitert an Korruption und Rechtsstaat. Moskau könnte das als Sieg verbuchen, ohne einen Schuss abzugeben. Signale: ein Veto gegen ein Kapitel über mehr als ein Jahr, ein Skandal in Kiew."
+      },
+      "tags": [
+        "szenario",
+        "politik",
+        "vertrag",
+        "ukrainekrieg"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_nato",
+      "yr": 2031,
+      "r": "usa",
+      "imp": 3,
+      "art": "szenario",
+      "short": {
+        "de": "Offen: Bleiben die USA in der NATO?"
+      },
+      "karte": {
+        "de": "USA in der NATO?"
+      },
+      "detail": {
+        "de": "Seit 1949 beruht Europas Sicherheit auf dem Versprechen, dass die USA im Ernstfall kommen. Gefragt ist, ob sie bis Ende 2031 formell Mitglied bleiben. Ob sie im Ernstfall kämen, ist eine andere Frage."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "vertrag"
+      ],
+      "stand": "2026-12-22",
+      "src": [
+        "https://meta-defense.fr/en/2026/11/03/us-withdrawal-europe-common-defence/",
+        "https://www.congress.gov/bill/118th-congress/house-bill/2670",
+        "https://avalon.law.yale.edu/20th_century/nato.asp"
+      ],
+      "frage": {
+        "wann": {
+          "de": "bis 31. Dezember 2031"
+        },
+        "monat": "2031-12",
+        "lage": {
+          "de": "Präsident Trump sagte im Frühjahr 2026 zu Reuters, er erwäge den Austritt. Im Mai zogen die USA rund 5.000 Soldaten aus Deutschland ab, über den nächsten Schritt wollen sie Ende Dezember oder 2027 entscheiden. Europa rüstet auf und bereitet sich darauf vor, mehr allein zu tun. Ab Jänner haben im Kongress die Demokraten beide Kammern."
+        },
+        "warum": {
+          "de": "Seit Ende 2023 darf ein Präsident das Bündnis nur verlassen, wenn zwei Drittel des Senats zustimmen oder der Kongress ein Gesetz beschließt. Dafür gibt es keine Mehrheit, und die Europäer tun viel, um die USA zu halten. Das ergibt bis Ende 2028 rund 95 Prozent dafür, dass sie bleiben, bis Ende 2031 rund 93.\nWahrscheinlicher als ein Austritt ist, dass sie bleiben und weniger beitragen."
+        },
+        "etappen": [
+          {
+            "bis": "2028-12-31",
+            "p": 95,
+            "text": {
+              "de": "Die USA sind noch Mitglied, und kein europäischer Vertrag hat die NATO ersetzt."
+            }
+          }
+        ],
+        "geschichte": [
+          {
+            "knoten": "voelkerbund_1920",
+            "text": {
+              "de": "1919 und 1920 lehnte der US-Senat den Völkerbund ab, obwohl der eigene Präsident ihn erfunden hatte. Der Senat kann ein Bündnis verhindern. Seit 2023 kann er auch einen Austritt verhindern."
+            }
+          },
+          {
+            "knoten": "suez_1956",
+            "text": {
+              "de": "Washington zwang seine Verbündeten London und Paris mit Druck auf das Pfund zum Rückzug vom Suezkanal. Das Bündnis überstand auch das. Es hält Streit aus, solange der gemeinsame Gegner bleibt."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Ein Wahlsieg der Republikaner 2028 hebt das Risiko, ebenso ein Angriff auf ein Mitglied, auf den Washington nicht antwortet."
+        }
+      }
+    },
+    {
+      "id": "zf_na_bleiben",
+      "yr": 2031,
+      "r": "usa",
+      "imp": 2,
+      "art": "szenario",
+      "p": 93,
+      "short": {
+        "de": "Szenario: Die USA bleiben in der NATO"
+      },
+      "karte": {
+        "de": "USA bleiben in der NATO"
+      },
+      "detail": {
+        "de": "Die USA bleiben Mitglied, stellen aber weniger Soldaten und erwarten, dass Europa sich zuerst selbst verteidigt. Für Europa heißt das trotzdem aufrüsten. Signale: ein begrenzter Truppenabzug, europäische Kommandeure auf Posten, die bisher Amerikaner hatten."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "vertrag"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_na_austritt",
+      "yr": 2031,
+      "r": "usa",
+      "imp": 2,
+      "art": "szenario",
+      "p": 7,
+      "short": {
+        "de": "Szenario: Die USA treten aus der NATO aus"
+      },
+      "karte": {
+        "de": "USA verlassen die NATO"
+      },
+      "detail": {
+        "de": "Ein Präsident kündigt den Vertrag, mit dem Kongress oder gegen ihn. Europa stünde mit den Atomwaffen Frankreichs und Großbritanniens allein da und müsste binnen Jahren nachholen, was es Jahrzehnte ausgelagert hat. Signale: ein Streit vor dem Obersten Gericht über das Austrittsgesetz, leere Stäbe, gesperrte Aufklärungsdaten."
+      },
+      "tags": [
+        "szenario",
+        "geopolitik",
+        "vertrag"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_pandemie",
+      "yr": 2031,
+      "r": "global",
+      "imp": 3,
+      "art": "szenario",
+      "short": {
+        "de": "Offen: Kommt die nächste Pandemie?"
+      },
+      "karte": {
+        "de": "Nächste Pandemie?"
+      },
+      "detail": {
+        "de": "Gefragt ist, ob die Weltgesundheitsorganisation bis Ende 2031 eine neue weltweite Pandemie feststellt. Eine solche Seuche würde alle anderen Zahlen auf dieser Seite umwerfen, so wie Covid die Wahl von 2020."
+      },
+      "tags": [
+        "szenario",
+        "gesundheit"
+      ],
+      "stand": "2026-12-22",
+      "src": [
+        "https://archive.cdc.gov/www_cdc_gov/flu/pandemic-resources/1918-pandemic-h1n1.html",
+        "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/"
+      ],
+      "frage": {
+        "wann": {
+          "de": "bis 31. Dezember 2031"
+        },
+        "monat": "2031-12",
+        "lage": {
+          "de": "Im Osten des Kongo läuft der schwerste Ebola-Ausbruch in der Geschichte des Landes. Ebola überträgt sich nur durch engen Kontakt und gilt deshalb nicht als Kandidat für eine weltweite Welle. Gefürchtet wird vor allem ein neues Grippevirus, das von Vögeln oder Schweinen auf Menschen übergeht."
+        },
+        "warum": {
+          "de": "Hier hilft nur zählen: 1918, 1957, 1968, 2009 und 2020 gab es weltweite Pandemien, fünf in gut hundert Jahren. Auf fünf Jahre gerechnet sind das rund 20 Prozent. Mehr Flüge, dichtere Städte und mehr Tiere in Ställen sprechen für eine höhere Zahl, bessere Überwachung für eine niedrigere."
+        },
+        "geschichte": [
+          {
+            "knoten": "grippe_1918",
+            "text": {
+              "de": "Die Grippe von 1918 tötete Dutzende Millionen Menschen und war rasch vergessen. Vorsorge stirbt mit der Erinnerung; wenige Jahre nach Covid läuft es ähnlich."
+            }
+          },
+          {
+            "knoten": "sars_2003",
+            "text": {
+              "de": "SARS ließ sich 2003 mit Quarantäne stoppen, weil Kranke kaum ansteckend waren, bevor sie Fieber hatten. Bei Covid half das nicht mehr. Ob ein Ausbruch zur Pandemie wird, entscheidet das Virus oft mehr als die Politik."
+            }
+          }
+        ],
+        "aendert": {
+          "de": "Ein Grippevirus aus Tieren, das von Mensch zu Mensch springt, hebt die Zahl sofort auf mehr als die Hälfte."
+        }
+      }
+    },
+    {
+      "id": "zf_pa_nein",
+      "yr": 2031,
+      "r": "global",
+      "imp": 2,
+      "art": "szenario",
+      "p": 80,
+      "short": {
+        "de": "Szenario: Bis Ende 2031 bleibt die Welt ohne neue Pandemie"
+      },
+      "karte": {
+        "de": "Keine neue Pandemie"
+      },
+      "detail": {
+        "de": "Ausbrüche bleiben örtlich oder werden gestoppt. Das ist der Normalfall und verführt dazu, bei Labors und Vorräten zu sparen. Signale: Es gibt keine; man merkt es erst im Rückblick."
+      },
+      "tags": [
+        "szenario",
+        "gesundheit"
+      ],
+      "stand": "2026-12-22"
+    },
+    {
+      "id": "zf_pa_ja",
+      "yr": 2031,
+      "r": "global",
+      "imp": 2,
+      "art": "szenario",
+      "p": 20,
+      "short": {
+        "de": "Szenario: Eine neue Pandemie geht um die Welt"
+      },
+      "karte": {
+        "de": "Neue Pandemie"
+      },
+      "detail": {
+        "de": "Ein neues Virus verbreitet sich in wenigen Monaten weltweit. mRNA-Impfstoffe wären schneller da als 2020, dafür ist das Vertrauen in Impfungen und Behörden kleiner. Signale: Häufungen von Lungenentzündungen ohne bekannten Erreger, erkranktes Pflegepersonal, gesperrte Tiermärkte."
+      },
+      "tags": [
+        "szenario",
+        "gesundheit"
+      ],
+      "stand": "2026-12-22"
     }
   ],
   "links": [
@@ -25257,7 +27483,7 @@
       "target": "sz_erzwungenes_einfrieren",
       "type": "indirekt",
       "why": {
-        "de": "Gewicht rund 25 Prozent: Russland gehen Geld oder Soldaten aus."
+        "de": "Russland gehen Geld oder Soldaten aus."
       },
       "certainty": "offen"
     },
@@ -25266,7 +27492,7 @@
       "target": "sz_vermitteltes_einfrieren",
       "type": "indirekt",
       "why": {
-        "de": "Gewicht rund 25 Prozent: Waffenruhe an der Kontaktlinie mit europäischen Garantien."
+        "de": "Eine Waffenruhe an der Kontaktlinie mit europäischen Garantien."
       },
       "certainty": "offen"
     },
@@ -25275,7 +27501,7 @@
       "target": "sz_abnutzung",
       "type": "indirekt",
       "why": {
-        "de": "Gewicht rund 15 Prozent: Keine Seite bricht, der Krieg geht weiter."
+        "de": "Keine Seite bricht, der Krieg geht weiter."
       },
       "certainty": "offen"
     },
@@ -25284,7 +27510,7 @@
       "target": "sz_russische_bedingungen",
       "type": "indirekt",
       "why": {
-        "de": "Gewicht rund 15 Prozent: Kiew muss unter Druck Moskaus Bedingungen annehmen."
+        "de": "Kiew muss unter Druck Moskaus Bedingungen annehmen."
       },
       "certainty": "offen"
     },
@@ -25293,7 +27519,7 @@
       "target": "sz_regimebruch",
       "type": "indirekt",
       "why": {
-        "de": "Gewicht rund 10 Prozent: Ein Machtwechsel in Moskau beendet den Krieg."
+        "de": "Ein Machtwechsel in Moskau beendet den Krieg."
       },
       "certainty": "offen"
     },
@@ -25302,7 +27528,7 @@
       "target": "sz_eskalation",
       "type": "indirekt",
       "why": {
-        "de": "Gewicht rund 10 Prozent: Russland weitet den Krieg aus."
+        "de": "Russland weitet den Krieg aus."
       },
       "certainty": "offen"
     },
@@ -25339,15 +27565,6 @@
       "type": "beschleunigt",
       "why": {
         "de": "Die Sanktionen gegen die Ölkonzerne drücken auf die Einnahmen, aus denen der Krieg mitbezahlt wird."
-      },
-      "certainty": "offen"
-    },
-    {
-      "source": "iran_usa_2026",
-      "target": "sz_erzwungenes_einfrieren",
-      "type": "indirekt",
-      "why": {
-        "de": "Wirkt derzeit dagegen: Solange die Straße von Hormus blockiert ist, stützt der hohe Ölpreis den russischen Haushalt. Öffnet sie sich, fällt diese Stütze weg."
       },
       "certainty": "offen"
     },
@@ -38855,6 +41072,1015 @@
         "de": "Jede Notenbank verteidigte ihren Goldvorrat. Als nach dem Erdbeben von 1906 Gold nach Kalifornien floss, erhöhte London die Zinsen und zog es wieder ab. In New York wurde das Geld knapp."
       },
       "certainty": "belegt"
+    },
+    {
+      "source": "zf_hormus",
+      "target": "zf_hormus_frei",
+      "type": "direkt",
+      "why": {
+        "de": "USA und Iran einigen sich, oder eine Waffenruhe hält lange genug, dass Versicherer und Reeder zurückkommen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_hormus",
+      "target": "zf_hormus_zu",
+      "type": "direkt",
+      "why": {
+        "de": "Es bleibt bei Minen, Drohnen und beschlagnahmten Tankern, dazwischen kurze Pausen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_hormus",
+      "target": "zf_hormus_umbruch",
+      "type": "direkt",
+      "why": {
+        "de": "Das Regime zerbricht oder wird von den eigenen Revolutionsgarden abgelöst."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "iran_usa_2026",
+      "target": "zf_hormus",
+      "type": "direkt",
+      "why": {
+        "de": "Der Krieg hat die Meerenge gesperrt. Ob sie wieder aufgeht, hängt am selben Streit: Atomprogramm, Sanktionen, Blockade der Häfen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "iran_waffenstillstand",
+      "target": "zf_hormus",
+      "type": "direkt",
+      "why": {
+        "de": "Die Waffenruhe vom April hat gezeigt, dass eine Einigung die Meerenge öffnet. Von Dauer war das nicht, weil beide Seiten ihre Blockade als Druckmittel behielten."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "us_zwischenwahl_2026",
+      "target": "zf_hormus",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Wähler haben die Teuerung bestraft. Ohne Mehrheit im Kongress hat der Präsident für diesen Krieg weniger Geld und weniger Zeit."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "iran_aufstand_2025",
+      "target": "zf_hormus_umbruch",
+      "type": "indirekt",
+      "why": {
+        "de": "Im Winter 2025/26 gingen Menschen in allen 31 Provinzen gegen die Islamische Republik auf die Straße. Das Regime hielt sich nur mit Gewalt, und Krieg und Blockade haben die Not seither vergrößert."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_frankreich",
+      "target": "zf_fr_lepen",
+      "type": "direkt",
+      "why": {
+        "de": "In der einzigen Atommacht der EU regiert erstmals eine Partei der äußersten Rechten."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_frankreich",
+      "target": "zf_fr_lisnard",
+      "type": "direkt",
+      "why": {
+        "de": "Der konservative Bürgermeister von Cannes, der den Staat verkleinern will, holt Mélenchon ein und gewinnt die Stichwahl knapp."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_frankreich",
+      "target": "zf_fr_mitte",
+      "type": "direkt",
+      "why": {
+        "de": "Édouard Philippe oder Raphaël Glucksmann erreicht die Stichwahl und sammelt dort alle gegen Le Pen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_frankreich",
+      "target": "zf_fr_melenchon",
+      "type": "direkt",
+      "why": {
+        "de": "Die Linke hält den zweiten Platz und gewinnt die Stichwahl gegen alle Umfragen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "eu_wahl_2024",
+      "target": "zf_frankreich",
+      "type": "direkt",
+      "why": {
+        "de": "Nach der Niederlage bei der Europawahl löst Macron das Parlament auf und verliert seine Mehrheit. Seither regieren in Paris schwache Kabinette, und Le Pens Partei führt die Umfragen an."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "frankreich_2026",
+      "target": "zf_frankreich",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Unruhen machen Preise und Sicherheit zu den ersten Themen des Wahlkampfs. Das nützt Kandidaten, die nie regiert haben, und schadet allen aus Macrons Lager."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_zinsen",
+      "target": "zf_zins_bruch",
+      "type": "direkt",
+      "why": {
+        "de": "Eine Rezession oder eine Finanzkrise zwingt mindestens eine der beiden Notenbanken zu raschen Senkungen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_zinsen",
+      "target": "zf_zins_sanft",
+      "type": "direkt",
+      "why": {
+        "de": "Der Ölpreis fällt, die Teuerung geht zurück, die Notenbanken senken in kleinen Schritten."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_zinsen",
+      "target": "zf_zins_hoch",
+      "type": "direkt",
+      "why": {
+        "de": "Ende 2028 steht keiner der beiden Leitzinsen unter dem Stand vom Dezember 2026, weil Öl teuer bleibt oder Zölle und Aufrüstung die Preise treiben."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "notenbanken_2026",
+      "target": "zf_zinsen",
+      "type": "direkt",
+      "why": {
+        "de": "Drei Erhöhungen in Europa, zwei in den USA, weitere angekündigt: Eine neue Erhöhungsphase läuft, und jede solche Phase endet irgendwann."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "covid_schulden",
+      "target": "zf_zinsen",
+      "type": "indirekt",
+      "why": {
+        "de": "Staaten und Firmen gehen mit weit mehr Schulden in diese Phase als in frühere. Jede Erhöhung kostet deshalb mehr, und es braucht weniger davon, bis etwas bricht."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_hormus_frei",
+      "target": "zf_zinsen",
+      "type": "indirekt",
+      "why": {
+        "de": "Geht die Meerenge auf, fällt der Ölpreis und mit ihm der wichtigste Grund für die Erhöhungen. Die Notenbanken können senken, bevor etwas bricht."
+      },
+      "certainty": "offen",
+      "dann": {
+        "zf_zins_bruch": 45,
+        "zf_zins_sanft": 42,
+        "zf_zins_hoch": 13
+      }
+    },
+    {
+      "source": "zf_fr_lepen",
+      "target": "zf_zinsen",
+      "type": "indirekt",
+      "why": {
+        "de": "Frankreich hat nach Italien die höchsten Schulden der großen Euroländer, gemessen an der Wirtschaftsleistung. Ein Streit mit Brüssel über neue Ausgaben triebe die Zinsen auf diese Schulden und könnte die Eurokrise zurückbringen."
+      },
+      "certainty": "offen",
+      "dann": {
+        "zf_zins_bruch": 58,
+        "zf_zins_sanft": 28,
+        "zf_zins_hoch": 14
+      }
+    },
+    {
+      "source": "zf_zins_bruch",
+      "target": "ki_ende_offen",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Anschlusskredite für Rechenzentren werden 2027 und 2028 fällig. Kommt dann eine Rezession, bekommen die schwächsten Betreiber kein Geld mehr, und die Cloudkonzerne kürzen zuerst dort, wo noch nichts verdient wird."
+      },
+      "certainty": "offen",
+      "dann": {
+        "sz_ki_telekom": 58,
+        "sz_ki_kredit": 21,
+        "sz_ki_japan": 9,
+        "sz_ki_traegt": 12
+      }
+    },
+    {
+      "source": "zf_zins_sanft",
+      "target": "ki_ende_offen",
+      "type": "indirekt",
+      "why": {
+        "de": "Billigeres Geld verschafft den Betreibern Zeit, bis die Einnahmen kommen. So lief es 1998; damals war es ein Aufschub um eineinhalb Jahre."
+      },
+      "certainty": "offen",
+      "dann": {
+        "sz_ki_telekom": 35,
+        "sz_ki_kredit": 5,
+        "sz_ki_japan": 9,
+        "sz_ki_traegt": 51
+      }
+    },
+    {
+      "source": "zf_polen",
+      "target": "zf_pl_rechts",
+      "type": "direkt",
+      "why": {
+        "de": "PiS, Konfederacja und ihre Abspaltungen regieren gemeinsam oder dulden einander."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_polen",
+      "target": "zf_pl_tusk",
+      "type": "direkt",
+      "why": {
+        "de": "Bürgerkoalition, Linke und Bauernpartei behalten gemeinsam eine knappe Mehrheit, weil die Rechte zerstritten ist."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "ukraine_2022",
+      "target": "zf_polen",
+      "type": "indirekt",
+      "why": {
+        "de": "Polen nahm mehr Flüchtlinge aus der Ukraine auf als fast jedes andere Land. Aus der Hilfsbereitschaft von 2022 ist Müdigkeit geworden, von der Konfederacja und Braun leben."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "eskalation_europa_2026",
+      "target": "zf_polen",
+      "type": "indirekt",
+      "why": {
+        "de": "Russische Flugkörper auf polnischem Gebiet machen Sicherheit zum ersten Thema des Wahlkampfs. Beide Lager versprechen Härte; das hilft eher dem, der regiert."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_vermoegen",
+      "target": "zf_vm_nein",
+      "type": "direkt",
+      "why": {
+        "de": "Das Vermögen liegt weiter fest, die Zinserträge fließen nach Kiew, und die EU borgt für die Ukraine selbst."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_vermoegen",
+      "target": "zf_vm_ja",
+      "type": "direkt",
+      "why": {
+        "de": "Die EU beschließt ein Darlehen aus dem Vermögen oder zieht es ein."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "sanktionen_2022",
+      "target": "zf_vermoegen",
+      "type": "direkt",
+      "why": {
+        "de": "2022 froren die westlichen Staaten die Reserven der russischen Zentralbank ein. Seither ist offen, ob das Geld ein Pfand ist oder eine Entschädigung."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "eu_kredit_2025",
+      "target": "zf_vermoegen",
+      "type": "direkt",
+      "why": {
+        "de": "2025 lag der Plan auf dem Tisch und scheiterte an Belgien. Der Kredit, der an seine Stelle trat, läuft Ende 2027 aus; dann kommt die Frage wieder."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_fr_lepen",
+      "target": "zf_vermoegen",
+      "type": "indirekt",
+      "why": {
+        "de": "Frankreich war schon unter Macron gegen eine Enteignung. Mit Le Pen im Élysée wird aus dem Zögern wahrscheinlich ein Nein."
+      },
+      "certainty": "offen",
+      "dann": {
+        "zf_vm_ja": 20,
+        "zf_vm_nein": 80
+      }
+    },
+    {
+      "source": "zf_hormus_frei",
+      "target": "kriegsende_offen",
+      "type": "indirekt",
+      "why": {
+        "de": "Der hohe Ölpreis trägt den russischen Haushalt: Im November lagen die Einnahmen aus Öl und Gas nach Zahlen des russischen Finanzministeriums 45 Prozent über dem Vorjahr. Geht Hormus auf, fällt diese Stütze weg."
+      },
+      "certainty": "offen",
+      "dann": {
+        "sz_erzwungenes_einfrieren": 36,
+        "sz_vermitteltes_einfrieren": 23,
+        "sz_abnutzung": 10,
+        "sz_russische_bedingungen": 9,
+        "sz_regimebruch": 14,
+        "sz_eskalation": 8
+      }
+    },
+    {
+      "source": "zf_vm_ja",
+      "target": "kriegsende_offen",
+      "type": "indirekt",
+      "why": {
+        "de": "Mit dem eingefrorenen Geld wäre die Ukraine auf Jahre finanziert. Kiew ließe sich schlechte Bedingungen kaum noch abpressen, und Moskau verlöre die Hoffnung auf ein müdes Europa."
+      },
+      "certainty": "offen",
+      "dann": {
+        "sz_erzwungenes_einfrieren": 36,
+        "sz_vermitteltes_einfrieren": 22,
+        "sz_abnutzung": 14,
+        "sz_russische_bedingungen": 6,
+        "sz_regimebruch": 13,
+        "sz_eskalation": 9
+      }
+    },
+    {
+      "source": "zf_fr_lepen",
+      "target": "kriegsende_offen",
+      "type": "indirekt",
+      "why": {
+        "de": "Frankreich führt mit Großbritannien die Unterstützer der Ukraine an und soll einen großen Teil der Schutztruppe stellen. Unter einer Präsidentin, die Truppen in der Ukraine ablehnt, bröckelt diese Zusage."
+      },
+      "certainty": "offen",
+      "dann": {
+        "sz_erzwungenes_einfrieren": 29,
+        "sz_vermitteltes_einfrieren": 21,
+        "sz_abnutzung": 16,
+        "sz_russische_bedingungen": 13,
+        "sz_regimebruch": 11,
+        "sz_eskalation": 10
+      }
+    },
+    {
+      "source": "zf_taiwan_wahl",
+      "target": "zf_tw_dpp",
+      "type": "direkt",
+      "why": {
+        "de": "Die DPP stellt zum vierten Mal in Folge den Präsidenten."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_taiwan_wahl",
+      "target": "zf_tw_opposition",
+      "type": "direkt",
+      "why": {
+        "de": "Ein Kandidat von KMT oder Volkspartei gewinnt und spricht wieder mit Peking."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "taiwan_wahl_2024",
+      "target": "zf_taiwan_wahl",
+      "type": "direkt",
+      "why": {
+        "de": "Lai regiert seit 2024 ohne Mehrheit im Parlament. 2028 entscheidet sich, ob die Wähler seinen Kurs der Abgrenzung bestätigen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_us_wahl",
+      "target": "zf_us_dem",
+      "type": "direkt",
+      "why": {
+        "de": "Ossoff, Buttigieg oder jemand, den heute keiner nennt, zieht im Jänner 2029 ins Weiße Haus ein."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_us_wahl",
+      "target": "zf_us_rep",
+      "type": "direkt",
+      "why": {
+        "de": "Rubio oder Vance gewinnt, weil sich die Wirtschaft erholt, weil die Demokraten den falschen Kandidaten wählen oder weil in die Wahl eingegriffen wird."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "us_zwischenwahl_2026",
+      "target": "zf_us_wahl",
+      "type": "direkt",
+      "why": {
+        "de": "Die Zwischenwahlen gaben den Demokraten den Kongress. Er kann Minister und Vertraute des Präsidenten zwei Jahre lang öffentlich befragen, und was dabei herauskommt, belastet auch den Kandidaten der Republikaner."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "j6_kapitol_2021",
+      "target": "zf_us_wahl",
+      "type": "indirekt",
+      "why": {
+        "de": "Seit dem 6. Jänner 2021 ist nicht mehr selbstverständlich, dass der Verlierer geht. Deshalb enthält die Zahl einen Abzug für Eingriffe in die Wahl."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_zins_bruch",
+      "target": "zf_us_wahl",
+      "type": "indirekt",
+      "why": {
+        "de": "Für eine Rezession zahlt an der Urne, wer regiert: 1932, 1980, 1992 und 2008 verlor die Partei des Präsidenten. In der Mitte aller Fälle folgt sie 19 Monate nach der ersten Zinserhöhung; das wäre Anfang 2028, im Wahljahr."
+      },
+      "certainty": "offen",
+      "dann": {
+        "zf_us_dem": 86,
+        "zf_us_rep": 14
+      }
+    },
+    {
+      "source": "sz_ki_telekom",
+      "target": "zf_us_wahl",
+      "type": "indirekt",
+      "why": {
+        "de": "Platzt der KI-Boom, trifft es die Ersparnisse vieler Amerikaner und die Firmen, mit denen sich diese Regierung schmückt. Vermögen und Stellen verschwänden im Jahr vor der Wahl."
+      },
+      "certainty": "offen",
+      "dann": {
+        "zf_us_dem": 84,
+        "zf_us_rep": 16
+      }
+    },
+    {
+      "source": "zf_deutschland",
+      "target": "zf_de_vorn",
+      "type": "direkt",
+      "why": {
+        "de": "Union, SPD und Grüne regieren gegen die stärkste Partei."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_deutschland",
+      "target": "zf_de_andere",
+      "type": "direkt",
+      "why": {
+        "de": "Die Union oder eine Partei links davon überholt die AfD."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_deutschland",
+      "target": "zf_de_regiert",
+      "type": "direkt",
+      "why": {
+        "de": "Die Union geht ein Bündnis ein oder lässt sich als Minderheitsregierung von der AfD stützen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "deutschland_2025",
+      "target": "zf_deutschland",
+      "type": "direkt",
+      "why": {
+        "de": "Merz hat für den Aufschwung die Schuldenbremse gelockert, doch der ist ausgeblieben. Seit der Wahl von 2025 hat die Union in den Umfragen rund acht Punkte verloren und die AfD ebenso viele gewonnen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "afd_sachsen_anhalt_2026",
+      "target": "zf_deutschland",
+      "type": "direkt",
+      "why": {
+        "de": "In Magdeburg wählten im Dezember 2026 zum ersten Mal Abgeordnete anderer Parteien einen AfD-Politiker zum Regierungschef. Damit ist der Ausschluss einmal gebrochen, und die AfD kann zeigen, wie sie regiert."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "sz_ki_kredit",
+      "target": "zf_deutschland",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach Finanzkrisen gewannen rechtsextreme Parteien seit 1870 im Schnitt rund 30 Prozent dazu, nach gewöhnlichen Rezessionen nicht. Eine Kreditkrise träfe außerdem Deutschlands Exportindustrie."
+      },
+      "certainty": "offen",
+      "dann": {
+        "zf_de_regiert": 22,
+        "zf_de_vorn": 46,
+        "zf_de_andere": 32
+      },
+      "src": [
+        "https://doi.org/10.1016/j.euroecorev.2016.03.006"
+      ]
+    },
+    {
+      "source": "zf_uk",
+      "target": "zf_uk_labour",
+      "type": "direkt",
+      "why": {
+        "de": "Labour gewinnt, allein oder mit den Liberaldemokraten."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_uk",
+      "target": "zf_uk_rechts",
+      "type": "direkt",
+      "why": {
+        "de": "Eine der beiden Parteien zieht davon, oder sie sprechen sich ab."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "labour_2024",
+      "target": "zf_uk",
+      "type": "direkt",
+      "why": {
+        "de": "Labour gewann 2024 mit nur 34 Prozent der Stimmen und verlor den Rückhalt binnen Monaten. Mit dem Wechsel von Starmer zu Burnham liegt die Partei wieder vorn; die Wahl entscheidet, ob das ein Neuanfang war oder ein Aufschub."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "brexit_2016",
+      "target": "zf_uk",
+      "type": "direkt",
+      "why": {
+        "de": "Der Brexit hat die Parteien neu sortiert. Reform UK ist aus der Brexit-Partei hervorgegangen und nimmt seither vor allem den Konservativen die Wähler weg."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_oesterreich",
+      "target": "zf_at_kanzler",
+      "type": "direkt",
+      "why": {
+        "de": "Kickl oder sein Nachfolger regiert, am ehesten mit der ÖVP als kleinem Partner."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_oesterreich",
+      "target": "zf_at_vorn",
+      "type": "direkt",
+      "why": {
+        "de": "Die anderen tun sich noch einmal zusammen, diesmal vielleicht zu viert."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_oesterreich",
+      "target": "zf_at_andere",
+      "type": "direkt",
+      "why": {
+        "de": "ÖVP oder SPÖ überholt die FPÖ."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "fpoe_2024",
+      "target": "zf_oesterreich",
+      "type": "direkt",
+      "why": {
+        "de": "2024 wurde die FPÖ zum ersten Mal stärkste Partei im Nationalrat. Eine Stimme für sie ist seither mehr als Protest, sie kann einen Kanzler bringen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "dreierkoalition_2025",
+      "target": "zf_oesterreich",
+      "type": "direkt",
+      "why": {
+        "de": "Drei Parteien, die wenig verbindet außer der FPÖ als Gegner, müssen sparen und streiten öffentlich. Davon lebt die Opposition."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "sz_ki_kredit",
+      "target": "zf_oesterreich",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach einer Finanzkrise suchen Wähler Schuldige. Seit 1870 gewannen rechtsextreme Parteien danach im Schnitt rund 30 Prozent dazu, nach gewöhnlichen Rezessionen nicht."
+      },
+      "certainty": "offen",
+      "dann": {
+        "zf_at_kanzler": 62,
+        "zf_at_vorn": 25,
+        "zf_at_andere": 13
+      },
+      "src": [
+        "https://doi.org/10.1016/j.euroecorev.2016.03.006"
+      ]
+    },
+    {
+      "source": "zf_russland",
+      "target": "zf_ru_putin",
+      "type": "direkt",
+      "why": {
+        "de": "Putin lässt sich 2030 für weitere sechs Jahre bestätigen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_russland",
+      "target": "zf_ru_nachfolger",
+      "type": "direkt",
+      "why": {
+        "de": "Putin stirbt, wird krank oder übergibt."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_russland",
+      "target": "zf_ru_bruch",
+      "type": "direkt",
+      "why": {
+        "de": "Eine Mobilmachung, eine Niederlage oder leere Kassen spalten Armee und Geheimdienst."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "putin_verfassung_2020",
+      "target": "zf_russland",
+      "type": "direkt",
+      "why": {
+        "de": "Die Verfassungsänderung erlaubt Putin zwei weitere Amtszeiten bis 2036. Ein Nachfolger wurde seither nicht aufgebaut, und das macht jeden Übergang zum Risiko."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "sz_regimebruch",
+      "target": "zf_russland",
+      "type": "direkt",
+      "why": {
+        "de": "Bricht das Regime am Krieg, ist Putin 2030 nicht mehr da. Offen ist dann nur, ob sich der Apparat noch einmal selbst ablöst."
+      },
+      "certainty": "offen",
+      "dann": {
+        "zf_ru_putin": 0,
+        "zf_ru_nachfolger": 15,
+        "zf_ru_bruch": 85
+      }
+    },
+    {
+      "source": "sz_russische_bedingungen",
+      "target": "zf_russland",
+      "type": "indirekt",
+      "why": {
+        "de": "Ein Krieg, der sich als Sieg verkaufen lässt, festigt Putins Herrschaft, wie es 2014 die Krim tat."
+      },
+      "certainty": "offen",
+      "dann": {
+        "zf_ru_putin": 85,
+        "zf_ru_nachfolger": 13,
+        "zf_ru_bruch": 2
+      }
+    },
+    {
+      "source": "zf_uk_eu",
+      "target": "zf_ue_nein",
+      "type": "direkt",
+      "why": {
+        "de": "Es bleibt bei Abkommen über Lebensmittel, Energie und Jugend."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_uk_eu",
+      "target": "zf_ue_ja",
+      "type": "direkt",
+      "why": {
+        "de": "London und Brüssel verhandeln wieder über die großen Fragen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "brexit_2016",
+      "target": "zf_uk_eu",
+      "type": "direkt",
+      "why": {
+        "de": "Zehn Jahre nach dem Referendum halten die meisten Briten den Austritt in Umfragen für einen Fehler. Rückgängig machen will ihn bisher keine Regierung, solange sie die Debatte über Zuwanderung fürchtet."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_uk_labour",
+      "target": "zf_uk_eu",
+      "type": "direkt",
+      "why": {
+        "de": "Das Versprechen von 2024 gilt nur bis zur Wahl. Danach kann Labour mit einem neuen Programm und einer neuen Mehrheit verhandeln."
+      },
+      "certainty": "offen",
+      "dann": {
+        "zf_ue_ja": 50,
+        "zf_ue_nein": 50
+      }
+    },
+    {
+      "source": "zf_klima",
+      "target": "zf_kl_rekord",
+      "type": "direkt",
+      "why": {
+        "de": "Mindestens ein Jahr wird wärmer als 2024."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_klima",
+      "target": "zf_kl_keiner",
+      "type": "direkt",
+      "why": {
+        "de": "Kein Jahr bis 2030 ist wärmer als 2024."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "beschleunigung_1950",
+      "target": "zf_klima",
+      "type": "direkt",
+      "why": {
+        "de": "Mehr als vier Fünftel des Kohlendioxids aus Kohle, Öl und Gas stammen aus der Zeit nach 1950. Die Wärme der nächsten fünf Jahre ist damit weitgehend schon angelegt."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_taiwan",
+      "target": "zf_tn_druck",
+      "type": "direkt",
+      "why": {
+        "de": "Kampfflugzeuge, Küstenwache, gekappte Kabel, Zölle, Wahlbeeinflussung: China hält die Insel unter Spannung, ohne zu schießen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_taiwan",
+      "target": "zf_tn_blockade",
+      "type": "direkt",
+      "why": {
+        "de": "China lässt nur noch Schiffe durch, die es kontrolliert hat, oder sperrt die Insel ganz."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_taiwan",
+      "target": "zf_tn_invasion",
+      "type": "direkt",
+      "why": {
+        "de": "China bombardiert die Insel und versucht zu landen."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "taiwan_blockade_2022",
+      "target": "zf_taiwan",
+      "type": "direkt",
+      "why": {
+        "de": "Seit den Manövern nach Pelosis Besuch übt China regelmäßig, die Insel einzukreisen. Aus der Übung kann ohne lange Vorwarnung Ernst werden."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "takaichi_2025",
+      "target": "zf_taiwan",
+      "type": "indirekt",
+      "why": {
+        "de": "Japans Regierung sagt offen, dass sie bei einem Angriff auf Taiwan eingreifen könnte. Das macht einen Krieg für China teurer und einen Zwischenfall gefährlicher."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_tw_dpp",
+      "target": "zf_taiwan",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach einer Wiederwahl Lais sieht Peking keinen friedlichen Weg mehr, die Insel zu gewinnen. Die Versuchung steigt, sie abzuschnüren."
+      },
+      "certainty": "offen",
+      "dann": {
+        "zf_tn_druck": 77,
+        "zf_tn_blockade": 17,
+        "zf_tn_invasion": 6
+      }
+    },
+    {
+      "source": "zf_beitritt",
+      "target": "zf_bt_weiter",
+      "type": "direkt",
+      "why": {
+        "de": "Es geht Kapitel für Kapitel weiter, ohne Datum."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_beitritt",
+      "target": "zf_bt_ja",
+      "type": "direkt",
+      "why": {
+        "de": "Die Ukraine tritt bei, vermutlich mit langen Übergangsfristen beim Agrargeld."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_beitritt",
+      "target": "zf_bt_eis",
+      "type": "direkt",
+      "why": {
+        "de": "Ein oder mehrere Staaten blockieren offen, oder Kiew scheitert an Korruption und Rechtsstaat."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "eu_beitritt_2026",
+      "target": "zf_beitritt",
+      "type": "direkt",
+      "why": {
+        "de": "Seit Dezember 2026 wird über alle 33 Kapitel verhandelt. Damit hängt der Beitritt an zwei Dingen: wie schnell Kiew die Bedingungen erfüllt und ob am Ende jedes Mitglied zustimmt."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_fr_lepen",
+      "target": "zf_beitritt",
+      "type": "indirekt",
+      "why": {
+        "de": "Frankreichs Verfassung verlangt für jeden neuen Beitritt eine Volksabstimmung oder eine Dreifünftelmehrheit im Parlament. Gegen den Willen einer Präsidentin Le Pen ist beides kaum zu haben."
+      },
+      "certainty": "offen",
+      "dann": {
+        "zf_bt_ja": 13,
+        "zf_bt_weiter": 65,
+        "zf_bt_eis": 22
+      }
+    },
+    {
+      "source": "sz_erzwungenes_einfrieren",
+      "target": "zf_beitritt",
+      "type": "indirekt",
+      "why": {
+        "de": "Schweigen die Waffen, fällt das stärkste Argument gegen einen Beitritt weg: dass die EU ein Land im Krieg aufnähme."
+      },
+      "certainty": "offen",
+      "dann": {
+        "zf_bt_ja": 26,
+        "zf_bt_weiter": 62,
+        "zf_bt_eis": 12
+      }
+    },
+    {
+      "source": "sz_vermitteltes_einfrieren",
+      "target": "zf_beitritt",
+      "type": "indirekt",
+      "why": {
+        "de": "In einer vermittelten Waffenruhe wäre die Aussicht auf die EU der Preis, mit dem Kiew den Verzicht auf die NATO bezahlt bekommt."
+      },
+      "certainty": "offen",
+      "dann": {
+        "zf_bt_ja": 30,
+        "zf_bt_weiter": 60,
+        "zf_bt_eis": 10
+      }
+    },
+    {
+      "source": "zf_pl_rechts",
+      "target": "zf_beitritt",
+      "type": "indirekt",
+      "why": {
+        "de": "Polens Bauern fürchten billiges ukrainisches Getreide. Eine Regierung, die von ihren Stimmen lebt, verlangt lange Fristen oder sagt Nein."
+      },
+      "certainty": "offen",
+      "dann": {
+        "zf_bt_ja": 14,
+        "zf_bt_weiter": 67,
+        "zf_bt_eis": 19
+      }
+    },
+    {
+      "source": "zf_de_regiert",
+      "target": "zf_beitritt",
+      "type": "indirekt",
+      "why": {
+        "de": "Die AfD lehnt den Beitritt ab. Ohne den größten Beitragszahler ist er nicht zu finanzieren."
+      },
+      "certainty": "offen",
+      "dann": {
+        "zf_bt_ja": 5,
+        "zf_bt_weiter": 55,
+        "zf_bt_eis": 40
+      }
+    },
+    {
+      "source": "zf_at_kanzler",
+      "target": "zf_beitritt",
+      "type": "indirekt",
+      "why": {
+        "de": "Die FPÖ will den Beitritt verhindern und kann das als Kanzlerpartei auch: Der Vertrag braucht die Zustimmung Wiens."
+      },
+      "certainty": "offen",
+      "dann": {
+        "zf_bt_ja": 12,
+        "zf_bt_weiter": 66,
+        "zf_bt_eis": 22
+      }
+    },
+    {
+      "source": "zf_nato",
+      "target": "zf_na_bleiben",
+      "type": "direkt",
+      "why": {
+        "de": "Die USA bleiben Mitglied, stellen aber weniger Soldaten und erwarten, dass Europa sich zuerst selbst verteidigt."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_nato",
+      "target": "zf_na_austritt",
+      "type": "direkt",
+      "why": {
+        "de": "Ein Präsident kündigt den Vertrag, mit dem Kongress oder gegen ihn."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "nato_1949",
+      "target": "zf_nato",
+      "type": "direkt",
+      "why": {
+        "de": "Der Vertrag von 1949 erlaubt jedem Mitglied den Austritt mit einem Jahr Frist. Genutzt hat das bisher keines."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "trump_2024",
+      "target": "zf_nato",
+      "type": "direkt",
+      "why": {
+        "de": "Seit Trumps Rückkehr ist der Beistand verhandelbar. Im Frühjahr 2026 sagte er, er erwäge den Austritt, im Mai zog er rund 5.000 Soldaten aus Deutschland ab."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "groenland_2026",
+      "target": "zf_nato",
+      "type": "direkt",
+      "why": {
+        "de": "Wegen Grönland drohten die USA im Jänner 2026 einem Verbündeten mit Gewalt. Dänemark warnte, ein Angriff wäre das Ende der NATO; seither wird offen darüber geredet, ob sie bestehen bleibt."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_us_rep",
+      "target": "zf_nato",
+      "type": "indirekt",
+      "why": {
+        "de": "Ein weiterer Präsident aus Trumps Partei hätte vier Jahre Zeit, das Bündnis auszuhöhlen oder zu verlassen. Der Kongress müsste mitziehen oder umgangen werden."
+      },
+      "certainty": "offen",
+      "dann": {
+        "zf_na_bleiben": 85,
+        "zf_na_austritt": 15
+      }
+    },
+    {
+      "source": "zf_pandemie",
+      "target": "zf_pa_nein",
+      "type": "direkt",
+      "why": {
+        "de": "Ausbrüche bleiben örtlich oder werden gestoppt."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "zf_pandemie",
+      "target": "zf_pa_ja",
+      "type": "direkt",
+      "why": {
+        "de": "Ein neues Virus verbreitet sich in wenigen Monaten weltweit."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "beschleunigung_1950",
+      "target": "zf_pandemie",
+      "type": "indirekt",
+      "why": {
+        "de": "Mehr Menschen, mehr Tiere in Ställen, mehr Flüge: Seit 1950 findet ein neues Virus leichter zum Menschen und schneller um die Welt."
+      },
+      "certainty": "offen"
+    },
+    {
+      "source": "covid_2020",
+      "target": "zf_pandemie",
+      "type": "indirekt",
+      "why": {
+        "de": "Covid hat Überwachung und mRNA-Impfstoffe vorangebracht und zugleich das Vertrauen in Impfungen und Behörden beschädigt. Beides entscheidet, was aus dem nächsten Ausbruch wird."
+      },
+      "certainty": "offen"
     }
   ],
   "blasen": [
@@ -39334,6 +42560,144 @@
       "hinweis": {
         "de": "Rund drei Viertel der so an die Börse gebrachten Firmen notierten 2023 unter dem halben Ausgabepreis."
       }
+    }
+  ],
+  "lehren": [
+    {
+      "id": "knappes_geld",
+      "titel": {
+        "de": "Wird Geld knapp, bricht oft etwas. Offen ist nur, wann."
+      },
+      "text": {
+        "de": "Auf 35 von 70 großen Zinserhöhungsphasen in sechs Währungsräumen folgte eine Rezession, in Deutschland auf 6 von 9, in den USA auf 14 von 20. In der Mitte aller Fälle begann sie 19 Monate nach dem ersten Schritt. Von 46 Blasen seit 1637 platzten 18, weil Geld knapper wurde. Die laufende Phase begann im Juni 2026 und ist noch klein. 19 Monate später ist Anfang 2028, das Jahr der US-Wahl. So hängen Hormus, Zinsen, KI und das Weiße Haus an einer Kette."
+      },
+      "knoten": [
+        "boersenkrach_1929",
+        "volcker_zinsschock_1979",
+        "japan_blase_platzt_1990",
+        "finanzkrise_2008"
+      ],
+      "fragen": [
+        "zf_hormus",
+        "zf_zinsen",
+        "ki_ende_offen",
+        "zf_us_wahl"
+      ]
+    },
+    {
+      "id": "technik_bleibt",
+      "titel": {
+        "de": "Die Technik bleibt, das Geld der ersten Anleger nicht"
+      },
+      "text": {
+        "de": "Eisenbahn und Internet haben die Welt verändert, ihre Aktionäre verloren trotzdem 64 und 78 Prozent. Die zwölf breiten Märkte im Blasen-Vergleich dieses Netzes fielen in der Mitte um 68 Prozent. Neun haben ihr altes Hoch wieder erreicht, in der Mitte nach knapp elf Jahren. Dass KI nützlich ist, sagt also nichts darüber, ob sich die heutigen Rechenzentren rechnen."
+      },
+      "knoten": [
+        "eisenbahnmanie_1845",
+        "dotcom_blase_2000",
+        "telekom_bust_2002",
+        "glasfaser_erbe_2003"
+      ],
+      "fragen": [
+        "ki_ende_offen"
+      ]
+    },
+    {
+      "id": "wer_haelt_den_kredit",
+      "titel": {
+        "de": "Wer den Kredit hält, entscheidet auch über die Politik danach"
+      },
+      "text": {
+        "de": "Nach 2000 trafen die Verluste vor allem Aktionäre, und die Rezession blieb mild. 2008 trafen sie Banken, und daraus wurde eine Weltkrise. Politisch ist der Unterschied genauso groß: Eine Auswertung von mehr als 800 Wahlen seit 1870 zeigt, dass rechtsextreme Parteien nach Finanzkrisen im Schnitt rund 30 Prozent dazugewinnen, nach gewöhnlichen Rezessionen nicht. Für Berlin und Wien zählt deshalb vor allem, bei wem die Verluste aus dem KI-Boom landen."
+      },
+      "knoten": [
+        "creditanstalt_1931",
+        "hitler_1933",
+        "dotcom_blase_2000",
+        "finanzkrise_2008"
+      ],
+      "fragen": [
+        "ki_ende_offen",
+        "zf_deutschland",
+        "zf_oesterreich"
+      ],
+      "src": [
+        "https://doi.org/10.1016/j.euroecorev.2016.03.006"
+      ]
+    },
+    {
+      "id": "kriege_schlafen_ein",
+      "titel": {
+        "de": "Lange Kriege enden selten mit einem Vertrag"
+      },
+      "text": {
+        "de": "In Korea stand die Front zwei Jahre, bevor die Waffen schwiegen; einen Frieden gibt es bis heute nicht. Iran und Irak hörten nach acht Jahren auf, weil der Iran nicht mehr konnte. Transnistrien ist seit 1992 eingefroren. Deshalb entfallen beim Krieg gegen die Ukraine 52 Prozent auf ein Einfrieren an der Front, und ein Friedensvertrag kommt in keinem der Ausgänge vor."
+      },
+      "knoten": [
+        "koreakrieg_1950",
+        "iran_irak_krieg_1980",
+        "eingefrorene_konflikte_1992"
+      ],
+      "fragen": [
+        "kriegsende_offen",
+        "zf_beitritt"
+      ]
+    },
+    {
+      "id": "vererbte_niederlage",
+      "titel": {
+        "de": "Unbeliebte Präsidenten vererben die Niederlage"
+      },
+      "text": {
+        "de": "Truman 1952, Johnson 1968, Bush 2008, Biden 2024: Viermal trat ein unbeliebter Präsident nicht mehr an, viermal verlor seine Partei. Eine Ausnahme gibt es seit 1945 nicht. Vier Fälle sind allerdings wenig. Auch deshalb stehen hier 80 Prozent und nicht 95."
+      },
+      "knoten": [
+        "nixon_1968",
+        "obama_2008",
+        "trump_2024"
+      ],
+      "fragen": [
+        "zf_us_wahl"
+      ]
+    },
+    {
+      "id": "einstimmigkeit",
+      "titel": {
+        "de": "Wo alle zustimmen müssen, zählt jede einzelne Wahl"
+      },
+      "text": {
+        "de": "Ein neues EU-Mitglied braucht das Ja aller Staaten; de Gaulle hielt Großbritannien mit seinem Nein zehn Jahre draußen. Bis 2031 wählen Frankreich, Polen, Deutschland und Österreich. Nach den Zahlen dieser Seite bekommt nur mit rund acht Prozent keines der vier Länder eine Regierung, die einen raschen Beitritt der Ukraine ablehnt. Der Beitritt hängt damit an Wahlkämpfen, in denen er kaum vorkommt."
+      },
+      "knoten": [
+        "uk_eg_1973",
+        "eu_osterweiterung",
+        "orban_abgewaehlt"
+      ],
+      "fragen": [
+        "zf_frankreich",
+        "zf_polen",
+        "zf_deutschland",
+        "zf_oesterreich",
+        "zf_beitritt"
+      ]
+    },
+    {
+      "id": "sperren_dauern",
+      "titel": {
+        "de": "Sperren dauern länger, als sie irgendwem nützen"
+      },
+      "text": {
+        "de": "Die Berliner Blockade dauerte elf Monate, der Suezkanal blieb nach 1967 acht Jahre zu. Beide schadeten auch dem, der sperrte. Das spricht dagegen, bei Hormus mehr als 50 Prozent für eine Öffnung binnen eines Jahres anzusetzen. Und es zeigt, worauf sich die Welt bei einer Blockade Taiwans einstellen müsste."
+      },
+      "knoten": [
+        "berlin_blockade_1948",
+        "kubakrise_1962",
+        "sechstagekrieg_1967"
+      ],
+      "fragen": [
+        "zf_hormus",
+        "zf_taiwan"
+      ]
     }
   ]
 }
