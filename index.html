@@ -568,15 +568,18 @@ document.body.classList.toggle('klein', matchMedia('(max-width: 759px), (max-hei
     <div class="help-starts">
       <button type="button" data-start="krise" class="g-usa">Finanzkrise 2008<small>Was sie ausgelöst hat, bis heute</small></button>
       <button type="button" data-start="kette" class="g-nahost">Von 9/11 zu Trump 2016<small>Eine Kette aus Ursachen und Folgen</small></button>
-      <button type="button" data-start="ukraine" class="g-russland">Russland gegen die Ukraine<small>Der ganze Strang ab 1917</small></button>
+      <button type="button" data-start="ukraine" class="g-russland">Russland gegen die Ukraine<small>Der ganze Strang ab <span data-ab="ukrainekrieg"></span></small></button>
       <button type="button" data-start="ende" class="g-russland">Wie endet der Krieg?<small>Sechs Szenarien, mit Gründen dafür und dagegen</small></button>
-      <button type="button" data-start="blasen" class="g-ostasien">Blasen im Vergleich<small>Von 1929 bis zur KI</small></button>
+      <button type="button" data-start="blasen" class="g-ostasien">Blasen im Vergleich<small>Von der Eisenbahn bis zur KI</small></button>
       <button type="button" data-start="ki" class="g-ostasien">Wie endet der KI-Boom?<small>Vier Szenarien nach früheren Blasen</small></button>
-      <button type="button" data-start="weltkrieg" class="g-europa">Vom Ersten Weltkrieg zur Ukraine<small>Eine Kette von 1914 bis 2022</small></button>
-      <button type="button" data-start="balfour" class="g-nahost">Von Balfour zum 7. Oktober<small>Eine Kette von 1917 bis 2023</small></button>
-      <button type="button" data-start="krach" class="g-usa">Von Börsenkrach zu Börsenkrach<small>Eine Kette von 1929 bis 2008</small></button>
-      <button type="button" data-start="republik" class="g-europa">Von der Ersten Republik zur FPÖ<small>Eine Kette von 1918 bis 2024</small></button>
-      <button type="button" data-start="glasfaser" class="g-usa">Vom Glasfaser-Wahn zur KI<small>Eine Kette von 1996 bis 2026</small></button>
+      <button type="button" data-start="weltkrieg" class="g-europa">Vom Berliner Kongress zum Zweiten Weltkrieg<small></small></button>
+      <button type="button" data-start="herzl" class="g-nahost">Von Herzl zum 7. Oktober<small></small></button>
+      <button type="button" data-start="oel" class="g-nahost">Von Persiens Öl zum Iran-Krieg<small></small></button>
+      <button type="button" data-start="kongo" class="g-afrika">Vom Wettlauf um Afrika zum Kongokrieg<small></small></button>
+      <button type="button" data-start="schoenerer" class="g-europa">Von Schönerer zur FPÖ<small></small></button>
+      <button type="button" data-start="panik" class="g-usa">Von Bankenpanik zu Bankenpanik<small></small></button>
+      <button type="button" data-start="klima" class="g-global">Von der Dampfmaschine zum Klimavertrag<small></small></button>
+      <button type="button" data-start="glasfaser" class="g-usa">Vom Glasfaser-Wahn zur KI<small></small></button>
       <button type="button" data-start="raffer" class="g-europa">Zeitraffer<small>Zusehen, wie das Netz seit <span class="start-jahr"></span> wächst</small></button>
     </div>
 
@@ -663,9 +666,9 @@ const TAG_NAME = {
   revolution: 'Revolution', gesetz: 'Gesetz', klima: 'Klima', bewegung: 'Bewegung', kultur: 'Kultur', migration: 'Migration', gesundheit: 'Gesundheit',
   entdeckung: 'Entdeckung', energie: 'Energie', bubble: 'Alle Blasen', bubble_global: 'Weltweite Krisen', bubble_sectoral: 'Blasen einzelner Branchen',
   bubble_asset: 'Blasen bei Anlagen', erbe: 'Was von Blasen blieb', ukrainekrieg: 'Russland gegen die Ukraine', nahostkonflikt: 'Israel und Palästina', kalterkrieg: 'Kalter Krieg',
-  dekolonisierung: 'Ende der Kolonien', szenario: 'Szenarien (offen)'
+  kolonialismus: 'Kolonialreiche', dekolonisierung: 'Ende der Kolonien', szenario: 'Szenarien (offen)'
 };
-const STRAENGE = ['ukrainekrieg', 'nahostkonflikt', 'kalterkrieg', 'dekolonisierung', 'bubble', 'bubble_global', 'bubble_sectoral', 'bubble_asset', 'erbe', 'szenario'];   // stehen im Themen-Menü oben
+const STRAENGE = ['ukrainekrieg', 'nahostkonflikt', 'kalterkrieg', 'kolonialismus', 'dekolonisierung', 'bubble', 'bubble_global', 'bubble_sectoral', 'bubble_asset', 'erbe', 'szenario'];   // stehen im Themen-Menü oben
 const IMP_NAME = {4: 'epochal', 3: 'historisch', 2: 'wichtig', 1: 'relevant'};
 const IMP_WAHL = {4: 'Nur epochal', 3: 'Ab historisch', 2: 'Ab wichtig', alle: 'Alle Stufen'};
 const ANFANG = {imp: '3', region: 'alle', raum: 'alle', thema: 'alle'};
@@ -1279,7 +1282,7 @@ function zeichneSchiene() {
 const svg = $('#canvas'), NS = 'http://www.w3.org/2000/svg';
 const gBahnen = $('#g-bahnen'), gAchse = $('#g-achse'), gLinks = $('#g-links'), gHell = $('#g-hell'), gNodes = $('#g-nodes'), gJahre = $('#g-jahre');
 const mach = (name, attr = {}, eltern) => { const e = document.createElementNS(NS, name); for(const k in attr) e.setAttribute(k, attr[k]); if(eltern) eltern.append(e); return e; };
-const netz = {bereit: false, t: {k: 1, x: 0}, R: null, modus: null, lagen: new Map(), da: new Set(), linien: [], hell: [], achse: null, merk: null, schluessel: '', nachRang: []};
+const netz = {bereit: false, t: {k: 1, x: 0}, R: null, modus: null, lagen: new Map(), da: new Set(), linien: [], hell: [], achse: null, bahnen: new Map(), merk: null, schluessel: '', nachRang: []};
 const RAND = 146;                                 // Platz für die Namen der Bahnen am Bildschirm
 const klemm = (a, x, b) => Math.max(a, Math.min(x, b));
 
@@ -1350,10 +1353,10 @@ function rahmen() {
   return {l, t, w: Math.max(260, W - l - r), h: Math.max(150, innerHeight - unten - fuss - 24 - t), fuss, unten};
 }
 
-// ── Zeitachse: Jahre mit vielen Ereignissen bekommen mehr Breite, leere Jahre weniger ──
-function achse(liste, dehnung, x0, x1) {
+// ── Zeitachse: Jahre mit vielen Ereignissen bekommen mehr Breite, leere Jahre weniger. Epochale zählen mehrfach, damit ihre Namen auch im Gedränge Platz haben ──
+function achse(liste, dehnung, epochal, x0, x1) {
   const zahl = {}, je = {};
-  liste.forEach(n => { zahl[n.yr] = (zahl[n.yr] || 0) + 1; const k = n.yr + '|' + n.g.i; je[k] = (je[k] || 0) + 1; });
+  liste.forEach(n => { zahl[n.yr] = (zahl[n.yr] || 0) + 1; const k = n.yr + '|' + n.g.i; je[k] = (je[k] || 0) + (n.imp === 4 ? epochal : 1); });
   const jahre = Object.keys(zahl).map(Number), y0 = Math.min(...jahre), y1 = Math.max(...jahre), voll = {};
   for(const k in je) { const y = +k.split('|')[0]; voll[y] = Math.max(voll[y] || 0, je[k]); }
   const anfang = {}, gewicht = {};
@@ -1409,8 +1412,8 @@ function rechneBahnen(R) {
   const gewicht = [0, 1, 2, 5, 40], H = R.h - bahnen.length * (kopf + rahm);
   const nachRang = [...alle].sort((a, b) => (nachbarn.has(a) - nachbarn.has(b)) || (b === z.kStart) - (a === z.kStart) || b.imp - a.imp || (b.rein.length + b.raus.length) - (a.rein.length + a.raus.length));
   // Anfangs sind alle nur Punkte. Der Reihe nach, das Wichtigste zuerst, bekommt jedes seine Beschriftung, solange die Höhe reicht.
-  const probe = (fs, dehnung) => {
-    const A = achse(alle, dehnung, 12, VW - 16), hoch = [Math.round(2.36 * fs) + 3, klein ? 12.5 : 14.5, klein ? 9.5 : 10.7], je = new Map(bahnen.map(g => [g, []])), ort = new Map();
+  const probe = (fs, dehnung, epochal) => {
+    const A = achse(alle, dehnung, epochal, 12, VW - 16), hoch = [Math.round(2.36 * fs) + 3, klein ? 12.5 : 14.5, klein ? 9.5 : 10.7], je = new Map(bahnen.map(g => [g, []])), ort = new Map();
     alle.forEach(n => { const x = A.ort.get(n), r = radius(n), e = {n, x, a: x - r - 2, b: x + r + 2, art: n.imp > 2 ? 1 : 2}; ort.set(n, e); je.get(n.g).push(e); });
     const messe = g => { const reihen = []; fuelle(je.get(g), reihen); const netto = reihen.reduce((s, r) => s + hoch[r.art], 0); return {reihen, netto, h: Math.max(mindest, netto)}; };
     const mass = new Map(bahnen.map(g => [g, messe(g)]));
@@ -1426,7 +1429,7 @@ function rechneBahnen(R) {
     return {fs, A, je, mass, messe, summe, hoch, wert: punkte / voll + .008 * (fs - 11.5)};
   };
   let P = null;
-  for(const fs of klein ? [12] : [14, 13, 12, 11.5]) for(const d of [.5, 1, 1.8]) { const p = probe(fs, d); if(!P || p.wert > P.wert + .004) P = p; }
+  for(const fs of klein ? [12] : [14, 13, 12, 11.5]) for(const d of [.5, 1, 1.8]) for(const g of klein ? [1.5] : [1.5, 2]) { const p = probe(fs, d, g); if(!P || p.wert > P.wert + .004) P = p; }
   const f = Math.min(H / P.summe, 2.1), luft = (H - P.summe * f) / bahnen.length;
   let y = R.t;
   const lagen = new Map(), x = v => R.l + rand + v / dichte;
@@ -1603,7 +1606,7 @@ function ordne(dauer = 620) {
   const R = rahmen(), L = !klein && z.weg ? lageKette(z.weg, R) : !klein && z.sel ? lageFokus(z.sel, R) : lageBahnen(R);
   const alt = netz.t, schluessel = [z.imp, z.region, z.raum, z.thema, klein].join('|');
   if(netz.modus === 'bahnen' && netz.achse) netz.merk = {schluessel: netz.schluessel, k: alt.k, mitte: (((netz.links + netz.rechts) / 2 - alt.x) / alt.k - netz.links) / (netz.rechts - netz.links)};
-  Object.assign(netz, {R, modus: L.modus, lagen: L.lagen, achse: L.achse, links: L.links ?? R.l, rechts: L.rechts ?? R.l + R.w, nachRang: L.nachRang, mitte: L.mitte});
+  Object.assign(netz, {R, modus: L.modus, lagen: L.lagen, achse: L.achse, bahnen: new Map(L.bahnen.map(b => [b.g, b])), links: L.links ?? R.l, rechts: L.rechts ?? R.l + R.w, nachRang: L.nachRang, mitte: L.mitte});
   if(L.modus === 'bahnen') netz.schluessel = schluessel;
 
   // Ausschnitt der Zeit: derselbe wie vorher, nach einem Filter der ganze; am Handy die jüngsten Jahre
@@ -1763,9 +1766,9 @@ function setzeText(n, v, seite) {
     b.grund.forEach((zeile, i) => { const s = mach('tspan', {class: 'warum', x: 13, y: (y0 + titelH - b.zh / 2 + 4 + (i + .5) * b.wzh).toFixed(1)}, t); s.style.fontSize = b.wfs + 'px'; s.textContent = zeile; });
     return;
   }
-  const {zeilen, fs} = v.text, zh = fs * 1.14, quer = seite === 'r' ? 1 : seite === 'l' ? -1 : 0, x = (v.r + 5) * quer;
-  const y0 = (1 - zeilen.length) * zh / 2 + fs * .35 + (quer ? 0 : (seite === 'o' ? -1 : 1) * (v.r + 3 + zeilen.length * zh / 2));
-  t.setAttribute('text-anchor', quer > 0 ? 'start' : quer < 0 ? 'end' : 'middle');
+  const {zeilen, fs} = v.text, zh = fs * 1.14, quer = seite[0] === 'r' ? 1 : seite[0] === 'l' ? -1 : 0, x = quer ? (v.r + 5) * quer : seite[1] ? (seite[1] === 'r' ? -v.r : v.r) : 0;
+  const y0 = (1 - zeilen.length) * zh / 2 + fs * .35 + (quer ? (seite[1] === 'o' ? -zh : seite[1] === 'u' ? zh : 0) / 2 : (seite[0] === 'o' ? -1 : 1) * (v.r + 3 + zeilen.length * zh / 2));
+  t.setAttribute('text-anchor', quer > 0 || seite[1] === 'r' ? 'start' : quer < 0 || seite[1] === 'l' ? 'end' : 'middle');
   zeilen.forEach((zeile, i) => { mach('tspan', {x, y: (y0 + i * zh).toFixed(1)}, t).textContent = zeile; });
 }
 // Beschriftung der Übersicht: die wichtigsten zuerst, jede nur dort, wo in ihrer Reihe Platz ist. Mehr Dehnung, mehr Text:
@@ -1778,33 +1781,41 @@ function beschrifte() {
   const imWeg = (e, n, grob) => { const r = new Set(); for(let z = Math.floor((e.y - e.h) / 24); z <= Math.floor((e.y + e.h) / 24); z++) (reihen.get(z) || []).forEach(o => { if(o.n !== n && !(o.n && o.n.imp < grob) && e.a < o.b && e.b > o.a && Math.abs(o.y - e.y) < o.h + e.h - 1) r.add(o); }); return r; };
   netz.lagen.forEach((v, n) => { v.sx = k * v.x + x; if(v.sx > netz.links - 20 && v.sx < netz.rechts + 20) rein({a: v.sx - v.r - 2, b: v.sx + v.r + 2, y: v.y, h: v.r, n}); });
   if(klein) RAEUME.forEach(g => { if(!g.knopf.hidden) rein({a: 0, b: breite(g.name, 11.5, 400) + 14, y: g.nach.y + 8, h: 6, n: null}); });
-  const ort = (n, s) => {                         // Kasten des Namens rechts, links, über oder unter dem Punkt; null, wenn er aus dem Bild ragt
-    const v = netz.lagen.get(n), w = v.text.b + 3, h = hoch(v), e = s === 'r' ? {a: v.sx + v.r + 3, y: v.y} : s === 'l' ? {a: v.sx - v.r - 3 - w, y: v.y} : {a: v.sx - w / 2, y: v.y + (s === 'o' ? -1 : 1) * (v.r + 3 + h)};
+  // Kasten des Namens: rechts oder links vom Punkt, bei zwei Zeilen auch um eine halbe nach oben oder unten versetzt; über oder unter ihm, mittig oder bündig. null, wenn er aus dem Bild ragt.
+  // Er ragt höchstens zehn Pixel aus der Bahn seiner Region, sonst hielte man ihn für einen Namen der Nachbarbahn; nur Epochales darf notfalls weiter hinaus.
+  const ort = (n, s, frei) => {
+    const v = netz.lagen.get(n), w = v.text.b + 3, h = hoch(v), bahn = netz.bahnen.get(n.g), rand = frei ? 2 * h : 10, quer = s[0] === 'r' || s[0] === 'l', hub = s[1] === 'o' ? -1 : s[1] === 'u' ? 1 : 0;
+    if(quer && hub && v.text.zeilen.length < 2) return null;
+    const e = quer ? {a: s[0] === 'r' ? v.sx + v.r + 3 : v.sx - v.r - 3 - w, y: v.y + hub * v.text.fs * .57}
+      : {a: s[1] === 'r' ? v.sx - v.r - 1 : s[1] === 'l' ? v.sx + v.r + 1 - w : v.sx - w / 2, y: v.y + (s[0] === 'o' ? -1 : 1) * (v.r + 3 + h)};
     e.b = e.a + w; e.h = h; e.name = n;
-    return e.a >= netz.links && e.b <= netz.rechts && e.y - h >= R.t - 2 && e.y + h <= R.t + R.h + 2 ? e : null;
+    return e.a >= netz.links && e.b <= netz.rechts && e.y - h >= Math.max(R.t - 2, bahn.y - rand) && e.y + h <= Math.min(R.t + R.h + 2, bahn.y + bahn.h + rand) ? e : null;
   };
   const setze = (n, s) => { n.seite = s; setzeText(n, netz.lagen.get(n), s || 'r'); n.text.classList.toggle('ohne', !s); };
-  const SEITEN = ['r', 'l', 'o', 'u'];
-  if(Math.abs(k - 1) < .001) netz.nachRang.forEach(n => { n.seite = null; });       // ungedehnt immer gleich beschriftet, egal woher man kommt
+  const SEITEN = ['r', 'l', 'ro', 'ru', 'lo', 'lu', 'o', 'u', 'or', 'ur', 'ol', 'ul'];
+  const ruhig = Math.abs(k - 1) < .001;
+  if(ruhig) netz.nachRang.forEach(n => { n.seite = null; });       // ungedehnt immer gleich beschriftet, egal woher man kommt
   netz.nachRang.forEach(n => {
-    const v = netz.lagen.get(n);
+    const v = netz.lagen.get(n), grob = n.imp === 4 ? 4 : 0;
     let seite = null;
-    if(v.sx > netz.links - 6 && v.sx < netz.rechts + 6) {
+    if(v.sx > netz.links - 6 && v.sx < netz.rechts + 6) for(const frei of grob ? [false, true] : [false]) {
       // Epochales bekommt notfalls auch über kleinen Punkten seinen Namen, sonst fehlt im Gedränge die Orientierung
       for(const text of k > 1.9 ? [v.lang, v.kurz] : [v.kurz]) {
         if(seite) break;
         v.text = text;
-        for(const grob of n.imp === 4 ? [0, 3, 4] : [0]) for(const s of [n.seite || 'r', ...SEITEN]) { const e = !seite && ort(n, s); if(e && !imWeg(e, n, grob).size) { seite = s; rein(e); } }
+        for(const g of grob ? [0, 3, 4] : [0]) for(const s of [n.seite || 'r', ...SEITEN]) { const e = !seite && ort(n, s, frei); if(e && !imWeg(e, n, g).size) { seite = s; rein(e); } }
       }
-      // Steht nur ein anderer epochaler Name im Weg, weicht der auf eine freie Seite aus
-      if(!seite && n.imp === 4) for(const s of SEITEN) {
-        const e = ort(n, s), [o, mehr] = e ? imWeg(e, n, 4) : [];
-        if(!o || mehr || !o.name) continue;
-        raus(o); rein(e);
-        const s2 = SEITEN.find(q => { const f = ort(o.name, q); if(!f || imWeg(f, o.name, 4).size) return false; rein(f); return true; });
-        if(s2) { setze(o.name, s2); seite = s; break; }
-        raus(e); rein(o);
+      // Steht nur ein anderer Name im Weg, weicht der auf eine freie Seite aus; Epochalen auch mehrere epochale
+      if(!seite && (grob || ruhig)) for(const s of SEITEN) {
+        const e = ort(n, s, frei), weg = e ? [...imWeg(e, n, grob)] : [], neu = [];
+        if(!weg.length || weg.length > (grob ? 3 : 1) || weg.some(o => !o.name)) continue;
+        weg.forEach(raus); rein(e);
+        if(weg.every(o => SEITEN.some(q => { const f = ort(o.name, q); if(!f || imWeg(f, o.name, grob).size) return false; rein(f); neu.push([f, q]); return true; }))) {
+          neu.forEach(([f, q]) => setze(f.name, q)); seite = s; break;
+        }
+        neu.forEach(([f]) => raus(f)); raus(e); weg.forEach(rein);
       }
+      if(seite) break;
     }
     setze(n, seite);
   });
@@ -1994,14 +2005,14 @@ const blLaeuft = b => b.rueckgang != null && !b.tief, blKurs = BLASEN.filter(b =
 const blMonat = s => { const m = /^(\d{4})(?:-(\d{2}))?/.exec(String(s || '')); return m ? +m[1] * 12 + (m[2] ? +m[2] - 1 : 6) : null; };   // nur ein Jahr: Jahresmitte
 const blMonate = b => Math.max(1, blMonat(b.tief || b.stand) - blMonat(b.hoch));
 const blDauer = m => m < 24 ? mz(m, 'Monat', 'Monate') : Math.round(m / 12) + ' Jahre';
-const blVerlauf = b => blLaeuft(b) ? `läuft noch<br>Stand ${fmtDate(b.stand)}` : `${blDauer(blMonate(b))} bis zum Tief<br>${b.erholt ? `altes Hoch ${String(b.erholt).slice(0, 4)} erreicht` : 'altes Hoch nicht erreicht'}`;
+const blVerlauf = b => blLaeuft(b) ? `läuft noch<br>Stand ${fmtDate(b.stand)}` : `${blDauer(blMonate(b))} bis zum Tief<br>${b.erholt ? `altes Hoch ${String(b.erholt).slice(0, 4)} erreicht` : html(tx(b.danach)) || 'altes Hoch nicht erreicht'}`;
 let blAchse = 'jahr', blSort = 'jahr', blOffen = null, blPunkte = [], blBreite = 0, blLauf = 0, blWarOffen = false;
 if(!blKurs.length) $('#btn-blasen').hidden = true;
 else {
-  const fertig = blKurs.filter(b => b.tief), laeuft = blKurs.filter(blLaeuft).sort((a, b) => b.rueckgang - a.rueckgang), nie = fertig.filter(b => !b.erholt).length;
+  const fertig = blKurs.filter(b => b.tief), laeuft = blKurs.filter(blLaeuft).sort((a, b) => b.rueckgang - a.rueckgang), bekannt = fertig.filter(b => b.erholt || !b.danach), nie = bekannt.filter(b => !b.erholt).length;
   const spanne = art => { const w = fertig.filter(b => b.art === art).map(b => b.rueckgang); return `${Math.min(...w)}\u00a0bis\u00a0${Math.max(...w)}\u00a0%`; };
   $('#bl-lead').innerHTML = `Breite Märkte verloren nach dem Platzen <strong>${spanne('markt')}</strong>, die bekanntesten Aktien einzelner Themen <strong>${spanne('leitwert')}</strong>. ` +
-    `Von ${fertig.length} abgeschlossenen Blasen haben <strong>${nie}</strong> ihr altes Hoch nicht wieder erreicht. Noch offen: ${laeuft.map(b => `${html(tx(b.name))} (−${b.rueckgang}\u00a0%)`).join(', ')}.`;
+    `Von ${bekannt.length} abgeschlossenen Blasen haben <strong>${nie}</strong> ihr altes Hoch nicht wieder erreicht. Noch offen: ${laeuft.map(b => `${html(tx(b.name))} (−${b.rueckgang}\u00a0%)`).join(', ')}.`;
   $('#bl-legende').innerHTML = Object.keys(BL_ART).map(a => `<span><i class="a-${a}"></i>${BL_ART[a]}</span>`).join('') + '<span><i class="laeuft"></i>läuft noch</span>';
 }
 function zeigeBlasen() {
@@ -2017,7 +2028,7 @@ function zeigeBlasen() {
 }
 // Lage jedes Kreises und jeder Linie im gewählten Blickwinkel
 function blLage(M) {
-  const STUFEN = [[1926, 0], [1986, .17], [2010, .46], [2028, 1]];       // Jahr → Anteil der Breite: früher gestaucht, zuletzt gedehnt
+  const STUFEN = [[1840, 0], [1926, .07], [1986, .21], [2010, .48], [2028, 1]];       // Jahr → Anteil der Breite: früher gestaucht, zuletzt gedehnt
   const jahr = m => { const j = m / 12, i = Math.max(1, STUFEN.findIndex(e => j < e[0])), [a, p] = STUFEN[i - 1], [b, q] = STUFEN[i]; return M.l + 14 + (M.w - 14) * (p + (j - a) / (b - a) * (q - p)); };
   const dauer = m => M.l + M.w * Math.log1p(Math.max(0, m) / 6) / Math.log1p(72), y = v => M.o + v / 104 * M.h;
   blPunkte.forEach(p => {
@@ -2038,7 +2049,7 @@ function zeichneBlasen(ersterBlick) {
   const S = blLage(M);
   [0, 25, 50, 75, 100].forEach(v => { mach('line', {class: 'bl-grid', x1: M.l, x2: w - 16, y1: S.y(v), y2: S.y(v)}, s); text(M.l - 8, S.y(v) + 4, v ? '−' + v + ' %' : 'Hoch', 'bl-achse', 'end'); });
   let vorige = -99;
-  if(blAchse === 'jahr') [1930, 1950, 1970, 1990, 2000, 2010, 2015, 2020, 2025].forEach(v => { const x = S.jahr(v * 12); if(x - vorige > 36) text(vorige = x, h - 26, v); });
+  if(blAchse === 'jahr') [1850, 1900, 1930, 1950, 1970, 1990, 2000, 2010, 2015, 2020, 2025].forEach(v => { const x = S.jahr(v * 12); if(x - vorige > 36) text(vorige = x, h - 26, v); });
   else [1, 2, 5, 10, 20, 30].forEach(v => { mach('line', {class: 'bl-grid', x1: S.dauer(v * 12), x2: S.dauer(v * 12), y1: M.o, y2: M.o + M.h}, s); text(S.dauer(v * 12), h - 26, v); });
   text(M.l + M.w / 2, h - 6, blAchse === 'jahr' ? 'Jahr des Höchststands' : 'Jahre seit dem Höchststand', 'bl-achse titel');
   text(2, 13, 'Verlust gegenüber dem Höchststand', 'bl-achse titel', 'start');
@@ -2169,20 +2180,25 @@ function hilfe(auf) {
   ['#kopf', 'main', '#hinweis'].forEach(s => { $(s).inert = auf; });
   if(auf) { $('#help-box').scrollTop = 0; $('#help-title').focus({preventScroll: true}); } else $('#btn-help').focus({preventScroll: true});
 }
+const KETTEN = {                                  // Einstiege, die eine Kette öffnen: Anfang und Ende; die Jahre im Knopf kommen aus den Daten
+  kette: ['9_11', 'trump_2016'], weltkrieg: ['berliner_kongress_1878', 'zweiter_weltkrieg_1939'], herzl: ['herzl_1896', 'hamas_2023'], oel: ['darcy_1901', 'iran_usa_2026'],
+  kongo: ['kongokonferenz_1884', 'kongokriege_1996'], schoenerer: ['schoenerer_1882', 'fpoe_2024'], panik: ['panik_1907', 'finanzkrise_2008'],
+  klima: ['eisenbahn_1830', 'paris_klima'], glasfaser: ['telekom_boom_1996', 'ki_ausverkauf_2026']
+};
 const STARTS = {
   krise: () => ereignis(byId['finanzkrise_2008']),
-  kette: () => kette(byId['9_11'], byId['trump_2016']),
-  glasfaser: () => kette(byId['telekom_boom_1996'], byId['ki_ausverkauf_2026']),
-  weltkrieg: () => kette(byId['erster_weltkrieg_1914'], byId['ukraine_2022']),
-  balfour: () => kette(byId['balfour_1917'], byId['hamas_2023']),
-  krach: () => kette(byId['boersenkrach_1929'], byId['finanzkrise_2008']),
-  republik: () => kette(byId['oesterreich_republik_1918'], byId['fpoe_2024']),
   ukraine: () => filtere({...ANFANG, imp: 'alle', thema: 'ukrainekrieg'}),
   ende: () => ereignis(byId['kriegsende_offen']),
   ki: () => ereignis(byId['ki_ende_offen']),
   blasen: () => { Object.assign(z, {blasen: true, sel: null, weg: null}); zeichne(); },
   raffer: () => { if(klein) z.handy = 'netz'; netz.danach = rafferStart; uebersicht(); }
 };
+Object.entries(KETTEN).forEach(([k, [a, b]]) => {
+  const unter = $(`[data-start="${k}"] small`);
+  if(!unter.textContent) unter.textContent = `Eine Kette von ${byId[a].yr} bis ${byId[b].yr}`;
+  STARTS[k] = () => kette(byId[a], byId[b]);
+});
+$$('[data-ab]').forEach(e => e.textContent = Math.min(...knoten.filter(n => n.tags.includes(e.dataset.ab)).map(n => n.yr)));
 $('#help-overlay').addEventListener('click', e => {
   const s = e.target.closest('[data-start]');
   if(s) { hilfe(false); Object.assign(z, ANFANG); return STARTS[s.dataset.start](); }      // ein Einstieg beginnt ohne alte Filter

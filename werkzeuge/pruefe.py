@@ -104,6 +104,8 @@ def pruefen(daten):
             zeiten = [str(b[f]) for f in ("hoch", "tief", "erholt") if b.get(f)]
             if zeiten != sorted(zeiten) or (b.get("erholt") and not b.get("tief")):
                 fehler.append(f"{i}: hoch, tief und erholt müssen in dieser Reihenfolge liegen")
+            if b.get("danach") and b.get("erholt"):
+                fehler.append(f"{i}: danach nur, wenn erholt fehlt")
             if not b.get("tief") and not b.get("stand"):
                 fehler.append(f"{i}: läuft noch (kein tief), braucht dann stand")
     return fehler, hinweise
