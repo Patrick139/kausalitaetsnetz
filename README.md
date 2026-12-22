@@ -152,7 +152,7 @@ Die Zurück-Taste des Browsers führt zum vorigen Ereignis.
 - **Kette:** kürzester Kausalweg zwischen zwei Ereignissen, Schritt für Schritt mit den Pfeiltasten.
 - **Zeitraffer:** das Netz wächst Jahr für Jahr.
 - **Suche:** Taste `/`; Treffer im Titel stehen vor Treffern im Text, Akzente spielen keine Rolle.
-- **Halbkreis-Knopf:** dunkles oder helles Design.
+- **Halbkreis-Knopf** oben rechts, auch am Handy: hell oder dunkel. Hell ist die Vorgabe; die Seite merkt sich die Wahl in diesem Browser.
 
 **Am Handy** ist die Zeitleiste der Anfang. Ein Ereignis zeigt darüber seine Ursachen, darunter seine Folgen; die Bögen am Rand verbinden, was zusammengehört. Netz, Blasen und Kette liegen in der Leiste unten. Im Netz verschiebt ein Finger die Zeit, zwei Finger dehnen sie.
 
