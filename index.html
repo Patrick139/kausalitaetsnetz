@@ -1282,7 +1282,7 @@ function zeichneSchiene() {
 const svg = $('#canvas'), NS = 'http://www.w3.org/2000/svg';
 const gBahnen = $('#g-bahnen'), gAchse = $('#g-achse'), gLinks = $('#g-links'), gHell = $('#g-hell'), gNodes = $('#g-nodes'), gJahre = $('#g-jahre');
 const mach = (name, attr = {}, eltern) => { const e = document.createElementNS(NS, name); for(const k in attr) e.setAttribute(k, attr[k]); if(eltern) eltern.append(e); return e; };
-const netz = {bereit: false, t: {k: 1, x: 0}, R: null, modus: null, lagen: new Map(), da: new Set(), linien: [], hell: [], achse: null, merk: null, schluessel: '', nachRang: []};
+const netz = {bereit: false, t: {k: 1, x: 0}, R: null, modus: null, lagen: new Map(), da: new Set(), linien: [], hell: [], achse: null, bahnen: new Map(), merk: null, schluessel: '', nachRang: []};
 const RAND = 146;                                 // Platz für die Namen der Bahnen am Bildschirm
 const klemm = (a, x, b) => Math.max(a, Math.min(x, b));
 
@@ -1606,7 +1606,7 @@ function ordne(dauer = 620) {
   const R = rahmen(), L = !klein && z.weg ? lageKette(z.weg, R) : !klein && z.sel ? lageFokus(z.sel, R) : lageBahnen(R);
   const alt = netz.t, schluessel = [z.imp, z.region, z.raum, z.thema, klein].join('|');
   if(netz.modus === 'bahnen' && netz.achse) netz.merk = {schluessel: netz.schluessel, k: alt.k, mitte: (((netz.links + netz.rechts) / 2 - alt.x) / alt.k - netz.links) / (netz.rechts - netz.links)};
-  Object.assign(netz, {R, modus: L.modus, lagen: L.lagen, achse: L.achse, links: L.links ?? R.l, rechts: L.rechts ?? R.l + R.w, nachRang: L.nachRang, mitte: L.mitte});
+  Object.assign(netz, {R, modus: L.modus, lagen: L.lagen, achse: L.achse, bahnen: new Map(L.bahnen.map(b => [b.g, b])), links: L.links ?? R.l, rechts: L.rechts ?? R.l + R.w, nachRang: L.nachRang, mitte: L.mitte});
   if(L.modus === 'bahnen') netz.schluessel = schluessel;
 
   // Ausschnitt der Zeit: derselbe wie vorher, nach einem Filter der ganze; am Handy die jüngsten Jahre
@@ -1782,37 +1782,40 @@ function beschrifte() {
   netz.lagen.forEach((v, n) => { v.sx = k * v.x + x; if(v.sx > netz.links - 20 && v.sx < netz.rechts + 20) rein({a: v.sx - v.r - 2, b: v.sx + v.r + 2, y: v.y, h: v.r, n}); });
   if(klein) RAEUME.forEach(g => { if(!g.knopf.hidden) rein({a: 0, b: breite(g.name, 11.5, 400) + 14, y: g.nach.y + 8, h: 6, n: null}); });
   // Kasten des Namens: rechts oder links vom Punkt, bei zwei Zeilen auch um eine halbe nach oben oder unten versetzt; über oder unter ihm, mittig oder bündig. null, wenn er aus dem Bild ragt.
-  const ort = (n, s) => {
-    const v = netz.lagen.get(n), w = v.text.b + 3, h = hoch(v), quer = s[0] === 'r' || s[0] === 'l', hub = s[1] === 'o' ? -1 : s[1] === 'u' ? 1 : 0;
+  // Er ragt höchstens zehn Pixel aus der Bahn seiner Region, sonst hielte man ihn für einen Namen der Nachbarbahn; nur Epochales darf notfalls weiter hinaus.
+  const ort = (n, s, frei) => {
+    const v = netz.lagen.get(n), w = v.text.b + 3, h = hoch(v), bahn = netz.bahnen.get(n.g), rand = frei ? 2 * h : 10, quer = s[0] === 'r' || s[0] === 'l', hub = s[1] === 'o' ? -1 : s[1] === 'u' ? 1 : 0;
     if(quer && hub && v.text.zeilen.length < 2) return null;
     const e = quer ? {a: s[0] === 'r' ? v.sx + v.r + 3 : v.sx - v.r - 3 - w, y: v.y + hub * v.text.fs * .57}
       : {a: s[1] === 'r' ? v.sx - v.r - 1 : s[1] === 'l' ? v.sx + v.r + 1 - w : v.sx - w / 2, y: v.y + (s[0] === 'o' ? -1 : 1) * (v.r + 3 + h)};
     e.b = e.a + w; e.h = h; e.name = n;
-    return e.a >= netz.links && e.b <= netz.rechts && e.y - h >= R.t - 2 && e.y + h <= R.t + R.h + 2 ? e : null;
+    return e.a >= netz.links && e.b <= netz.rechts && e.y - h >= Math.max(R.t - 2, bahn.y - rand) && e.y + h <= Math.min(R.t + R.h + 2, bahn.y + bahn.h + rand) ? e : null;
   };
   const setze = (n, s) => { n.seite = s; setzeText(n, netz.lagen.get(n), s || 'r'); n.text.classList.toggle('ohne', !s); };
   const SEITEN = ['r', 'l', 'ro', 'ru', 'lo', 'lu', 'o', 'u', 'or', 'ur', 'ol', 'ul'];
-  if(Math.abs(k - 1) < .001) netz.nachRang.forEach(n => { n.seite = null; });       // ungedehnt immer gleich beschriftet, egal woher man kommt
+  const ruhig = Math.abs(k - 1) < .001;
+  if(ruhig) netz.nachRang.forEach(n => { n.seite = null; });       // ungedehnt immer gleich beschriftet, egal woher man kommt
   netz.nachRang.forEach(n => {
-    const v = netz.lagen.get(n);
+    const v = netz.lagen.get(n), grob = n.imp === 4 ? 4 : 0;
     let seite = null;
-    if(v.sx > netz.links - 6 && v.sx < netz.rechts + 6) {
+    if(v.sx > netz.links - 6 && v.sx < netz.rechts + 6) for(const frei of grob ? [false, true] : [false]) {
       // Epochales bekommt notfalls auch über kleinen Punkten seinen Namen, sonst fehlt im Gedränge die Orientierung
       for(const text of k > 1.9 ? [v.lang, v.kurz] : [v.kurz]) {
         if(seite) break;
         v.text = text;
-        for(const grob of n.imp === 4 ? [0, 3, 4] : [0]) for(const s of [n.seite || 'r', ...SEITEN]) { const e = !seite && ort(n, s); if(e && !imWeg(e, n, grob).size) { seite = s; rein(e); } }
+        for(const g of grob ? [0, 3, 4] : [0]) for(const s of [n.seite || 'r', ...SEITEN]) { const e = !seite && ort(n, s, frei); if(e && !imWeg(e, n, g).size) { seite = s; rein(e); } }
       }
-      // Stehen nur andere epochale Namen im Weg, weichen die auf freie Seiten aus
-      if(!seite && n.imp === 4) for(const s of SEITEN) {
-        const e = ort(n, s), weg = e ? [...imWeg(e, n, 4)] : [], neu = [];
-        if(!weg.length || weg.length > 3 || weg.some(o => !o.name)) continue;
+      // Steht nur ein anderer Name im Weg, weicht der auf eine freie Seite aus; Epochalen auch mehrere epochale
+      if(!seite && (grob || ruhig)) for(const s of SEITEN) {
+        const e = ort(n, s, frei), weg = e ? [...imWeg(e, n, grob)] : [], neu = [];
+        if(!weg.length || weg.length > (grob ? 3 : 1) || weg.some(o => !o.name)) continue;
         weg.forEach(raus); rein(e);
-        if(weg.every(o => SEITEN.some(q => { const f = ort(o.name, q); if(!f || imWeg(f, o.name, 4).size) return false; rein(f); neu.push([f, q]); return true; }))) {
+        if(weg.every(o => SEITEN.some(q => { const f = ort(o.name, q); if(!f || imWeg(f, o.name, grob).size) return false; rein(f); neu.push([f, q]); return true; }))) {
           neu.forEach(([f, q]) => setze(f.name, q)); seite = s; break;
         }
         neu.forEach(([f]) => raus(f)); raus(e); weg.forEach(rein);
       }
+      if(seite) break;
     }
     setze(n, seite);
   });
