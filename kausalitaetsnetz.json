@@ -1,6 +1,1396 @@
 {
   "nodes": [
     {
+      "id": "buchdruck_1450",
+      "yr": 1450,
+      "r": "eu",
+      "imp": 3,
+      "short": {
+        "de": "Gutenberg druckt mit beweglichen Lettern"
+      },
+      "karte": {
+        "de": "Buchdruck"
+      },
+      "detail": {
+        "de": "Um 1450 druckt der Goldschmied Johannes Gutenberg in Mainz mit beweglichen Lettern aus Metall. 1455 ist seine Bibel fertig, rund 180 Stück in derselben Zeit, in der ein Schreiber eine einzige schafft. In China und Korea kennt man bewegliche Lettern schon länger, für Tausende Schriftzeichen lohnen sie sich dort kaum. Bis 1500 liefern Druckereien in ganz Europa rund 20 Millionen Bücher. Sie werden billiger, Abschreibfehler fallen weg, und Gelehrte in verschiedenen Städten schlagen dieselbe Seite auf. Die Kirche lässt zuerst Ablassbriefe drucken, mit denen sie Vergebung verkauft. Bald lesen die Menschen auch, was Rom lieber verbrannt hätte."
+      },
+      "tags": [
+        "technologie",
+        "entdeckung",
+        "gesellschaft"
+      ],
+      "src": [
+        "http://www.gutenbergdigital.de/",
+        "https://de.wikipedia.org/wiki/Johannes_Gutenberg",
+        "https://en.wikipedia.org/wiki/Printing_press",
+        "https://en.wikipedia.org/wiki/History_of_printing_in_East_Asia"
+      ]
+    },
+    {
+      "id": "konstantinopel_1453",
+      "yr": 1453,
+      "r": "mittelost",
+      "imp": 3,
+      "short": {
+        "de": "Die Osmanen erobern Konstantinopel"
+      },
+      "karte": {
+        "de": "Fall Konstantinopels"
+      },
+      "detail": {
+        "de": "Am 29. Mai 1453 stürmen die Truppen von Sultan Mehmed II. nach 53 Tagen Belagerung Konstantinopel; riesige Kanonen haben die Mauern gebrochen. Das Oströmische Reich, mehr als tausend Jahre alt, ist zu Ende. Die Hagia Sophia wird Moschee, 1935 Museum und 2020 wieder Moschee. Von der neuen Hauptstadt aus herrschen die Osmanen bald vom Balkan bis Bagdad und Algier. Christen und Juden behalten ihre Religion und zahlen dafür eine Steuer. Moskau sieht sich später als drittes Rom und Beschützer der Orthodoxen. Dass der Fall der Stadt den Handel mit Gewürzen abgeschnitten und so die Seefahrer nach Amerika getrieben habe, ist eine Legende: Er lief über Ägypten weiter."
+      },
+      "tags": [
+        "krieg",
+        "religion",
+        "staat"
+      ],
+      "src": [
+        "https://whc.unesco.org/en/list/356/",
+        "https://de.wikipedia.org/wiki/Eroberung_von_Konstantinopel_(1453)",
+        "https://en.wikipedia.org/wiki/Hagia_Sophia",
+        "https://en.wikipedia.org/wiki/Moscow,_third_Rome"
+      ]
+    },
+    {
+      "id": "kolumbus_1492",
+      "yr": 1492,
+      "r": "mittelamerika",
+      "imp": 4,
+      "short": {
+        "de": "Kolumbus erreicht Amerika"
+      },
+      "karte": {
+        "de": "Kolumbus in Amerika"
+      },
+      "detail": {
+        "de": "Am 12. Oktober 1492 erreicht Christoph Kolumbus im Auftrag Spaniens mit drei Schiffen die Bahamas und hält sie für Inseln vor Asien. 1494 teilen Spanien und Portugal die neue Welt im Vertrag von Tordesillas unter sich auf. 1521 fällt das Reich der Azteken, 1533 die Hauptstadt der Inka. Pocken, Masern und andere Seuchen, gegen die dort niemand Abwehrkräfte hat, dazu Krieg und Zwangsarbeit kosten in gut hundert Jahren rund neun von zehn Ureinwohnern das Leben. Zugleich wandern Pflanzen und Tiere: Kartoffel, Mais und Tomate nach Europa, Weizen, Pferde und Zuckerrohr nach Amerika. Von nun an hängen die großen Kontinente an einem einzigen Austausch."
+      },
+      "tags": [
+        "entdeckung",
+        "kolonialismus",
+        "katastrophe"
+      ],
+      "src": [
+        "http://www.bbc.co.uk/history/historic_figures/columbus_christopher.shtml",
+        "https://whc.unesco.org/en/list/273/",
+        "https://en.wikipedia.org/wiki/Columbian_exchange",
+        "https://en.wikipedia.org/wiki/Population_history_of_the_Indigenous_peoples_of_the_Americas"
+      ]
+    },
+    {
+      "id": "seeweg_indien_1498",
+      "yr": 1498,
+      "r": "indien",
+      "imp": 3,
+      "short": {
+        "de": "Vasco da Gama findet den Seeweg nach Indien"
+      },
+      "karte": {
+        "de": "Seeweg nach Indien"
+      },
+      "detail": {
+        "de": "Im Mai 1498 landet Vasco da Gama nach zehn Monaten Fahrt um Afrika in Calicut an der Südwestküste Indiens. Portugal sucht Pfeffer und will die Zwischenhändler in Arabien und Venedig umgehen. Weil es wenig anzubieten hat, was dort gefragt ist, nimmt es sich den Handel mit Kanonen: 1510 erobert es Goa, 1511 Malakka, ab 1557 darf es sich in Macau niederlassen. 1543 erreichen Portugiesen Japan und bringen Gewehre, bald auch Missionare. Ihre Stützpunkte reichen von Mosambik bis Timor, am Ende des Jahrhunderts folgen ihnen Niederländer und Engländer. Goa bleibt bis 1961 portugiesisch, Macau bis 1999."
+      },
+      "tags": [
+        "entdeckung",
+        "kolonialismus",
+        "wirtschaft"
+      ],
+      "src": [
+        "http://www.bbc.co.uk/history/historic_figures/da_gama_vasco.shtml",
+        "https://de.wikipedia.org/wiki/Vasco_da_Gama",
+        "https://en.wikipedia.org/wiki/Portuguese_Empire"
+      ]
+    },
+    {
+      "id": "safawiden_1501",
+      "yr": 1501,
+      "r": "iran",
+      "imp": 2,
+      "short": {
+        "de": "Schah Ismail macht Persien schiitisch"
+      },
+      "karte": {
+        "de": "Persien wird schiitisch"
+      },
+      "detail": {
+        "de": "1501 erobert der 14-jährige Ismail mit turkmenischen Kriegern Täbris und lässt sich zum Schah ausrufen. Er macht die Schia zur Staatsreligion, obwohl die meisten Perser Sunniten sind, und setzt das mit Gewalt durch. Gelehrte holen er und seine Nachfolger aus dem Südlibanon und dem Irak. 1514 schlägt ihn der osmanische Sultan bei Tschaldiran. Die Grenze, auf die sich beide Reiche 1639 einigen, trennt noch heute ungefähr den Iran vom Irak und von der Türkei. Die schiitischen Geistlichen werden mit der Zeit zu einer eigenen Macht neben dem Schah, mit eigenen Einkünften und eigener Gefolgschaft. Der Iran ist bis heute das größte schiitische Land der Welt."
+      },
+      "tags": [
+        "religion",
+        "staat"
+      ],
+      "src": [
+        "https://www.iranicaonline.org/articles/safavids",
+        "https://www.iranicaonline.org/articles/esmail-i-safawi",
+        "http://countrystudies.us/iran/11.htm",
+        "https://en.wikipedia.org/wiki/Treaty_of_Zuhab"
+      ]
+    },
+    {
+      "id": "reformation_1517",
+      "yr": 1517,
+      "r": "eu",
+      "imp": 3,
+      "short": {
+        "de": "Reformation: Luther bricht mit Rom"
+      },
+      "karte": {
+        "de": "Reformation"
+      },
+      "detail": {
+        "de": "Am 31. Oktober 1517 veröffentlicht der Mönch Martin Luther in Wittenberg 95 Thesen gegen den Verkauf von Ablassbriefen, mit dem der Papst den Petersdom bezahlt. Daraus wird ein Bruch: Zu Gott führen für ihn nur Bibel und Glaube, Papst und Priester braucht es dafür nicht. Viele Fürsten schließen sich an und ziehen Kirchengut ein. Als sich 1525 die Bauern auf Luther berufen, lassen die Fürsten mit seinem Segen rund 70.000 von ihnen töten. Auch sein Judenhass wirkt lange nach. 1534 löst Heinrich VIII. England von Rom, in Genf lehrt Calvin. 1555 einigt sich das Reich in Augsburg darauf, dass jeder Fürst über den Glauben seiner Untertanen entscheidet."
+      },
+      "tags": [
+        "religion",
+        "politik",
+        "bewegung"
+      ],
+      "src": [
+        "http://www.bbc.co.uk/history/historic_figures/luther_martin.shtml",
+        "https://whc.unesco.org/en/list/783/",
+        "https://de.wikipedia.org/wiki/Reformation",
+        "https://de.wikipedia.org/wiki/Deutscher_Bauernkrieg"
+      ]
+    },
+    {
+      "id": "sklavenhandel_1518",
+      "yr": 1518,
+      "end_yr": 1866,
+      "r": "afrika",
+      "imp": 4,
+      "short": {
+        "de": "Sklavenhandel über den Atlantik: 12,5 Millionen Verschleppte"
+      },
+      "karte": {
+        "de": "Sklavenhandel"
+      },
+      "detail": {
+        "de": "1518 erlaubt der spanische König Karl, Menschen direkt aus Afrika in die Karibik zu verschiffen. In den folgenden dreieinhalb Jahrhunderten zwingen europäische und amerikanische Händler rund 12,5 Millionen Afrikaner auf ihre Schiffe; fast zwei Millionen sterben schon auf der Überfahrt. Gejagt und verkauft werden sie oft von afrikanischen Königreichen, die dafür Gewehre und Stoffe bekommen. Die Überlebenden arbeiten auf Plantagen für Zucker, Tabak, Kaffee und Baumwolle, die meisten in Brasilien und in der Karibik. Um das zu rechtfertigen, verbreiten Europäer die Lehre, Schwarze seien von Natur aus minderwertig. Diese Lehre überlebt die Sklaverei."
+      },
+      "tags": [
+        "kolonialismus",
+        "wirtschaft",
+        "katastrophe"
+      ],
+      "src": [
+        "https://www.slavevoyages.org/assessment/estimates",
+        "http://www.bbc.co.uk/history/british/abolition/africa_article_01.shtml",
+        "https://www.independent.co.uk/news/world/americas/transatlantic-slave-trade-voyages-ships-log-details-africa-america-atlantic-ocean-deaths-disease-a8494546.html",
+        "https://en.wikipedia.org/wiki/Atlantic_slave_trade"
+      ]
+    },
+    {
+      "id": "mogulreich_1526",
+      "yr": 1526,
+      "r": "indien",
+      "imp": 2,
+      "short": {
+        "de": "Babur gründet das Mogulreich"
+      },
+      "karte": {
+        "de": "Mogulreich"
+      },
+      "detail": {
+        "de": "Im April 1526 besiegt Babur, ein Nachfahre des Eroberers Timur aus Zentralasien, mit Kanonen bei Panipat den Sultan von Delhi. Sein Enkel Akbar herrscht über fast ganz Nordindien, schafft die Kopfsteuer für Nichtmuslime ab und holt Hindus in die Führung. Schah Dschahan lässt das Taj Mahal bauen. Aurangzeb erobert den Süden, führt die Steuer 1679 wieder ein und lässt Tempel zerstören. Um 1700 erzeugt Indien rund ein Viertel der Wirtschaftsleistung der Welt. Nach Aurangzebs Tod 1707 zerfällt das Reich in rivalisierende Fürstentümer. In Ayodhya steht seit 1528 eine Moschee, die Baburs Namen trägt."
+      },
+      "tags": [
+        "staat",
+        "religion",
+        "krieg"
+      ],
+      "src": [
+        "http://www.bbc.co.uk/religion/religions/islam/history/mughalempire_1.shtml",
+        "http://countrystudies.us/india/12.htm",
+        "https://en.wikipedia.org/wiki/Aurangzeb",
+        "https://en.wikipedia.org/wiki/Economic_history_of_India",
+        "https://en.wikipedia.org/wiki/Babri_Masjid"
+      ]
+    },
+    {
+      "id": "silber_1545",
+      "yr": 1545,
+      "r": "global",
+      "imp": 2,
+      "short": {
+        "de": "Potosí: Silber aus Amerika wird Weltgeld"
+      },
+      "karte": {
+        "de": "Silber aus Potosí"
+      },
+      "detail": {
+        "de": "1545 stoßen die Spanier im Hochland des heutigen Bolivien auf einen Berg voller Silber. Die Stadt Potosí wächst binnen weniger Jahrzehnte auf rund 160.000 Einwohner und ist größer als die meisten Städte Europas. Ab 1573 zwingt der Vizekönig jedes Jahr Tausende Männer aus den Dörfern in die Stollen; wie viele dort sterben, weiß niemand genau. In der zweiten Hälfte des Jahrhunderts kommt mehr als die Hälfte des Silbers der Welt aus diesem Berg. Es bezahlt Spaniens Kriege und lässt in Europa die Preise steigen. Ein großer Teil fließt weiter nach China, das seine Steuern in Silber einhebt. Münzen aus Potosí und Mexiko gelten bald auf allen Kontinenten."
+      },
+      "tags": [
+        "wirtschaft",
+        "kolonialismus"
+      ],
+      "src": [
+        "https://whc.unesco.org/en/list/420/",
+        "https://www.theguardian.com/cities/2016/mar/21/story-of-cities-6-potosi-bolivia-peru-inca-first-city-capitalism",
+        "https://en.wikipedia.org/wiki/Cerro_Rico",
+        "https://en.wikipedia.org/wiki/Global_silver_trade_from_the_16th_to_19th_centuries"
+      ]
+    },
+    {
+      "id": "manila_1571",
+      "yr": 1571,
+      "r": "philippinen",
+      "imp": 2,
+      "short": {
+        "de": "Manila: Silber gegen Seide über den Pazifik"
+      },
+      "karte": {
+        "de": "Galeonen nach Manila"
+      },
+      "detail": {
+        "de": "1571 macht Spanien Manila zur Hauptstadt der Kolonie, die nach seinem König Philipp II. heißt. Bis 1815 fahren nun jedes Jahr Galeonen zwischen Mexiko und Manila über den Pazifik: Silber aus Amerika gegen Seide und Porzellan aus China. Zum ersten Mal verbindet eine regelmäßige Route Amerika mit Asien. Chinesische Händler machen Manila reich und werden mehrmals Opfer von Massakern, 1603 sterben rund 20.000. Mönche taufen die meisten Filipinos. Einheimische Familien treiben für die Spanier Abgaben ein und werden zu Großgrundbesitzern, deren Nachkommen das Land zum Teil bis heute beherrschen. Die muslimischen Sultanate im Süden unterwirft Spanien nie ganz."
+      },
+      "tags": [
+        "kolonialismus",
+        "wirtschaft"
+      ],
+      "src": [
+        "http://countrystudies.us/philippines/4.htm",
+        "https://en.wikipedia.org/wiki/Manila_galleon",
+        "https://de.wikipedia.org/wiki/Manila-Galeone"
+      ]
+    },
+    {
+      "id": "voc_1602",
+      "yr": 1602,
+      "r": "indonesien",
+      "imp": 3,
+      "short": {
+        "de": "VOC: Die erste Aktiengesellschaft erobert die Gewürzinseln"
+      },
+      "karte": {
+        "de": "VOC, erste Aktienfirma"
+      },
+      "detail": {
+        "de": "Am 20. März 1602 vereinigen sich niederländische Kaufleute zur Ostindischen Kompanie, der VOC. Jeder darf Anteile zeichnen, und weil die Firma das Geld nicht zurückgibt, verkauft man sie in Amsterdam weiter: So entsteht die erste Aktienbörse. Der Staat erlaubt der VOC, Krieg zu führen, Verträge zu schließen und Festungen zu bauen. 1619 gründet sie Batavia, das heutige Jakarta. 1621 lässt Generalgouverneur Coen auf den Banda-Inseln fast alle rund 15.000 Einwohner töten, verschleppen oder verhungern, damit die Firma allein über die Muskatnuss verfügt. Fast 200 Jahre lang zahlt sie Dividenden. 1799 wird die bankrotte VOC aufgelöst, und der Staat übernimmt ihre Schulden und ihre Kolonien."
+      },
+      "tags": [
+        "konzern",
+        "wirtschaft",
+        "kolonialismus"
+      ],
+      "src": [
+        "https://www.canonvannederland.nl/en/voc",
+        "https://www.worldsfirststockexchange.com/",
+        "http://countrystudies.us/indonesia/7.htm",
+        "https://en.wikipedia.org/wiki/Dutch_conquest_of_the_Banda_Islands",
+        "https://de.wikipedia.org/wiki/Niederl%C3%A4ndische_Ostindien-Kompanie"
+      ]
+    },
+    {
+      "id": "sakoku_1639",
+      "yr": 1603,
+      "end_yr": 1639,
+      "r": "japan",
+      "imp": 2,
+      "short": {
+        "de": "Japan verschließt sich der Welt"
+      },
+      "karte": {
+        "de": "Japan schließt sich ab"
+      },
+      "detail": {
+        "de": "1603 wird Tokugawa Ieyasu nach einem Jahrhundert Bürgerkrieg Shogun und regiert das Land von Edo aus, dem heutigen Tokio. Christliche Missionare gelten als Vorhut fremder Eroberer, 1614 wird ihr Glaube verboten. 1637 erheben sich in Shimabara verarmte, meist christliche Bauern, rund 37.000 werden getötet. 1639 müssen die Portugiesen gehen. Bleiben dürfen von den Europäern nur Niederländer, ab 1641 auf einer künstlichen Insel im Hafen von Nagasaki. Wer Japan verlässt, dem droht die Todesstrafe. Mehr als 200 Jahre lang herrscht Frieden, Städte und Handel blühen. Von den Maschinen und Kanonen, die inzwischen in Europa entstehen, erfährt das Land nur aus Büchern."
+      },
+      "tags": [
+        "staat",
+        "religion",
+        "wirtschaft"
+      ],
+      "src": [
+        "https://www.ndl.go.jp/nichiran/e/s1/s1_1.html",
+        "https://whc.unesco.org/en/list/1495/",
+        "https://en.wikipedia.org/wiki/Shimabara_Rebellion",
+        "https://en.wikipedia.org/wiki/Dejima"
+      ]
+    },
+    {
+      "id": "ulster_1609",
+      "yr": 1609,
+      "end_yr": 1690,
+      "r": "uk",
+      "imp": 2,
+      "short": {
+        "de": "Ulster wird mit Protestanten besiedelt"
+      },
+      "karte": {
+        "de": "Besiedlung von Ulster"
+      },
+      "detail": {
+        "de": "1607 fliehen die letzten mächtigen irischen Grafen aus Ulster auf das Festland. König Jakob I. zieht ihr Land ein und vergibt es ab 1609 an Siedler aus Schottland und England, fast alle Protestanten. Die katholischen Iren werden auf schlechtere Böden verdrängt. 1641 erheben sie sich, Tausende Siedler sterben. Oliver Cromwell rächt das ab 1649 mit Massakern und enteignet die meisten katholischen Grundbesitzer. 1690 besiegt der protestantische König Wilhelm von Oranien am Fluss Boyne den katholischen Jakob II. Daran erinnern bis heute jedes Jahr am 12. Juli Märsche in Nordirland. Anfang des 18. Jahrhunderts gehören den Katholiken, der großen Mehrheit, nur noch rund 14 Prozent des Bodens."
+      },
+      "tags": [
+        "kolonialismus",
+        "religion",
+        "migration"
+      ],
+      "src": [
+        "http://www.bbc.co.uk/history/british/plantation/planters/index.shtml",
+        "http://www.bbc.co.uk/history/british/civil_war_revolution/cromwell_01.shtml",
+        "https://en.wikipedia.org/wiki/Plantation_of_Ulster",
+        "https://en.wikipedia.org/wiki/Protestant_Ascendancy",
+        "https://en.wikipedia.org/wiki/Battle_of_the_Boyne"
+      ]
+    },
+    {
+      "id": "dreissigjaehriger_1618",
+      "yr": 1618,
+      "end_yr": 1648,
+      "r": "eu",
+      "imp": 3,
+      "short": {
+        "de": "Dreißigjähriger Krieg und Westfälischer Friede"
+      },
+      "karte": {
+        "de": "Dreißigjähriger Krieg"
+      },
+      "detail": {
+        "de": "Am 23. Mai 1618 werfen protestantische Adelige in Prag Beamte des Kaisers aus dem Fenster. Aus dem Streit um Glauben und Macht im Reich der Habsburger wird ein Krieg, in den auch Dänemark, Schweden, Frankreich und Spanien eingreifen. Die Heere leben vom Plündern, Hunger und Pest ziehen mit; in den deutschen Ländern stirbt rund ein Drittel der Menschen. Erst nach fünf Jahren Verhandlungen wird 1648 in Münster und Osnabrück Frieden geschlossen, auf dem ersten großen Kongress der europäischen Mächte. Die Fürsten dürfen eigene Bündnisse eingehen, die Schweiz und die Niederlande sind unabhängig. Deutschland bleibt ein Flickenteppich aus rund 300 Gebieten."
+      },
+      "tags": [
+        "krieg",
+        "religion",
+        "vertrag"
+      ],
+      "src": [
+        "https://avalon.law.yale.edu/17th_century/westphal.asp",
+        "https://de.wikipedia.org/wiki/Drei%C3%9Figj%C3%A4hriger_Krieg",
+        "https://de.wikipedia.org/wiki/Westf%C3%A4lischer_Friede"
+      ]
+    },
+    {
+      "id": "mayflower_1620",
+      "yr": 1620,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "Mayflower: Puritaner siedeln in Neuengland"
+      },
+      "karte": {
+        "de": "Puritaner in Neuengland"
+      },
+      "detail": {
+        "de": "Im November 1620 erreicht die Mayflower mit 102 Menschen die Küste von Massachusetts. Viele von ihnen sind strenge Protestanten, denen Englands Staatskirche zu katholisch ist; die Hälfte überlebt den ersten Winter nicht. Ab 1630 folgen Tausende Puritaner, die eine „Stadt auf dem Hügel“ bauen wollen, ein Vorbild für die ganze Welt. In ihren Orten entscheiden Gemeindeversammlungen, Andersgläubige werden verjagt. Ein Jahr vor der Mayflower sind in Virginia die ersten versklavten Afrikaner angekommen. Seuchen haben die Ureinwohner an der Küste schon davor dezimiert, die übrigen verdrängen Kriege. Deutung: Der Glaube, auserwählt zu sein, Selbstverwaltung und Sittenstrenge sind geblieben."
+      },
+      "tags": [
+        "religion",
+        "migration",
+        "kolonialismus"
+      ],
+      "src": [
+        "https://www.plimoth.org/for-students/homework-help/mayflower-and-mayflower-compact",
+        "https://de.wikipedia.org/wiki/Pilgerv%C3%A4ter",
+        "https://en.wikipedia.org/wiki/Massachusetts_Bay_Colony",
+        "https://en.wikipedia.org/wiki/First_Africans_in_Virginia"
+      ]
+    },
+    {
+      "id": "tulpenmanie_1637",
+      "yr": 1637,
+      "r": "eu",
+      "imp": 2,
+      "short": {
+        "de": "Tulpenmanie: Verträge auf Zwiebeln in der Erde"
+      },
+      "karte": {
+        "de": "Tulpenmanie"
+      },
+      "detail": {
+        "de": "In den reichen Niederlanden werden seltene Tulpenzwiebeln zur Geldanlage. Im Winter 1636/37 handelt man in Wirtshäusern mit Verträgen auf Zwiebeln, die noch in der Erde stecken. Für einzelne werden mehr als 5.000 Gulden geboten, ein gelernter Handwerker verdient rund 300 im Jahr. Anfang Februar 1637 findet sich in Haarlem kein Käufer mehr, binnen Tagen bricht der Markt zusammen. Die meisten Käufer zahlen am Ende nur einen Bruchteil des Vereinbarten. Das Land ruiniert das nicht: Die Historikerin Anne Goldgar findet kaum jemanden, der deswegen bankrottging. Die Geschichte vom Massenwahn stammt aus Spottschriften der Zeit und einem Bestseller von 1841."
+      },
+      "tags": [
+        "wirtschaft",
+        "bubble",
+        "bubble_asset"
+      ],
+      "src": [
+        "https://theconversation.com/tulip-mania-the-classic-story-of-a-dutch-financial-bubble-is-mostly-wrong-91413",
+        "https://www.bbc.com/culture/article/20160419-tulip-mania-the-flowers-that-cost-more-than-houses",
+        "https://de.wikipedia.org/wiki/Tulpenmanie"
+      ]
+    },
+    {
+      "id": "qing_1644",
+      "yr": 1644,
+      "end_yr": 1759,
+      "r": "china",
+      "imp": 3,
+      "short": {
+        "de": "Die Mandschu erobern China, Taiwan, Tibet und Xinjiang"
+      },
+      "karte": {
+        "de": "Qing-Dynastie erobert"
+      },
+      "detail": {
+        "de": "1644 ziehen die Mandschu aus dem Nordosten in Peking ein und gründen die Qing-Dynastie. Allen Männern befehlen sie bei Todesstrafe, die Stirn zu scheren und einen Zopf zu tragen. In gut hundert Jahren verdoppeln sie das Reich: 1683 erobern sie Taiwan, 1720 besetzen sie Tibet, 1759 nehmen sie das Land ein, das sie „neue Grenze“ nennen, Xinjiang. Das Volk der Dsungaren vernichten sie dabei fast vollständig. Die Bevölkerung wächst bis 1850 auf mehr als 400 Millionen. Aus den Grenzen dieses Reichs leitet die Volksrepublik ihren Anspruch auf Tibet, Xinjiang und Taiwan ab. Für viele Chinesen war es selbst eine Fremdherrschaft."
+      },
+      "tags": [
+        "staat",
+        "krieg"
+      ],
+      "src": [
+        "https://www.bbc.com/news/world-asia-pacific-13017882",
+        "http://countrystudies.us/china/12.htm",
+        "https://en.wikipedia.org/wiki/Qing_dynasty",
+        "https://en.wikipedia.org/wiki/Dzungar_genocide",
+        "https://en.wikipedia.org/wiki/Taiwan_under_Qing_rule"
+      ]
+    },
+    {
+      "id": "perejaslaw_1654",
+      "yr": 1648,
+      "end_yr": 1654,
+      "r": "ukraine",
+      "imp": 3,
+      "short": {
+        "de": "Perejaslaw: Die Kosaken stellen sich unter den Zaren"
+      },
+      "karte": {
+        "de": "Vertrag v. Perejaslaw"
+      },
+      "detail": {
+        "de": "1648 erheben sich die Kosaken unter Bohdan Chmelnyzkyj gegen die polnischen Herren der Ukraine. Bauern schließen sich an, Zehntausende Juden werden ermordet. Weil die Kosaken allein nicht bestehen können, schwören sie im Jänner 1654 in Perejaslaw dem russischen Zaren die Treue und behalten dafür Heer, Gerichte und Selbstverwaltung. Was das bedeutet, ist seither umstritten: Moskau spricht später von Wiedervereinigung, für ukrainische Historiker war es ein Bündnis auf Zeit. 1667 teilen Polen und Russland das Land entlang des Dnipro. Schritt für Schritt nimmt Russland den Kosaken ihre Rechte, 1764 schafft Katharina II. das Amt ihres Anführers ab, des Hetmans."
+      },
+      "tags": [
+        "krieg",
+        "vertrag",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CE%5CPereiaslavTreatyof1654.htm",
+        "http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CH%5CE%5CHetmanstate.htm",
+        "http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CH%5CKhmelnytskyBohdan.htm",
+        "https://en.wikipedia.org/wiki/Truce_of_Andrusovo"
+      ]
+    },
+    {
+      "id": "kapstadt_1652",
+      "yr": 1652,
+      "r": "suedafrika",
+      "imp": 2,
+      "short": {
+        "de": "Kapstadt: Aus einer Versorgungsstation wird eine Kolonie"
+      },
+      "karte": {
+        "de": "Niederländer am Kap"
+      },
+      "detail": {
+        "de": "Am 6. April 1652 landet Jan van Riebeeck am Kap der Guten Hoffnung, um für die VOC eine Versorgungsstation einzurichten: Wasser, Gemüse und Fleisch für die Schiffe nach Asien. Bald bekommen Angestellte eigenes Land. Den Viehhirten der Khoikhoi nehmen sie Weiden und Herden, 1713 tötet eine Pockenseuche einen großen Teil von ihnen. Versklavte holt die Kompanie aus Madagaskar, Indien und Java. Aus den Siedlern werden die Buren, die bald eine eigene Sprache sprechen. 1806 nimmt Großbritannien die Kolonie ein. Als es die Sklaverei abschafft, ziehen ab 1835 Tausende Buren ins Landesinnere und gründen auf fremdem Land eigene Republiken."
+      },
+      "tags": [
+        "kolonialismus",
+        "konzern"
+      ],
+      "src": [
+        "https://www.sahistory.org.za/article/arrival-jan-van-riebeeck-cape-6-april-1652",
+        "https://www.sahistory.org.za/article/great-trek-1835-1846",
+        "https://en.wikipedia.org/wiki/Dutch_Cape_Colony"
+      ]
+    },
+    {
+      "id": "wien_1683",
+      "yr": 1683,
+      "end_yr": 1699,
+      "r": "oesterreich",
+      "imp": 3,
+      "short": {
+        "de": "Wien hält stand, Österreich wird Großmacht"
+      },
+      "karte": {
+        "de": "Belagerung Wiens 1683"
+      },
+      "detail": {
+        "de": "Mitte Juli 1683 schließt ein osmanisches Heer von mehr als 100.000 Mann Wien ein, Kaiser Leopold I. ist geflohen. Nach zwei Monaten stehen die Mauern kurz vor dem Fall. Am 12. September greift vom Kahlenberg ein Entsatzheer unter dem polnischen König Jan Sobieski an und siegt. Danach gehen die Habsburger zum Angriff über: Im Frieden von Karlowitz bekommen sie 1699 fast ganz Ungarn und Siebenbürgen, 1717 erobert Prinz Eugen Belgrad. Aus dem Land an der Grenze wird eine Großmacht auf dem Balkan. Rechte Gruppen machen 1683 bis heute zum Sinnbild eines Kampfes gegen Muslime. Damals standen auch christliche Ungarn auf der Seite des Sultans, und Frankreichs König war es recht."
+      },
+      "tags": [
+        "krieg",
+        "religion",
+        "staat"
+      ],
+      "src": [
+        "https://www.geschichtewiki.wien.gv.at/Zweite_T%C3%BCrkenbelagerung_(1683)",
+        "https://austria-forum.org/af/AEIOU/T%C3%BCrkenkriege",
+        "https://de.wikipedia.org/wiki/Zweite_Wiener_T%C3%BCrkenbelagerung",
+        "https://en.wikipedia.org/wiki/Emeric_Th%C3%B6k%C3%B6ly"
+      ]
+    },
+    {
+      "id": "newton_1687",
+      "yr": 1687,
+      "r": "uk",
+      "imp": 2,
+      "short": {
+        "de": "Newton: Ein Gesetz für Apfel und Mond"
+      },
+      "karte": {
+        "de": "Newtons Mechanik"
+      },
+      "detail": {
+        "de": "Im Juli 1687 erscheint in London Isaac Newtons Hauptwerk, die „Principia“. Mit drei Gesetzen der Bewegung und der Schwerkraft erklärt er, warum ein Apfel fällt und der Mond auf seiner Bahn bleibt: Am Himmel gelten dieselben Regeln wie auf der Erde. Gedrängt und bezahlt hat den Druck der Astronom Edmond Halley, der mit Newtons Methode die Wiederkehr eines Kometen für 1758 vorhersagt. Newton baut auf Kopernikus, Galilei und Kepler auf; um die Erfindung der Infinitesimalrechnung streitet er jahrelang mit Leibniz. Dass sich die Natur berechnen lässt, wird zum Leitbild aller Wissenschaften. An der Börse hilft es ihm nicht: 1720 verliert er in der Südseeblase viel Geld."
+      },
+      "tags": [
+        "entdeckung",
+        "technologie"
+      ],
+      "src": [
+        "http://www.bbc.co.uk/history/historic_figures/newton_isaac.shtml",
+        "https://plato.stanford.edu/entries/newton-principia/",
+        "https://en.wikipedia.org/wiki/Isaac_Newton",
+        "https://en.wikipedia.org/wiki/Halley%27s_Comet"
+      ]
+    },
+    {
+      "id": "glorious_revolution_1688",
+      "yr": 1688,
+      "end_yr": 1689,
+      "r": "uk",
+      "imp": 2,
+      "short": {
+        "de": "Glorious Revolution: Das Parlament steht über dem König"
+      },
+      "karte": {
+        "de": "Glorious Revolution"
+      },
+      "detail": {
+        "de": "König Jakob II. ist katholisch und regiert am Parlament vorbei. Führende Engländer rufen seinen protestantischen Schwiegersohn Wilhelm von Oranien aus den Niederlanden zu Hilfe. Im November 1688 landet er mit einem Heer, Jakob flieht nach Frankreich. 1689 müssen Wilhelm und Maria die „Bill of Rights“ annehmen: keine Steuern und kein stehendes Heer ohne Zustimmung des Parlaments, freie Rede der Abgeordneten, keine grausamen Strafen. Der Philosoph John Locke liefert die Begründung: Wer regiert, braucht die Zustimmung der Regierten. Gemeint sind Männer mit Besitz. In Irland und Schottland verläuft der Machtwechsel blutig. Seither kann in Großbritannien kein König gegen das Parlament regieren."
+      },
+      "tags": [
+        "politik",
+        "gesetz",
+        "revolution"
+      ],
+      "src": [
+        "http://www.bbc.co.uk/history/british/civil_war_revolution/glorious_revolution_01.shtml",
+        "https://avalon.law.yale.edu/17th_century/england.asp",
+        "https://de.wikipedia.org/wiki/Glorious_Revolution"
+      ]
+    },
+    {
+      "id": "bank_of_england_1694",
+      "yr": 1694,
+      "r": "uk",
+      "imp": 2,
+      "short": {
+        "de": "Bank of England: Der Staat lernt, sich billig Geld zu leihen"
+      },
+      "karte": {
+        "de": "Bank of England"
+      },
+      "detail": {
+        "de": "Der Krieg gegen Frankreich kostet mehr, als König Wilhelm III. einnimmt, und kaum jemand will ihm noch Geld leihen. 1694 zeichnen mehr als 1.200 Geldgeber binnen weniger Tage einen Kredit von 1,2 Millionen Pfund zu acht Prozent; dafür dürfen sie eine Bank gründen, die Noten ausgibt. Weil das Parlament Steuern für die Zinsen reserviert, bekommt England bald billiger Geld als seine Feinde. Damit bezahlt es die größte Flotte der Welt. Die Bank of England wird zur Bank der Regierung, hütet später den Wert des Pfunds und springt in Krisen für andere Banken ein. 1946 wird sie verstaatlicht. Nach ihrem Muster gründet ein Land nach dem anderen eine Notenbank."
+      },
+      "tags": [
+        "wirtschaft",
+        "staat"
+      ],
+      "src": [
+        "https://www.bankofengland.co.uk/about/history",
+        "https://www.bankofengland.co.uk/explainers/who-owns-the-bank-of-england",
+        "https://en.wikipedia.org/wiki/History_of_the_British_national_debt"
+      ]
+    },
+    {
+      "id": "poltawa_1709",
+      "yr": 1700,
+      "end_yr": 1721,
+      "r": "russland",
+      "imp": 3,
+      "short": {
+        "de": "Poltawa: Peter der Große macht Russland zur Großmacht"
+      },
+      "karte": {
+        "de": "Peter I. und Poltawa"
+      },
+      "detail": {
+        "de": "Zar Peter I. will Russland mit Gewalt zu einer europäischen Macht machen. Er lernt in den Niederlanden Schiffbau, zwingt den Adel in seinen Dienst und baut ab 1703 am Meer, auf erobertem schwedischem Boden, die Hauptstadt Sankt Petersburg; Tausende Zwangsarbeiter sterben. Im Krieg gegen Schweden wechselt der ukrainische Hetman Iwan Masepa die Seite, weil Peter die Rechte der Kosaken missachtet. Am 8. Juli 1709 wird ihr gemeinsames Heer bei Poltawa geschlagen. 1721 bekommt Russland im Frieden von Nystad das Baltikum, und Peter nennt sich Kaiser. Masepas Hauptstadt Baturyn hat er zuvor niederbrennen lassen. In Russland gilt der Hetman bis heute als Verräter, in der Ukraine steht sein Bild auf einem Geldschein."
+      },
+      "tags": [
+        "krieg",
+        "staat",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CO%5CPoltavaBattleof.htm",
+        "http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CM%5CA%5CMazepaIvan.htm",
+        "http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CB%5CA%5CBaturyn.htm",
+        "https://de.wikipedia.org/wiki/Peter_der_Gro%C3%9Fe",
+        "https://en.wikipedia.org/wiki/Treaty_of_Nystad"
+      ]
+    },
+    {
+      "id": "suedsee_1720",
+      "yr": 1719,
+      "end_yr": 1720,
+      "r": "uk",
+      "imp": 3,
+      "short": {
+        "de": "Südsee und Mississippi: Die ersten Aktienblasen"
+      },
+      "karte": {
+        "de": "Südseeblase 1720"
+      },
+      "detail": {
+        "de": "In Paris gründet der Schotte John Law eine Bank, die Papiergeld ausgibt, und eine Gesellschaft für den Handel mit den Kolonien am Mississippi. Ihre Aktie steigt 1719 von 500 auf 10.000 Livres. In London übernimmt die Südsee-Gesellschaft Staatsschulden und tauscht sie gegen Aktien; ihr Kurs steigt 1720 von 128 Pfund im Jänner auf rund 1.000 im Sommer. Minister und Abgeordnete bekommen Aktien geschenkt, damit sie zustimmen. Handel gibt es kaum. Im Dezember steht der Kurs bei 124, um 88 Prozent unter dem Hoch. Tausende sind ruiniert, auch Laws Papiergeld verfällt. Das britische Parlament erlaubt bis 1825 keine Aktiengesellschaft ohne eigene Genehmigung. In Frankreich bleibt das Misstrauen gegen Papiergeld und Notenbank noch Generationen lebendig."
+      },
+      "tags": [
+        "bubble",
+        "wirtschaft",
+        "bubble_asset"
+      ],
+      "src": [
+        "https://www.historic-uk.com/HistoryUK/HistoryofEngland/South-Sea-Bubble/",
+        "https://en.wikipedia.org/wiki/South_Sea_Company",
+        "https://en.wikipedia.org/wiki/Mississippi_Company"
+      ]
+    },
+    {
+      "id": "saud_wahhab_1744",
+      "yr": 1744,
+      "end_yr": 1818,
+      "r": "saudi",
+      "imp": 3,
+      "short": {
+        "de": "Diriyya: Das Haus Saud und die Wahhabiten verbünden sich"
+      },
+      "karte": {
+        "de": "Saud und Wahhabiten"
+      },
+      "detail": {
+        "de": "Um 1744 nimmt Muhammad ibn Saud, der Herr der Oase Diriyya, den Prediger Muhammad ibn Abd al-Wahhab auf. Dieser will den Islam von allem reinigen, was er für Aberglauben hält, etwa von der Verehrung von Gräbern und Heiligen; wer ihm nicht folgt, gilt ihm als Ungläubiger. Die beiden schließen einen Pakt: Der eine schützt die Lehre, der andere rechtfertigt die Eroberungen. 1802 überfallen ihre Krieger das schiitische Heiligtum von Kerbela und töten Tausende, ein Jahr später nehmen sie Mekka ein. Der Sultan lässt seinen Statthalter in Ägypten eingreifen, 1818 wird Diriyya zerstört. Das Bündnis der beiden Familien überlebt und trägt bis heute den saudischen Staat."
+      },
+      "tags": [
+        "religion",
+        "staat",
+        "krieg"
+      ],
+      "src": [
+        "http://countrystudies.us/saudi-arabia/7.htm",
+        "http://countrystudies.us/saudi-arabia/8.htm",
+        "https://whc.unesco.org/en/list/1329/",
+        "https://en.wikipedia.org/wiki/Wahhabi_sack_of_Karbala",
+        "https://en.wikipedia.org/wiki/Muhammad_ibn_Abd_al-Wahhab"
+      ]
+    },
+    {
+      "id": "afghanistan_1747",
+      "yr": 1747,
+      "r": "afghanistan",
+      "imp": 2,
+      "short": {
+        "de": "Ahmad Schah gründet das Reich der Afghanen"
+      },
+      "karte": {
+        "de": "Durrani-Reich"
+      },
+      "detail": {
+        "de": "Nach der Ermordung des persischen Herrschers Nadir Schah wählen Stammesführer 1747 bei Kandahar den jungen Ahmad Khan zum König. Er nennt sich Perle der Perlen, Durr-i Durran, und sein Stamm der Abdali heißt seither Durrani. Mit Beutezügen nach Indien hält er die Paschtunen zusammen: 1757 plündert er Delhi, 1761 besiegt er bei Panipat die Marathen. Sein Reich reicht vom Osten Persiens bis Kaschmir, sein Nachfolger verlegt den Hof nach Kabul und im Winter nach Peschawar. Nach Ahmad Schahs Tod 1772 streiten seine Nachkommen um den Thron, und die Sikhs nehmen ihnen Kaschmir und Peschawar ab. Fast alle Könige Afghanistans bis 1973 sind Durrani."
+      },
+      "tags": [
+        "staat",
+        "krieg"
+      ],
+      "src": [
+        "https://www.iranicaonline.org/articles/afghanistan-x-political-history",
+        "http://countrystudies.us/afghanistan/11.htm",
+        "https://www.bbc.com/news/world-south-asia-12024253"
+      ]
+    },
+    {
+      "id": "enzyklopaedie_1751",
+      "yr": 1751,
+      "end_yr": 1772,
+      "r": "eu",
+      "imp": 2,
+      "short": {
+        "de": "Aufklärung: Die Enzyklopädie von Diderot und d’Alembert"
+      },
+      "karte": {
+        "de": "Aufklärung"
+      },
+      "detail": {
+        "de": "Ab 1751 geben Denis Diderot und Jean d’Alembert in Paris die „Enzyklopädie“ heraus. Bis 1772 erscheinen 28 Bände mit mehr als 70.000 Artikeln, die das Wissen der Zeit ordnen und nebenbei Kirche und Vorrechte angreifen. Zweimal wird sie verboten, der oberste Zensor selbst hilft, die Manuskripte zu verstecken. Montesquieu hat 1748 verlangt, die Macht im Staat zu teilen, Voltaire kämpft gegen Justizirrtümer und Aberglauben, Rousseau erklärt 1762 das Volk zum Souverän. Gelesen werden sie in Salons und Kaffeehäusern. Auch Friedrich II., Katharina II. und Joseph II. berufen sich auf die Vernunft und behalten doch alle Macht. An Frauen und Versklavte denken die wenigsten."
+      },
+      "tags": [
+        "gesellschaft",
+        "kultur",
+        "bewegung"
+      ],
+      "src": [
+        "https://encyclopedie.uchicago.edu/",
+        "https://plato.stanford.edu/entries/enlightenment/",
+        "https://de.wikipedia.org/wiki/Encyclop%C3%A9die_ou_Dictionnaire_raisonn%C3%A9_des_sciences,_des_arts_et_des_m%C3%A9tiers",
+        "https://en.wikipedia.org/wiki/The_Spirit_of_Law"
+      ]
+    },
+    {
+      "id": "siebenjaehriger_krieg_1756",
+      "yr": 1756,
+      "end_yr": 1763,
+      "r": "global",
+      "imp": 2,
+      "short": {
+        "de": "Siebenjähriger Krieg: Kampf auf vier Kontinenten"
+      },
+      "karte": {
+        "de": "Siebenjähriger Krieg"
+      },
+      "detail": {
+        "de": "Zwischen 1756 und 1763 kämpfen Europas Mächte auf vier Kontinenten: Preußen und Großbritannien gegen Österreich, Frankreich, Russland und zuletzt auch Spanien. Maria Theresia will Schlesien zurück, das ihr Friedrich II. von Preußen genommen hat, und scheitert. In Nordamerika und Indien verdrängen die Briten die Franzosen; im Frieden von Paris verliert Frankreich 1763 Kanada. Rund eine Million Menschen sind tot. Preußen gehört nun zu den Großmächten. London hat das größte Kolonialreich der Welt und fast doppelt so hohe Schulden wie vor dem Krieg. Einen Teil davon sollen die Siedler in Amerika mitbezahlen."
+      },
+      "tags": [
+        "krieg",
+        "kolonialismus"
+      ],
+      "src": [
+        "https://www.nam.ac.uk/explore/seven-years-war",
+        "https://austria-forum.org/af/AEIOU/Siebenj%C3%A4hriger_Krieg",
+        "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1763)",
+        "https://en.wikipedia.org/wiki/Great_Britain_in_the_Seven_Years%27_War"
+      ]
+    },
+    {
+      "id": "plassey_1757",
+      "yr": 1757,
+      "end_yr": 1773,
+      "r": "indien",
+      "imp": 3,
+      "short": {
+        "de": "Plassey: Eine Firma erobert Bengalen"
+      },
+      "karte": {
+        "de": "Firma erobert Bengalen"
+      },
+      "detail": {
+        "de": "Am 23. Juni 1757 besiegt Robert Clive bei Plassey mit rund 3.000 Soldaten der Ostindien-Kompanie den Herrscher von Bengalen; dessen Heerführer Mir Jafar ist gekauft. Bengalen ist die reichste Provinz des Mogulreichs. 1765 überlässt der Kaiser der Firma das Recht, dort die Steuern einzuheben. Eine Aktiengesellschaft aus London regiert nun Millionen Menschen. Als 1769 und 1770 der Regen ausbleibt, treibt sie die Abgaben trotzdem ein; Schätzungen reichen bis zu zehn Millionen Toten. Ihre Angestellten kehren reich nach England zurück. 1773 sichert sie sich das Monopol auf das Opium, mit dem sie später Chinas Tee bezahlt. Von Bengalen aus erobert sie Schritt für Schritt den Rest Indiens."
+      },
+      "tags": [
+        "kolonialismus",
+        "konzern",
+        "krieg"
+      ],
+      "src": [
+        "https://www.nam.ac.uk/explore/battle-plassey",
+        "http://www.bbc.co.uk/history/british/empire_seapower/east_india_01.shtml",
+        "https://en.wikipedia.org/wiki/Great_Bengal_famine_of_1770",
+        "https://en.wikipedia.org/wiki/East_India_Company"
+      ]
+    },
+    {
+      "id": "watt_1769",
+      "yr": 1769,
+      "r": "uk",
+      "imp": 4,
+      "short": {
+        "de": "Watts Dampfmaschine: Kohle ersetzt Muskeln"
+      },
+      "karte": {
+        "de": "Watts Dampfmaschine"
+      },
+      "detail": {
+        "de": "Im Jänner 1769 bekommt James Watt das Patent auf eine Dampfmaschine, die den Dampf außerhalb des Zylinders abkühlt. Sie braucht nur einen Bruchteil der Kohle, die Thomas Newcomens Pumpe von 1712 verschlingt. Mit dem Fabrikanten Matthew Boulton baut er sie ab 1775, in den 1780ern lernt sie, Räder zu drehen: Spinnereien, Mühlen und Hämmer sind nicht mehr auf einen Fluss angewiesen. 1771 hat Richard Arkwright in Cromford eine Spinnfabrik eröffnet, in der Hunderte in Schichten arbeiten, auch Kinder. Zum ersten Mal ersetzt Energie aus der Erde in großem Stil Muskeln, Wind und Wasser. Damit beginnt das Zeitalter der Kohle, mit seinem Wohlstand und seinem Kohlendioxid."
+      },
+      "tags": [
+        "technologie",
+        "energie",
+        "entdeckung"
+      ],
+      "src": [
+        "http://www.bbc.co.uk/history/historic_figures/watt_james.shtml",
+        "http://www.bbc.co.uk/history/historic_figures/arkwright_richard.shtml",
+        "https://whc.unesco.org/en/list/1030/",
+        "https://en.wikipedia.org/wiki/James_Watt"
+      ]
+    },
+    {
+      "id": "polen_teilungen_1772",
+      "yr": 1772,
+      "end_yr": 1795,
+      "r": "eu",
+      "imp": 3,
+      "short": {
+        "de": "Polen wird aufgeteilt und verschwindet"
+      },
+      "karte": {
+        "de": "Teilungen Polens"
+      },
+      "detail": {
+        "de": "In Polen-Litauen wählt der Adel den König, und ein einziger Abgeordneter kann jeden Beschluss verhindern. Die Nachbarn nützen das: 1772 nehmen sich Russland, Preußen und Österreich die ersten Stücke. Am 3. Mai 1791 gibt sich Polen eine moderne Verfassung, die erste in Europa. Katharina II. schickt Truppen, 1793 wird wieder geteilt, nach dem Aufstand unter Tadeusz Kościuszko 1795 zum letzten Mal. Einer der größten Staaten des Kontinents ist von der Karte verschwunden. Österreich bekommt Galizien mit Lemberg. Unter dem Zaren leben nun mehr Juden als irgendwo sonst; ab 1791 dürfen sie nur in einem Streifen im Westen des Reichs wohnen."
+      },
+      "tags": [
+        "staat",
+        "krieg"
+      ],
+      "src": [
+        "http://countrystudies.us/poland/11.htm",
+        "https://yivoencyclopedia.org/article.aspx/Pale_of_Settlement",
+        "https://de.wikipedia.org/wiki/Teilungen_Polens",
+        "https://en.wikipedia.org/wiki/Constitution_of_3_May_1791"
+      ]
+    },
+    {
+      "id": "us_unabhaengigkeit_1776",
+      "yr": 1773,
+      "end_yr": 1787,
+      "r": "usa",
+      "imp": 4,
+      "short": {
+        "de": "Dreizehn Kolonien gründen die Vereinigten Staaten"
+      },
+      "karte": {
+        "de": "USA werden unabhängig"
+      },
+      "detail": {
+        "de": "London will nach dem Krieg gegen Frankreich Steuern von den 13 Kolonien, die im Parlament keine Stimme haben. Im Dezember 1773 werfen Siedler in Boston 342 Kisten Tee der Ostindien-Kompanie ins Meer, 1775 wird geschossen. Am 4. Juli 1776 erklären die Kolonien die Unabhängigkeit: Alle Menschen seien gleich geschaffen. Geschrieben hat das Thomas Jefferson, der mehr als 600 Menschen als Sklaven besitzt. Frankreich hilft mit Geld, Soldaten und Schiffen, 1783 ist der Krieg gewonnen. Die Verfassung von 1787 teilt die Macht zwischen Präsident, Kongress und Gerichten. Versklavte zählen darin als drei Fünftel eines Menschen, damit die Südstaaten mehr Sitze bekommen. Ureinwohner gelten nicht als Bürger."
+      },
+      "tags": [
+        "revolution",
+        "staat",
+        "krieg"
+      ],
+      "src": [
+        "https://avalon.law.yale.edu/18th_century/declare.asp",
+        "https://www.bostonteapartyship.com/boston-tea-party-damage",
+        "https://de.wikipedia.org/wiki/Amerikanische_Revolution",
+        "https://en.wikipedia.org/wiki/Three-fifths_Compromise",
+        "https://en.wikipedia.org/wiki/Thomas_Jefferson"
+      ]
+    },
+    {
+      "id": "smith_1776",
+      "yr": 1776,
+      "r": "uk",
+      "imp": 2,
+      "short": {
+        "de": "Adam Smith: Der Wohlstand der Nationen"
+      },
+      "karte": {
+        "de": "Adam Smith"
+      },
+      "detail": {
+        "de": "Im März 1776 erscheint in London „Der Wohlstand der Nationen“. Der Schotte Adam Smith zeigt an einer Nadelfabrik, wie viel mehr Arbeiter schaffen, wenn jeder nur einen Handgriff macht. Wer am Markt seinen eigenen Vorteil sucht, nützt damit oft auch den anderen. Zölle und Monopole schaden, jenes der Ostindien-Kompanie besonders. Ein Freund der Unternehmer ist Smith trotzdem nicht: Kaum kämen sie zusammen, verabredeten sie höhere Preise. Schulen, Straßen und Gerichte soll der Staat bezahlen, und die Reichen dürften dazu mehr beitragen, als ihrem Einkommen entspricht. Spätere Anhänger des freien Marktes zitieren die „unsichtbare Hand“ und lassen den Rest gern weg."
+      },
+      "tags": [
+        "wirtschaft",
+        "gesellschaft"
+      ],
+      "src": [
+        "http://www.bbc.co.uk/history/historic_figures/smith_adam.shtml",
+        "https://plato.stanford.edu/entries/smith-moral-political/",
+        "https://de.wikipedia.org/wiki/Der_Wohlstand_der_Nationen"
+      ]
+    },
+    {
+      "id": "krim_1783",
+      "yr": 1783,
+      "r": "russland",
+      "imp": 3,
+      "short": {
+        "de": "Katharina die Große annektiert die Krim"
+      },
+      "karte": {
+        "de": "Annexion der Krim 1783"
+      },
+      "detail": {
+        "de": "Katharina II. besiegt das Osmanische Reich. Der Frieden von 1774 macht das Khanat der Krimtataren dem Namen nach unabhängig und gibt Russland ein Mitspracherecht zum Schutz orthodoxer Christen. Im April 1783 annektiert Katharina die Krim, trotz anderer Zusagen. Im selben Jahr entsteht Sewastopol als Hafen der Schwarzmeerflotte, 1794 folgt Odessa. Das eroberte Land nördlich davon heißt nun „Neurussland“ und wird mit Siedlern aus vielen Ländern besetzt. Zehntausende Krimtataren wandern ins Osmanische Reich aus; auf der Halbinsel sind sie damals noch die große Mehrheit. 2014 nimmt Putin das Wort Neurussland wieder auf, um Anspruch auf den Süden und Osten der Ukraine zu erheben."
+      },
+      "tags": [
+        "krieg",
+        "staat",
+        "ukrainekrieg"
+      ],
+      "src": [
+        "http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CC%5CR%5CCrimea.htm",
+        "http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CN%5CE%5CNewRussiagubernia.htm",
+        "https://www.bbc.com/news/world-europe-18287223",
+        "https://en.wikipedia.org/wiki/Annexation_of_the_Crimean_Khanate_by_the_Russian_Empire",
+        "https://en.wikipedia.org/wiki/Novorossiya"
+      ]
+    },
+    {
+      "id": "franzoesische_revolution_1789",
+      "yr": 1789,
+      "end_yr": 1799,
+      "r": "eu",
+      "imp": 4,
+      "short": {
+        "de": "Französische Revolution: Aus Untertanen werden Bürger"
+      },
+      "karte": {
+        "de": "Französische Revolution"
+      },
+      "detail": {
+        "de": "Der Staat ist zahlungsunfähig, auch wegen der Hilfe für Amerika; das Brot ist teuer, Adel und Kirche zahlen kaum Steuern. Am 14. Juli 1789 stürmen die Pariser die Bastille. Im August fallen die Vorrechte des Adels, und die Nationalversammlung erklärt die Rechte des Menschen und Bürgers. Im Jänner 1793 wird der König geköpft, halb Europa führt Krieg gegen die Republik. Im Namen der Freiheit werden rund 17.000 Menschen hingerichtet, darunter Olympe de Gouges, die gleiche Rechte für Frauen verlangt hat, und 1794 auch Robespierre, der den Terror geleitet hat. Verfassung, Nation, Wehrpflicht, rechts und links: Ein großer Teil der politischen Sprache von heute stammt aus diesen Jahren."
+      },
+      "tags": [
+        "revolution",
+        "politik",
+        "staat"
+      ],
+      "src": [
+        "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+        "http://www.bbc.co.uk/history/historic_figures/robespierre_maximilien.shtml",
+        "https://de.wikipedia.org/wiki/Franz%C3%B6sische_Revolution",
+        "https://en.wikipedia.org/wiki/Reign_of_Terror",
+        "https://en.wikipedia.org/wiki/Olympe_de_Gouges"
+      ]
+    },
+    {
+      "id": "haiti_1791",
+      "yr": 1791,
+      "end_yr": 1804,
+      "r": "mittelamerika",
+      "imp": 3,
+      "short": {
+        "de": "Haiti: Versklavte erkämpfen sich einen Staat"
+      },
+      "karte": {
+        "de": "Revolution in Haiti"
+      },
+      "detail": {
+        "de": "Saint-Domingue ist Frankreichs reichste Kolonie: Rund 500.000 Versklavte erzeugen dort etwa 40 Prozent des Zuckers, den Europa verbraucht. Im August 1791 erheben sie sich. Paris schafft 1794 die Sklaverei ab, Napoleon schickt 1802 ein Heer, um sie wieder einzuführen. Der Anführer Toussaint Louverture stirbt in französischer Haft, doch Widerstand und Gelbfieber vernichten die Truppen. Am 1. Jänner 1804 ruft Jean-Jacques Dessalines die Unabhängigkeit aus, kurz darauf lässt er die meisten verbliebenen Weißen töten. Es ist der einzige Aufstand von Sklaven, aus dem ein Staat entsteht. 1825 erzwingt Frankreich mit Kriegsschiffen 150 Millionen Franc Entschädigung für die früheren Besitzer. An den Krediten dafür zahlt Haiti bis 1947."
+      },
+      "tags": [
+        "revolution",
+        "kolonialismus",
+        "staat"
+      ],
+      "src": [
+        "http://countrystudies.us/haiti/8.htm",
+        "http://countrystudies.us/haiti/10.htm",
+        "https://www.bbc.com/news/world-latin-america-19548814",
+        "https://en.wikipedia.org/wiki/Haitian_Revolution",
+        "https://en.wikipedia.org/wiki/Haiti_indemnity_controversy"
+      ]
+    },
+    {
+      "id": "whitney_1793",
+      "yr": 1793,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "Whitneys Baumwollmaschine macht die Sklaverei groß"
+      },
+      "karte": {
+        "de": "Baumwollmaschine"
+      },
+      "detail": {
+        "de": "1793 baut der junge Eli Whitney auf einer Plantage in Georgia eine Maschine, die Baumwolle von ihren klebrigen Kernen trennt. Ein Mensch reinigt damit rund 50 Pfund am Tag statt eines einzigen. Baumwolle lohnt sich nun fast überall im Süden der USA. Pflücken muss man sie weiter mit der Hand, und so vergrößert eine Erfindung, die Arbeit spart, die Sklaverei: Von 1790 bis 1860 steigt die Zahl der Versklavten von rund 700.000 auf fast vier Millionen. Händler verschleppen rund eine Million von ihnen aus den alten Staaten in den tiefen Süden und reißen dabei Familien auseinander. 1860 kommt der größte Teil der Baumwolle der Welt von dort. Whitney verdient daran wenig, die Pflanzer bauen seine Maschine einfach nach."
+      },
+      "tags": [
+        "technologie",
+        "wirtschaft",
+        "gesellschaft"
+      ],
+      "src": [
+        "https://www.pbs.org/wgbh/aia/part3/3narr6.html",
+        "https://www.pbs.org/wgbh/aia/part4/4narr1.html",
+        "https://de.wikipedia.org/wiki/Eli_Whitney",
+        "https://en.wikipedia.org/wiki/Cotton_gin",
+        "https://en.wikipedia.org/wiki/Slave_trade_in_the_United_States"
+      ]
+    },
+    {
+      "id": "jenner_1796",
+      "yr": 1796,
+      "r": "uk",
+      "imp": 2,
+      "short": {
+        "de": "Jenner: Kuhpocken schützen vor Pocken"
+      },
+      "karte": {
+        "de": "Erste Impfung"
+      },
+      "detail": {
+        "de": "Am 14. Mai 1796 ritzt der englische Landarzt Edward Jenner dem achtjährigen James Phipps Kuhpocken in den Arm und steckt ihn sechs Wochen später mit echten Pocken an. Der Bub bleibt gesund. Auf dem Land weiß man längst, dass Melkerinnen verschont bleiben. In China, Indien und im Osmanischen Reich schützt man sich schon lange mit echten Pocken, was riskant ist. Nach der Kuh, lateinisch vacca, heißt das neue Verfahren Vakzination. In Europa sterben damals rund 400.000 Menschen im Jahr an den Pocken. Ihre Ausrottung erklärt die Weltgesundheitsorganisation 1980, bisher ist das bei keiner anderen Krankheit des Menschen gelungen. Gegner der Impfung gibt es von Anfang an."
+      },
+      "tags": [
+        "gesundheit",
+        "entdeckung"
+      ],
+      "src": [
+        "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+        "http://www.bbc.co.uk/history/historic_figures/jenner_edward.shtml",
+        "https://de.wikipedia.org/wiki/Edward_Jenner",
+        "https://en.wikipedia.org/wiki/Smallpox"
+      ]
+    },
+    {
+      "id": "malthus_1798",
+      "yr": 1798,
+      "r": "uk",
+      "imp": 2,
+      "short": {
+        "de": "Malthus: Zu viele Menschen, zu wenig Brot"
+      },
+      "karte": {
+        "de": "Malthus"
+      },
+      "detail": {
+        "de": "1798 rechnet der englische Pfarrer Thomas Robert Malthus vor, dass sich die Menschen schneller vermehren als ihre Nahrung. Hunger, Seuchen und Kriege seien deshalb unvermeidlich, und Hilfe für die Armen verschlimmere das Elend nur. Damit trifft er den Nerv einer Oberschicht, die sich vor einer Revolution fürchtet und über Armensteuern klagt. 1834 macht ein neues Gesetz die Armenhäuser so abschreckend wie möglich. Die Rechnung geht nicht auf: Dünger, Maschinen und Verhütung hat Malthus nicht kommen sehen. Seither ist die Zahl der Menschen von rund einer Milliarde auf mehr als acht gestiegen, und die meisten sind besser ernährt als damals. Sein Gedanke vom Kampf um knappe Nahrung wandert in die Biologie."
+      },
+      "tags": [
+        "gesellschaft",
+        "wirtschaft"
+      ],
+      "src": [
+        "http://www.bbc.co.uk/history/historic_figures/malthus_thomas.shtml",
+        "https://ourworldindata.org/population-growth",
+        "https://en.wikipedia.org/wiki/Poor_Law_Amendment_Act_1834"
+      ]
+    },
+    {
+      "id": "aegypten_1798",
+      "yr": 1798,
+      "end_yr": 1801,
+      "r": "mittelost",
+      "imp": 2,
+      "short": {
+        "de": "Napoleon in Ägypten"
+      },
+      "karte": {
+        "de": "Napoleon in Ägypten"
+      },
+      "detail": {
+        "de": "Im Juli 1798 landet General Napoleon Bonaparte mit rund 35.000 Soldaten und mehr als 150 Gelehrten in Ägypten, um den Briten den Weg nach Indien abzuschneiden. Er siegt bei den Pyramiden, doch Admiral Nelson zerstört seine Flotte. 1799 finden Soldaten den Stein von Rosette, mit dem Jean-François Champollion 1822 die Hieroglyphen entziffert. Napoleons Ingenieure vermessen auch die Landenge von Suez und irren sich: Sie halten das Rote Meer für rund zehn Meter höher als das Mittelmeer. 1801 müssen die Franzosen abziehen. Die Macht übernimmt 1805 der osmanische Offizier Muhammad Ali, der Armee, Fabriken und Baumwollfelder nach europäischem Vorbild aufbaut. Seine Familie herrscht bis zum Putsch von 1952."
+      },
+      "tags": [
+        "krieg",
+        "kolonialismus",
+        "entdeckung"
+      ],
+      "src": [
+        "http://countrystudies.us/egypt/20.htm",
+        "http://countrystudies.us/egypt/21.htm",
+        "https://en.wikipedia.org/wiki/Rosetta_Stone",
+        "https://en.wikipedia.org/wiki/Suez_Canal"
+      ]
+    },
+    {
+      "id": "napoleon_1799",
+      "yr": 1799,
+      "end_yr": 1815,
+      "r": "eu",
+      "imp": 3,
+      "short": {
+        "de": "Napoleon ordnet Europa mit Gewalt neu"
+      },
+      "karte": {
+        "de": "Napoleon"
+      },
+      "detail": {
+        "de": "Im November 1799 putscht sich General Napoleon Bonaparte an die Spitze Frankreichs, 1804 krönt er sich zum Kaiser. Sein Gesetzbuch macht die Männer vor dem Recht gleich und stellt die Frauen unter ihre Ehemänner; es wirkt in halb Europa bis heute. Er erobert den Kontinent von Spanien bis Polen. 1806 legt Kaiser Franz II. die Krone des Heiligen Römischen Reichs nieder, das mehr als 800 Jahre bestanden hat. 1808 setzt Napoleon in Madrid seinen Bruder auf den Thron. 1812 marschiert er mit rund 600.000 Mann in Russland ein, nur ein Bruchteil kommt zurück. 1815 verliert er bei Waterloo. In seinen Kriegen sterben mehrere Millionen Menschen. Besatzung und Abgaben machen aus vielen Völkern Nationen, die unter sich sein wollen."
+      },
+      "tags": [
+        "krieg",
+        "staat",
+        "politik"
+      ],
+      "src": [
+        "https://www.nam.ac.uk/explore/battle-waterloo",
+        "https://www.nam.ac.uk/explore/peninsular-war",
+        "https://austria-forum.org/af/AEIOU/Heiliges_R%C3%B6misches_Reich",
+        "https://de.wikipedia.org/wiki/Napoleon_Bonaparte",
+        "https://en.wikipedia.org/wiki/French_invasion_of_Russia"
+      ]
+    },
+    {
+      "id": "volta_1800",
+      "yr": 1800,
+      "r": "eu",
+      "imp": 2,
+      "short": {
+        "de": "Volta baut die erste Batterie"
+      },
+      "karte": {
+        "de": "Erste Batterie"
+      },
+      "detail": {
+        "de": "Im März 1800 beschreibt Alessandro Volta aus Como in einem Brief an die Royal Society in London eine Säule aus Scheiben von Zink und Silber oder Kupfer, dazwischen Karton mit Salzwasser. Sie liefert dauerhaft Strom, die erste Batterie. Vorausgegangen ist ein Streit mit Luigi Galvani, der im Zucken von Froschschenkeln eine tierische Elektrizität sah. Mit Strom, der fließt, lässt sich nun experimentieren: 1820 entdeckt der Däne Hans Christian Ørsted, dass er eine Kompassnadel ablenkt, 1831 erzeugt Michael Faraday Strom mit einem Magneten. Daraus werden Telegraf, Motor und Generator. Nach Volta heißt die Einheit der elektrischen Spannung."
+      },
+      "tags": [
+        "entdeckung",
+        "technologie",
+        "energie"
+      ],
+      "src": [
+        "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/pioneers/alessandro-volta/",
+        "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/pioneers/hans-christian-orsted/",
+        "https://en.wikipedia.org/wiki/Voltaic_pile",
+        "https://en.wikipedia.org/wiki/Michael_Faraday"
+      ]
+    },
+    {
+      "id": "louisiana_1803",
+      "yr": 1803,
+      "r": "usa",
+      "imp": 2,
+      "short": {
+        "de": "Louisiana: Die USA verdoppeln ihr Land"
+      },
+      "karte": {
+        "de": "Kauf von Louisiana"
+      },
+      "detail": {
+        "de": "Napoleon hat Haiti verloren und braucht Geld für den nächsten Krieg gegen Großbritannien. Am 30. April 1803 verkauft er den USA das riesige Gebiet zwischen Mississippi und Rocky Mountains für 15 Millionen Dollar. Die Fläche des Landes verdoppelt sich. Präsident Jefferson findet in der Verfassung keine Erlaubnis dafür und unterschreibt trotzdem. Die Völker, die dort leben, hat niemand gefragt; ab 1830 vertreibt die Regierung auch noch Zehntausende Ureinwohner aus dem Südosten über den Mississippi. Im Süden entstehen Plantagen für Zucker und Baumwolle, Hunderttausende Versklavte werden dorthin verkauft. Bei jedem neuen Bundesstaat streitet der Kongress, ob die Sklaverei dort erlaubt ist."
+      },
+      "tags": [
+        "staat",
+        "kolonialismus"
+      ],
+      "src": [
+        "https://avalon.law.yale.edu/19th_century/louis1.asp",
+        "https://de.wikipedia.org/wiki/Louisiana_Purchase",
+        "https://en.wikipedia.org/wiki/Louisiana_Purchase",
+        "https://en.wikipedia.org/wiki/Trail_of_Tears"
+      ]
+    },
+    {
+      "id": "sokoto_1804",
+      "yr": 1804,
+      "end_yr": 1903,
+      "r": "nigeria",
+      "imp": 2,
+      "short": {
+        "de": "Usman dan Fodio gründet das Kalifat von Sokoto"
+      },
+      "karte": {
+        "de": "Kalifat von Sokoto"
+      },
+      "detail": {
+        "de": "1804 ruft der Gelehrte Usman dan Fodio im Norden des heutigen Nigeria zum heiligen Krieg gegen die Könige der Hausa auf. Auch sie sind Muslime, er wirft ihnen Willkür, zu hohe Steuern und die Vermischung des Islam mit alten Bräuchen vor. Binnen weniger Jahre fallen ihre Städte. Daraus wird das Kalifat von Sokoto, im 19. Jahrhundert eines der größten Reiche Afrikas, mit Emiren, Gerichten und eigener Literatur; dan Fodios Tochter Nana Asmau bildet Lehrerinnen aus. Auf den Feldern arbeiten Versklavte, Schätzungen reichen von einer bis zu zweieinhalb Millionen. 1903 erobern es die Briten unter Frederick Lugard und lassen die Emire unter ihrer Aufsicht weiterregieren. Der Sultan von Sokoto ist bis heute das geistliche Oberhaupt der Muslime Nigerias."
+      },
+      "tags": [
+        "religion",
+        "staat",
+        "revolution"
+      ],
+      "src": [
+        "http://countrystudies.us/nigeria/9.htm",
+        "https://de.wikipedia.org/wiki/Kalifat_von_Sokoto",
+        "https://en.wikipedia.org/wiki/Sokoto_Caliphate",
+        "https://en.wikipedia.org/wiki/Nana_Asma%CA%BCu"
+      ]
+    },
+    {
+      "id": "jacquard_1805",
+      "yr": 1805,
+      "r": "eu",
+      "imp": 2,
+      "short": {
+        "de": "Jacquards Webstuhl liest sein Muster aus Lochkarten"
+      },
+      "karte": {
+        "de": "Jacquards Lochkarten"
+      },
+      "detail": {
+        "de": "In Lyon, der Stadt der Seide, stellt Joseph-Marie Jacquard bis 1805 einen Webstuhl vor, der sein Muster aus Lochkarten liest: Loch heißt Faden heben, kein Loch heißt Faden liegen lassen. Wer das Muster ändern will, tauscht die Karten. Ein Weber schafft nun allein, wofür er vorher einen Gehilfen gebraucht hat. Viele fürchten um ihre Arbeit und zerstören die neuen Stühle. 1812 laufen in Frankreich rund 11.000 davon. Zum ersten Mal steuert ein austauschbares Programm eine Maschine. 1831 und 1834 erheben sich die Seidenweber von Lyon gegen zu niedrige Löhne, die Armee schlägt sie nieder."
+      },
+      "tags": [
+        "technologie",
+        "entdeckung"
+      ],
+      "src": [
+        "https://www.scienceandindustrymuseum.org.uk/objects-and-stories/jacquard-loom",
+        "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
+        "https://en.wikipedia.org/wiki/Joseph_Marie_Jacquard",
+        "https://en.wikipedia.org/wiki/Canut_revolts"
+      ]
+    },
+    {
+      "id": "sklavenhandel_ende_1807",
+      "yr": 1807,
+      "end_yr": 1833,
+      "r": "uk",
+      "imp": 2,
+      "short": {
+        "de": "Großbritannien verbietet den Sklavenhandel"
+      },
+      "karte": {
+        "de": "Verbot Sklavenhandel"
+      },
+      "detail": {
+        "de": "Zwanzig Jahre lang haben Quäker, der Abgeordnete William Wilberforce und Freigelassene wie Olaudah Equiano dafür geworben, Hunderttausende haben auf Zucker aus der Karibik verzichtet. Am 25. März 1807 verbietet das britische Parlament den Handel mit Sklaven. Das Land, das im 18. Jahrhundert die meisten Menschen verschleppt hat, jagt nun mit seiner Flotte fremde Schiffe und befreit bis 1860 rund 150.000 Menschen. Erst 1833 beschließt es das Ende der Sklaverei selbst. Entschädigt werden die Besitzer, mit 20 Millionen Pfund; den letzten Rest dieses Kredits zahlt der Staat 2015 zurück. Auf die Plantagen kommen stattdessen Vertragsarbeiter aus Indien. Später dient der Kampf gegen die Sklaverei als Begründung, Afrika zu besetzen."
+      },
+      "tags": [
+        "gesetz",
+        "kolonialismus",
+        "bewegung"
+      ],
+      "src": [
+        "https://www.ucl.ac.uk/lbs/",
+        "http://www.bbc.co.uk/history/british/empire_seapower/antislavery_01.shtml",
+        "http://www.bbc.co.uk/history/british/abolition/royal_navy_article_01.shtml",
+        "https://en.wikipedia.org/wiki/Slave_Trade_Act_1807",
+        "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833"
+      ]
+    },
+    {
+      "id": "lateinamerika_1810",
+      "yr": 1810,
+      "end_yr": 1824,
+      "r": "venezuela",
+      "imp": 3,
+      "short": {
+        "de": "Bolívar und San Martín: Lateinamerika löst sich von Spanien"
+      },
+      "karte": {
+        "de": "Lateinamerika wird frei"
+      },
+      "detail": {
+        "de": "Als Napoleon 1808 Spaniens König absetzt, ist unklar, wem die Kolonien gehorchen sollen. 1810 bilden sich in Caracas, Buenos Aires und Bogotá eigene Regierungen, in Mexiko ruft der Priester Miguel Hidalgo zum Aufstand. Simón Bolívar und José de San Martín führen jahrelang Krieg, 1824 schlagen Bolívars Truppen bei Ayacucho das letzte große spanische Heer. Brasilien löst sich 1822 fast ohne Kampf von Portugal. Bolívars Traum von einem geeinten Kontinent scheitert: Großkolumbien zerfällt 1830 in Venezuela, Kolumbien und Ecuador, danach auch Mittelamerika in fünf kleine Staaten. An der Macht bleiben die weißen Grundbesitzer. Generäle, Bürgerkriege und Schulden im Ausland prägen die jungen Republiken."
+      },
+      "tags": [
+        "revolution",
+        "staat",
+        "krieg"
+      ],
+      "src": [
+        "http://countrystudies.us/venezuela/4.htm",
+        "http://countrystudies.us/colombia/12.htm",
+        "https://en.wikipedia.org/wiki/Spanish_American_wars_of_independence",
+        "https://en.wikipedia.org/wiki/Gran_Colombia",
+        "https://en.wikipedia.org/wiki/Independence_of_Brazil"
+      ]
+    },
+    {
+      "id": "gulistan_1813",
+      "yr": 1813,
+      "end_yr": 1828,
+      "r": "iran",
+      "imp": 2,
+      "short": {
+        "de": "Gulistan: Persien verliert den Kaukasus an Russland"
+      },
+      "karte": {
+        "de": "Vertrag von Gulistan"
+      },
+      "detail": {
+        "de": "Russland drängt über den Kaukasus nach Süden, Persien wehrt sich mit einem veralteten Heer. Im Vertrag von Gulistan tritt der Schah 1813 Dagestan, den Osten Georgiens und den größten Teil des heutigen Aserbaidschan ab, darunter Karabach. Nach einem zweiten Krieg kommen 1828 im Vertrag von Turkmantschai Jerewan und Nachitschewan dazu. Der Fluss Aras wird zur Grenze, auf beiden Seiten leben seither Aserbaidschaner. Russland siedelt Zehntausende Armenier aus Persien im neuen Gebiet an. Der Schah zahlt Entschädigung, Russen unterstehen in Persien nicht mehr seinen Gerichten, und bald verlangen die Briten dasselbe. Im Iran steht der Name Turkmantschai bis heute für nationale Schande."
+      },
+      "tags": [
+        "vertrag",
+        "krieg"
+      ],
+      "src": [
+        "https://www.iranicaonline.org/articles/golestan-treaty",
+        "https://www.iranicaonline.org/articles/russia-i-relations",
+        "https://en.wikipedia.org/wiki/Treaty_of_Turkmenchay"
+      ]
+    },
+    {
+      "id": "wiener_kongress_1815",
+      "yr": 1814,
+      "end_yr": 1815,
+      "r": "oesterreich",
+      "imp": 3,
+      "short": {
+        "de": "Wiener Kongress: Die Sieger ordnen Europa"
+      },
+      "karte": {
+        "de": "Wiener Kongress"
+      },
+      "detail": {
+        "de": "Von September 1814 bis Juni 1815 ordnen die Sieger über Napoleon in Wien Europa neu, Gastgeber ist Fürst Metternich. Zwischen den Bällen verhandeln vor allem Österreich, Russland, Preußen, Großbritannien und bald auch wieder Frankreich. Kein Land soll stark genug sein, die anderen zu beherrschen. Polen bleibt geteilt, den größten Teil bekommt der Zar. An die Stelle des alten Reichs tritt der Deutsche Bund aus rund 40 Staaten. Die Mächte erkennen die Neutralität der Schweiz an. Von Völkern, die selbst bestimmen wollen, ist keine Rede, und Metternich lässt danach Zeitungen und Universitäten überwachen. Dafür gibt es fast hundert Jahre lang keinen Krieg, in dem alle Großmächte gegeneinander kämpfen."
+      },
+      "tags": [
+        "vertrag",
+        "geopolitik",
+        "staat"
+      ],
+      "src": [
+        "https://www.geschichtewiki.wien.gv.at/Wiener_Kongress_(1814/1815)",
+        "https://austria-forum.org/af/AEIOU/Wiener_Kongress",
+        "https://de.wikipedia.org/wiki/Wiener_Kongress",
+        "https://de.wikipedia.org/wiki/Neutralit%C3%A4t_der_Schweiz"
+      ]
+    },
+    {
+      "id": "singapur_1819",
+      "yr": 1819,
+      "end_yr": 1824,
+      "r": "südostasien",
+      "imp": 2,
+      "short": {
+        "de": "Singapur: Raffles gründet einen Freihafen"
+      },
+      "karte": {
+        "de": "Gründung Singapurs"
+      },
+      "detail": {
+        "de": "Am 29. Jänner 1819 landet Stamford Raffles für die Ostindien-Kompanie auf einer Insel mit rund 1.000 Bewohnern an der Straße von Malakka, durch die der Handel mit China läuft. Er erkennt einen übergangenen Thronanwärter als Sultan an und pachtet von ihm den Hafen. Zölle gibt es keine. 1824 zählt die Stadt schon mehr als 10.000 Einwohner, vor allem Malaien und Chinesen. Im selben Jahr teilen London und Den Haag die Inselwelt in einem Vertrag: die Halbinsel den Briten, Sumatra und die Inseln im Süden den Niederlanden. Daraus wird die Grenze zwischen Malaysia, Singapur und Indonesien. Die Verwaltung lebt lange zu einem großen Teil von der Pacht aus dem Verkauf von Opium."
+      },
+      "tags": [
+        "kolonialismus",
+        "wirtschaft"
+      ],
+      "src": [
+        "http://countrystudies.us/singapore/4.htm",
+        "http://countrystudies.us/singapore/5.htm",
+        "https://en.wikipedia.org/wiki/Founding_years_of_modern_Singapore",
+        "https://en.wikipedia.org/wiki/Anglo-Dutch_Treaty_of_1824"
+      ]
+    },
+    {
+      "id": "golf_1820",
+      "yr": 1820,
+      "r": "mittelost",
+      "imp": 1,
+      "short": {
+        "de": "Persischer Golf: Die Scheichs verpflichten sich London"
+      },
+      "karte": {
+        "de": "Verträge am Golf"
+      },
+      "detail": {
+        "de": "Schiffe der Ostindien-Kompanie werden im Persischen Golf überfallen. London spricht von Piraten, an der Küste sieht man es als Kampf gegen fremde Herren. Im Dezember 1819 zerstört eine britische Flotte Ras al-Chaima, im Jänner 1820 unterschreiben die Scheichs einen allgemeinen Seefrieden. Daraus wird im Lauf des Jahrhunderts ein Netz von Verträgen: Die Herrscher geben ohne London kein Land ab und verhandeln mit keiner anderen Macht, dafür schützt Großbritannien sie und ihre Familien. Beamte und Soldaten braucht es dafür kaum. Als die Briten 1971 abziehen, werden Bahrain, Katar und die Vereinigten Arabischen Emirate selbstständige Staaten, regiert von denselben Herrscherfamilien."
+      },
+      "tags": [
+        "vertrag",
+        "kolonialismus"
+      ],
+      "src": [
+        "https://www.bbc.com/news/world-middle-east-14704414",
+        "http://countrystudies.us/persian-gulf-states/13.htm",
+        "https://en.wikipedia.org/wiki/Trucial_States",
+        "https://en.wikipedia.org/wiki/Persian_Gulf_campaign_of_1819"
+      ]
+    },
+    {
+      "id": "griechenland_1821",
+      "yr": 1821,
+      "end_yr": 1830,
+      "r": "eu",
+      "imp": 2,
+      "short": {
+        "de": "Griechenland erkämpft sich die Unabhängigkeit"
+      },
+      "karte": {
+        "de": "Griechenlands Freiheit"
+      },
+      "detail": {
+        "de": "Im März 1821 erheben sich die Griechen gegen die Osmanen. Auf beiden Seiten werden Zehntausende Zivilisten ermordet, in Tripolis auf der Peloponnes Muslime und Juden, 1822 auf der Insel Chios Griechen. In ganz Europa sammeln Vereine Geld, der Dichter Lord Byron stirbt in Griechenland am Fieber. Großbritannien, Frankreich und Russland greifen ein und vernichten im Oktober 1827 bei Navarino die Flotte des Sultans und seines ägyptischen Statthalters. 1830 ist Griechenland unabhängig, der erste neue Nationalstaat auf dem Boden des Osmanischen Reichs. König wird Otto, ein Prinz aus Bayern. Die meisten Griechen leben weiter außerhalb seiner Grenzen, und sie alle in einem Staat zu vereinen bleibt hundert Jahre lang das Ziel Athens."
+      },
+      "tags": [
+        "revolution",
+        "krieg",
+        "staat"
+      ],
+      "src": [
+        "https://www.hellenicparliament.gr/en/Vouli-ton-Ellinon/To-Politevma/Syntagmatiki-Istoria/",
+        "https://www.bbc.com/news/world-europe-17373216",
+        "https://de.wikipedia.org/wiki/Griechische_Revolution",
+        "https://en.wikipedia.org/wiki/Chios_massacre",
+        "https://en.wikipedia.org/wiki/Megali_Idea"
+      ]
+    },
+    {
       "id": "ltcm_1998",
       "yr": 1998,
       "end_yr": null,
@@ -8937,7 +10327,6 @@
       "yr": 2027,
       "r": "ukraine",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Wie endet der Krieg?"
       },
@@ -8952,13 +10341,14 @@
         "geopolitik",
         "ukrainekrieg"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026",
         "https://www.dawn.com/news/2049541/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief",
         "https://de.nachrichten.yahoo.com/immer-h%C3%B6here-kriegsverluste-russland-verfehlt-130935577.html",
         "https://meduza.io/en/news/2026/11/26/russian-lawmakers-advance-bill-to-automatically-transfer-6-6-trillion-rubles-in-pension-savings-to-long-term-savings-program"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "am ehesten Ende 2027"
@@ -9615,7 +11005,6 @@
       "yr": 2027,
       "r": "global",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Wie endet der KI-Boom?"
       },
@@ -9631,12 +11020,13 @@
         "wirtschaft",
         "technologie"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://global.morningstar.com/en-nd/markets/ai-investment-nearly-doubled-this-year-investors-are-bracing-slowdown-2027",
         "https://www.scmp.com/tech/tech-trends/article/3378294/investors-reassess-nvidia-valuation-after-shares-tumble-50-all-time-high",
         "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "am ehesten Februar bis September 2027"
@@ -20903,7 +22293,6 @@
       "yr": 2027,
       "r": "iran",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Wird die Straße von Hormus wieder frei?"
       },
@@ -20919,12 +22308,13 @@
         "energie",
         "wirtschaft"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
         "https://www.stuttgarter-zeitung.de/politik/strasse-von-hormus-vier-tanker-laut-iran-in-brand-geraten-79829830.html",
         "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "offen, Frist Ende 2027"
@@ -20966,8 +22356,6 @@
       "yr": 2027,
       "r": "iran",
       "imp": 2,
-      "art": "szenario",
-      "p": 50,
       "short": {
         "de": "Szenario: Hormus geht auf"
       },
@@ -20983,15 +22371,15 @@
         "energie",
         "wirtschaft"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 50
     },
     {
       "id": "zf_hormus_zu",
       "yr": 2027,
       "r": "iran",
       "imp": 2,
-      "art": "szenario",
-      "p": 42,
       "short": {
         "de": "Szenario: Hormus bleibt umkämpft"
       },
@@ -21007,15 +22395,15 @@
         "energie",
         "wirtschaft"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 42
     },
     {
       "id": "zf_hormus_umbruch",
       "yr": 2027,
       "r": "iran",
       "imp": 2,
-      "art": "szenario",
-      "p": 8,
       "short": {
         "de": "Szenario: Umbruch in Teheran"
       },
@@ -21031,14 +22419,15 @@
         "energie",
         "wirtschaft"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 8
     },
     {
       "id": "zf_frankreich",
       "yr": 2027,
       "r": "eu",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Wer wird Präsident in Frankreich?"
       },
@@ -21053,13 +22442,14 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://www.info.gouv.fr/actualite/election-presidentielle-2027",
         "https://votons-2027.fr/sondages",
         "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2027_French_presidential_election",
         "https://taz.de/Krawalle-in-Frankreich/!6223264/"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "18. April und 2. Mai 2027"
@@ -21106,8 +22496,6 @@
       "yr": 2027,
       "r": "eu",
       "imp": 2,
-      "art": "szenario",
-      "p": 60,
       "short": {
         "de": "Szenario: Le Pen wird Präsidentin"
       },
@@ -21122,15 +22510,15 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 60
     },
     {
       "id": "zf_fr_lisnard",
       "yr": 2027,
       "r": "eu",
       "imp": 2,
-      "art": "szenario",
-      "p": 30,
       "short": {
         "de": "Szenario: Lisnard wird Präsident"
       },
@@ -21145,15 +22533,15 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 30
     },
     {
       "id": "zf_fr_mitte",
       "yr": 2027,
       "r": "eu",
       "imp": 2,
-      "art": "szenario",
-      "p": 5,
       "short": {
         "de": "Szenario: Philippe oder Glucksmann gewinnt"
       },
@@ -21168,15 +22556,15 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 5
     },
     {
       "id": "zf_fr_melenchon",
       "yr": 2027,
       "r": "eu",
       "imp": 2,
-      "art": "szenario",
-      "p": 5,
       "short": {
         "de": "Szenario: Mélenchon wird Präsident"
       },
@@ -21191,14 +22579,15 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 5
     },
     {
       "id": "zf_zinsen",
       "yr": 2027,
       "r": "global",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Was beendet die Zinserhöhungen?"
       },
@@ -21212,12 +22601,13 @@
         "szenario",
         "wirtschaft"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://de.euronews.com/2026/12/17/ezb-erhoht-zinsen-zum-dritten-mal-2026-energieschock-treibt-inflation",
         "https://www.fxstreet.com/news/economists-unanimously-expect-ecb-rate-hike-next-week-reuters-poll-202612091403",
         "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "2027 und 2028"
@@ -21259,8 +22649,6 @@
       "yr": 2027,
       "r": "global",
       "imp": 2,
-      "art": "szenario",
-      "p": 55,
       "short": {
         "de": "Szenario: Etwas bricht, dann sinken die Zinsen rasch"
       },
@@ -21274,15 +22662,15 @@
         "szenario",
         "wirtschaft"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 55
     },
     {
       "id": "zf_zins_sanft",
       "yr": 2027,
       "r": "global",
       "imp": 2,
-      "art": "szenario",
-      "p": 30,
       "short": {
         "de": "Szenario: Sanfte Landung ohne Rezession"
       },
@@ -21296,15 +22684,15 @@
         "szenario",
         "wirtschaft"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 30
     },
     {
       "id": "zf_zins_hoch",
       "yr": 2027,
       "r": "global",
       "imp": 2,
-      "art": "szenario",
-      "p": 15,
       "short": {
         "de": "Szenario: Die Zinsen bleiben bis Ende 2028 oben"
       },
@@ -21318,14 +22706,15 @@
         "szenario",
         "wirtschaft"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 15
     },
     {
       "id": "zf_polen",
       "yr": 2027,
       "r": "eu",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Wer regiert Polen nach der Wahl 2027?"
       },
@@ -21340,12 +22729,13 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://wiadomosci.wp.pl/koalicja-rzadzaca-z-wiekszoscia-konfederacja-ze-spadkiem-nagly-zwrot-w-nowym-sondazu-7364068182362528a",
         "https://tvn24.pl/polska/sondaz-partyjny-ibris-dla-rzeczpospolitej-grudzien-2026-st9388474",
         "https://www.sejm.gov.pl/prawo/konst/polski/4.htm"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "Mitte Oktober bis Mitte November 2027"
@@ -21381,8 +22771,6 @@
       "yr": 2027,
       "r": "eu",
       "imp": 2,
-      "art": "szenario",
-      "p": 52,
       "short": {
         "de": "Szenario: Die Rechte gewinnt in Polen die Mehrheit"
       },
@@ -21397,15 +22785,15 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 52
     },
     {
       "id": "zf_pl_tusk",
       "yr": 2027,
       "r": "eu",
       "imp": 2,
-      "art": "szenario",
-      "p": 48,
       "short": {
         "de": "Szenario: Tusks Lager regiert Polen weiter"
       },
@@ -21420,14 +22808,15 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 48
     },
     {
       "id": "zf_vermoegen",
       "yr": 2027,
       "r": "eu",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Nutzt die EU das eingefrorene russische Geld?"
       },
@@ -21443,13 +22832,14 @@
         "wirtschaft",
         "ukrainekrieg"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://www.consilium.europa.eu/en/meetings/european-council/2025/12/18/",
         "https://www.mpg.de/25928053/frozen-assets-schwierige-kompromissfindung-im-europaischen-rat",
         "https://time.news/eu-leaders-approve-ukraine-talks-clusters-defer-e45-billion-loan/",
         "https://news.un.org/en/story/2022/02/1111632"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "bis 31. Dezember 2027"
@@ -21503,8 +22893,6 @@
       "yr": 2027,
       "r": "eu",
       "imp": 2,
-      "art": "szenario",
-      "p": 70,
       "short": {
         "de": "Szenario: Das russische Geld bleibt nur eingefroren"
       },
@@ -21520,15 +22908,15 @@
         "wirtschaft",
         "ukrainekrieg"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 70
     },
     {
       "id": "zf_vm_ja",
       "yr": 2027,
       "r": "eu",
       "imp": 2,
-      "art": "szenario",
-      "p": 30,
       "short": {
         "de": "Szenario: Die EU nutzt das russische Vermögen"
       },
@@ -21544,14 +22932,15 @@
         "wirtschaft",
         "ukrainekrieg"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 30
     },
     {
       "id": "zf_taiwan_wahl",
       "yr": 2028,
       "r": "taiwan",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Wer gewinnt die Präsidentenwahl in Taiwan?"
       },
@@ -21566,11 +22955,12 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://www.cfr.org/articles/taiwans-ruling-party-emerges-stronger-from-local-elections",
         "https://web.cec.gov.tw/english/"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "voraussichtlich Jänner 2028"
@@ -21606,8 +22996,6 @@
       "yr": 2028,
       "r": "taiwan",
       "imp": 2,
-      "art": "szenario",
-      "p": 70,
       "short": {
         "de": "Szenario: Lai wird in Taiwan wiedergewählt"
       },
@@ -21622,15 +23010,15 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 70
     },
     {
       "id": "zf_tw_opposition",
       "yr": 2028,
       "r": "taiwan",
       "imp": 2,
-      "art": "szenario",
-      "p": 30,
       "short": {
         "de": "Szenario: Taiwans Opposition gewinnt"
       },
@@ -21645,14 +23033,15 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 30
     },
     {
       "id": "zf_us_wahl",
       "yr": 2028,
       "r": "usa",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Wer gewinnt die US-Präsidentschaft 2028?"
       },
@@ -21667,12 +23056,13 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://www.usnews.com/news/world/articles/2026-11-12/vance-rubio-ossoff-and-buttigieg-lead-2028-white-house-hopefuls-reuters-ipsos-poll-finds",
         "https://emersoncollegepolling.com/december-2026-national-poll/",
         "https://www.archives.gov/electoral-college/key-dates"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "7. November 2028"
@@ -21737,8 +23127,6 @@
       "yr": 2028,
       "r": "usa",
       "imp": 2,
-      "art": "szenario",
-      "p": 80,
       "short": {
         "de": "Szenario: Die Demokraten gewinnen die US-Präsidentschaft"
       },
@@ -21753,15 +23141,15 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 80
     },
     {
       "id": "zf_us_rep",
       "yr": 2028,
       "r": "usa",
       "imp": 2,
-      "art": "szenario",
-      "p": 20,
       "short": {
         "de": "Szenario: Die Republikaner behalten die US-Präsidentschaft"
       },
@@ -21776,14 +23164,15 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 20
     },
     {
       "id": "zf_deutschland",
       "yr": 2029,
       "r": "eu",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Regiert die AfD nach der nächsten Bundestagswahl?"
       },
@@ -21798,13 +23187,14 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://www.wahlrecht.de/umfragen/insa.htm",
         "https://www.wahlrecht.de/umfragen/allensbach.htm",
         "https://www.deutschland.de/de/topic/politik/sachsen-anhalt-ministerpraesident-siegmund-afd-wahl",
         "https://dejure.org/gesetze/GG/39.html"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "Ende Jänner bis Ende März 2029"
@@ -21840,8 +23230,6 @@
       "yr": 2029,
       "r": "eu",
       "imp": 2,
-      "art": "szenario",
-      "p": 45,
       "short": {
         "de": "Szenario: Die AfD wird stärkste Kraft, regiert aber nicht"
       },
@@ -21856,15 +23244,15 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 45
     },
     {
       "id": "zf_de_andere",
       "yr": 2029,
       "r": "eu",
       "imp": 2,
-      "art": "szenario",
-      "p": 40,
       "short": {
         "de": "Szenario: In Deutschland liegt eine andere Partei vorn"
       },
@@ -21879,15 +23267,15 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 40
     },
     {
       "id": "zf_de_regiert",
       "yr": 2029,
       "r": "eu",
       "imp": 2,
-      "art": "szenario",
-      "p": 15,
       "short": {
         "de": "Szenario: Die AfD regiert in Deutschland mit"
       },
@@ -21902,14 +23290,15 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 15
     },
     {
       "id": "zf_uk",
       "yr": 2029,
       "r": "uk",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Wer regiert Großbritannien nach der nächsten Wahl?"
       },
@@ -21924,13 +23313,14 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://yougov.com/en-gb/articles/56219-voting-intention-20-21-december-2026-lab-27-con-22-ref-22-ld-12-grn-10",
         "https://www.ipsos.com/en-uk/labour-maintains-steady-lead-vote-intention-dissatisfaction-burnham-rises",
         "https://www.opinium.com/resource-center/voting-intention-9th-december-2026/",
         "https://www.parliament.uk/about/how/elections-and-voting/general/"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "spätestens August 2029"
@@ -21966,8 +23356,6 @@
       "yr": 2029,
       "r": "uk",
       "imp": 2,
-      "art": "szenario",
-      "p": 55,
       "short": {
         "de": "Szenario: Labour regiert Großbritannien weiter"
       },
@@ -21982,15 +23370,15 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 55
     },
     {
       "id": "zf_uk_rechts",
       "yr": 2029,
       "r": "uk",
       "imp": 2,
-      "art": "szenario",
-      "p": 45,
       "short": {
         "de": "Szenario: Reform oder Konservative übernehmen in London"
       },
@@ -22005,14 +23393,15 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 45
     },
     {
       "id": "zf_oesterreich",
       "yr": 2029,
       "r": "oesterreich",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Stellt die FPÖ den nächsten Kanzler?"
       },
@@ -22027,11 +23416,12 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://de.wikipedia.org/wiki/29._Nationalratswahl_in_%C3%96sterreich",
         "https://www.bmi.gv.at/412/"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "Herbst 2029"
@@ -22073,8 +23463,6 @@
       "yr": 2029,
       "r": "oesterreich",
       "imp": 2,
-      "art": "szenario",
-      "p": 50,
       "short": {
         "de": "Szenario: Die FPÖ stellt den Kanzler"
       },
@@ -22089,15 +23477,15 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 50
     },
     {
       "id": "zf_at_vorn",
       "yr": 2029,
       "r": "oesterreich",
       "imp": 2,
-      "art": "szenario",
-      "p": 30,
       "short": {
         "de": "Szenario: Die FPÖ liegt vorn, stellt aber nicht den Kanzler"
       },
@@ -22112,15 +23500,15 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 30
     },
     {
       "id": "zf_at_andere",
       "yr": 2029,
       "r": "oesterreich",
       "imp": 2,
-      "art": "szenario",
-      "p": 20,
       "short": {
         "de": "Szenario: In Österreich wird eine andere Partei Erste"
       },
@@ -22135,14 +23523,15 @@
         "politik",
         "wahl"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 20
     },
     {
       "id": "zf_russland",
       "yr": 2030,
       "r": "russland",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Wer führt Russland nach dem März 2030?"
       },
@@ -22157,12 +23546,13 @@
         "politik",
         "ukrainekrieg"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/312075/verfassungsreferendum-in-russland/",
         "https://www.bbc.com/news/world-europe-68505228",
         "https://en.wikipedia.org/wiki/2024_Russian_presidential_election"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "voraussichtlich März 2030"
@@ -22204,8 +23594,6 @@
       "yr": 2030,
       "r": "russland",
       "imp": 2,
-      "art": "szenario",
-      "p": 70,
       "short": {
         "de": "Szenario: Putin bleibt an der Macht"
       },
@@ -22220,15 +23608,15 @@
         "politik",
         "ukrainekrieg"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 70
     },
     {
       "id": "zf_ru_nachfolger",
       "yr": 2030,
       "r": "russland",
       "imp": 2,
-      "art": "szenario",
-      "p": 18,
       "short": {
         "de": "Szenario: In Moskau folgt jemand aus dem Apparat"
       },
@@ -22243,15 +23631,15 @@
         "politik",
         "ukrainekrieg"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 18
     },
     {
       "id": "zf_ru_bruch",
       "yr": 2030,
       "r": "russland",
       "imp": 2,
-      "art": "szenario",
-      "p": 12,
       "short": {
         "de": "Szenario: Putins System zerbricht"
       },
@@ -22266,14 +23654,15 @@
         "politik",
         "ukrainekrieg"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 12
     },
     {
       "id": "zf_uk_eu",
       "yr": 2030,
       "r": "uk",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Kehrt Großbritannien in Richtung EU um?"
       },
@@ -22289,11 +23678,12 @@
         "wirtschaft",
         "vertrag"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://en.wikipedia.org/wiki/Potential_re-accession_of_the_United_Kingdom_to_the_European_Union",
         "https://www.irishtimes.com/world/uk/2026/05/18/keir-starmer-revolt-revives-brexit-row-so-how-could-the-uk-rejoin-the-eu/"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "bis 31. Dezember 2030"
@@ -22332,8 +23722,6 @@
       "yr": 2030,
       "r": "uk",
       "imp": 2,
-      "art": "szenario",
-      "p": 70,
       "short": {
         "de": "Szenario: Zwischen London und Brüssel bleibt es bei kleinen Schritten"
       },
@@ -22349,15 +23737,15 @@
         "wirtschaft",
         "vertrag"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 70
     },
     {
       "id": "zf_ue_ja",
       "yr": 2030,
       "r": "uk",
       "imp": 2,
-      "art": "szenario",
-      "p": 30,
       "short": {
         "de": "Szenario: London verhandelt über Zollunion, Binnenmarkt oder Beitritt"
       },
@@ -22373,14 +23761,15 @@
         "wirtschaft",
         "vertrag"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 30
     },
     {
       "id": "zf_klima",
       "yr": 2030,
       "r": "global",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Wird ein Jahr noch heißer als 2024?"
       },
@@ -22395,10 +23784,11 @@
         "klima",
         "umwelt"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://www.rte.ie/news/world/2026/0528/1575628-climate-change-un/"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "bis 31. Dezember 2030"
@@ -22450,8 +23840,6 @@
       "yr": 2030,
       "r": "global",
       "imp": 2,
-      "art": "szenario",
-      "p": 86,
       "short": {
         "de": "Szenario: Ein Jahr bis 2030 bricht den Hitzerekord von 2024"
       },
@@ -22466,15 +23854,15 @@
         "klima",
         "umwelt"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 86
     },
     {
       "id": "zf_kl_keiner",
       "yr": 2030,
       "r": "global",
       "imp": 2,
-      "art": "szenario",
-      "p": 14,
       "short": {
         "de": "Szenario: 2024 bleibt bis 2030 das heißeste Jahr"
       },
@@ -22489,14 +23877,15 @@
         "klima",
         "umwelt"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 14
     },
     {
       "id": "zf_taiwan",
       "yr": 2031,
       "r": "taiwan",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Greift China Taiwan an?"
       },
@@ -22511,12 +23900,13 @@
         "geopolitik",
         "krieg"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://www.news1.kr/en/world/1000019960",
         "https://toda.org/global-outlooks/taiwan-after-the-summit/",
         "https://www.uscc.gov/sites/default/files/2026-11/Chapter_9--Taiwan_A_Crucial_Window_for_a_Critical_Partner.pdf"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "bis 31. Dezember 2031"
@@ -22558,8 +23948,6 @@
       "yr": 2031,
       "r": "taiwan",
       "imp": 2,
-      "art": "szenario",
-      "p": 80,
       "short": {
         "de": "Szenario: China droht Taiwan weiter, ohne anzugreifen"
       },
@@ -22574,15 +23962,15 @@
         "geopolitik",
         "krieg"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 80
     },
     {
       "id": "zf_tn_blockade",
       "yr": 2031,
       "r": "taiwan",
       "imp": 2,
-      "art": "szenario",
-      "p": 15,
       "short": {
         "de": "Szenario: China blockiert Taiwan oder verhängt eine Quarantäne"
       },
@@ -22597,15 +23985,15 @@
         "geopolitik",
         "krieg"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 15
     },
     {
       "id": "zf_tn_invasion",
       "yr": 2031,
       "r": "taiwan",
       "imp": 2,
-      "art": "szenario",
-      "p": 5,
       "short": {
         "de": "Szenario: China greift Taiwan militärisch an"
       },
@@ -22620,14 +24008,15 @@
         "geopolitik",
         "krieg"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 5
     },
     {
       "id": "zf_beitritt",
       "yr": 2031,
       "r": "ukraine",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Wird die Ukraine EU-Mitglied?"
       },
@@ -22643,13 +24032,14 @@
         "vertrag",
         "ukrainekrieg"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://de.euronews.com/2026/12/18/ungarn-hebt-veto-auf-moldau-uberholt-ukraine-auf-dem-weg-in-die-eu",
         "https://en.wikipedia.org/wiki/Accession_of_Ukraine_to_the_European_Union",
         "https://www.euronews.com/2026/06/04/exclusive-inside-the-deal-that-lifted-hungarys-veto-on-ukraines-eu-accession",
         "https://www.bpb.de/themen/europaeische-union/dossier-europaeische-union/570681/bisherige-erweiterungsrunden/"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "bis 31. Dezember 2031"
@@ -22685,8 +24075,6 @@
       "yr": 2031,
       "r": "ukraine",
       "imp": 2,
-      "art": "szenario",
-      "p": 65,
       "short": {
         "de": "Szenario: Über den Beitritt der Ukraine wird noch verhandelt"
       },
@@ -22702,15 +24090,15 @@
         "vertrag",
         "ukrainekrieg"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 65
     },
     {
       "id": "zf_bt_ja",
       "yr": 2031,
       "r": "ukraine",
       "imp": 2,
-      "art": "szenario",
-      "p": 20,
       "short": {
         "de": "Szenario: Die Ukraine ist EU-Mitglied"
       },
@@ -22726,15 +24114,15 @@
         "vertrag",
         "ukrainekrieg"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 20
     },
     {
       "id": "zf_bt_eis",
       "yr": 2031,
       "r": "ukraine",
       "imp": 2,
-      "art": "szenario",
-      "p": 15,
       "short": {
         "de": "Szenario: Der EU-Beitritt der Ukraine liegt auf Eis"
       },
@@ -22750,14 +24138,15 @@
         "vertrag",
         "ukrainekrieg"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 15
     },
     {
       "id": "zf_nato",
       "yr": 2031,
       "r": "usa",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Bleiben die USA in der NATO?"
       },
@@ -22772,12 +24161,13 @@
         "geopolitik",
         "vertrag"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://meta-defense.fr/en/2026/11/03/us-withdrawal-europe-common-defence/",
         "https://www.congress.gov/bill/118th-congress/house-bill/2670",
         "https://avalon.law.yale.edu/20th_century/nato.asp"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "bis 31. Dezember 2031"
@@ -22822,8 +24212,6 @@
       "yr": 2031,
       "r": "usa",
       "imp": 2,
-      "art": "szenario",
-      "p": 93,
       "short": {
         "de": "Szenario: Die USA bleiben in der NATO"
       },
@@ -22838,15 +24226,15 @@
         "geopolitik",
         "vertrag"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 93
     },
     {
       "id": "zf_na_austritt",
       "yr": 2031,
       "r": "usa",
       "imp": 2,
-      "art": "szenario",
-      "p": 7,
       "short": {
         "de": "Szenario: Die USA treten aus der NATO aus"
       },
@@ -22861,14 +24249,15 @@
         "geopolitik",
         "vertrag"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 7
     },
     {
       "id": "zf_pandemie",
       "yr": 2031,
       "r": "global",
       "imp": 3,
-      "art": "szenario",
       "short": {
         "de": "Offen: Kommt die nächste Pandemie?"
       },
@@ -22882,11 +24271,12 @@
         "szenario",
         "gesundheit"
       ],
-      "stand": "2026-12-22",
       "src": [
         "https://archive.cdc.gov/www_cdc_gov/flu/pandemic-resources/1918-pandemic-h1n1.html",
         "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/"
       ],
+      "stand": "2026-12-22",
+      "art": "szenario",
       "frage": {
         "wann": {
           "de": "bis 31. Dezember 2031"
@@ -22922,8 +24312,6 @@
       "yr": 2031,
       "r": "global",
       "imp": 2,
-      "art": "szenario",
-      "p": 80,
       "short": {
         "de": "Szenario: Bis Ende 2031 bleibt die Welt ohne neue Pandemie"
       },
@@ -22937,15 +24325,15 @@
         "szenario",
         "gesundheit"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 80
     },
     {
       "id": "zf_pa_ja",
       "yr": 2031,
       "r": "global",
       "imp": 2,
-      "art": "szenario",
-      "p": 20,
       "short": {
         "de": "Szenario: Eine neue Pandemie geht um die Welt"
       },
@@ -22959,7 +24347,9 @@
         "szenario",
         "gesundheit"
       ],
-      "stand": "2026-12-22"
+      "stand": "2026-12-22",
+      "art": "szenario",
+      "p": 20
     }
   ],
   "links": [
@@ -32386,6 +33776,894 @@
       ]
     },
     {
+      "source": "buchdruck_1450",
+      "target": "reformation_1517",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Luthers Thesen und Schriften wurden binnen Wochen in vielen Städten nachgedruckt. Kritiker Roms hatte es schon vor ihm gegeben, ihre Worte ließen sich noch einsammeln und verbrennen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "buchdruck_1450",
+      "target": "kolumbus_1492",
+      "type": "indirekt",
+      "why": {
+        "de": "Kolumbus plante seine Fahrt mit gedruckten Büchern, seine Randnotizen darin sind erhalten. Sein Bericht von 1493 erschien binnen Monaten in mehreren Ländern und lockte die nächsten Schiffe an."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "reformation_1517",
+      "target": "dreissigjaehriger_1618",
+      "type": "indirekt",
+      "why": {
+        "de": "Seit der Glaubensspaltung standen im Reich zwei Lager gegeneinander. Der Kompromiss von 1555 ließ die Anhänger Calvins aus und zerbrach, als die katholischen Habsburger den Protestanten in Böhmen zugesagte Rechte wieder nahmen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "reformation_1517",
+      "target": "ulster_1609",
+      "type": "indirekt",
+      "why": {
+        "de": "England war seit Heinrich VIII. von Rom getrennt, Irland blieb katholisch. London fürchtete, dass das katholische Spanien dort landet, und wollte die Insel mit eigenen Leuten sichern."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "reformation_1517",
+      "target": "mayflower_1620",
+      "type": "direkt",
+      "why": {
+        "de": "Den Puritanern ging die Reformation der englischen Kirche nicht weit genug. König und Bischöfe setzten sie unter Druck, deshalb suchten sie einen Ort für ihre eigene Gemeinde."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "reformation_1517",
+      "target": "glorious_revolution_1688",
+      "type": "direkt",
+      "why": {
+        "de": "Seit dem Bruch mit Rom war England protestantisch, und das Parlament fürchtete einen katholischen König. Als Jakob II. 1688 einen Sohn bekam, drohte eine ganze Reihe davon."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "reformation_1517",
+      "target": "perejaslaw_1654",
+      "type": "indirekt",
+      "why": {
+        "de": "Gegen die Reformation ging die katholische Kirche in Polen in die Offensive. 1596 unterstellte sich dort ein Teil der orthodoxen Bischöfe dem Papst, und die Kosaken machten sich zu Verteidigern der Orthodoxie."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "enzyklopaedie_1751",
+      "target": "us_unabhaengigkeit_1776",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Verfasser der amerikanischen Verfassung hatten Montesquieu gelesen. Von ihm übernahmen sie die Teilung der Macht zwischen Gesetzgeber, Regierung und Gerichten."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "kolumbus_1492",
+      "target": "sklavenhandel_1518",
+      "type": "direkt",
+      "why": {
+        "de": "Auf den Inseln der Karibik starben die Einheimischen binnen einer Generation an Seuchen und Zwangsarbeit. Für die Goldgruben und Zuckerfelder ließen die Spanier Menschen aus Afrika holen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "kolumbus_1492",
+      "target": "silber_1545",
+      "type": "direkt",
+      "why": {
+        "de": "Spaniens Eroberer suchten vor allem Edelmetall. Auf den Sturz des Inkareichs folgte zwölf Jahre später der Fund von Potosí."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "seeweg_indien_1498",
+      "target": "voc_1602",
+      "type": "direkt",
+      "why": {
+        "de": "Fast ein Jahrhundert lang hatte Portugal den Seeweg um Afrika für sich. Sein Gewinn mit Pfeffer und Muskat lockte die Niederländer, die mit mehr Geld und mehr Schiffen kamen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "seeweg_indien_1498",
+      "target": "sakoku_1639",
+      "type": "indirekt",
+      "why": {
+        "de": "1543 kamen Portugiesen mit Gewehren nach Japan, bald folgten Missionare. Rund 300.000 Japaner ließen sich taufen, und die Shogune sahen darin die Vorbereitung einer Eroberung."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "silber_1545",
+      "target": "manila_1571",
+      "type": "direkt",
+      "why": {
+        "de": "China wollte Silber, und Spanien hatte es in Amerika. Manila wurde zu dem Hafen, in dem beide tauschten."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "silber_1545",
+      "target": "qing_1644",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Ming-Dynastie hob ihre Steuern in Silber ein, das aus Amerika und Japan kam. Als um 1640 weniger davon eintraf, konnten die Bauern nicht mehr zahlen und der Staat seine Soldaten nicht mehr bezahlen."
+      },
+      "certainty": "umstritten",
+      "gegen": {
+        "de": "Der Wirtschaftshistoriker Richard von Glahn findet in den Zahlen keinen so großen Einbruch. Dürre, Hunger und Seuchen erklären den Zusammenbruch auch ohne das Silber."
+      }
+    },
+    {
+      "source": "voc_1602",
+      "target": "tulpenmanie_1637",
+      "type": "indirekt",
+      "why": {
+        "de": "Mit den Aktien der VOC hatten die Niederländer gelernt, auf künftige Preise zu wetten. Wer sich keine Aktien leisten konnte, versuchte es mit Tulpen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "voc_1602",
+      "target": "kapstadt_1652",
+      "type": "direkt",
+      "why": {
+        "de": "Auf der monatelangen Fahrt nach Java starben viele Seeleute an Skorbut. Die VOC brauchte auf halbem Weg einen Ort für Wasser, Gemüse und Fleisch."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "voc_1602",
+      "target": "plassey_1757",
+      "type": "indirekt",
+      "why": {
+        "de": "Die VOC verdrängte die englische Konkurrenz von den Gewürzinseln. Die Ostindien-Kompanie wich nach Indien aus, handelte mit Stoffen und wurde dort zur Macht."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "mogulreich_1526",
+      "target": "plassey_1757",
+      "type": "direkt",
+      "why": {
+        "de": "Nach 1707 zerfiel das Mogulreich, seine Statthalter regierten auf eigene Rechnung und gegeneinander. Einem von ihnen konnte eine Handelsfirma mit 3.000 Soldaten seine Provinz abnehmen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "siebenjaehriger_krieg_1756",
+      "target": "plassey_1757",
+      "type": "direkt",
+      "why": {
+        "de": "Briten und Franzosen kämpften auch in Indien gegeneinander. Clive nützte den Krieg, um Bengalens Herrscher zu stürzen, der mit den Franzosen verhandelte."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "siebenjaehriger_krieg_1756",
+      "target": "us_unabhaengigkeit_1776",
+      "type": "direkt",
+      "why": {
+        "de": "Der Krieg hatte Großbritanniens Schulden fast verdoppelt, deshalb verlangte London ab 1765 neue Steuern von den Kolonien. Diese mussten die Franzosen nun nicht mehr fürchten und weigerten sich."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "siebenjaehriger_krieg_1756",
+      "target": "ausgleich_1867",
+      "type": "indirekt",
+      "why": {
+        "de": "Preußen ging aus dem Krieg als zweite deutsche Großmacht neben Österreich hervor. Seither stritten beide um die Führung in Deutschland, und bei Königgrätz entschied Preußen den Streit für sich."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "mogulreich_1526",
+      "target": "indischer_aufstand_1857",
+      "type": "indirekt",
+      "why": {
+        "de": "1857 stellten sich die Aufständischen hinter den letzten Mogulkaiser, einen 81-jährigen Dichter ohne Macht. Sein Name vereinte Hindus und Muslime."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "mogulreich_1526",
+      "target": "babri_moschee_1992",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Moschee in Ayodhya wurde 1528 unter Babur gebaut. Hindu-Nationalisten sahen in ihr das Zeichen einer Fremdherrschaft und wollten an ihrer Stelle einen Tempel."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "voc_1602",
+      "target": "suedsee_1720",
+      "type": "indirekt",
+      "why": {
+        "de": "Die VOC hatte gezeigt, wie viel Geld sich mit Aktien für ein Handelsmonopol sammeln lässt. Law und die Südsee-Gesellschaft übernahmen das Modell, obwohl sie kaum Handel trieben."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "bank_of_england_1694",
+      "target": "suedsee_1720",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Bank hatte vorgemacht, wie man dem Staat Geld leiht und dafür Vorrechte bekommt. Die Südsee-Gesellschaft überbot sie 1720 im Wettbewerb um die Staatsschulden."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "bank_of_england_1694",
+      "target": "goldstandard_1873",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Bank of England tauschte ihre Noten in Gold. Weil London das Geldzentrum der Welt war, übernahmen die anderen Länder nach und nach dieses System."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "bank_of_england_1694",
+      "target": "fed_1914",
+      "type": "indirekt",
+      "why": {
+        "de": "Im 19. Jahrhundert hatte die Bank of England gelernt, bei einer Panik anderen Banken Geld zu leihen. Nach dem Schock von 1907 wollten auch die USA eine solche Stelle und studierten die Notenbanken Europas."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "sklavenhandel_1518",
+      "target": "haiti_1791",
+      "type": "direkt",
+      "why": {
+        "de": "Die Arbeit auf den Zuckerfeldern von Saint-Domingue tötete so viele, dass Händler jedes Jahr Zehntausende neue Versklavte brachten. 1791 kamen auf jeden Weißen mehr als zehn von ihnen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "franzoesische_revolution_1789",
+      "target": "haiti_1791",
+      "type": "direkt",
+      "why": {
+        "de": "Die Nachricht, dass in Paris alle Menschen für frei und gleich erklärt wurden, erreichte auch Saint-Domingue. Weiße und freie Schwarze stritten schon um die neuen Rechte, als sich die Versklavten erhoben."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "franzoesische_revolution_1789",
+      "target": "aegypten_1798",
+      "type": "direkt",
+      "why": {
+        "de": "Die Republik konnte Großbritannien zur See nicht schlagen und wollte es in Indien treffen. Zugleich war die Regierung froh, den beliebten General Bonaparte weit weg zu wissen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "franzoesische_revolution_1789",
+      "target": "napoleon_1799",
+      "type": "direkt",
+      "why": {
+        "de": "Zehn Jahre Umsturz, Terror und Krieg hatten die Menschen müde und die Armee zur stärksten Kraft im Land gemacht. Ihr erfolgreichster General nahm sich die Macht."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "aegypten_1798",
+      "target": "napoleon_1799",
+      "type": "beschleunigt",
+      "why": {
+        "de": "Der Feldzug scheiterte, in Paris ließ sich Bonaparte trotzdem als Sieger feiern. Er verließ seine Armee, kam im Oktober 1799 zurück und putschte einen Monat später."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "aegypten_1798",
+      "target": "suezkanal_1869",
+      "type": "indirekt",
+      "why": {
+        "de": "Napoleons Ingenieure hatten einen Kanal durch die Landenge geplant. Ihren Bericht las in den 1830ern der junge Konsul Lesseps in Alexandria, und die Idee ließ ihn nicht mehr los."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "franzoesische_revolution_1789",
+      "target": "revolution_1848",
+      "type": "indirekt",
+      "why": {
+        "de": "1789 hatte vorgemacht, dass ein Volk seinen König stürzen und sich eine Verfassung geben kann. Auch 1848 begann es in Paris, mit denselben Forderungen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "franzoesische_revolution_1789",
+      "target": "pariser_kommune_1871",
+      "type": "indirekt",
+      "why": {
+        "de": "1792 hatten die Pariser schon einmal mit einer aufständischen Stadtregierung die Macht übernommen. Diesem Vorbild folgten sie 1871, bis hin zum Namen und zum Kalender der Revolution."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "franzoesische_revolution_1789",
+      "target": "frauenwahlrecht_1893",
+      "type": "indirekt",
+      "why": {
+        "de": "1791 verlangte Olympe de Gouges gleiche Rechte für Frauen, 1792 in England Mary Wollstonecraft. Auf deren Buch beriefen sich später die Kämpferinnen für das Wahlrecht."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "franzoesische_revolution_1789",
+      "target": "menschenrechte_1948",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Erklärung von 1789 war eines der Vorbilder, mit denen Eleanor Roosevelt und René Cassin arbeiteten. Diesmal sollten die Rechte ausdrücklich auch für Frauen und Kolonien gelten."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "franzoesische_revolution_1789",
+      "target": "griechenland_1821",
+      "type": "indirekt",
+      "why": {
+        "de": "Griechische Kaufleute brachten die Ideen von Nation und Freiheit aus Paris und Wien mit. Der Dichter Rigas wurde dafür 1798 von Österreich ausgeliefert und von den Osmanen getötet."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "franzoesische_revolution_1789",
+      "target": "algerien_1830",
+      "type": "indirekt",
+      "why": {
+        "de": "Die französische Republik hatte in den 1790ern Getreide aus Algier für ihre Armeen gekauft und nicht bezahlt. Der Streit um diese Schulden lieferte 1830 den Vorwand für die Landung."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "franzoesische_revolution_1789",
+      "target": "malthus_1798",
+      "type": "direkt",
+      "why": {
+        "de": "Malthus schrieb gegen den Optimismus der Revolution. Condorcet und Godwin hatten versprochen, dass Vernunft und gleiche Rechte das Elend beenden; er hielt dagegen, dass die Natur das nicht zulässt."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "sklavenhandel_1518",
+      "target": "sklavenhandel_ende_1807",
+      "type": "direkt",
+      "why": {
+        "de": "Im 18. Jahrhundert verschiffte Großbritannien mehr Menschen als jedes andere Land. Als Zeugen und Freigelassene öffentlich berichteten, wie es auf den Schiffen zugeht, wuchs der Widerstand im eigenen Land."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "haiti_1791",
+      "target": "sklavenhandel_ende_1807",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Aufstand zeigte, wie gefährlich jede neue Schiffsladung für die Kolonien war. Zugleich fiel Frankreich als Rivale im Zuckergeschäft aus, damit verloren die Gegner des Verbots in London ein wichtiges Argument."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "haiti_1791",
+      "target": "louisiana_1803",
+      "type": "direkt",
+      "why": {
+        "de": "Louisiana sollte die Zuckerinsel mit Holz und Lebensmitteln versorgen. Als Napoleon die Insel verloren hatte, war das Land für ihn wertlos."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "napoleon_1799",
+      "target": "louisiana_1803",
+      "type": "direkt",
+      "why": {
+        "de": "Vor dem nächsten Krieg gegen Großbritannien brauchte Napoleon Geld. Gegen die britische Flotte hätte er das ferne Gebiet kaum halten können."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "napoleon_1799",
+      "target": "lateinamerika_1810",
+      "type": "direkt",
+      "why": {
+        "de": "1808 setzte Napoleon in Madrid seinen Bruder auf den Thron. In den Kolonien bildeten sich Regierungen im Namen des abgesetzten Königs, und sie gaben die Macht nicht mehr her."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "napoleon_1799",
+      "target": "wiener_kongress_1815",
+      "type": "direkt",
+      "why": {
+        "de": "Fünfzehn Jahre lang hatte Napoleon Grenzen verschoben, Staaten gegründet und Könige abgesetzt. Die Sieger mussten den ganzen Kontinent neu ordnen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "napoleon_1799",
+      "target": "reichsgruendung_1871",
+      "type": "indirekt",
+      "why": {
+        "de": "Napoleon machte aus rund 300 deutschen Gebieten etwa 40 und beendete das alte Reich. Im Krieg gegen ihn wuchs der Wunsch nach einem gemeinsamen deutschen Staat."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "napoleon_1799",
+      "target": "finnland_1899",
+      "type": "indirekt",
+      "why": {
+        "de": "1807 überließ Napoleon dem Zaren das schwedische Finnland, 1809 hatte Russland es erobert. Alexander I. versprach den Finnen ihre alten Gesetze, und an dieses Versprechen erinnerten sie 1899 Nikolaus II."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "napoleon_1799",
+      "target": "jacquard_1805",
+      "type": "indirekt",
+      "why": {
+        "de": "Napoleon wollte die Seidenweber von Lyon gegen die britische Konkurrenz stärken. 1805 gab er den neuen Webstuhl zur allgemeinen Nutzung frei und zahlte dem Erfinder dafür eine Pension."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "haiti_1791",
+      "target": "lateinamerika_1810",
+      "type": "indirekt",
+      "why": {
+        "de": "1816 gab Haitis Präsident Pétion dem geschlagenen Bolívar Schiffe, Gewehre und Männer. Seine Bedingung war, dass Bolívar in den befreiten Ländern die Sklaverei beendet."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "haiti_1791",
+      "target": "roosevelt_1904",
+      "type": "indirekt",
+      "why": {
+        "de": "Haiti musste sich 1825 die Anerkennung mit einer Entschädigung erkaufen und zahlte ein Jahrhundert lang Kredite ab. Als eine New Yorker Bank einstieg, kamen 1915 die US-Marines und zogen den Zoll für die Zinsen ein."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "sklavenhandel_1518",
+      "target": "buergerkrieg_usa_1861",
+      "type": "direkt",
+      "why": {
+        "de": "1619 kamen die ersten versklavten Afrikaner nach Virginia, 1860 lebten in den USA fast vier Millionen Versklavte. Um sie ging es, als elf Staaten die Union verließen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "sklavenhandel_1518",
+      "target": "brasilien_1888",
+      "type": "direkt",
+      "why": {
+        "de": "Von allen, die lebend in Amerika ankamen, wurde fast die Hälfte nach Brasilien gebracht. Kaffee und Zucker beruhten dort so sehr auf ihrer Arbeit, dass sich die Sklaverei länger hielt als irgendwo sonst."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "konstantinopel_1453",
+      "target": "wien_1683",
+      "type": "indirekt",
+      "why": {
+        "de": "Von Konstantinopel aus eroberten die Osmanen in zwei Jahrhunderten den Balkan und den größten Teil Ungarns. 1529 standen sie zum ersten Mal vor Wien, 1683 zum zweiten Mal."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "konstantinopel_1453",
+      "target": "griechenland_1821",
+      "type": "indirekt",
+      "why": {
+        "de": "Seit 1453 lebten die meisten Griechen unter dem Sultan. Die Kirche hielt die Erinnerung an das verlorene Reich wach, und 1821 wurde daraus das Ziel eines eigenen Staats."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "sklavenhandel_1518",
+      "target": "hamiten_1863",
+      "type": "indirekt",
+      "why": {
+        "de": "Um den Handel mit Menschen zu rechtfertigen, hatten Europäer Schwarze jahrhundertelang für minderwertig erklärt. Speke konnte sich geordnete Reiche in Afrika deshalb nur als Werk hellerer Eroberer vorstellen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "sklavenhandel_1518",
+      "target": "watt_1769",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Handel mit Versklavten und Zucker machte Kaufleute in Liverpool und Bristol reich. Ein Teil dieses Geldes floss in Fabriken, und die Spinnereien verarbeiteten Baumwolle von den Plantagen."
+      },
+      "certainty": "umstritten",
+      "gegen": {
+        "de": "Viele Wirtschaftshistoriker halten den Anteil dieser Gewinne an den britischen Investitionen für klein. Wichtiger waren aus ihrer Sicht billige Kohle und hohe Löhne, die Maschinen lohnend machten."
+      }
+    },
+    {
+      "source": "voc_1602",
+      "target": "aceh_krieg_1873",
+      "type": "indirekt",
+      "why": {
+        "de": "Von der bankrotten VOC erbte der niederländische Staat ihre Stützpunkte. Im 19. Jahrhundert machte er daraus die Herrschaft über die ganze Inselwelt, und das Sultanat Aceh war eines der letzten freien Gebiete."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "seeweg_indien_1498",
+      "target": "macau_uebergabe_1999",
+      "type": "indirekt",
+      "why": {
+        "de": "Auf der Suche nach Handel mit China durften sich die Portugiesen ab 1557 in Macau niederlassen. Sie blieben, bis das Gebiet 1999 an China überging."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "perejaslaw_1654",
+      "target": "poltawa_1709",
+      "type": "direkt",
+      "why": {
+        "de": "Die Kosaken hatten dem Zaren unter Bedingungen die Treue geschworen. Als Peter I. sie immer weniger achtete, wechselte Hetman Masepa zu den Schweden."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "perejaslaw_1654",
+      "target": "ukrainisch_verbot_1863",
+      "type": "indirekt",
+      "why": {
+        "de": "Seit 1654 behandelte der Zarenhof die Ukrainer als Zweig des russischen Volks. Eine eigene Sprache mit eigenen Büchern widersprach diesem Bild und wurde verboten."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "perejaslaw_1654",
+      "target": "krim_1954",
+      "type": "indirekt",
+      "why": {
+        "de": "1954 feierte die Sowjetunion den 300. Jahrestag des Vertrags als Wiedervereinigung. Das war der amtliche Anlass, der Ukraine die Krim zu übertragen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "perejaslaw_1654",
+      "target": "putin_ultimatum_2021",
+      "type": "indirekt",
+      "why": {
+        "de": "Putin nennt den Vertrag in seinem Aufsatz als Beleg dafür, dass Russen und Ukrainer zusammengehören. Ukrainische Historiker lesen ihn als Bündnis, das Moskau gebrochen hat."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "perejaslaw_1654",
+      "target": "polen_teilungen_1772",
+      "type": "indirekt",
+      "why": {
+        "de": "Mit dem Aufstand der Kosaken begann eine Reihe von Kriegen, von der sich Polen nicht mehr erholte. Russland bekam die Ukraine östlich des Dnipro und wurde zum übermächtigen Nachbarn."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "poltawa_1709",
+      "target": "polen_teilungen_1772",
+      "type": "direkt",
+      "why": {
+        "de": "Nach dem Sieg über Schweden bestimmte Russland, wer in Polen König wird, und hielt Truppen im Land. Aus dem Nachbarn wurde ein abhängiger Staat und schließlich Beute."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "poltawa_1709",
+      "target": "krim_1783",
+      "type": "direkt",
+      "why": {
+        "de": "Seit Peter I. war Russland die stärkste Macht im Osten Europas. Am Schwarzen Meer war er 1711 noch gescheitert, Katharina II. holte es nach."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "seeweg_indien_1498",
+      "target": "osttimor_invasion_1975",
+      "type": "indirekt",
+      "why": {
+        "de": "Portugals Stützpunkte reichten bis Timor. Der Osten der Insel blieb portugiesisch, der Westen wurde niederländisch und später indonesisch. Als Portugal 1975 abzog, marschierte Indonesien ein."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "kolumbus_1492",
+      "target": "mayflower_1620",
+      "type": "indirekt",
+      "why": {
+        "de": "England und Frankreich wollten die Neue Welt nicht Spanien überlassen. Im Norden, wo die Spanier kaum hinkamen, entstanden nach mehreren Fehlschlägen englische Siedlungen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "kolumbus_1492",
+      "target": "hungersnot_irland_1845",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Kartoffel kam mit den Spaniern aus den Anden nach Europa. In Irland ernährte sie auf kleinstem Boden ganze Familien, bis eine ebenfalls aus Amerika eingeschleppte Krankheit sie vernichtete."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "enzyklopaedie_1751",
+      "target": "franzoesische_revolution_1789",
+      "type": "indirekt",
+      "why": {
+        "de": "Eine Generation lang hatten Bürger und Adelige gelesen, dass Vorrechte nicht von Gott kommen und der Staat dem Volk gehört. Als der König 1789 Geld brauchte, wussten sie, was sie dafür fordern."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "enzyklopaedie_1751",
+      "target": "smith_1776",
+      "type": "indirekt",
+      "why": {
+        "de": "Smith kannte die Enzyklopädie und traf 1766 in Paris ihre Autoren und die Ökonomen um Quesnay. Von ihnen übernahm er den Gedanken, den Handel laufen zu lassen, und wohl auch das Beispiel mit den Nadeln."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "glorious_revolution_1688",
+      "target": "bank_of_england_1694",
+      "type": "direkt",
+      "why": {
+        "de": "Der neue König zog England in einen teuren Krieg gegen Frankreich. Weil nun das Parlament für Steuern und Schulden bürgte, vertrauten Geldgeber dem Staat wieder."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "glorious_revolution_1688",
+      "target": "us_unabhaengigkeit_1776",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Siedler in Amerika beriefen sich auf die Rechte von 1689: keine Steuern ohne Zustimmung, Widerstand gegen einen König, der sie verletzt. Locke lieferte ihnen die Begründung."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "plassey_1757",
+      "target": "us_unabhaengigkeit_1776",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach Hungersnot und Misswirtschaft in Bengalen stand die Ostindien-Kompanie vor der Pleite. London half ihr 1773 mit einem Gesetz, das ihren Tee in Amerika billig machte. In Boston landete er im Meer."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "mayflower_1620",
+      "target": "us_unabhaengigkeit_1776",
+      "type": "indirekt",
+      "why": {
+        "de": "Neuenglands Gemeinden verwalteten sich seit Generationen selbst. Als London mehr Steuern und mehr Kontrolle wollte, wehrten sie sich zuerst."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "mayflower_1620",
+      "target": "comstock_1873",
+      "type": "indirekt",
+      "why": {
+        "de": "Comstock kam aus einer streng religiösen Familie in Connecticut, einem Kernland der Puritaner. Dass die Obrigkeit über die Sitten der Menschen wacht, gehörte dort seit der Gründung dazu."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "mayflower_1620",
+      "target": "prohibition_1920",
+      "type": "indirekt",
+      "why": {
+        "de": "In den Kirchen Neuenglands, die auf die Puritaner zurückgehen, begann in den 1820ern der organisierte Kampf gegen den Alkohol. Hundert Jahre später stand das Verbot in der Verfassung."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "golf_1820",
+      "target": "kuwait_1899",
+      "type": "direkt",
+      "why": {
+        "de": "Das Muster gab es seit 1820: Ein Herrscher verspricht London, mit keiner anderen Macht zu verhandeln, und bekommt Schutz. Kuwait war eines der letzten Gebiete am Golf, die einen solchen Vertrag schlossen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "watt_1769",
+      "target": "eisenbahn_1830",
+      "type": "direkt",
+      "why": {
+        "de": "Watts Maschine trieb Pumpen und Spinnereien an. Nachdem sein Patent 1800 ausgelaufen war, bauten andere kleinere Maschinen mit hohem Druck, und die ließen sich auf Räder stellen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "whitney_1793",
+      "target": "eisenbahn_1830",
+      "type": "indirekt",
+      "why": {
+        "de": "Aus dem Süden der USA kam nun immer mehr billige Baumwolle nach Liverpool. Manchesters Spinnereien wuchsen so schnell, dass die Kanäle dazwischen nicht mehr reichten."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "whitney_1793",
+      "target": "buergerkrieg_usa_1861",
+      "type": "direkt",
+      "why": {
+        "de": "Um 1790 hatten viele geglaubt, die Sklaverei werde von selbst verschwinden. Mit der Baumwolle wurde sie zum größten Vermögen des Südens, und für dieses Vermögen zog er in den Krieg."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "watt_1769",
+      "target": "whitney_1793",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Spinnmaschinen in England verarbeiteten mehr Baumwolle, als zu bekommen war. Die Preise stiegen, und wer die Kerne schneller aus der Baumwolle holte, konnte damit reich werden."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "plassey_1757",
+      "target": "opiumkrieg_1839",
+      "type": "direkt",
+      "why": {
+        "de": "Mit Bengalen bekam die Kompanie die besten Mohnfelder Indiens. Das Opium wurde zu der Ware, mit der sie in China den Tee bezahlte."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "malthus_1798",
+      "target": "darwin_1859",
+      "type": "direkt",
+      "why": {
+        "de": "1838 las Darwin Malthus und erkannte, was unter Tieren und Pflanzen auswählt: Es werden mehr geboren, als leben können. Auch Wallace kam durch dieses Buch auf die Idee."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "jenner_1796",
+      "target": "keimtheorie_1882",
+      "type": "indirekt",
+      "why": {
+        "de": "Jenner hatte gezeigt, dass eine harmlose Ansteckung vor einer tödlichen schützt, ohne den Grund zu kennen. Pasteur baute darauf seine Impfstoffe und nannte sie ihm zu Ehren Vakzine."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "malthus_1798",
+      "target": "hungersnot_irland_1845",
+      "type": "indirekt",
+      "why": {
+        "de": "Charles Trevelyan, der in London über die Hilfe für Irland entschied, war ein Schüler von Malthus. In seinen Kreisen galt Hunger als natürliche Folge von zu vielen Menschen."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "ulster_1609",
+      "target": "hungersnot_irland_1845",
+      "type": "indirekt",
+      "why": {
+        "de": "Seit den Enteignungen des 17. Jahrhunderts gehörte fast der ganze Boden protestantischen Grundherren. Den katholischen Pächtern blieben winzige Felder, auf denen nur Kartoffeln genug Nahrung gaben."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "ulster_1609",
+      "target": "home_rule_1912",
+      "type": "direkt",
+      "why": {
+        "de": "Die Nachkommen der Siedler stellten im Osten von Ulster die Mehrheit. Ein Parlament in Dublin hieß für sie, von Katholiken regiert zu werden, und dagegen bewaffneten sie sich."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "malthus_1798",
+      "target": "club_of_rome_1972",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Bericht stellte Malthus’ Frage neu, nun mit einem Computer und mit Rohstoffen und Umwelt in der Rechnung. Kritiker warfen ihm denselben Fehler vor: Er unterschätze, was Menschen erfinden."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "plassey_1757",
+      "target": "singapur_1819",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Kompanie schickte Opium und Baumwolle aus Indien nach China. Für diese Schiffe brauchte sie einen eigenen Hafen an der Straße von Malakka."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "plassey_1757",
+      "target": "golf_1820",
+      "type": "indirekt",
+      "why": {
+        "de": "Seit die Kompanie in Indien herrschte, waren die Seewege dorthin ihre empfindlichste Stelle. Im Persischen Golf sicherte sie sie mit Kanonen und Verträgen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "plassey_1757",
+      "target": "kaschmir_1846",
+      "type": "indirekt",
+      "why": {
+        "de": "Von Bengalen aus eroberte die Kompanie in 90 Jahren fast ganz Indien, zuletzt das Reich der Sikhs. Mit dem entlegenen Kaschmir konnte sie wenig anfangen und machte es zu Geld."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "plassey_1757",
+      "target": "indischer_aufstand_1857",
+      "type": "direkt",
+      "why": {
+        "de": "Hundert Jahre Eroberungen, Steuern und Enteignungen hatten Nordindien gegen die Kompanie aufgebracht. Unter den Soldaten lief die Weissagung um, dass ihre Herrschaft ein Jahrhundert nach Plassey ende."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "buchdruck_1450",
+      "target": "enzyklopaedie_1751",
+      "type": "indirekt",
+      "why": {
+        "de": "Dreihundert Jahre nach Gutenberg lasen so viele Menschen, dass sich ein Werk mit 28 Bänden verkaufen ließ. Rund 4.000 Käufer bezahlten im Voraus, was Hof und Kirche verbieten wollten."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "buchdruck_1450",
+      "target": "newton_1687",
+      "type": "indirekt",
+      "why": {
+        "de": "Kopernikus, Kepler und Galilei hatten ihre Messungen und Gesetze drucken lassen. So konnte Newton in Cambridge zusammenfügen, was in Preußen, Prag und Florenz gefunden worden war."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "newton_1687",
+      "target": "enzyklopaedie_1751",
+      "type": "indirekt",
+      "why": {
+        "de": "Newton hatte den Himmel ohne Wunder erklärt, Voltaire machte ihn in Frankreich bekannt. Die Aufklärer wollten mit derselben Vernunft Staat und Gesellschaft ordnen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "newton_1687",
+      "target": "einstein_1905",
+      "type": "direkt",
+      "why": {
+        "de": "Newtons Mechanik passte nicht zu den Gesetzen des Lichts. Einstein löste den Widerspruch und gab dafür auf, was Newton vorausgesetzt hatte: eine Zeit, die überall gleich vergeht."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "newton_1687",
+      "target": "ziolkowski_1903",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach Newtons drittem Gesetz fliegt eine Rakete auch im leeren Raum, weil sie sich von ihren eigenen Gasen abstößt. Ziolkowski berechnete daraus, wie viel Treibstoff sie dafür braucht."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "geheimrede_1956",
       "target": "polen_1970",
       "type": "indirekt",
@@ -37960,6 +40238,123 @@
       "certainty": "belegt"
     },
     {
+      "source": "suedsee_1720",
+      "target": "eisenbahnmanie_1845",
+      "type": "indirekt",
+      "why": {
+        "de": "Seit der Südseeblase brauchte eine Aktiengesellschaft ein eigenes Gesetz, für Bahnen blieb es auch nach 1825 dabei. Statt zu bremsen, bewilligten die Abgeordneten 1846 mehr als 260 Strecken, und viele von ihnen besaßen selbst Bahnaktien."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "suedsee_1720",
+      "target": "franzoesische_revolution_1789",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach Laws Pleite traute in Frankreich kaum jemand einer Notenbank. Der König lieh sich Geld deshalb teurer als die Briten, und 1788 war der Staat zahlungsunfähig."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "us_unabhaengigkeit_1776",
+      "target": "franzoesische_revolution_1789",
+      "type": "direkt",
+      "why": {
+        "de": "Die Hilfe für Amerika kostete Frankreich mehr als eine Milliarde Livres und trieb den Staat in den Bankrott. Offiziere wie Lafayette kamen mit der Erfahrung zurück, dass ein Volk seinen König loswerden kann."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "us_unabhaengigkeit_1776",
+      "target": "lateinamerika_1810",
+      "type": "indirekt",
+      "why": {
+        "de": "Die USA hatten gezeigt, dass sich Kolonien lösen und eine Republik gründen können. Bolívar bewunderte das, hielt ihre Verfassung für den Süden aber für ungeeignet."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "us_unabhaengigkeit_1776",
+      "target": "monroe_1823",
+      "type": "direkt",
+      "why": {
+        "de": "Ein Staat, der sich selbst von einer Kolonialmacht befreit hatte, wollte in seiner Nachbarschaft keine neuen Kolonien. Daraus wurde bald ein Anspruch auf den ganzen Kontinent."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "lateinamerika_1810",
+      "target": "monroe_1823",
+      "type": "direkt",
+      "why": {
+        "de": "Fast ganz Spanisch-Amerika hatte sich befreit, und in Europa sprach man davon, es zurückzuerobern. Dagegen richtete sich Monroes Erklärung."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "lateinamerika_1810",
+      "target": "mexiko_krieg_1846",
+      "type": "indirekt",
+      "why": {
+        "de": "Mexiko kam verarmt und zerstritten aus elf Jahren Krieg gegen Spanien und wechselte ständig den Präsidenten. Seinen dünn besiedelten Norden konnte es gegen die USA nicht halten."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "lateinamerika_1810",
+      "target": "salpeterkrieg_1879",
+      "type": "indirekt",
+      "why": {
+        "de": "Die neuen Staaten übernahmen die Grenzen der spanischen Provinzen, die in der Wüste nie genau gezogen waren. Als dort Salpeter gefunden wurde, stritten Chile, Bolivien und Peru darum."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "lateinamerika_1810",
+      "target": "krieg_tausend_tage_1899",
+      "type": "indirekt",
+      "why": {
+        "de": "Seit der Unabhängigkeit stritten in Kolumbien zwei Lager darüber, wie stark die Regierung in Bogotá und wie mächtig die Kirche sein soll. Daraus wurden Liberale und Konservative und eine Reihe von Bürgerkriegen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "lateinamerika_1810",
+      "target": "united_fruit_1899",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach der Unabhängigkeit zerfiel Mittelamerika in fünf kleine, verschuldete Staaten. Eisenbahnen bekamen sie nur, indem sie ausländischen Firmen Land und Steuerfreiheit gaben."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "lateinamerika_1810",
+      "target": "panama_1903",
+      "type": "indirekt",
+      "why": {
+        "de": "1821 schloss sich Panama freiwillig Kolumbien an und versuchte später mehrmals, sich wieder zu lösen. Darauf konnten die USA 1903 bauen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "us_unabhaengigkeit_1776",
+      "target": "buergerkrieg_usa_1861",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Verfassung von 1787 ließ die Sklaverei bestehen und vertagte den Streit darüber. Mit jedem neuen Bundesstaat kam er wieder, 1861 mit Waffen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "us_unabhaengigkeit_1776",
+      "target": "louisiana_1803",
+      "type": "direkt",
+      "why": {
+        "de": "Nach der Unabhängigkeit zogen Siedler über die Appalachen, was London ihnen 1763 verboten hatte. Sie brauchten New Orleans als Hafen. Jefferson wollte die Stadt kaufen und bekam das ganze Hinterland angeboten."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "eisenbahn_1830",
       "target": "kommunistisches_manifest_1848",
       "type": "indirekt",
@@ -37974,6 +40369,78 @@
       "type": "indirekt",
       "why": {
         "de": "Britische Fabriken brauchten Märkte, und in China verkaufte sich außer Opium fast nichts. Eiserne Dampfschiffe fuhren die Flüsse hinauf, auf denen Chinas Dschunken wehrlos waren."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "manila_1571",
+      "target": "opiumkrieg_1839",
+      "type": "indirekt",
+      "why": {
+        "de": "Zwei Jahrhunderte lang bezahlte Europa seine Käufe in China mit Silber aus Amerika. Als es im 19. Jahrhundert knapper wurde, brauchten die Briten umso dringender eine Ware, für die China zahlt, und das war Opium."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "qing_1644",
+      "target": "opiumkrieg_1839",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Kaiserhof ließ Europäer ab 1757 nur in Kanton handeln und wies 1793 Londons Gesandten Macartney ab. Als China auch noch das Opium vernichtete, griff Großbritannien zu den Waffen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "qing_1644",
+      "target": "taiping_1850",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Kaiser waren Mandschu und für viele Chinesen Fremde. Die Taiping schnitten den befohlenen Zopf ab und riefen zum Krieg gegen die „Dämonen“ in Peking auf."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "qing_1644",
+      "target": "shimonoseki_1895",
+      "type": "direkt",
+      "why": {
+        "de": "Taiwan gehörte seit 1683 zum chinesischen Kaiserreich. Nur deshalb konnte dieses die Insel 1895 an Japan abtreten."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "qing_1644",
+      "target": "xinhai_1911",
+      "type": "indirekt",
+      "why": {
+        "de": "Viele Revolutionäre von 1911 wollten zugleich den Kaiser und eine Fremdherrschaft loswerden. Als Erstes schnitten sie den Zopf ab, den die Mandschu 1645 befohlen hatten."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "qing_1644",
+      "target": "tibet_1950",
+      "type": "indirekt",
+      "why": {
+        "de": "Seit dem 18. Jahrhundert saßen Vertreter des Kaisers in Lhasa. Peking leitet daraus ab, dass Tibet zu China gehört; Tibeter antworten, die Bindung habe dem Kaiser gegolten und mit ihm geendet."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "qing_1644",
+      "target": "uiguren_2017",
+      "type": "indirekt",
+      "why": {
+        "de": "Erst 1759 eroberte das Kaiserreich die Heimat der Uiguren und nannte sie „neue Grenze“. Immer wieder gab es Aufstände, und Peking fürchtet bis heute, die Region zu verlieren."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "manila_1571",
+      "target": "spanisch_amerikanischer_krieg_1898",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Philippinen waren 1898 einer der letzten Reste von Spaniens Weltreich. Deshalb begann der Krieg um Kuba mit einer Seeschlacht vor Manila."
       },
       "certainty": "belegt"
     },
@@ -38028,6 +40495,15 @@
       "type": "indirekt",
       "why": {
         "de": "Lenin las Marx als junger Mann und leitete daraus sein Programm ab. Dass Berufsrevolutionäre die Arbeiter führen müssen, fügte er selbst hinzu."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "kommunistisches_manifest_1848",
+      "target": "haymarket_1886",
+      "type": "indirekt",
+      "why": {
+        "de": "Fünf der acht Verurteilten von Chicago waren in Deutschland geboren. Sie lasen und schrieben sozialistische Zeitungen in ihrer Sprache und brachten Ideen von Marx in den Streik ein."
       },
       "certainty": "belegt"
     },
@@ -38128,6 +40604,24 @@
       "certainty": "belegt"
     },
     {
+      "source": "wien_1683",
+      "target": "ausgleich_1867",
+      "type": "indirekt",
+      "why": {
+        "de": "Ganz Ungarn kam erst durch die Siege nach 1683 zu den Habsburgern und erhob sich mehrmals gegen sie. 1867 musste der Kaiser den Ungarn Gleichberechtigung zugestehen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "wien_1683",
+      "target": "siebenjaehriger_krieg_1756",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach 1683 stieg Österreich zur Großmacht auf. Als Preußen ihm 1740 das reiche Schlesien nahm, wurde daraus ein Kampf um die Führung in Deutschland."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "solferino_1859",
       "target": "haager_konferenz_1899",
       "type": "indirekt",
@@ -38135,6 +40629,36 @@
         "de": "Die Genfer Konvention hatte gezeigt, dass sich Staaten auch im Krieg an Regeln binden lassen. In Den Haag wurden daraus Regeln für die Kriegsführung selbst."
       },
       "certainty": "belegt"
+    },
+    {
+      "source": "dreissigjaehriger_1618",
+      "target": "haager_konferenz_1899",
+      "type": "indirekt",
+      "why": {
+        "de": "Unter dem Eindruck dieses Kriegs veröffentlichte Hugo Grotius 1625 sein Buch über das Recht im Krieg und im Frieden. Auf ihn gehen Regeln zurück, die 1899 in Den Haag zum Vertrag wurden."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "dreissigjaehriger_1618",
+      "target": "wiener_kongress_1815",
+      "type": "indirekt",
+      "why": {
+        "de": "In Münster und Osnabrück hatten die Mächte zum ersten Mal gemeinsam eine Ordnung für ganz Europa ausgehandelt. Nach Napoleon griffen sie auf dieses Muster zurück."
+      },
+      "certainty": "plausibel"
+    },
+    {
+      "source": "dreissigjaehriger_1618",
+      "target": "un_gruendung_1945",
+      "type": "indirekt",
+      "why": {
+        "de": "Seit dem Westfälischen Frieden gilt nach verbreiteter Ansicht, dass Staaten gleichberechtigt sind und sich nicht ineinander einmischen. Dieser Grundsatz steht am Anfang der Charta der Vereinten Nationen."
+      },
+      "certainty": "umstritten",
+      "gegen": {
+        "de": "Historiker wie Andreas Osiander nennen das einen Mythos: In den Verträgen von 1648 steht wenig über die Souveränität von Staaten, erst das 19. Jahrhundert hat sie so gelesen."
+      }
     },
     {
       "source": "ausgleich_1867",
@@ -38151,6 +40675,24 @@
       "type": "indirekt",
       "why": {
         "de": "Aus Italien und Deutschland verdrängt, suchte Österreich-Ungarn seinen Einfluss auf dem Balkan. Dort traf es auf Russland und Serbien."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "griechenland_1821",
+      "target": "berliner_kongress_1878",
+      "type": "indirekt",
+      "why": {
+        "de": "Griechenland hatte gezeigt, dass sich ein christliches Volk mit Hilfe der Großmächte vom Sultan lösen kann. Serben, Rumänen und Bulgaren wollten dasselbe, und 1878 entschieden die Mächte in Berlin darüber."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "griechenland_1821",
+      "target": "zypern_1974",
+      "type": "indirekt",
+      "why": {
+        "de": "Alle Griechen in einem Staat zu vereinen war seit 1821 das Ziel. Für Zypern hieß es Enosis, und als Athens Junta sie 1974 mit einem Putsch erzwingen wollte, marschierte die Türkei ein."
       },
       "certainty": "belegt"
     },
@@ -38635,6 +41177,24 @@
       "certainty": "belegt"
     },
     {
+      "source": "sakoku_1639",
+      "target": "perry_1853",
+      "type": "direkt",
+      "why": {
+        "de": "Seit 1639 hielt Japan sich fast alle Fremden fern und baute keine großen Schiffe mehr. Als Perry mit Kanonen kam, hatte es ihm nichts entgegenzusetzen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "sakoku_1639",
+      "target": "meiji_1868",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Tokugawa hielten jene Fürsten von der Macht fern, die ihnen 1600 im Kampf um Japan unterlegen waren, vor allem in Satsuma und Choshu. Als die Shogune den Fremden nachgeben mussten, stürzten diese beiden sie."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "opiumkrieg_1839",
       "target": "meiji_1868",
       "type": "indirekt",
@@ -39015,6 +41575,24 @@
       "type": "direkt",
       "why": {
         "de": "Das Gold machte aus einem armen Bauernstaat den reichsten im Süden Afrikas. London fürchtete, seine Vormacht dort zu verlieren."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "kapstadt_1652",
+      "target": "burenkrieg_1899",
+      "type": "direkt",
+      "why": {
+        "de": "Die Buren stammten von den Siedlern am Kap ab. Vor der britischen Herrschaft waren sie ab 1835 ins Landesinnere gezogen, dort griff das Empire 1899 auch nach ihren Republiken."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "kapstadt_1652",
+      "target": "apartheid_1948",
+      "type": "indirekt",
+      "why": {
+        "de": "Seit dem 17. Jahrhundert lebten die Weißen am Kap von der Arbeit Versklavter und Entrechteter. Die Partei der Buren machte daraus 1948 ein System von Gesetzen."
       },
       "certainty": "belegt"
     },
@@ -39499,6 +42077,24 @@
       "certainty": "plausibel"
     },
     {
+      "source": "louisiana_1803",
+      "target": "mexiko_krieg_1846",
+      "type": "indirekt",
+      "why": {
+        "de": "Mit Louisiana grenzten die USA an Mexiko. Siedler zogen weiter nach Texas, nahmen ihre Versklavten mit und lösten es 1836 von Mexiko."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "louisiana_1803",
+      "target": "buergerkrieg_usa_1861",
+      "type": "indirekt",
+      "why": {
+        "de": "Bei jedem Staat, der aus dem gekauften Land entstand, stritt der Kongress über die Sklaverei. In Kansas wurde daraus in den 1850ern ein kleiner Bürgerkrieg."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "monroe_1823",
       "target": "spanisch_amerikanischer_krieg_1898",
       "type": "indirekt",
@@ -39623,6 +42219,15 @@
         "de": "Das Justizministerium klagte nach demselben Gesetz von 1890, nach dem Standard Oil zerschlagen worden war."
       },
       "certainty": "belegt"
+    },
+    {
+      "source": "standard_oil_1870",
+      "target": "benz_1886",
+      "type": "indirekt",
+      "why": {
+        "de": "Benz’ Motor lief mit Leichtbenzin. Es fiel in den Raffinerien als Rest an, wenn sie Lampenöl herstellten, und war deshalb billig in jeder Apotheke zu haben."
+      },
+      "certainty": "plausibel"
     },
     {
       "source": "comstock_1873",
@@ -39979,6 +42584,33 @@
       "certainty": "belegt"
     },
     {
+      "source": "smith_1776",
+      "target": "freihandel_1846",
+      "type": "indirekt",
+      "why": {
+        "de": "Cobden und seine Mitstreiter begründeten ihren Kampf gegen die Getreidezölle mit Adam Smith. Siebzig Jahre nach seinem Buch folgte ihm das Parlament."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "smith_1776",
+      "target": "kommunistisches_manifest_1848",
+      "type": "indirekt",
+      "why": {
+        "de": "Marx übernahm von Smith und dessen Nachfolger Ricardo den Gedanken, dass Arbeit den Wert einer Ware schafft. Daraus schloss er, dass den Arbeitern der Gewinn vorenthalten wird."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "smith_1776",
+      "target": "mont_pelerin_1947",
+      "type": "indirekt",
+      "why": {
+        "de": "Hayek und seine Mitstreiter sahen sich als Erben der liberalen Klassiker. Smiths „unsichtbare Hand“ wurde ihr Leitbild, von seinen Warnungen vor der Macht der Unternehmer war selten die Rede."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "hungersnot_irland_1845",
       "target": "home_rule_1912",
       "type": "indirekt",
@@ -40282,6 +42914,42 @@
       "certainty": "belegt"
     },
     {
+      "source": "safawiden_1501",
+      "target": "iranische_revolution_1979",
+      "type": "indirekt",
+      "why": {
+        "de": "Seit den Safawiden ist der Iran schiitisch, und seine Geistlichen haben eigenes Geld und eine eigene Gefolgschaft. 1979 war ihr Netz aus Moscheen die einzige große Organisation, die der Schah nicht zerschlagen hatte."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "safawiden_1501",
+      "target": "iran_irak_krieg_1980",
+      "type": "indirekt",
+      "why": {
+        "de": "1639 einigten sich Perser und Osmanen auf eine Grenze, am Schatt al-Arab blieb sie ungenau. Um diesen Fluss stritten später auch der Iran und der Irak. 1980 erklärte Saddam ihn für ganz irakisch und griff wenige Tage später an."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "safawiden_1501",
+      "target": "gulistan_1813",
+      "type": "indirekt",
+      "why": {
+        "de": "Die Safawiden hatten Aserbaidschan und den Osten Georgiens für Persien gewonnen. Als Russland Anfang des 19. Jahrhunderts nach Süden drängte, prallten dort beide Reiche aufeinander."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "safawiden_1501",
+      "target": "afghanistan_1747",
+      "type": "indirekt",
+      "why": {
+        "de": "Die sunnitischen Paschtunen um Kandahar lebten unter schiitischen Schahs. 1709 erschlugen sie deren Statthalter, 1722 stürzten sie die Safawiden selbst. Aus den Trümmern des Reichs entstand 1747 ein eigener Staat."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "jungtuerken_1908",
       "target": "bosnien_annexion_1908",
       "type": "beschleunigt",
@@ -40408,6 +43076,33 @@
       "certainty": "belegt"
     },
     {
+      "source": "volta_1800",
+      "target": "seekabel_1866",
+      "type": "indirekt",
+      "why": {
+        "de": "Erst ein Strom, der dauerhaft fließt, konnte Zeichen durch einen Draht schicken. Auch die Signale durch den Atlantik kamen aus Batterien."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "volta_1800",
+      "target": "strom_1882",
+      "type": "indirekt",
+      "why": {
+        "de": "Mit Voltas Batterie entdeckten Ørsted und Faraday, wie Strom und Magnetismus zusammenhängen. Daraus entstand der Generator, das Herz jedes Kraftwerks."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "volta_1800",
+      "target": "lithium_ionen_1991",
+      "type": "indirekt",
+      "why": {
+        "de": "Eine Batterie arbeitet noch immer nach dem Prinzip von 1800: zwei verschiedene Stoffe und dazwischen ein Leiter für geladene Teilchen. Das leichteste Metall dafür ist Lithium."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "seekabel_1866",
       "target": "gruenderkrach_1873",
       "type": "beschleunigt",
@@ -40427,6 +43122,15 @@
       "src": [
         "https://www.theguardian.com/uk/2013/jun/21/gchq-cables-secret-world-communications-nsa"
       ]
+    },
+    {
+      "source": "seekabel_1866",
+      "target": "telefon_1876",
+      "type": "indirekt",
+      "why": {
+        "de": "Mit dem Telegrafen ließ sich viel Geld verdienen, die Leitungen waren überlastet. Bell suchte einen Weg, mehrere Nachrichten zugleich durch einen Draht zu schicken, und kam dabei auf das Telefon."
+      },
+      "certainty": "plausibel"
     },
     {
       "source": "telefon_1876",
@@ -40801,11 +43505,47 @@
       "certainty": "belegt"
     },
     {
+      "source": "jacquard_1805",
+      "target": "lovelace_1843",
+      "type": "direkt",
+      "why": {
+        "de": "Babbage übernahm die Lochkarten vom Webstuhl. Lovelace schrieb, seine Maschine webe Muster aus Zahlen wie der Webstuhl Blumen und Blätter."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "jacquard_1805",
+      "target": "hollerith_1890",
+      "type": "indirekt",
+      "why": {
+        "de": "Lochkarten steuerten seit Jacquard Webstühle, Hollerith ließ damit Menschen zählen. Auf die Idee brachte ihn nach eigener Erzählung auch ein Schaffner, der Merkmale der Reisenden in Fahrkarten lochte."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "eisenbahn_1830",
       "target": "revolution_1848",
       "type": "indirekt",
       "why": {
         "de": "Billige Maschinenware ruinierte Weber und Handwerker auf dem Kontinent. Mit den Missernten ab 1845 wurde aus ihrer Not ein Aufstand."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "wiener_kongress_1815",
+      "target": "revolution_1848",
+      "type": "direkt",
+      "why": {
+        "de": "Metternichs Ordnung unterdrückte alles, was nach Verfassung oder Nation klang. Nach 33 Jahren entlud sich das, und er musste aus Wien fliehen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "wiener_kongress_1815",
+      "target": "staatsvertrag_1955",
+      "type": "indirekt",
+      "why": {
+        "de": "1815 erkannten die Mächte die Neutralität der Schweiz an. 1955 sagte Österreich in Moskau zu, eine Neutralität nach diesem Muster zu üben, und die Besatzungstruppen zogen ab."
       },
       "certainty": "belegt"
     },
@@ -40837,11 +43577,101 @@
       "certainty": "belegt"
     },
     {
+      "source": "sklavenhandel_ende_1807",
+      "target": "malaya_1874",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach dem Ende der Sklaverei holten die Briten Vertragsarbeiter aus Indien auf ihre Plantagen. Nach diesem Muster kamen sie später auch nach Malaya."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "singapur_1819",
+      "target": "malaya_1874",
+      "type": "direkt",
+      "why": {
+        "de": "Händler in Singapur verdienten am Zinn der Halbinsel. Als dort Fürsten und chinesische Banden um die Gruben kämpften, drängten sie London zum Eingreifen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "singapur_1819",
+      "target": "singapur_1965",
+      "type": "indirekt",
+      "why": {
+        "de": "Raffles’ Freihafen zog vor allem Chinesen an, bald waren sie in der Mehrheit. In das von Malaien regierte Malaysia fügte sich die Stadt nach 1963 nicht ein."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "sklavenhandel_ende_1807",
+      "target": "nigeria_1914",
+      "type": "indirekt",
+      "why": {
+        "de": "1861 nahm Großbritannien Lagos in Besitz, offiziell, um dort den Sklavenhandel zu beenden. Von diesem Hafen aus wuchs die Kolonie, die ab 1914 Nigeria hieß."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "sokoto_1804",
+      "target": "nigeria_1914",
+      "type": "direkt",
+      "why": {
+        "de": "Im Norden fanden die Briten einen Staat mit Emiren, Richtern und Steuern vor und regierten durch ihn hindurch. Der Süden bekam Missionsschulen und eine andere Verwaltung. Diese Kluft nahm die neue Kolonie mit."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "sklavenhandel_ende_1807",
+      "target": "kongokonferenz_1884",
+      "type": "indirekt",
+      "why": {
+        "de": "Der Kampf gegen den Sklavenhandel galt in Europa als Zeichen der Zivilisation. In Berlin versprachen die Mächte, ihn in Afrika auszurotten, und rechtfertigten damit ihre Eroberungen."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "revolution_1848",
       "target": "krimkrieg_1853",
       "type": "indirekt",
       "why": {
         "de": "Die Revolution brachte in Frankreich Louis Napoleon an die Macht. Als Kaiser suchte er Erfolge und forderte Russland im Streit um die heiligen Stätten Palästinas heraus."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "krim_1783",
+      "target": "krimkrieg_1853",
+      "type": "direkt",
+      "why": {
+        "de": "Mit der Krim bekam Russland einen Kriegshafen am Schwarzen Meer, mit dem Frieden von 1774 einen Vorwand, sich für die Christen des Sultans einzumischen. Beides führte 1853 in den Krieg."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "krim_1783",
+      "target": "krimtataren_1944",
+      "type": "indirekt",
+      "why": {
+        "de": "1783 waren die Tataren auf der Krim noch in der großen Mehrheit. Unter russischer Herrschaft wurden sie zu einer Minderheit, der man misstraute, und 1944 ließ Stalin sie deportieren."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "krim_1783",
+      "target": "krim_2014",
+      "type": "indirekt",
+      "why": {
+        "de": "Auf die Annexion von 1783 und den Hafen Sewastopol stützt Moskau seinen Anspruch. 2014 berief sich Putin ausdrücklich darauf und nannte die Orte heilig."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "krim_1783",
+      "target": "gulistan_1813",
+      "type": "indirekt",
+      "why": {
+        "de": "Mit der Krim nahm Russland auch das Land am Kuban und stand damit am Rand des Kaukasus. Noch im selben Sommer stellte Katharina den Osten Georgiens unter ihren Schutz, auf den Persien Anspruch erhob."
       },
       "certainty": "belegt"
     },
@@ -40855,6 +43685,33 @@
       "certainty": "belegt"
     },
     {
+      "source": "gulistan_1813",
+      "target": "kaukasuskrieg_1859",
+      "type": "direkt",
+      "why": {
+        "de": "Mit Georgien und Aserbaidschan besaß Russland Land südlich des Kaukasus. Um sicher dorthin zu kommen, wollte es die freien Bergvölker dazwischen unterwerfen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "gulistan_1813",
+      "target": "bergkarabach_2020",
+      "type": "indirekt",
+      "why": {
+        "de": "1813 kam Karabach zu Russland, das danach Armenier aus Persien und dem Osmanischen Reich in der Region ansiedelte. Beide Seiten streiten seither, wer dort das ältere Recht hat."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "gulistan_1813",
+      "target": "darcy_1901",
+      "type": "indirekt",
+      "why": {
+        "de": "Nach den Niederlagen gegen Russland und unter dem Druck der Briten war Persien nur noch dem Namen nach frei. Seine Schahs verkauften Rechte an Ausländer, um ihren Hof zu bezahlen, 1901 auch jenes auf das Öl."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "krimkrieg_1853",
       "target": "durand_linie_1893",
       "type": "indirekt",
@@ -40864,11 +43721,56 @@
       "certainty": "belegt"
     },
     {
+      "source": "afghanistan_1747",
+      "target": "durand_linie_1893",
+      "type": "indirekt",
+      "why": {
+        "de": "In Ahmad Schahs Reich lebten die Paschtunen unter einem König, und Peschawar gehörte dazu. Die Linie von 1893 teilte dieses Gebiet, und deshalb erkennt Kabul sie bis heute nicht als Grenze an."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "bauernbefreiung_1861",
       "target": "januaraufstand_1863",
       "type": "indirekt",
       "why": {
         "de": "Mit den Reformen in Petersburg wuchs in Warschau die Hoffnung auf Selbstständigkeit. Als der Zar nur wenig zugestand, wurde aus Kundgebungen ein Aufstand."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "polen_teilungen_1772",
+      "target": "januaraufstand_1863",
+      "type": "direkt",
+      "why": {
+        "de": "Seit 1795 lebten die meisten Polen unter dem Zaren. Nach 1794 und 1830 war 1863 der dritte große Versuch, den eigenen Staat zurückzuholen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "polen_teilungen_1772",
+      "target": "polen_1918",
+      "type": "direkt",
+      "why": {
+        "de": "Drei Mächte hatten Polen unter sich aufgeteilt. Erst als 1918 alle drei zugleich geschlagen waren oder im Bürgerkrieg lagen, konnte der Staat neu entstehen."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "polen_teilungen_1772",
+      "target": "pogrome_1881",
+      "type": "indirekt",
+      "why": {
+        "de": "Durch die Teilungen kamen mehr Juden unter den Zaren als unter jeden anderen Herrscher. Er ließ sie ab 1791 nur im Westen des Reichs wohnen, und dort brach 1881 die Gewalt los."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "polen_teilungen_1772",
+      "target": "hruschewskyj_1894",
+      "type": "indirekt",
+      "why": {
+        "de": "1772 kam Lemberg zu Österreich. Dort durften Ukrainer drucken und lehren, was im Zarenreich verboten war, und Hruschewskyj bekam einen Lehrstuhl."
       },
       "certainty": "belegt"
     },
@@ -40968,6 +43870,15 @@
       "type": "indirekt",
       "why": {
         "de": "Scheich Mubarak, vom Vertrag mit London gedeckt, gab der vertriebenen Familie Saud Zuflucht und unterstützte sie gegen die Raschid."
+      },
+      "certainty": "belegt"
+    },
+    {
+      "source": "saud_wahhab_1744",
+      "target": "ibn_saud_1902",
+      "type": "direkt",
+      "why": {
+        "de": "Auf das Bündnis von 1744 berief sich Ibn Saud, als er das Reich seiner Vorfahren zurückholte. Die Anhänger Abd al-Wahhabs gaben ihm Kämpfer und eine Begründung für seine Kriege."
       },
       "certainty": "belegt"
     },
@@ -42084,6 +44995,32 @@
     }
   ],
   "blasen": [
+    {
+      "id": "tulpen_1637",
+      "name": {
+        "de": "Tulpenmanie"
+      },
+      "art": "ohne",
+      "platzt": "tulpenmanie_1637",
+      "hinweis": {
+        "de": "Für einzelne Zwiebeln wurden 1637 mehr als 5.000 Gulden geboten. Eine durchgehende Preisreihe gibt es nicht."
+      }
+    },
+    {
+      "id": "suedsee_1720",
+      "name": {
+        "de": "Südseeblase"
+      },
+      "art": "leitwert",
+      "mass": {
+        "de": "South Sea Company"
+      },
+      "hoch": "1720-08",
+      "tief": "1720-12",
+      "rueckgang": 88,
+      "boom": "suedsee_1720",
+      "platzt": "suedsee_1720"
+    },
     {
       "id": "eisenbahn_1845",
       "name": {
