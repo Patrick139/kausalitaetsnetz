@@ -92,6 +92,13 @@ Knoten und Links in `kausalitaetsnetz.json`:
 - `umstritten` = Es gibt eine ernsthafte, belegte Gegenposition. Dann ist `gegen` auszufüllen.
 - `offen` = Verbindung zu einem Szenario: beschreibt, was für oder gegen diesen Fortgang spricht. Wird gestrichelt gezeichnet.
 
+**Wann zwei Ereignisse verbunden werden:** Die Begründung (`why`) nennt den Mechanismus: Was hat das eine am anderen verändert? Lässt sich das nicht in ein bis drei ganzen Sätzen sagen, gehört die Verbindung nicht ins Netz. Keine Ursache sind für sich allein:
+- zeitliche Nähe oder dieselbe politische Richtung,
+- ein Bericht, der etwas vorhergesagt hat, oder eine Lehre, die niemand gezogen hat,
+- ein Maßstab, an dem man das spätere Ereignis misst.
+
+Führt der Weg über ein Ereignis, das schon im Netz steht, gehört die Begründung dorthin und nicht in eine Abkürzung daneben.
+
 **Fakt und Deutung:** `detail` beschreibt zuerst, was geschah (prüfbare Zahlen, Daten, Namen). Wertungen sind erlaubt, sollen aber als Deutung erkennbar sein. Angaben einer Kriegspartei stehen nie als Befund im Text, sondern als ihre Angabe („nach ukrainischen Angaben“, „Zahlen des russischen Finanzministeriums“).
 
 **Szenarien:** Wo ein Konflikt nicht abgeschlossen ist, führt ein Knoten „Offen: …“ zu den möglichen Fortgängen. Jedes Szenario nennt, was dafür und was dagegen spricht und an welchen Signalen man es erkennt. Derzeit ausgearbeitet: der Krieg Russlands gegen die Ukraine (`kriegsende_offen`, mit Gewichten) und der KI-Boom (`ki_ende_offen`, bewusst ohne Gewichte; die Szenarien nehmen frühere Blasen als Vorbild).
@@ -162,7 +169,7 @@ D3.js liegt in `vendor/` (ISC-Lizenz, siehe `vendor/D3-LICENSE`) und dient nur n
 
 ## Prüfung
 
-`python3 werkzeuge/pruefe.py` prüft den Aufbau der Daten (Kennungen, Verbindungen, Pflichtfelder, Blasen-Vergleich) und nennt Knoten ohne Quelle. Vor jeder Einreichung laufen lassen.
+`python3 werkzeuge/pruefe.py` prüft den Aufbau der Daten (Kennungen, Verbindungen, Pflichtfelder, Blasen-Vergleich), findet Kreise, in denen ein Ereignis am Ende seine eigene Ursache wäre, und nennt Knoten ohne Quelle sowie Begründungen in Stichworten. Vor jeder Einreichung laufen lassen.
 
 `node werkzeuge/test_oberflaeche.mjs chromium firefox` bedient die Seite in echten Browsern: am Bildschirm, am Handy, mit allen Direktlinks und jedem einzelnen Ereignis (Aufruf und Einrichtung stehen am Anfang der Datei). Beides läuft auf GitHub bei jedem Pull Request als Prüfung „daten-und-seite“.
 
