@@ -1,0 +1,31 @@
+name: Prüfung
+
+# Läuft bei jedem Pull Request: prüft den Aufbau der Daten und bedient die Seite
+# in Chromium und Firefox. Ändert nichts und braucht nur Leserechte.
+# Bewusst ohne Einschränkung auf bestimmte Dateien: Wird "daten-und-seite" beim
+# Schutz von main als Bedingung eingetragen, muss sie bei jedem Pull Request laufen.
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  daten-und-seite:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Aufbau der Daten
+        run: python3 werkzeuge/pruefe.py
+
+      - name: Browser bereitstellen
+        run: |
+          npm install --no-save --no-package-lock playwright@1.63.0
+          npx playwright install --with-deps chromium firefox
+
+      - name: Seite bedienen
+        run: node werkzeuge/test_oberflaeche.mjs chromium firefox
