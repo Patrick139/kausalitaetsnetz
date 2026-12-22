@@ -48,7 +48,7 @@ Knoten und Links in `kausalitaetsnetz.json`:
       "yr": 2016,
       "r": "usa",
       "imp": 4,
-      "short": { "de": "Trump gewinnt Präsidentschaft" },
+      "short": { "de": "Trump gewinnt die Präsidentschaftswahl" },
       "karte": { "de": "Trump gewinnt 2016" },
       "detail": { "de": "..." },
       "tags": ["politik", "wahl"],
@@ -99,7 +99,9 @@ Knoten und Links in `kausalitaetsnetz.json`:
 
 Führt der Weg über ein Ereignis, das schon im Netz steht, gehört die Begründung dorthin und nicht in eine Abkürzung daneben.
 
-**Fakt und Deutung:** `detail` beschreibt zuerst, was geschah (prüfbare Zahlen, Daten, Namen). Wertungen sind erlaubt, sollen aber als Deutung erkennbar sein. Angaben einer Kriegspartei stehen nie als Befund im Text, sondern als ihre Angabe („nach ukrainischen Angaben“, „Zahlen des russischen Finanzministeriums“).
+**Texte:** ganze Sätze in der Gegenwartsform, rund 450 bis 850 Zeichen, ohne Vorwissen verständlich. Überall dieselbe Schreibweise: Prozent, Millionen und Jänner ausgeschrieben, deutsche Anführungszeichen, keine Gedankenstriche. Was ein Text über ein anderes Ereignis im Netz sagt, muss zu dessen Text und zur Begründung der Verbindung passen.
+
+**Fakt und Deutung:** `detail` beschreibt zuerst, was geschah (prüfbare Zahlen, Daten, Namen). Wertungen sind erlaubt und beginnen mit „Deutung:“. Angaben einer Kriegspartei stehen nie als Befund im Text, sondern als ihre Angabe („nach ukrainischen Angaben“, „Zahlen des russischen Finanzministeriums“).
 
 **Szenarien:** Wo ein Konflikt nicht abgeschlossen ist, führt ein Knoten „Offen: …“ zu den möglichen Fortgängen. Jedes Szenario nennt, was dafür und was dagegen spricht und an welchen Signalen man es erkennt. Derzeit ausgearbeitet: der Krieg Russlands gegen die Ukraine (`kriegsende_offen`, mit Gewichten) und der KI-Boom (`ki_ende_offen`, bewusst ohne Gewichte; die Szenarien nehmen frühere Blasen als Vorbild).
 
@@ -123,7 +125,7 @@ Führt der Weg über ein Ereignis, das schon im Netz steht, gehört die Begründ
 
 - `art`: `markt` (Leitindex oder Preise eines ganzen Marktes), `leitwert` (bekannteste Aktie des Themas), `krypto` oder `ohne` (kein gemeinsamer Kurs, dann nur `hinweis`).
 - `rueckgang`: Verlust vom höchsten zum tiefsten Stand in ganzen Prozent. Die Zahl steht auch im verlinkten Knoten.
-- `tief` fehlt, solange die Blase läuft; dann nennt `stand` das Datum der Zahl. `erholt` ist der Monat, in dem das alte Hoch wieder erreicht wurde; fehlt es, ist das bisher nicht geschehen.
+- `tief` fehlt, solange die Blase läuft; dann nennt `stand` das Datum der Zahl. `erholt` ist der Monat, in dem das alte Hoch wieder erreicht wurde; fehlt es, ist das bisher nicht geschehen. Lässt es sich nicht sagen, steht der Grund in `danach` (Eisenbahnmanie: kein durchgehender Index), und die Blase zählt in der Bilanz nicht mit.
 - `boom`, `platzt`, `erbe`: Kennungen der zugehörigen Knoten.
 
 **Schreibweisen:** deutsche Umschrift in den Texten (Nawalny, Prigoschin, Chodorkowski, Hormus). Kennungen (`id`) bleiben unverändert, damit alte Direktlinks gelten.
@@ -138,8 +140,8 @@ Jede Ansicht hat eine eigene Adresse; der Knopf „Link kopieren“ im Panel kop
 - `&ursachen=2&folgen=3` — Tiefe der angezeigten Ursachen/Folgen (0–5)
 - `?von=finanzkrise_2008&nach=trump_2016` — Kausalkette zwischen zwei Knoten
 - `&imp=alle` (oder `2`–`4`), `&raum=ostasien`, `&region=nepal`, `&thema=krieg` — Filter; `raum` ist eine ganze Weltregion (`afrika`, `nahost`, `russland`, `europa`, `usa`, `global`, `ostasien`, `suedasien`, `lateinamerika`), `region` ein einzelnes Land
-- `?imp=alle&thema=ukrainekrieg` — der ganze Strang Russland–Ukraine, von der Volksrepublik 1917 bis zu den Szenarien
-- `?imp=alle&thema=nahostkonflikt` — der Strang Israel und Palästina seit 1916; ebenso `kalterkrieg` und `dekolonisierung`
+- `?imp=alle&thema=ukrainekrieg` — der ganze Strang Russland–Ukraine, vom Krimkrieg 1853 bis zu den Szenarien
+- `?imp=alle&thema=nahostkonflikt` — der Strang Israel und Palästina seit 1896; ebenso `kolonialismus` (die Kolonialreiche seit 1830), `dekolonisierung` und `kalterkrieg`
 - `?node=kriegsende_offen` — die Szenarien zum Kriegsende
 - `?ansicht=blasen` — alle Blasen im Vergleich
 - `?imp=alle&thema=bubble` — der ganze Blasen-Strang im Netz
@@ -155,7 +157,7 @@ Die Zurück-Taste des Browsers führt zum vorigen Ereignis.
 
 - **Ereignis anklicken:** Das Netz ordnet sich neu. Ursachen stehen links, Folgen rechts, die Begründung jeder Verbindung im Kasten oder im Text daneben. Eine oder mehrere Ebenen lassen sich über den Spalten zuschalten.
 - **Zeitleiste:** dieselben Ereignisse untereinander — auch mit Tastatur und Vorleseprogramm bedienbar.
-- **Blasen:** alle Spekulationsblasen seit 1929 im Vergleich, entweder nach dem Jahr des Höchststands oder alle vom selben Startpunkt aus: wie tief es ging, wie lange es dauerte, wann das alte Hoch wieder erreicht war. Jede Zeile führt zu den Ereignissen.
+- **Blasen:** alle Spekulationsblasen seit 1845 im Vergleich, entweder nach dem Jahr des Höchststands oder alle vom selben Startpunkt aus: wie tief es ging, wie lange es dauerte, wann das alte Hoch wieder erreicht war. Jede Zeile führt zu den Ereignissen.
 - **Kette:** kürzester Kausalweg zwischen zwei Ereignissen, Schritt für Schritt mit den Pfeiltasten.
 - **Zeitraffer:** das Netz wächst Jahr für Jahr.
 - **Suche:** Taste `/`; Treffer im Titel stehen vor Treffern im Text, Akzente spielen keine Rolle.
@@ -169,13 +171,17 @@ D3.js liegt in `vendor/` (ISC-Lizenz, siehe `vendor/D3-LICENSE`) und dient nur n
 
 ## Prüfung
 
-`python3 werkzeuge/pruefe.py` prüft den Aufbau der Daten (Kennungen, Verbindungen, Pflichtfelder, Blasen-Vergleich), findet Kreise, in denen ein Ereignis am Ende seine eigene Ursache wäre, und nennt Knoten ohne Quelle sowie Begründungen in Stichworten. Vor jeder Einreichung laufen lassen.
+`python3 werkzeuge/pruefe.py` prüft den Aufbau der Daten (Kennungen, Verbindungen, Pflichtfelder, Blasen-Vergleich), findet Kreise, in denen ein Ereignis am Ende seine eigene Ursache wäre, und nennt Knoten ohne Quelle sowie Texte und Begründungen, die in Stichworten oder in abweichender Schreibweise dastehen. Vor jeder Einreichung laufen lassen.
 
 `node werkzeuge/test_oberflaeche.mjs chromium firefox` bedient die Seite in echten Browsern: am Bildschirm, am Handy, mit allen Direktlinks und jedem einzelnen Ereignis (Aufruf und Einrichtung stehen am Anfang der Datei). Beides läuft auf GitHub bei jedem Pull Request als Prüfung „daten-und-seite“.
 
 ### Links
 
 `werkzeuge/linkcheck.py` prüft alle Quellen-Links (Knoten und Kanten). Ein GitHub-Ablauf führt die Prüfung am 1. jedes Monats und bei jeder Datenänderung auf `main` aus und legt bei toten Links ein Issue an. Unter „Actions“ lässt sie sich auch für einen Arbeitszweig oder für einzelne Adressen starten, bevor diese eingetragen werden; das Protokoll nennt zu jeder Adresse den Seitentitel. So fällt auf, wenn ein Link zwar antwortet, aber zu einer anderen Seite führt. Zu jeder Quelle zeigt die Seite außerdem einen Archiv-Link (archive.org) als Rückfall.
+
+### Zahlen
+
+`werkzeuge/zahlencheck.py` liest die Quellen eines Ereignisses und sucht darin jede Zahl, jedes Jahr und jedes Datum aus seinem Text, auch in englischer Schreibweise und gerundet. Es nennt, was in keiner Quelle steht, und dazu den nächstliegenden Wert, den es gefunden hat. Das ist ein Hinweis zum Nachsehen, kein Beweis: Eine Quelle kann für Skripte gesperrt sein oder die Zahl anders ausdrücken. Auf GitHub startet man es unter „Actions“ im Ablauf „Monatliche Linkprüfung“ mit dem Feld `zahlen` (Kennungen oder `geaendert` für alles, was von `main` abweicht).
 
 ---
 
@@ -184,7 +190,7 @@ D3.js liegt in `vendor/` (ISC-Lizenz, siehe `vendor/D3-LICENSE`) und dient nur n
 - **Tier 1** (immer zitierfähig): Reuters, AP, AFP, BBC, ARD/ZDF, ORF, RFI, FT
 - **Tier 2** (mit Kontext): Al Jazeera, SCMP, Nikkei
 - **Tier 3** (Faktenbasis ohne Zitat): Regierungs-, Behörden- und Zentralbankquellen, SEC-Filings, Think Tanks
-- **Geschichte vor 1980:** vor allem Bundeszentrale für politische Bildung, Museen und Archive (DHM, hdgö, National Security Archive, Avalon Project), Nobelstiftung, Fachzeitschriften; Wikipedia nur, wo sich nichts Besseres fand
+- **Geschichte vor 1980:** vor allem Bundeszentrale für politische Bildung, dekoder, Wien Geschichte Wiki, Museen und Archive (DHM, hdgö, National Security Archive, Avalon Project), Nobelstiftung, Fachzeitschriften und Fachlexika; Wikipedia nur, wo sich nichts Besseres fand
 
 ---
 

@@ -26,6 +26,7 @@ const HIER = `http://127.0.0.1:${server.address().port}/`;
 const daten = JSON.parse(await readFile(join(WURZEL, 'kausalitaetsnetz.json'), 'utf8'));
 const EPOCHAL = daten.nodes.filter(n => n.imp === 4).length, AB3 = daten.nodes.filter(n => n.imp >= 3).length, ALLE = daten.nodes.length;
 const KURSE = daten.blasen.filter(b => b.rueckgang != null).length;
+const titel = id => daten.nodes.find(n => n.id === id).short.de;
 
 let gut = 0, schlecht = 0, wo = '';
 const pruefe = (was, ok, mehr = '') => { if(ok) gut++; else { schlecht++; console.log(`  FEHLER [${wo}] ${was}${mehr === '' ? '' : ' — ' + JSON.stringify(mehr)}`); } };
@@ -81,7 +82,7 @@ async function bildschirm(browser) {
   pruefe('Hilfe bleibt beim zweiten Besuch zu', await s.isHidden('#help-overlay'));
 
   await s.knoten('finanzkrise_2008'); await s.bild('ereignis');
-  pruefe('Klick öffnet das Ereignis', (await s.frage()) === '?node=finanzkrise_2008' && (await s.textContent('#p-title')) === 'Globale Finanzkrise', (await s.frage()));
+  pruefe('Klick öffnet das Ereignis', (await s.frage()) === '?node=finanzkrise_2008' && (await s.textContent('#p-title')) === titel('finanzkrise_2008'), (await s.frage()));
   const d = await s.evaluate(messen.mitte, 'finanzkrise_2008');
   const seiten = await s.evaluate(({l, r}) => { const q = [...document.querySelectorAll('.node.box')].filter(e => e.style.display !== 'none' && !e.classList.contains('mitte')).map(e => e.querySelector('.kasten').getBoundingClientRect()); return [q.filter(b => b.right <= l).length, q.filter(b => b.left >= r).length, q.length]; }, {l: d[0], r: d[1]});
   const rein = daten.links.filter(l => l.target === 'finanzkrise_2008').length, raus = daten.links.filter(l => l.source === 'finanzkrise_2008').length;
@@ -172,9 +173,12 @@ async function bildschirm(browser) {
 
   wo = name + ' Erstbesuch'; s = await neu(browser, 'pc', {erstbesuch: true});
   await s.auf(''); await s.bild('hilfe');
-  pruefe('begrüßt mit Einstiegen', await s.isVisible('#help-overlay') && await s.locator('[data-start]').count() >= 7);
+  pruefe('begrüßt mit Einstiegen', await s.isVisible('#help-overlay') && await s.locator('[data-start]').count() === 15);
+  const unter = await s.locator('[data-start] small').allTextContents();
+  pruefe('jeder Einstieg sagt, was kommt', unter.every(u => u.length > 12 && !/undefined|NaN|Infinity/.test(u)), unter);
   for(const [start, soll] of [['krise', '?node=finanzkrise_2008'], ['kette', '?von=9_11&nach=trump_2016'], ['ukraine', '?imp=alle&thema=ukrainekrieg'], ['ende', '?node=kriegsende_offen'], ['blasen', '?ansicht=blasen'], ['ki', '?node=ki_ende_offen'], ['glasfaser', '?von=telekom_boom_1996&nach=ki_ausverkauf_2026'],
-    ['weltkrieg', '?von=erster_weltkrieg_1914&nach=ukraine_2022'], ['balfour', '?von=balfour_1917&nach=hamas_2023'], ['krach', '?von=boersenkrach_1929&nach=finanzkrise_2008'], ['republik', '?von=oesterreich_republik_1918&nach=fpoe_2024']]) {
+    ['weltkrieg', '?von=berliner_kongress_1878&nach=zweiter_weltkrieg_1939'], ['herzl', '?von=herzl_1896&nach=hamas_2023'], ['oel', '?von=darcy_1901&nach=iran_usa_2026'], ['kongo', '?von=kongokonferenz_1884&nach=kongokriege_1996'],
+    ['schoenerer', '?von=schoenerer_1882&nach=fpoe_2024'], ['panik', '?von=panik_1907&nach=finanzkrise_2008'], ['klima', '?von=eisenbahn_1830&nach=paris_klima']]) {
     if(await s.isHidden('#help-overlay')) await s.druck('#btn-help');
     await s.druck(`[data-start="${start}"]`); pruefe(`Einstieg ${start}`, (await s.frage()) === soll && await s.isHidden('#help-overlay'), (await s.frage()));
   }
@@ -183,7 +187,7 @@ async function bildschirm(browser) {
   wo = name + ' ohne Verlauf'; s = await neu(browser, 'handy');       // eingebettet oder als lokale Datei lässt der Browser keine Einträge im Verlauf zu
   await s.addInitScript(() => { history.pushState = history.replaceState = () => { throw new DOMException('gesperrt', 'SecurityError'); }; });
   await s.auf(''); await s.evaluate(() => { selectById('finanzkrise_2008'); selectById('trump_2016'); }); await s.waitForTimeout(200);
-  await s.druck('#zurueck'); pruefe('Zurück-Knopf führt trotzdem zum vorigen Ereignis', (await s.textContent('#p-title')) === 'Globale Finanzkrise', await s.textContent('#p-title'));
+  await s.druck('#zurueck'); pruefe('Zurück-Knopf führt trotzdem zum vorigen Ereignis', (await s.textContent('#p-title')) === titel('finanzkrise_2008'), await s.textContent('#p-title'));
   await s.druck('#zurueck'); pruefe('und dann zur Zeitleiste', (await s.evaluate(() => document.body.dataset.sicht)) === 'zeitleiste');
   await zu(s);
   wo = name + ' Erstbesuch'; s = await neu(browser, 'pc', {erstbesuch: true}); await s.auf('?node=trump_2016'); pruefe('geteilte Adresse wird nicht von der Hilfe verdeckt', await s.isHidden('#help-overlay')); await zu(s);
