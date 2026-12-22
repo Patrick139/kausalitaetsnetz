@@ -123,7 +123,7 @@ Führt der Weg über ein Ereignis, das schon im Netz steht, gehört die Begründ
 
 - `art`: `markt` (Leitindex oder Preise eines ganzen Marktes), `leitwert` (bekannteste Aktie des Themas), `krypto` oder `ohne` (kein gemeinsamer Kurs, dann nur `hinweis`).
 - `rueckgang`: Verlust vom höchsten zum tiefsten Stand in ganzen Prozent. Die Zahl steht auch im verlinkten Knoten.
-- `tief` fehlt, solange die Blase läuft; dann nennt `stand` das Datum der Zahl. `erholt` ist der Monat, in dem das alte Hoch wieder erreicht wurde; fehlt es, ist das bisher nicht geschehen.
+- `tief` fehlt, solange die Blase läuft; dann nennt `stand` das Datum der Zahl. `erholt` ist der Monat, in dem das alte Hoch wieder erreicht wurde; fehlt es, ist das bisher nicht geschehen. Lässt es sich nicht sagen, steht der Grund in `danach` (Eisenbahnmanie: kein durchgehender Index), und die Blase zählt in der Bilanz nicht mit.
 - `boom`, `platzt`, `erbe`: Kennungen der zugehörigen Knoten.
 
 **Schreibweisen:** deutsche Umschrift in den Texten (Nawalny, Prigoschin, Chodorkowski, Hormus). Kennungen (`id`) bleiben unverändert, damit alte Direktlinks gelten.
@@ -138,8 +138,8 @@ Jede Ansicht hat eine eigene Adresse; der Knopf „Link kopieren“ im Panel kop
 - `&ursachen=2&folgen=3` — Tiefe der angezeigten Ursachen/Folgen (0–5)
 - `?von=finanzkrise_2008&nach=trump_2016` — Kausalkette zwischen zwei Knoten
 - `&imp=alle` (oder `2`–`4`), `&raum=ostasien`, `&region=nepal`, `&thema=krieg` — Filter; `raum` ist eine ganze Weltregion (`afrika`, `nahost`, `russland`, `europa`, `usa`, `global`, `ostasien`, `suedasien`, `lateinamerika`), `region` ein einzelnes Land
-- `?imp=alle&thema=ukrainekrieg` — der ganze Strang Russland–Ukraine, von der Volksrepublik 1917 bis zu den Szenarien
-- `?imp=alle&thema=nahostkonflikt` — der Strang Israel und Palästina seit 1916; ebenso `kalterkrieg` und `dekolonisierung`
+- `?imp=alle&thema=ukrainekrieg` — der ganze Strang Russland–Ukraine, vom Krimkrieg 1853 bis zu den Szenarien
+- `?imp=alle&thema=nahostkonflikt` — der Strang Israel und Palästina seit 1896; ebenso `kolonialismus` (die Kolonialreiche seit 1830), `dekolonisierung` und `kalterkrieg`
 - `?node=kriegsende_offen` — die Szenarien zum Kriegsende
 - `?ansicht=blasen` — alle Blasen im Vergleich
 - `?imp=alle&thema=bubble` — der ganze Blasen-Strang im Netz
@@ -155,7 +155,7 @@ Die Zurück-Taste des Browsers führt zum vorigen Ereignis.
 
 - **Ereignis anklicken:** Das Netz ordnet sich neu. Ursachen stehen links, Folgen rechts, die Begründung jeder Verbindung im Kasten oder im Text daneben. Eine oder mehrere Ebenen lassen sich über den Spalten zuschalten.
 - **Zeitleiste:** dieselben Ereignisse untereinander — auch mit Tastatur und Vorleseprogramm bedienbar.
-- **Blasen:** alle Spekulationsblasen seit 1929 im Vergleich, entweder nach dem Jahr des Höchststands oder alle vom selben Startpunkt aus: wie tief es ging, wie lange es dauerte, wann das alte Hoch wieder erreicht war. Jede Zeile führt zu den Ereignissen.
+- **Blasen:** alle Spekulationsblasen seit 1845 im Vergleich, entweder nach dem Jahr des Höchststands oder alle vom selben Startpunkt aus: wie tief es ging, wie lange es dauerte, wann das alte Hoch wieder erreicht war. Jede Zeile führt zu den Ereignissen.
 - **Kette:** kürzester Kausalweg zwischen zwei Ereignissen, Schritt für Schritt mit den Pfeiltasten.
 - **Zeitraffer:** das Netz wächst Jahr für Jahr.
 - **Suche:** Taste `/`; Treffer im Titel stehen vor Treffern im Text, Akzente spielen keine Rolle.
@@ -184,7 +184,7 @@ D3.js liegt in `vendor/` (ISC-Lizenz, siehe `vendor/D3-LICENSE`) und dient nur n
 - **Tier 1** (immer zitierfähig): Reuters, AP, AFP, BBC, ARD/ZDF, ORF, RFI, FT
 - **Tier 2** (mit Kontext): Al Jazeera, SCMP, Nikkei
 - **Tier 3** (Faktenbasis ohne Zitat): Regierungs-, Behörden- und Zentralbankquellen, SEC-Filings, Think Tanks
-- **Geschichte vor 1980:** vor allem Bundeszentrale für politische Bildung, Museen und Archive (DHM, hdgö, National Security Archive, Avalon Project), Nobelstiftung, Fachzeitschriften; Wikipedia nur, wo sich nichts Besseres fand
+- **Geschichte vor 1980:** vor allem Bundeszentrale für politische Bildung, dekoder, Wien Geschichte Wiki, Museen und Archive (DHM, hdgö, National Security Archive, Avalon Project), Nobelstiftung, Fachzeitschriften und Fachlexika; Wikipedia nur, wo sich nichts Besseres fand
 
 ---
 
