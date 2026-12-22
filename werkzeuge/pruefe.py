@@ -14,6 +14,27 @@ GEWISSHEIT = {"belegt", "plausibel", "umstritten", "offen"}
 BLASEN_ART = {"markt", "leitwert", "krypto", "ohne"}
 
 
+def finde_kreis(daten):
+    """Kein Ereignis darf über eine Kette zu seiner eigenen Ursache werden. Liefert einen solchen Kreis oder []."""
+    ursachen = collections.defaultdict(set)
+    for l in daten["links"]:
+        ursachen[l["target"]].add(l["source"])
+    rest = {n["id"] for n in daten["nodes"]}
+    while True:                                         # Schicht für Schicht wegnehmen, wessen Ursachen schon weg sind
+        frei = {i for i in rest if not ursachen[i] & rest}
+        if not frei:
+            break
+        rest -= frei
+    if not rest:
+        return []
+    weg = [min(rest)]                                   # was bleibt, hat immer noch eine Ursache: zurückgehen, bis sich eine wiederholt
+    while True:
+        u = min(ursachen[weg[-1]] & rest)
+        if u in weg:
+            return ([u] + weg[weg.index(u):][::-1])
+        weg.append(u)
+
+
 def pruefen(daten):
     fehler, hinweise = [], []
     ids = collections.Counter(n["id"] for n in daten["nodes"])
@@ -54,11 +75,16 @@ def pruefen(daten):
             fehler.append(f"{p}: umstritten, aber gegen fehlt")
         if not (l.get("why") or {}).get("de"):
             fehler.append(f"{p}: why.de fehlt")
+        elif " — " in l["why"]["de"] or not re.search(r"[.!?“]$", l["why"]["de"]):
+            hinweise.append(f"Begründung in Stichworten statt in Sätzen: {p}")
         a, b = knoten.get(l["source"]), knoten.get(l["target"])
         if a and b and a["yr"] > (b.get("end_yr") or b["yr"]):
             hinweise.append(f"Ursache nach der Folge: {p} ({a['yr']} → {b['yr']})")
     fehler += [f"Verbindung doppelt: {p}" for p, z in paare.items() if z > 1]
     hinweise += [f"ohne Verbindung: {i}" for i in knoten if i not in verbunden]
+    kreis = finde_kreis(daten)
+    if kreis:
+        fehler.append("Ursache und Folge laufen im Kreis: " + " → ".join(kreis))
 
     for b in daten.get("blasen", []):
         i = f"blasen/{b.get('id')}"

@@ -26,6 +26,8 @@ import urllib.error, urllib.parse, urllib.request
 HIER = os.path.dirname(os.path.abspath(__file__))
 DATEN = os.path.join(HIER, "..", "kausalitaetsnetz.json")
 UA = "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+# Wikipedia verlangt eine Kennung, an der sich der Abrufer erkennen lässt, und antwortet Rechenzentren sonst mit 429
+UA_WIKI = "kausalitaetsnetz-linkcheck/1.0 (https://github.com/Patrick139/kausalitaetsnetz)"
 
 
 def sammeln(daten):
@@ -44,7 +46,7 @@ def sammeln(daten):
 
 def pruefen(url):
     req = urllib.request.Request(url, headers={
-        "User-Agent": UA, "Accept-Language": "de,en;q=0.8",
+        "User-Agent": UA_WIKI if urllib.parse.urlparse(url).netloc.endswith("wikipedia.org") else UA, "Accept-Language": "de,en;q=0.8",
         "Accept": "text/html,application/xhtml+xml,application/pdf;q=0.9,*/*;q=0.8"})
     try:
         with urllib.request.urlopen(req, timeout=25) as r:
