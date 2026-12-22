@@ -49,6 +49,7 @@ Knoten und Links in `kausalitaetsnetz.json`:
       "r": "usa",
       "imp": 4,
       "short": { "de": "Trump gewinnt Präsidentschaft" },
+      "karte": { "de": "Trump gewinnt 2016" },
       "detail": { "de": "..." },
       "tags": ["politik", "wahl"],
       "src": ["https://…", "https://…"]
@@ -68,6 +69,7 @@ Knoten und Links in `kausalitaetsnetz.json`:
 }
 ```
 
+- `karte` (Knoten, optional): Kurzname für die Übersicht im Netz und für enge Kästen, höchstens rund 24 Zeichen. Wo Platz ist, steht der volle Titel (`short`); ohne `karte` steht er überall.
 - `src` (Knoten): Quellen für das **Ereignis** selbst.
 - `src` (Kante, optional): Quellen für die **Kausalbehauptung** — also dafür, dass A zu B beigetragen hat, nicht nur dafür, dass A und B stattfanden.
 - `gegen` (Kante, optional): die wichtigste belegte Gegenposition zur Kausalbehauptung. Wird im Panel unter der Begründung angezeigt.
@@ -129,7 +131,8 @@ Jede Ansicht hat eine eigene Adresse; der Knopf „Link kopieren“ im Panel kop
 - `&ursachen=2&folgen=3` — Tiefe der angezeigten Ursachen/Folgen (0–5)
 - `?von=finanzkrise_2008&nach=trump_2016` — Kausalkette zwischen zwei Knoten
 - `&imp=alle` (oder `2`–`4`), `&raum=ostasien`, `&region=nepal`, `&thema=krieg` — Filter; `raum` ist eine ganze Weltregion (`afrika`, `nahost`, `russland`, `europa`, `usa`, `global`, `ostasien`, `suedasien`, `lateinamerika`), `region` ein einzelnes Land
-- `?imp=alle&thema=ukrainekrieg` — der ganze Strang Russland–Ukraine, von 1991 bis zu den Szenarien
+- `?imp=alle&thema=ukrainekrieg` — der ganze Strang Russland–Ukraine, von der Volksrepublik 1917 bis zu den Szenarien
+- `?imp=alle&thema=nahostkonflikt` — der Strang Israel und Palästina seit 1916; ebenso `kalterkrieg` und `dekolonisierung`
 - `?node=kriegsende_offen` — die Szenarien zum Kriegsende
 - `?ansicht=blasen` — alle Blasen im Vergleich
 - `?imp=alle&thema=bubble` — der ganze Blasen-Strang im Netz
@@ -145,7 +148,7 @@ Die Zurück-Taste des Browsers führt zum vorigen Ereignis.
 
 - **Ereignis anklicken:** Das Netz ordnet sich neu. Ursachen stehen links, Folgen rechts, die Begründung jeder Verbindung im Kasten oder im Text daneben. Eine oder mehrere Ebenen lassen sich über den Spalten zuschalten.
 - **Zeitleiste:** dieselben Ereignisse untereinander — auch mit Tastatur und Vorleseprogramm bedienbar.
-- **Blasen:** alle Spekulationsblasen seit 1987 im Vergleich, entweder nach dem Jahr des Höchststands oder alle vom selben Startpunkt aus: wie tief es ging, wie lange es dauerte, wann das alte Hoch wieder erreicht war. Jede Zeile führt zu den Ereignissen.
+- **Blasen:** alle Spekulationsblasen seit 1929 im Vergleich, entweder nach dem Jahr des Höchststands oder alle vom selben Startpunkt aus: wie tief es ging, wie lange es dauerte, wann das alte Hoch wieder erreicht war. Jede Zeile führt zu den Ereignissen.
 - **Kette:** kürzester Kausalweg zwischen zwei Ereignissen, Schritt für Schritt mit den Pfeiltasten.
 - **Zeitraffer:** das Netz wächst Jahr für Jahr.
 - **Suche:** Taste `/`; Treffer im Titel stehen vor Treffern im Text, Akzente spielen keine Rolle.
@@ -165,7 +168,7 @@ D3.js liegt in `vendor/` (ISC-Lizenz, siehe `vendor/D3-LICENSE`) und dient nur n
 
 ### Links
 
-`werkzeuge/linkcheck.py` prüft alle Quellen-Links (Knoten und Kanten). Ein GitHub-Ablauf führt die Prüfung am 1. jedes Monats und bei jeder Datenänderung auf `main` aus und legt bei toten Links ein Issue an. Zu jeder Quelle zeigt die Seite außerdem einen Archiv-Link (archive.org) als Rückfall.
+`werkzeuge/linkcheck.py` prüft alle Quellen-Links (Knoten und Kanten). Ein GitHub-Ablauf führt die Prüfung am 1. jedes Monats und bei jeder Datenänderung auf `main` aus und legt bei toten Links ein Issue an. Unter „Actions“ lässt sie sich auch für einen Arbeitszweig oder für einzelne Adressen starten, bevor diese eingetragen werden; das Protokoll nennt zu jeder Adresse den Seitentitel. So fällt auf, wenn ein Link zwar antwortet, aber zu einer anderen Seite führt. Zu jeder Quelle zeigt die Seite außerdem einen Archiv-Link (archive.org) als Rückfall.
 
 ---
 
@@ -174,6 +177,7 @@ D3.js liegt in `vendor/` (ISC-Lizenz, siehe `vendor/D3-LICENSE`) und dient nur n
 - **Tier 1** (immer zitierfähig): Reuters, AP, AFP, BBC, ARD/ZDF, ORF, RFI, FT
 - **Tier 2** (mit Kontext): Al Jazeera, SCMP, Nikkei
 - **Tier 3** (Faktenbasis ohne Zitat): Regierungs-, Behörden- und Zentralbankquellen, SEC-Filings, Think Tanks
+- **Geschichte vor 1980:** vor allem Bundeszentrale für politische Bildung, Museen und Archive (DHM, hdgö, National Security Archive, Avalon Project), Nobelstiftung, Fachzeitschriften; Wikipedia nur, wo sich nichts Besseres fand
 
 ---
 
