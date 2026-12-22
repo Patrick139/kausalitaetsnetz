@@ -299,7 +299,7 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 .li-item.schuettelt { animation: schuetteln .35s; }
 .li-leer { padding: 24px 18px; color: var(--tinte-2); } .li-leer .knopf { margin-top: 12px; }
 #schiene { position: absolute; right: 0; top: 50%; transform: translateY(-50%); z-index: 3; display: flex; flex-direction: column; padding: 6px 0; touch-action: none; user-select: none; -webkit-user-select: none; cursor: pointer; }
-#schiene span { padding: 5px 8px 5px 14px; font-size: 11.5px; line-height: 16px; color: var(--tinte-3); text-align: right; }
+#schiene span { padding: 0 8px 0 14px; font-size: 11.5px; line-height: var(--stufe, 26px); color: var(--tinte-3); text-align: right; }
 #schiene span.hier { color: var(--tinte); font-weight: 700; }
 #schiene-jahr { position: absolute; right: 54px; z-index: 4; padding: 6px 14px; border-radius: 10px; background: var(--akzent); color: var(--auf-akzent); font-size: 20px; font-weight: 700; pointer-events: none; transform: translateY(-50%); }
 
@@ -454,7 +454,7 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 .klein #leiste { position: fixed; z-index: 45; left: 0; right: 0; bottom: 0; height: var(--leiste-h); padding: 0 4px env(safe-area-inset-bottom, 0px); background: var(--blatt); border-top: 1px solid var(--linie); justify-content: space-around; gap: 0; }
 .klein #leiste button { flex: 1; flex-direction: column; justify-content: center; gap: 2px; padding: 0; font-size: 12px; border-radius: 0; color: var(--tinte-3); } .klein #leiste svg { width: 23px; height: 23px; } .klein #leiste button[aria-pressed="true"] { background: none; box-shadow: inset 0 2px 0 var(--akzent); color: var(--akzent); font-weight: 600; }
 .klein #zeitleiste { top: 0; bottom: 0; left: var(--rand-l); right: 0; width: auto; border: 0; } .klein #list-head { display: none; }
-.klein #rolle { scrollbar-width: none; } .klein #rolle::-webkit-scrollbar { display: none; }
+.klein #schiene { top: calc((100% + var(--kopf-h) - var(--leiste-h)) / 2); } .klein #rolle { scrollbar-width: none; } .klein #rolle::-webkit-scrollbar { display: none; }
 .klein #rolle-inhalt { padding: calc(100px + 8px) 42px calc(var(--leiste-h) + 34vh) 0; --schritt: 7.6px; --jahr-b: 48px; }
 .klein .zl-jahr h3 { top: calc(var(--kopf-h) + 1px); padding-left: 10px; font-size: 14px; } .klein .li-item { min-height: 48px; }
 .klein:not([data-sicht="zeitleiste"]) #zeitleiste, .klein:not([data-sicht="netz"]) #netz { visibility: hidden; }
@@ -625,7 +625,7 @@ document.body.classList.toggle('klein', matchMedia('(max-width: 759px), (max-hei
   <div id="help-box">
     <button id="help-close" class="knopf nur-bild" type="button" aria-label="Hilfe schließen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     <h2 id="help-title" tabindex="-1">Geschichte als das, was sie ist: ein Netz von Ursachen und Folgen</h2>
-    <p>Klick auf ein Ereignis. Sieh, was dazu geführt hat. Sieh, was es ausgelöst hat. Zieh den Faden durch die Jahrzehnte.</p>
+    <p>Klick auf ein Ereignis. Sieh, was dazu geführt hat. Sieh, was es ausgelöst hat. Zieh den Faden durch die Jahrhunderte.</p>
 
     <h3>Womit willst du anfangen?</h3>
     <div class="help-starts">
@@ -634,8 +634,10 @@ document.body.classList.toggle('klein', matchMedia('(max-width: 759px), (max-hei
       <button type="button" data-start="kette" class="g-nahost">Von 9/11 zu Trump 2016<small>Eine Kette aus Ursachen und Folgen</small></button>
       <button type="button" data-start="ukraine" class="g-russland">Russland gegen die Ukraine<small>Der ganze Strang ab <span data-ab="ukrainekrieg"></span></small></button>
       <button type="button" data-start="ende" class="g-russland">Wie endet der Krieg?<small>Sechs Szenarien, mit Gründen dafür und dagegen</small></button>
-      <button type="button" data-start="blasen" class="g-ostasien">Blasen im Vergleich<small>Von der Eisenbahn bis zur KI</small></button>
+      <button type="button" data-start="blasen" class="g-ostasien">Blasen im Vergleich<small>Von der Südsee bis zur KI</small></button>
       <button type="button" data-start="ki" class="g-ostasien">Wie endet der KI-Boom?<small>Vier Szenarien nach früheren Blasen, mit Gewichten</small></button>
+      <button type="button" data-start="kolumbus" class="g-usa">Von Kolumbus zu Obama<small></small></button>
+      <button type="button" data-start="wahhabiten" class="g-nahost">Von den Wahhabiten zum 11. September<small></small></button>
       <button type="button" data-start="weltkrieg" class="g-europa">Vom Berliner Kongress zum Zweiten Weltkrieg<small></small></button>
       <button type="button" data-start="herzl" class="g-nahost">Von Herzl zum 7. Oktober<small></small></button>
       <button type="button" data-start="oel" class="g-nahost">Von Persiens Öl zum Iran-Krieg<small></small></button>
@@ -715,7 +717,7 @@ const RNAME = {
   uk: 'Großbritannien', japan: 'Japan', taiwan: 'Taiwan', südkorea: 'Korea', iran: 'Iran', israel: 'Israel', saudi: 'Saudi-Arabien',
   afghanistan: 'Afghanistan', brasilien: 'Brasilien', australien: 'Australien', syrien: 'Syrien', südostasien: 'Südostasien', indien: 'Indien',
   indonesien: 'Indonesien', vietnam: 'Vietnam', philippinen: 'Philippinen', thailand: 'Thailand', pakistan: 'Pakistan', malaysia: 'Malaysia',
-  argentinien: 'Argentinien', venezuela: 'Venezuela', chile: 'Chile', kolumbien: 'Kolumbien', mexiko: 'Mexiko', mittelamerika: 'Mittelamerika', afrika: 'Afrika', sudan: 'Sudan',
+  argentinien: 'Argentinien', venezuela: 'Venezuela', chile: 'Chile', kolumbien: 'Kolumbien', mexiko: 'Mexiko', mittelamerika: 'Mittelamerika, Karibik', afrika: 'Afrika', sudan: 'Sudan',
   aethiopien: 'Äthiopien', mali: 'Mali', nigeria: 'Nigeria', suedafrika: 'Südafrika', ukraine: 'Ukraine', belarus: 'Belarus', serbien: 'Serbien', nepal: 'Nepal'
 };
 const REGION_ICONS = {
@@ -775,6 +777,8 @@ const YR_MAX = Math.max(...knoten.filter(n => !n.szenario).map(n => n.yr));
 const jahrText = n => n.szenario ? n.yr + '?' : String(n.yr);
 const wannText = n => tx(((n.zuFrage || n).frage || {}).wann) || 'offen';
 const spanneText = n => n.szenario ? wannText(n) : n.end_yr && n.end_yr !== n.yr ? `${n.yr}–${n.end_yr}` : String(n.yr);
+// Hat eine der Ursachen später begonnen als das Ereignis selbst, steht im Kasten die ganze Spanne: Flucht 2015 → AfD 2013–2017
+const kastenJahr = n => !n.szenario && n.end_yr && n.rein.some(l => l.s.yr > n.yr) ? spanneText(n) : jahrText(n);
 $('#spanne').textContent = `${YR_MIN}–${YR_MAX}`;
 $$('.start-jahr').forEach(e => e.textContent = YR_MIN);
 $$('.ende-jahr').forEach(e => e.textContent = Math.max(...knoten.map(n => n.yr)));
@@ -1127,7 +1131,7 @@ const verbindungHtml = l => {
   return (gegen ? `<p class="conn-gegen"><b>Gegenposition:</b> ${html(gegen)}</p>` : '') +
     dannHtml(l) + `<p class="conn-art"><span>${TYP_NAME[l.type] || l.type}, ${GEWISS_NAME[l.certainty] || l.certainty}</span>${q.map((u, i) => `<a href="${html(u)}" target="_blank" rel="noopener" title="${html(urlLabel(u))}">Quelle${q.length > 1 ? ' ' + (i + 1) : ''}</a>`).join('')}</p>`;
 };
-const karteHtml = (n, innen, klasse = '') => `<div class="conn g-${n.g.id}${n.szenario ? ' szenario' : ''}${klasse}" data-id="${n.id}"><button type="button" class="conn-kopf"><span>${n.p != null ? n.p + '\u00a0%' : jahrText(n)}</span><span>${html(n.name)}</span></button>${innen}</div>`;
+const karteHtml = (n, innen, klasse = '') => `<div class="conn g-${n.g.id}${n.szenario ? ' szenario' : ''}${klasse}" data-id="${n.id}"><button type="button" class="conn-kopf"><span>${n.p != null ? n.p + '\u00a0%' : kastenJahr(n)}</span><span>${html(n.name)}</span></button>${innen}</div>`;
 
 function teilHtml(d, richtung) {
   const rein = richtung === 'rein', T = rein ? z.uT : z.fT, max = hoechste(d, richtung), klasse = rein ? 'ursachen' : 'folgen';
@@ -1334,7 +1338,7 @@ function leseZeile(fest) {                        // fest: diese Zeile, sonst di
     const x0 = x(l.s), x1 = x(l.t), h = b.y - a.y, aus = x0 === x1 ? (l.s.g.i < 4 ? 1 : -1) * Math.min(26, 9 + h * .02) : 0;
     return `<path class="g-${l.s.g.id}" d="M${x0},${a.y}C${x0 + aus},${a.y + h * (aus ? .2 : .45)} ${x1 + aus},${b.y - h * (aus ? .2 : .45)} ${x1},${b.y}"/>`;
   }).join('');
-  const jz = n.szenario ? 'offen' : Math.floor(n.yr / 10) * 10;
+  const jz = abschnitt(n);
   $$('#schiene span').forEach(s => s.classList.toggle('hier', s.dataset.jz == jz));
 }
 let rollBild = 0;
@@ -1354,11 +1358,17 @@ rolle.addEventListener('scroll', () => {
 rolle.addEventListener('pointerover', e => { if(e.pointerType !== 'mouse') return; const r = zeileVon.get(byId[e.target.closest('.li-item')?.dataset.id]); if(r) { leseZeile(r); if(!klein) schwebe(r.n, true); } });
 rolle.addEventListener('pointerleave', () => { if(!klein) { schwebe(null); leseZeile(zeileVon.get(z.sel) || null); } });
 $('#list-body').addEventListener('click', e => { const i = e.target.closest('.li-item'); if(i) waehle(byId[i.dataset.id]); });
-// Jahrzehnte am Rand: tippen oder ziehen
-let jahrzehnte = [];
+// Jahrzehnte am Rand: tippen oder ziehen. Vor 1800 reichen halbe Jahrhunderte; ist der Bildschirm niedrig, werden die Schritte größer, damit alle Platz haben
+let jahrzehnte = [], schritte = [50, 10, 10];     // Schritt in Jahren vor 1800, vor 1900 und danach
+const abschnitt = n => { if(n.szenario) return 'offen'; const s = schritte[n.yr < 1800 ? 0 : n.yr < 1900 ? 1 : 2]; return Math.floor(n.yr / s) * s; };
 function zeichneSchiene() {
-  jahrzehnte = [];
-  zeilen.forEach((r, i) => { const jz = r.n.szenario ? 'offen' : Math.floor(r.n.yr / 10) * 10; if(!jahrzehnte.length || jahrzehnte[jahrzehnte.length - 1].jz !== jz) jahrzehnte.push({jz, i}); });
+  const platz = Math.max(240, (klein ? innerHeight - kopfMass.h - kopfMass.b : rolle.clientHeight) - 14);
+  for(schritte of [[50, 10, 10], [100, 10, 10], [100, 20, 10], [100, 50, 10], [100, 50, 20]]) {
+    jahrzehnte = [];
+    zeilen.forEach((r, i) => { const jz = abschnitt(r.n); if(!jahrzehnte.length || jahrzehnte[jahrzehnte.length - 1].jz !== jz) jahrzehnte.push({jz, i}); });
+    if(jahrzehnte.length * 20 <= platz) break;
+  }
+  $('#schiene').style.setProperty('--stufe', klemm(15, Math.floor(platz / jahrzehnte.length), 26) + 'px');
   $('#schiene').hidden = zeilen.length < 24 || jahrzehnte.length < 3;
   $('#schiene').innerHTML = jahrzehnte.map(d => `<span data-jz="${d.jz}">${d.jz}</span>`).join('');
 }
@@ -1463,9 +1473,11 @@ function achse(liste, dehnung, epochal, x0, x1) {
   liste.forEach(n => { zahl[n.yr] = (zahl[n.yr] || 0) + 1; const k = n.yr + '|' + n.g.i; je[k] = (je[k] || 0) + (n.imp === 4 ? epochal : 1); });
   const jahre = Object.keys(zahl).map(Number), y0 = Math.min(...jahre), y1 = Math.max(...jahre), voll = {};
   for(const k in je) { const y = +k.split('|')[0]; voll[y] = Math.max(voll[y] || 0, je[k]); }
-  const anfang = {}, gewicht = {};
+  const anfang = {}, gewicht = {}, leer = {};
+  // Lange Strecken ohne Ereignis werden gestaucht, sonst nähme die dünn besetzte Zeit vor 1800 der Gegenwart den Platz weg: vier leere Jahre zählen halb, jedes weitere immer weniger
+  for(let y = y0; y <= y1; y++) if(!zahl[y]) { let e = y; while(!zahl[e + 1]) e++; const l = e - y + 1; for(; y <= e; y++) leer[y] = (l <= 4 ? .5 * l : 2 + 1.2 * Math.log(l / 4)) / l; }
   let summe = 0;
-  for(let y = y0; y <= y1; y++) { anfang[y] = summe; summe += gewicht[y] = (zahl[y] ? 1 + dehnung * (voll[y] + .22 * zahl[y]) : .5) * (y > YR_MAX ? 2 : 1); }
+  for(let y = y0; y <= y1; y++) { anfang[y] = summe; summe += gewicht[y] = (zahl[y] ? 1 + dehnung * (voll[y] + .22 * zahl[y]) : leer[y]) * (y > YR_MAX ? 2 : 1); }
   const f = (x1 - x0) / summe, von = y => x0 + anfang[y] * f, bis = y => von(y) + gewicht[y] * f, ort = new Map(), nr = {};
   [...liste].sort((a, b) => a.folge - b.folge).forEach(n => { nr[n.yr] = (nr[n.yr] || 0) + 1; ort.set(n, von(n.yr) + (nr[n.yr] - .5) / zahl[n.yr] * (bis(n.yr) - von(n.yr))); });
   return {y0, y1, von, bis, ort};
@@ -1562,7 +1574,7 @@ function rechneBahnen(R) {
 
 // ── Anordnung 2: ein Ereignis, Ursachen links, Folgen rechts ──
 function kasten(n, b, fs, maxZ, mitte, warum, grundZ = 8) {   // Titel, dazu die Begründung der Verbindung, wenn Platz ist
-  const jahr = n.p != null ? n.p + '\u00a0%' : jahrText(n), einzug = mitte ? 0 : breite(jahr + '  ', fs, 400), passe = t => umbruch(t, fs, staerke(n), b - 26 - 9, einzug, maxZ);
+  const jahr = n.p != null ? n.p + '\u00a0%' : kastenJahr(n), einzug = mitte ? 0 : breite(jahr + '  ', fs, 400), passe = t => umbruch(t, fs, staerke(n), b - 26 - 9, einzug, maxZ);
   let zeilen = passe(n.name);
   if(!mitte && zeilen[zeilen.length - 1].endsWith(' …')) zeilen = passe(n.knapp);       // lieber der ganze Kurzname als ein halber Titel
   const wfs = Math.max(12, Math.min(13.5, fs - 1.5)), grund = warum ? umbruch(warum, wfs, 400, b - 26 - 9, 0, grundZ) : [];
@@ -1938,7 +1950,7 @@ function baueAchse() {
   for(let j = A.y0; j <= A.y1; j++) {
     const kommt = j > YR_MAX, el = mach('text', {class: 'jahrtext' + (kommt ? ' kommt' : j % 10 ? '' : ' rund'), y: R.t + R.h + 16}, gJahre);
     el.textContent = kommt ? j + '?' : j;
-    netz.jahre.push({el, x: (A.von(j) + A.bis(j)) / 2, b: A.bis(j) - A.von(j), rang: kommt ? (j === A.y1 ? 1 : 2) : j % 10 === 0 ? 0 : j === YR_MAX || j === A.y0 ? 1 : j % 5 === 0 ? 2 : 3, linie: j > A.y0 && strich(A.von(j), 'jahrlinie')});
+    netz.jahre.push({el, x: (A.von(j) + A.bis(j)) / 2, b: A.bis(j) - A.von(j), rang: kommt ? (j === A.y1 ? 1 : 2) : j % 100 === 0 ? -2 : j % 50 === 0 ? -1 : j % 10 === 0 ? 0 : j === YR_MAX || j === A.y0 ? 1 : j % 5 === 0 ? 2 : 3, linie: j > A.y0 && strich(A.von(j), 'jahrlinie'), zehn: A.bis(Math.min(j + 9, A.y1)) - A.von(j)});
   }
   netz.jahre.sort((a, b) => a.rang - b.rang);
 }
@@ -1948,7 +1960,7 @@ function maleAchse() {
     const sx = k * j.x + x, an = sx > netz.links + 12 && sx < netz.rechts - 8 && (j.rang < 2 || j.b * k > (j.rang === 2 ? 5 : 40)) && !belegt.some(b => Math.abs(b - sx) < 42);
     if(an) { belegt.push(sx); j.el.setAttribute('x', sx.toFixed(1)); }
     if(an !== j.an) { j.an = an; j.el.style.display = an ? '' : 'none'; }
-    if(j.linie && j.rang > 0) j.linie.style.display = an ? '' : 'none';
+    if(j.linie) j.linie.style.display = an || j.rang < 1 && j.zehn * k > 24 ? '' : 'none';      // Jahrzehnte ohne Zahl bekommen nur eine Linie, wo sie weit genug auseinanderliegen
   });
 }
 function zeigeKoepfe(L, R) {
@@ -2130,7 +2142,7 @@ function zeigeBlasen() {
 }
 // Lage jedes Kreises und jeder Linie im gewählten Blickwinkel
 function blLage(M) {
-  const STUFEN = [[1840, 0], [1926, .07], [1986, .21], [2010, .48], [2028, 1]];       // Jahr → Anteil der Breite: früher gestaucht, zuletzt gedehnt
+  const STUFEN = [[1715, 0], [1840, .045], [1926, .115], [1986, .245], [2010, .5], [2028, 1]];       // Jahr → Anteil der Breite: früher gestaucht, zuletzt gedehnt
   const jahr = m => { const j = m / 12, i = Math.max(1, STUFEN.findIndex(e => j < e[0])), [a, p] = STUFEN[i - 1], [b, q] = STUFEN[i]; return M.l + 14 + (M.w - 14) * (p + (j - a) / (b - a) * (q - p)); };
   const dauer = m => M.l + M.w * Math.log1p(Math.max(0, m) / 6) / Math.log1p(72), y = v => M.o + v / 104 * M.h;
   blPunkte.forEach(p => {
@@ -2151,7 +2163,7 @@ function zeichneBlasen(ersterBlick) {
   const S = blLage(M);
   [0, 25, 50, 75, 100].forEach(v => { mach('line', {class: 'bl-grid', x1: M.l, x2: w - 16, y1: S.y(v), y2: S.y(v)}, s); text(M.l - 8, S.y(v) + 4, v ? '−' + v + ' %' : 'Hoch', 'bl-achse', 'end'); });
   let vorige = -99;
-  if(blAchse === 'jahr') [1850, 1900, 1930, 1950, 1970, 1990, 2000, 2010, 2015, 2020, 2025].forEach(v => { const x = S.jahr(v * 12); if(x - vorige > 36) text(vorige = x, h - 26, v); });
+  if(blAchse === 'jahr') [1720, 1850, 1900, 1930, 1950, 1970, 1990, 2000, 2010, 2015, 2020, 2025].forEach(v => { const x = S.jahr(v * 12); if(x - vorige > 36) text(vorige = x, h - 26, v); });
   else [1, 2, 5, 10, 20, 30].forEach(v => { mach('line', {class: 'bl-grid', x1: S.dauer(v * 12), x2: S.dauer(v * 12), y1: M.o, y2: M.o + M.h}, s); text(S.dauer(v * 12), h - 26, v); });
   text(M.l + M.w / 2, h - 6, blAchse === 'jahr' ? 'Jahr des Höchststands' : 'Jahre seit dem Höchststand', 'bl-achse titel');
   text(2, 13, 'Verlust gegenüber dem Höchststand', 'bl-achse titel', 'start');
@@ -2200,7 +2212,7 @@ function beschrifteBlasen(g, w, h, M) {           // der Reihe nach die freie St
     const bw = el.getComputedTextLength();
     for(const [x0, y0] of [[x + a, y + 4], [x - a - bw, y + 4], [x - bw / 2, y - a - 1], [x - bw / 2, y + a + 10], [x + a - 3, y - a + 5], [x - a - bw + 3, y - a + 5], [x + a - 4, y + a + 4], [x - a - bw + 4, y + a + 4]]) {
       const k = {x0: x0 - 2, x1: x0 + bw + 2, y0: y0 - 11, y1: y0 + 3};
-      if(k.x0 < M.l - 14 || k.x1 > w - 2 || k.y0 < 14 || k.y1 > h - 40 || belegt.some(q => { const ab = q.p ? 7 : 0; return !paar.includes(q.p) && k.x0 < q.x1 + ab && k.x1 > q.x0 - ab && k.y0 < q.y1 && k.y1 > q.y0; })) continue;   // Abstand zu fremden Kreisen, sonst liest man den Namen beim falschen
+      if(k.x0 < M.l - 30 || k.x1 > w - 2 || k.y0 < 14 || k.y1 > h - 40 || belegt.some(q => { const ab = q.p ? 7 : 0; return !paar.includes(q.p) && k.x0 < q.x1 + ab && k.x1 > q.x0 - ab && k.y0 < q.y1 && k.y1 > q.y0; })) continue;   // Abstand zu fremden Kreisen, sonst liest man den Namen beim falschen
       el.setAttribute('x', x0); el.setAttribute('y', y0);
       belegt.push(k);
       paar.forEach(q => { q.nameEl = el; });
@@ -2417,7 +2429,7 @@ function hilfe(auf) {
 const KETTEN = {                                  // Einstiege, die eine Kette öffnen: Anfang und Ende; die Jahre im Knopf kommen aus den Daten
   kette: ['9_11', 'trump_2016'], weltkrieg: ['berliner_kongress_1878', 'zweiter_weltkrieg_1939'], herzl: ['herzl_1896', 'hamas_2023'], oel: ['darcy_1901', 'iran_usa_2026'],
   kongo: ['kongokonferenz_1884', 'kongokriege_1996'], schoenerer: ['schoenerer_1882', 'fpoe_2024'], panik: ['panik_1907', 'finanzkrise_2008'],
-  klima: ['eisenbahn_1830', 'paris_klima'], glasfaser: ['telekom_boom_1996', 'ki_ausverkauf_2026']
+  klima: ['watt_1769', 'paris_klima'], kolumbus: ['kolumbus_1492', 'obama_2008'], wahhabiten: ['saud_wahhab_1744', '9_11'], glasfaser: ['telekom_boom_1996', 'ki_ausverkauf_2026']
 };
 const STARTS = {
   krise: () => ereignis(byId['finanzkrise_2008']),
@@ -2452,7 +2464,7 @@ design(document.documentElement.dataset.design === 'dunkel');
 let warten = 0;
 addEventListener('resize', () => {
   clearTimeout(warten);
-  warten = setTimeout(() => { zeichne({dauer: 0}); if(zeilen.length) { messeListe(); leseZeile(); } }, 140);
+  warten = setTimeout(() => { zeichne({dauer: 0}); if(zeilen.length) { messeListe(); zeichneSchiene(); lese = null; leseZeile(); } }, 140);
 });
 
 leseAdresse();

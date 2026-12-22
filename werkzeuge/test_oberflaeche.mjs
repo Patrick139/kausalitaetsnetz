@@ -211,12 +211,12 @@ async function bildschirm(browser) {
 
   wo = name + ' Erstbesuch'; s = await neu(browser, 'pc', {erstbesuch: true});
   await s.auf(''); await s.bild('hilfe');
-  pruefe('begrüßt mit Einstiegen', await s.isVisible('#help-overlay') && await s.locator('[data-start]').count() === 16);
+  pruefe('begrüßt mit Einstiegen', await s.isVisible('#help-overlay') && await s.locator('[data-start]').count() === 18);
   const unter = await s.locator('[data-start] small').allTextContents();
   pruefe('jeder Einstieg sagt, was kommt', unter.every(u => u.length > 12 && !/undefined|NaN|Infinity/.test(u)), unter);
   for(const [start, soll] of [['krise', '?node=finanzkrise_2008'], ['kette', '?von=9_11&nach=trump_2016'], ['ukraine', '?imp=alle&thema=ukrainekrieg'], ['ende', '?node=kriegsende_offen'], ['blasen', '?ansicht=blasen'], ['ki', '?node=ki_ende_offen'], ['glasfaser', '?von=telekom_boom_1996&nach=ki_ausverkauf_2026'],
     ['weltkrieg', '?von=berliner_kongress_1878&nach=zweiter_weltkrieg_1939'], ['herzl', '?von=herzl_1896&nach=hamas_2023'], ['oel', '?von=darcy_1901&nach=iran_usa_2026'], ['kongo', '?von=kongokonferenz_1884&nach=kongokriege_1996'],
-    ['schoenerer', '?von=schoenerer_1882&nach=fpoe_2024'], ['panik', '?von=panik_1907&nach=finanzkrise_2008'], ['klima', '?von=eisenbahn_1830&nach=paris_klima'], ['zukunft', '?ansicht=zukunft']]) {
+    ['schoenerer', '?von=schoenerer_1882&nach=fpoe_2024'], ['panik', '?von=panik_1907&nach=finanzkrise_2008'], ['klima', '?von=watt_1769&nach=paris_klima'], ['kolumbus', '?von=kolumbus_1492&nach=obama_2008'], ['wahhabiten', '?von=saud_wahhab_1744&nach=9_11'], ['zukunft', '?ansicht=zukunft']]) {
     if(await s.isHidden('#help-overlay')) await s.druck('#btn-help');
     await s.druck(`[data-start="${start}"]`); pruefe(`Einstieg ${start}`, (await s.frage()) === soll && await s.isHidden('#help-overlay'), (await s.frage()));
   }

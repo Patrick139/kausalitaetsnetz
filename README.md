@@ -73,7 +73,7 @@ Knoten und Links in `kausalitaetsnetz.json`:
 - `src` (Knoten): Quellen für das **Ereignis** selbst.
 - `src` (Kante, optional): Quellen für die **Kausalbehauptung** — also dafür, dass A zu B beigetragen hat, nicht nur dafür, dass A und B stattfanden.
 - `gegen` (Kante, optional): die wichtigste belegte Gegenposition zur Kausalbehauptung. Wird im Panel unter der Begründung angezeigt.
-- `end_yr` (Knoten, optional): Endjahr bei Ereignissen über mehrere Jahre; das Panel zeigt dann `2014–2022`.
+- `end_yr` (Knoten, optional): Endjahr bei Ereignissen über mehrere Jahre; das Panel zeigt dann `2014–2022`. Eine Ursache kann auch erst in dieser Zeit beginnen (Flucht 2015 → AfD 2013–2017), nie nach dem Endjahr; im Kasten steht dann die ganze Spanne.
 - `stand` (Knoten, optional): Datum `JJJJ-MM-TT`, bis zu dem ein laufendes Ereignis nachgeführt ist. Das Panel zeigt „Stand: …“.
 - `art: "szenario"` (Knoten, optional): kein Ereignis, sondern Zukunft: eine offene Frage oder einer ihrer möglichen Ausgänge. Wird gestrichelt gezeichnet, trägt ein Fragezeichen hinter der Jahreszahl („2028?“) und zählt nicht zur Jahresspanne im Titel. `yr` ist das Jahr, in dem sich die Frage entscheidet.
 - `frage`, `p`, `dann` und `lehren`: siehe „Zukunft“ weiter unten.
@@ -98,6 +98,8 @@ Knoten und Links in `kausalitaetsnetz.json`:
 - ein Maßstab, an dem man das spätere Ereignis misst.
 
 Führt der Weg über ein Ereignis, das schon im Netz steht, gehört die Begründung dorthin und nicht in eine Abkürzung daneben.
+
+**Wie weit zurück:** bis um 1450, an den Anfang der Neuzeit. Erst danach wachsen die Kontinente zu einem Geschehen zusammen. Weiter zurück würden aus Ursachen bloße Berufungen auf alte Geschichten. Vor 1823 steht nur, was ein späteres Ereignis des Netzes erklärt; einzige Ausnahme ist die Tulpenmanie, die als erste bekannte Spekulation zum Vergleich der Blasen gehört.
 
 **Texte:** ganze Sätze in der Gegenwartsform, rund 450 bis 850 Zeichen, ohne Vorwissen verständlich. Überall dieselbe Schreibweise: Prozent, Millionen und Jänner ausgeschrieben, deutsche Anführungszeichen, keine Gedankenstriche. Was ein Text über ein anderes Ereignis im Netz sagt, muss zu dessen Text und zur Begründung der Verbindung passen.
 
@@ -168,8 +170,8 @@ Jede Ansicht hat eine eigene Adresse; der Knopf „Link kopieren“ im Panel kop
 - `&ursachen=2&folgen=3` — Tiefe der angezeigten Ursachen/Folgen (0–5)
 - `?von=finanzkrise_2008&nach=trump_2016` — Kausalkette zwischen zwei Knoten
 - `&imp=alle` (oder `2`–`4`), `&raum=ostasien`, `&region=nepal`, `&thema=krieg` — Filter; `raum` ist eine ganze Weltregion (`afrika`, `nahost`, `russland`, `europa`, `usa`, `global`, `ostasien`, `suedasien`, `lateinamerika`), `region` ein einzelnes Land
-- `?imp=alle&thema=ukrainekrieg` — der ganze Strang Russland–Ukraine, vom Krimkrieg 1853 bis zu den Szenarien
-- `?imp=alle&thema=nahostkonflikt` — der Strang Israel und Palästina seit 1896; ebenso `kolonialismus` (die Kolonialreiche seit 1830), `dekolonisierung` und `kalterkrieg`
+- `?imp=alle&thema=ukrainekrieg` — der ganze Strang Russland–Ukraine, vom Vertrag von Perejaslaw 1654 bis zu den Szenarien
+- `?imp=alle&thema=nahostkonflikt` — der Strang Israel und Palästina seit 1896; ebenso `kolonialismus` (die Kolonialreiche seit 1492), `dekolonisierung` und `kalterkrieg`
 - `?ansicht=zukunft` — alle offenen Fragen bis 2031 mit Terminen und Wahrscheinlichkeiten
 - `?ansicht=zukunft&angenommen=zf_us_rep` — dieselbe Ansicht unter der Annahme, dass dieser Ausgang eintritt; mehrere durch Komma getrennt
 - `?imp=alle&thema=szenario` — die Zukunft im Netz
@@ -187,7 +189,7 @@ Die Zurück-Taste des Browsers führt zum vorigen Ereignis.
 
 - **Ereignis anklicken:** Das Netz ordnet sich neu. Ursachen stehen links, Folgen rechts, die Begründung jeder Verbindung im Kasten oder im Text daneben. Eine oder mehrere Ebenen lassen sich über den Spalten zuschalten.
 - **Zeitleiste:** dieselben Ereignisse untereinander — auch mit Tastatur und Vorleseprogramm bedienbar.
-- **Blasen:** alle Spekulationsblasen seit 1845 im Vergleich, entweder nach dem Jahr des Höchststands oder alle vom selben Startpunkt aus: wie tief es ging, wie lange es dauerte, wann das alte Hoch wieder erreicht war. Jede Zeile führt zu den Ereignissen.
+- **Blasen:** alle Spekulationsblasen seit 1720 im Vergleich, entweder nach dem Jahr des Höchststands oder alle vom selben Startpunkt aus: wie tief es ging, wie lange es dauerte, wann das alte Hoch wieder erreicht war. Jede Zeile führt zu den Ereignissen.
 - **Zukunft:** die offenen Fragen der nächsten fünf Jahre nach Termin, mit den möglichen Ausgängen, ihrer Wahrscheinlichkeit, der Begründung und den Vergleichsfällen aus dem Netz. „Angenommen, das passiert“ zeigt, wie ein Ausgang die anderen Fragen verschiebt. Am Ende steht, was sich aus der Geschichte dafür lernen lässt.
 - **Kette:** kürzester Kausalweg zwischen zwei Ereignissen, Schritt für Schritt mit den Pfeiltasten.
 - **Zeitraffer:** das Netz wächst Jahr für Jahr.

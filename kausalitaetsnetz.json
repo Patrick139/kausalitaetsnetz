@@ -989,16 +989,11 @@
         "gesellschaft"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Cotton_gin",
-        "https://en.wikipedia.org/wiki/Eli_Whitney",
-        "https://de.wikipedia.org/wiki/Egreniermaschine",
-        "https://de.wikipedia.org/wiki/Eli_Whitney",
-        "https://www.eliwhitney.org/museum/about-eli-whitney/cotton-gin",
         "https://www.pbs.org/wgbh/aia/part3/3narr6.html",
         "https://www.pbs.org/wgbh/aia/part4/4narr1.html",
-        "https://en.wikipedia.org/wiki/Slavery_in_the_United_States",
-        "https://en.wikipedia.org/wiki/Slave_trade_in_the_United_States",
-        "https://en.wikipedia.org/wiki/King_Cotton"
+        "https://de.wikipedia.org/wiki/Eli_Whitney",
+        "https://en.wikipedia.org/wiki/Cotton_gin",
+        "https://en.wikipedia.org/wiki/Slave_trade_in_the_United_States"
       ]
     },
     {
@@ -1177,18 +1172,10 @@
         "revolution"
       ],
       "src": [
-        "https://en.wikipedia.org/wiki/Sokoto_Caliphate",
-        "https://en.wikipedia.org/wiki/Usman_dan_Fodio",
-        "https://en.wikipedia.org/wiki/Nana_Asma%CA%BCu",
-        "https://de.wikipedia.org/wiki/Kalifat_von_Sokoto",
-        "https://de.wikipedia.org/wiki/Usman_dan_Fodio",
-        "http://countrystudies.us/nigeria/8.htm",
         "http://countrystudies.us/nigeria/9.htm",
-        "http://countrystudies.us/nigeria/10.htm",
-        "http://countrystudies.us/nigeria/11.htm",
-        "http://countrystudies.us/nigeria/12.htm",
-        "https://www.bbc.com/news/world-africa-13949550",
-        "https://en.wikipedia.org/wiki/Northern_Nigeria_Protectorate"
+        "https://de.wikipedia.org/wiki/Kalifat_von_Sokoto",
+        "https://en.wikipedia.org/wiki/Sokoto_Caliphate",
+        "https://en.wikipedia.org/wiki/Nana_Asma%CA%BCu"
       ]
     },
     {
@@ -3653,7 +3640,8 @@
       "src": [
         "https://internationalbanker.com/history-of-financial-crises/japans-lost-decade-1992/",
         "https://indexes.nikkei.co.jp/en/nkave/archives/record",
-        "https://en.wikipedia.org/wiki/Nikkei_225"
+        "https://en.wikipedia.org/wiki/Nikkei_225",
+        "https://de.wikipedia.org/wiki/Nikkei_225"
       ]
     },
     {
@@ -10016,7 +10004,7 @@
         "de": "EU-Kredit für Ukraine"
       },
       "detail": {
-        "de": "Beim Gipfel am 18./19. Dezember 2025 will die EU die eingefrorenen russischen Zentralbankgelder für ein „Reparationsdarlehen“ an die Ukraine nutzen. Belgien, wo der Großteil liegt, verweigert sich aus Sorge vor Klagen und Vergeltung. Der Ausweg: ein zinsloser Kredit über 90 Milliarden Euro für 2026 und 2027, finanziert über gemeinsame EU-Schulden und getragen von 25 der 27 Staaten. Die russischen Gelder bleiben eingefroren und dienen als Sicherheit für die Rückzahlung. Im April 2026 wird das Paket endgültig beschlossen. Damit ist die Ukraine bis Ende 2027 auch ohne die USA finanziert."
+        "de": "Beim Gipfel am 18./19. Dezember 2025 will die EU die eingefrorenen russischen Zentralbankgelder für ein „Reparationsdarlehen“ an die Ukraine nutzen. Belgien, wo der Großteil liegt, verweigert sich aus Sorge vor Klagen und Vergeltung. Der Ausweg: ein zinsloser Kredit über 90 Milliarden Euro für 2026 und 2027, finanziert über gemeinsame EU-Schulden und getragen von 25 der 27 Staaten. Die russischen Gelder bleiben eingefroren und dienen als Sicherheit für die Rückzahlung. Im April 2026 wird das Paket endgültig beschlossen. Damit soll die Ukraine auch ohne Geld aus den USA auskommen. Es reicht nicht: Im Dezember 2026 berät die EU über weitere 45 Milliarden und vertagt die Entscheidung auf den 21. Jänner."
       },
       "tags": [
         "wirtschaft",
@@ -10027,8 +10015,10 @@
       "src": [
         "https://orf.at/stories/3414861/",
         "https://data.consilium.europa.eu/doc/document/ST-26-2025-INIT/de/pdf",
-        "https://www.mpg.de/25928053/frozen-assets-schwierige-kompromissfindung-im-europaischen-rat"
-      ]
+        "https://www.mpg.de/25928053/frozen-assets-schwierige-kompromissfindung-im-europaischen-rat",
+        "https://time.news/eu-leaders-approve-ukraine-talks-clusters-defer-e45-billion-loan/"
+      ],
+      "stand": "2026-12-18"
     },
     {
       "id": "kriegswirtschaft_russland",
@@ -10197,7 +10187,9 @@
         "https://euronews.com/2026/01/24/abu-dhabi-hosts-russia-ukraine-peace-talks-with-territorial-issues-a-priority",
         "https://meduza.io/en/feature/2026/11/13/three-days-of-ukraine-peace-talks-from-abu-dhabi-to-moscow-to-dublin-who-met-with-whom-and-what-did-they-actually-agree-on",
         "https://de.euronews.com/2026/12/07/europa-eu-bedingung-ukraine-krieg-russland",
-        "https://www.dawn.com/news/2049541/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief"
+        "https://www.dawn.com/news/2049541/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief",
+        "https://en.wikipedia.org/wiki/2026_Russia%E2%80%93Ukraine%E2%80%93United_States_talks",
+        "https://en.wikipedia.org/wiki/Peace_negotiations_in_the_Russo-Ukrainian_war_(2022%E2%80%93present)"
       ],
       "stand": "2026-12-07"
     },
@@ -10505,7 +10497,7 @@
         "de": "Krieg läuft weiter"
       },
       "detail": {
-        "de": "Keine Seite bricht, keine gibt nach: Der Krieg geht 2027 und darüber hinaus als Abnutzungskrieg weiter, mit wenig Bewegung an der Front, russischen Luftangriffen auf Städte und Kraftwerke und ukrainischen Schlägen auf Raffinerien. Dafür spricht die Lage Ende 2026: Der Chef der CIA erwartet ernsthafte russische Verhandlungen frühestens im Frühjahr 2027, die Ukraine ist bis Ende 2027 finanziert. Dagegen: Beide Seiten nähern sich Grenzen, Russland bei Soldaten und Reserven, die Ukraine bei der Luftverteidigung."
+        "de": "Keine Seite bricht, keine gibt nach: Der Krieg geht 2027 und darüber hinaus als Abnutzungskrieg weiter, mit wenig Bewegung an der Front, russischen Luftangriffen auf Städte und Kraftwerke und ukrainischen Schlägen auf Raffinerien. Dafür spricht die Lage Ende 2026: Der Chef der CIA erwartet ernsthafte russische Verhandlungen frühestens im Frühjahr 2027, und Europa bezahlt die Verteidigung der Ukraine weiter. Dagegen: Beide Seiten nähern sich Grenzen, Russland bei Soldaten und Reserven, die Ukraine bei der Luftverteidigung."
       },
       "tags": [
         "szenario",
@@ -10642,7 +10634,11 @@
         "https://www.hiv.gov/federal-response/pepfar-global-aids/pepfar",
         "https://www.unaids.org/en/impact-US-funding-cuts/about",
         "https://www.kff.org/global-health-policy/fact-sheet/the-u-s-presidents-emergency-plan-for-aids-relief-pepfar/",
-        "https://en.wikipedia.org/wiki/President%27s_Emergency_Plan_for_AIDS_Relief"
+        "https://en.wikipedia.org/wiki/President%27s_Emergency_Plan_for_AIDS_Relief",
+        "https://www.who.int/data/gho/data/themes/hiv-aids",
+        "https://en.wikipedia.org/wiki/HIV/AIDS_in_Africa",
+        "https://www.kff.org/global-health-policy/",
+        "https://en.wikipedia.org/wiki/Antiretroviral_therapy_in_Africa"
       ]
     },
     {
@@ -11432,7 +11428,7 @@
         "de": "Starmer und Burnham"
       },
       "detail": {
-        "de": "Am 4. Juli 2024 beendet Labour nach 14 Jahren die Herrschaft der Konservativen und holt 411 von 650 Sitzen, mit nur 34 Prozent der Stimmen. Premier Keir Starmer verspricht Ruhe und Wachstum, spart aber zuerst am Heizgeld für Pensionisten und verliert binnen Monaten seinen Rückhalt. In den Umfragen führt seit 2025 die Partei Reform UK von Nigel Farage. Nach schweren Verlusten bei den Wahlen vom 7. Mai 2026 drängt ihn die eigene Partei hinaus, am 22. Juni kündigt er seinen Rücktritt an. Nachfolger wird am 20. Juli Andy Burnham, bis dahin Bürgermeister von Greater Manchester, der erst im Juni bei einer Nachwahl ins Parlament eingezogen ist. Er ist der sechste neue Regierungschef in den zehn Jahren seit dem Brexit-Votum."
+        "de": "Am 4. Juli 2024 beendet Labour nach 14 Jahren die Herrschaft der Konservativen und holt 411 von 650 Sitzen, mit nur 34 Prozent der Stimmen. Premier Keir Starmer verspricht Ruhe und Wachstum, spart aber zuerst am Heizgeld für Pensionisten und verliert binnen Monaten seinen Rückhalt. 2025 zieht in den Umfragen die Partei Reform UK von Nigel Farage vorbei. Nach schweren Verlusten bei den Wahlen vom 7. Mai 2026 drängt ihn die eigene Partei hinaus, am 22. Juni kündigt er seinen Rücktritt an. Nachfolger wird am 20. Juli Andy Burnham, bis dahin Bürgermeister von Greater Manchester, der erst im Juni bei einer Nachwahl ins Parlament eingezogen ist. Er ist der sechste neue Regierungschef in den zehn Jahren seit dem Brexit-Votum. Mit ihm liegt Labour Ende 2026 in den Umfragen wieder vorn."
       },
       "tags": [
         "politik",
@@ -11442,9 +11438,10 @@
         "https://www.politics.co.uk/people/andy-burnham/",
         "https://www.irishtimes.com/world/uk/2026/05/18/keir-starmer-revolt-revives-brexit-row-so-how-could-the-uk-rejoin-the-eu/",
         "https://en.wikipedia.org/wiki/2024_United_Kingdom_general_election",
-        "https://en.wikipedia.org/wiki/2026_Labour_Party_leadership_crisis"
+        "https://en.wikipedia.org/wiki/2026_Labour_Party_leadership_crisis",
+        "https://yougov.com/en-gb/articles/56219-voting-intention-20-21-december-2026-lab-27-con-22-ref-22-ld-12-grn-10"
       ],
-      "stand": "2026-12-18"
+      "stand": "2026-12-21"
     },
     {
       "id": "serbien_2026",
@@ -11470,7 +11467,9 @@
         "https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/",
         "https://www.derstandard.at/story/3000000355376/korruptionsaffaere-in-serbien-ex-premier-vucevic-verhaftet",
         "https://de.euronews.com/2026/12/21/vom-regierungschef-zum-schuldigen-serbiens-ex-premier-vucevic-festgenommen",
-        "https://en.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87"
+        "https://en.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87",
+        "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
+        "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election"
       ],
       "stand": "2026-12-21"
     },
@@ -11978,7 +11977,10 @@
       "src": [
         "https://www.sciencemediacenter.de/angebote/cop31-ohne-abschlusserklaerung-26289",
         "https://fair-economics.de/cop-31-antalya-oder-der-klimagipfel-der-leeren-stuehle/",
-        "https://enb.iisd.org/antalya-un-climate-change-conference-cop31-summary"
+        "https://enb.iisd.org/antalya-un-climate-change-conference-cop31-summary",
+        "https://unfccc.int/process/the-paris-agreement/status-of-ratification",
+        "https://en.wikipedia.org/wiki/Paris_Agreement",
+        "https://en.wikipedia.org/wiki/2026_United_Nations_Climate_Change_Conference"
       ],
       "stand": "2026-11-23"
     },
@@ -15783,7 +15785,12 @@
         "bewegung"
       ],
       "src": [
-        "https://de.wikipedia.org/wiki/Rassemblement_National"
+        "https://de.wikipedia.org/wiki/Rassemblement_National",
+        "https://fr.wikipedia.org/wiki/Rassemblement_national",
+        "https://en.wikipedia.org/wiki/National_Rally",
+        "https://fr.wikipedia.org/wiki/Jean-Marie_Le_Pen",
+        "https://www.bpb.de/themen/rechtsextremismus/dossier-rechtsextremismus/",
+        "https://www.bbc.com/news/world-europe-13130006"
       ]
     },
     {
@@ -15833,7 +15840,12 @@
       ],
       "src": [
         "https://www.kiplinger.com/article/investing/t031-c000-s001-diary-of-a-bear-market.html",
-        "https://en.wikipedia.org/wiki/Nifty_Fifty"
+        "https://en.wikipedia.org/wiki/Nifty_Fifty",
+        "https://en.wikipedia.org/wiki/Warren_Buffett",
+        "https://en.wikipedia.org/wiki/1973%E2%80%931974_stock_market_crash",
+        "https://www.aaii.com/journal/article/valuing-growth-stocks-revisiting-the-nifty-fifty",
+        "https://buffett.cnbc.com/warren-buffett-timeline/",
+        "https://de.wikipedia.org/wiki/Nifty_Fifty"
       ]
     },
     {
@@ -15928,7 +15940,9 @@
       ],
       "src": [
         "https://www.bankofengland.co.uk/quarterly-bulletin/1978/q2/the-secondary-banking-crisis-and-the-bank-of-englands-support-operations",
-        "https://en.wikipedia.org/wiki/Secondary_banking_crisis_of_1973%E2%80%931975"
+        "https://en.wikipedia.org/wiki/Secondary_banking_crisis_of_1973%E2%80%931975",
+        "https://en.wikipedia.org/wiki/FT_30",
+        "https://en.wikipedia.org/wiki/1973%E2%80%931974_stock_market_crash"
       ]
     },
     {
@@ -16671,7 +16685,14 @@
         "bewegung"
       ],
       "src": [
-        "https://de.wikipedia.org/wiki/Kernkraftwerk_Zwentendorf"
+        "https://de.wikipedia.org/wiki/Kernkraftwerk_Zwentendorf",
+        "https://de.wikipedia.org/wiki/Volksabstimmung_in_%C3%96sterreich_1978",
+        "https://de.wikipedia.org/wiki/Besetzung_der_Hainburger_Au",
+        "https://www.geschichtewiki.wien.gv.at/Zwentendorf",
+        "https://austria-forum.org/af/AEIOU/Zwentendorf",
+        "https://www.bmi.gv.at/411/Volksabstimmungen/Volksabstimmung_1978/start.aspx",
+        "https://www.zwentendorf.com/de/geschichte.asp",
+        "https://www.global2000.at/hainburger-au"
       ]
     },
     {
@@ -17690,7 +17711,10 @@
       "src": [
         "https://finland.fi/life-society/main-outlines-of-finnish-history/",
         "https://www.bbc.com/news/world-europe-17288360",
-        "https://en.wikipedia.org/wiki/Winter_War"
+        "https://en.wikipedia.org/wiki/Winter_War",
+        "https://en.wikipedia.org/wiki/1939_Soviet_census",
+        "https://en.wikipedia.org/wiki/Soviet_Census_(1939)",
+        "https://de.wikipedia.org/wiki/Winterkrieg"
       ]
     },
     {
@@ -17989,7 +18013,10 @@
       ],
       "src": [
         "https://www.memoriachilena.gob.cl/602/w3-article-31415.html",
-        "https://www.pbs.org/wgbh/commandingheights/lo/countries/cl/cl_full.html"
+        "https://www.pbs.org/wgbh/commandingheights/lo/countries/cl/cl_full.html",
+        "https://en.wikipedia.org/wiki/Chicago_Boys",
+        "https://es.wikipedia.org/wiki/Chicago_Boys",
+        "https://de.wikipedia.org/wiki/Chicago_Boys"
       ]
     },
     {
@@ -19002,7 +19029,8 @@
       ],
       "src": [
         "https://www-users.cse.umn.edu/~odlyzko/doc/mania06.pdf",
-        "https://en.wikipedia.org/wiki/Railway_Mania"
+        "https://en.wikipedia.org/wiki/Railway_Mania",
+        "https://de.wikipedia.org/wiki/Railway_Mania"
       ]
     },
     {
@@ -19028,7 +19056,9 @@
       "src": [
         "https://www.dhm.de/lemo/biografie/karl-marx",
         "https://www.britannica.com/topic/The-Communist-Manifesto",
-        "https://de.wikipedia.org/wiki/Manifest_der_Kommunistischen_Partei"
+        "https://de.wikipedia.org/wiki/Manifest_der_Kommunistischen_Partei",
+        "https://en.wikipedia.org/wiki/The_Communist_Manifesto",
+        "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/264898/21-februar-1848-das-kommunistische-manifest/"
       ]
     },
     {
@@ -20255,7 +20285,14 @@
       ],
       "src": [
         "https://www.britannica.com/place/Kenya/The-East-Africa-Protectorate",
-        "https://en.wikipedia.org/wiki/Uganda_Railway"
+        "https://en.wikipedia.org/wiki/Uganda_Railway",
+        "https://en.wikipedia.org/wiki/White_Highlands",
+        "https://en.wikipedia.org/wiki/East_Africa_Protectorate",
+        "https://en.wikipedia.org/wiki/White_people_in_Kenya",
+        "https://en.wikipedia.org/wiki/Indians_in_Kenya",
+        "https://en.wikipedia.org/wiki/Land_reform_in_Kenya",
+        "https://en.wikipedia.org/wiki/Kipande",
+        "https://www.bbc.com/news/world-africa-13682176"
       ]
     },
     {
@@ -20358,7 +20395,11 @@
         "kolonialismus"
       ],
       "src": [
-        "https://www.sahistory.org.za/people/mohandas-karamchand-gandhi"
+        "https://www.sahistory.org.za/people/mohandas-karamchand-gandhi",
+        "https://en.wikipedia.org/wiki/Satyagraha",
+        "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+        "https://www.sahistory.org.za/article/passive-resistance-1906-1914",
+        "https://de.wikipedia.org/wiki/Satyagraha"
       ]
     },
     {
@@ -21454,7 +21495,14 @@
       "src": [
         "https://www.britannica.com/place/Kuwait/Early-settlers",
         "https://www.bbc.com/news/world-middle-east-14647211",
-        "https://en.wikipedia.org/wiki/Anglo-Kuwaiti_Agreement_of_1899"
+        "https://en.wikipedia.org/wiki/Anglo-Kuwaiti_Agreement_of_1899",
+        "https://en.wikipedia.org/wiki/Sheikhdom_of_Kuwait",
+        "https://en.wikipedia.org/wiki/History_of_Kuwait",
+        "http://countrystudies.us/persian-gulf-states/19.htm",
+        "http://countrystudies.us/persian-gulf-states/20.htm",
+        "http://countrystudies.us/persian-gulf-states/21.htm",
+        "https://en.wikipedia.org/wiki/Mubarak_Al-Sabah",
+        "https://en.wikipedia.org/wiki/Burgan_field"
       ]
     },
     {
@@ -21506,7 +21554,10 @@
       "src": [
         "https://www.britannica.com/biography/Ibn-Saud",
         "https://www.bbc.com/news/world-middle-east-14703523",
-        "https://en.wikipedia.org/wiki/Ibn_Saud"
+        "https://en.wikipedia.org/wiki/Ibn_Saud",
+        "http://countrystudies.us/saudi-arabia/7.htm",
+        "http://countrystudies.us/saudi-arabia/9.htm",
+        "http://countrystudies.us/saudi-arabia/10.htm"
       ]
     },
     {
@@ -21879,7 +21930,11 @@
       "src": [
         "https://eugenicsarchive.ca/",
         "https://encyclopedia.ushmm.org/content/en/article/the-biological-state-nazi-racial-hygiene-1933-1939",
-        "https://en.wikipedia.org/wiki/Eugenics"
+        "https://en.wikipedia.org/wiki/Eugenics",
+        "https://en.wikipedia.org/wiki/Compulsory_sterilization",
+        "https://en.wikipedia.org/wiki/Eugenics_in_the_United_States",
+        "https://en.wikipedia.org/wiki/Compulsory_sterilisation_in_Sweden",
+        "https://de.wikipedia.org/wiki/Eugenik"
       ]
     },
     {
@@ -22072,7 +22127,11 @@
         "gesundheit"
       ],
       "src": [
-        "https://www.unodc.org/unodc/en/frontpage/the-1912-hague-international-opium-convention.html"
+        "https://www.unodc.org/unodc/en/frontpage/the-1912-hague-international-opium-convention.html",
+        "https://en.wikipedia.org/wiki/Harrison_Narcotics_Tax_Act",
+        "https://en.wikipedia.org/wiki/International_Opium_Convention",
+        "https://de.wikipedia.org/wiki/Internationale_Opiumkonferenz",
+        "https://en.wikipedia.org/wiki/Heroin"
       ]
     },
     {
@@ -24363,140 +24422,6 @@
       "stand": "2026-12-22",
       "art": "szenario",
       "p": 20
-    },
-    {
-      "id": "p_whit_a",
-      "yr": 1719,
-      "end_yr": 1720,
-      "r": "uk",
-      "imp": 3,
-      "short": {
-        "de": "Südsee und Mississippi: Die ersten Aktienblasen"
-      },
-      "karte": {
-        "de": "Südseeblase 1720"
-      },
-      "detail": {
-        "de": "Um 1790 lebten in den USA 697.000 Versklavte, 1860 waren es 3,95 Millionen; rund 1 Million wurde in den tiefen Süden verkauft."
-      },
-      "tags": [
-        "bubble",
-        "wirtschaft",
-        "bubble_asset"
-      ],
-      "src": [
-        "https://en.wikipedia.org/wiki/Cotton_gin",
-        "https://en.wikipedia.org/wiki/Eli_Whitney",
-        "https://de.wikipedia.org/wiki/Egreniermaschine",
-        "https://de.wikipedia.org/wiki/Eli_Whitney",
-        "https://www.eliwhitney.org/museum/about-eli-whitney/cotton-gin",
-        "https://www.pbs.org/wgbh/aia/part3/3narr6.html",
-        "https://www.pbs.org/wgbh/aia/part4/4narr1.html",
-        "https://en.wikipedia.org/wiki/Slavery_in_the_United_States",
-        "https://en.wikipedia.org/wiki/Slave_trade_in_the_United_States",
-        "https://en.wikipedia.org/wiki/King_Cotton"
-      ]
-    },
-    {
-      "id": "p_whit_b",
-      "yr": 1719,
-      "end_yr": 1720,
-      "r": "uk",
-      "imp": 3,
-      "short": {
-        "de": "Südsee und Mississippi: Die ersten Aktienblasen"
-      },
-      "karte": {
-        "de": "Südseeblase 1720"
-      },
-      "detail": {
-        "de": "1860 kamen 75 Prozent der Baumwolle der Welt aus den USA."
-      },
-      "tags": [
-        "bubble",
-        "wirtschaft",
-        "bubble_asset"
-      ],
-      "src": [
-        "https://en.wikipedia.org/wiki/Cotton_gin",
-        "https://en.wikipedia.org/wiki/Eli_Whitney",
-        "https://de.wikipedia.org/wiki/Egreniermaschine",
-        "https://de.wikipedia.org/wiki/Eli_Whitney",
-        "https://www.eliwhitney.org/museum/about-eli-whitney/cotton-gin",
-        "https://www.pbs.org/wgbh/aia/part3/3narr6.html",
-        "https://www.pbs.org/wgbh/aia/part4/4narr1.html",
-        "https://en.wikipedia.org/wiki/Slavery_in_the_United_States",
-        "https://en.wikipedia.org/wiki/Slave_trade_in_the_United_States",
-        "https://en.wikipedia.org/wiki/King_Cotton"
-      ]
-    },
-    {
-      "id": "p_whit_c",
-      "yr": 1719,
-      "end_yr": 1720,
-      "r": "uk",
-      "imp": 3,
-      "short": {
-        "de": "Südsee und Mississippi: Die ersten Aktienblasen"
-      },
-      "karte": {
-        "de": "Südseeblase 1720"
-      },
-      "detail": {
-        "de": "1860 kamen 66 Prozent der Baumwolle der Welt aus den USA."
-      },
-      "tags": [
-        "bubble",
-        "wirtschaft",
-        "bubble_asset"
-      ],
-      "src": [
-        "https://en.wikipedia.org/wiki/Cotton_gin",
-        "https://en.wikipedia.org/wiki/Eli_Whitney",
-        "https://de.wikipedia.org/wiki/Egreniermaschine",
-        "https://de.wikipedia.org/wiki/Eli_Whitney",
-        "https://www.eliwhitney.org/museum/about-eli-whitney/cotton-gin",
-        "https://www.pbs.org/wgbh/aia/part3/3narr6.html",
-        "https://www.pbs.org/wgbh/aia/part4/4narr1.html",
-        "https://en.wikipedia.org/wiki/Slavery_in_the_United_States",
-        "https://en.wikipedia.org/wiki/Slave_trade_in_the_United_States",
-        "https://en.wikipedia.org/wiki/King_Cotton"
-      ]
-    },
-    {
-      "id": "p_sok_a",
-      "yr": 1719,
-      "end_yr": 1720,
-      "r": "uk",
-      "imp": 3,
-      "short": {
-        "de": "Südsee und Mississippi: Die ersten Aktienblasen"
-      },
-      "karte": {
-        "de": "Südseeblase 1720"
-      },
-      "detail": {
-        "de": "Schätzungen: 1 Million bis 2,5 Millionen Versklavte, 1903 erobert, 1804 begonnen."
-      },
-      "tags": [
-        "bubble",
-        "wirtschaft",
-        "bubble_asset"
-      ],
-      "src": [
-        "https://en.wikipedia.org/wiki/Sokoto_Caliphate",
-        "https://en.wikipedia.org/wiki/Usman_dan_Fodio",
-        "https://en.wikipedia.org/wiki/Nana_Asma%CA%BCu",
-        "https://de.wikipedia.org/wiki/Kalifat_von_Sokoto",
-        "https://de.wikipedia.org/wiki/Usman_dan_Fodio",
-        "http://countrystudies.us/nigeria/8.htm",
-        "http://countrystudies.us/nigeria/9.htm",
-        "http://countrystudies.us/nigeria/10.htm",
-        "http://countrystudies.us/nigeria/11.htm",
-        "http://countrystudies.us/nigeria/12.htm",
-        "https://www.bbc.com/news/world-africa-13949550",
-        "https://en.wikipedia.org/wiki/Northern_Nigeria_Protectorate"
-      ]
     }
   ],
   "links": [
@@ -29164,7 +29089,7 @@
       "target": "sz_abnutzung",
       "type": "indirekt",
       "why": {
-        "de": "Mit Geld bis Ende 2027 kann die Ukraine den Krieg fortsetzen. Aus Geldnot muss sie nicht abschließen."
+        "de": "Mit Europas Geld kann die Ukraine den Krieg fortsetzen. Solange die EU nachlegt, muss sie nicht aus Geldnot abschließen."
       },
       "certainty": "offen"
     },
@@ -34284,6 +34209,15 @@
         "de": "Malthus schrieb gegen den Optimismus der Revolution. Condorcet und Godwin hatten versprochen, dass Vernunft und gleiche Rechte das Elend beenden; er hielt dagegen, dass die Natur das nicht zulässt."
       },
       "certainty": "belegt"
+    },
+    {
+      "source": "franzoesische_revolution_1789",
+      "target": "polen_teilungen_1772",
+      "type": "indirekt",
+      "why": {
+        "de": "Als sich Polen 1791 eine Verfassung gab, sah Katharina II. darin die Revolution von Paris an ihrer eigenen Grenze. Sie schickte Truppen, angeblich gegen Jakobiner, und teilte das Land 1793 weiter auf."
+      },
+      "certainty": "plausibel"
     },
     {
       "source": "sklavenhandel_1518",
