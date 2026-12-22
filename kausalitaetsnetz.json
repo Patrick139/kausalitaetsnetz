@@ -22682,6 +22682,18 @@
       "certainty": "belegt"
     },
     {
+      "source": "telecommunications_act_1996",
+      "target": "facebook_2004",
+      "type": "indirekt",
+      "why": {
+        "de": "Ein Abschnitt des Gesetzes nimmt Plattformen die Haftung für das ab, was ihre Nutzer schreiben. Ohne ihn hätte Facebook jeden Beitrag vorab prüfen oder mit Klagen rechnen müssen."
+      },
+      "certainty": "plausibel",
+      "src": [
+        "https://www.eff.org/issues/cda230"
+      ]
+    },
+    {
       "source": "telekom_boom_1996",
       "target": "telekom_bust_2002",
       "type": "direkt",
@@ -36952,6 +36964,15 @@
       "certainty": "plausibel"
     },
     {
+      "source": "goldstandard_1873",
+      "target": "panik_1907",
+      "type": "indirekt",
+      "why": {
+        "de": "Jede Notenbank verteidigte ihren Goldvorrat. Als nach dem Erdbeben von 1906 Gold nach Kalifornien floss, erhöhte London die Zinsen und zog es wieder ab. In New York wurde das Geld knapp."
+      },
+      "certainty": "belegt"
+    },
+    {
       "source": "gruenderkrach_1873",
       "target": "salpeterkrieg_1879",
       "type": "indirekt",
@@ -37083,27 +37104,6 @@
       "type": "indirekt",
       "why": {
         "de": "Zwei Stromnetze nebeneinander lohnen sich nicht. Darum setzte sich bald nach Edison überall ein Versorger je Gebiet durch. Dieses Monopol brach die EU 1996 bei Erzeugung und Verkauf auf, beim Netz besteht es weiter."
-      },
-      "certainty": "belegt"
-    },
-    {
-      "source": "telecommunications_act_1996",
-      "target": "facebook_2004",
-      "type": "indirekt",
-      "why": {
-        "de": "Ein Abschnitt des Gesetzes nimmt Plattformen die Haftung für das ab, was ihre Nutzer schreiben. Ohne ihn hätte Facebook jeden Beitrag vorab prüfen oder mit Klagen rechnen müssen."
-      },
-      "certainty": "plausibel",
-      "src": [
-        "https://www.eff.org/issues/cda230"
-      ]
-    },
-    {
-      "source": "goldstandard_1873",
-      "target": "panik_1907",
-      "type": "indirekt",
-      "why": {
-        "de": "Jede Notenbank verteidigte ihren Goldvorrat. Als nach dem Erdbeben von 1906 Gold nach Kalifornien floss, erhöhte London die Zinsen und zog es wieder ab. In New York wurde das Geld knapp."
       },
       "certainty": "belegt"
     }
