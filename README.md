@@ -48,7 +48,7 @@ Knoten und Links in `kausalitaetsnetz.json`:
       "yr": 2016,
       "r": "usa",
       "imp": 4,
-      "short": { "de": "Trump gewinnt Präsidentschaft" },
+      "short": { "de": "Trump gewinnt die Präsidentschaftswahl" },
       "karte": { "de": "Trump gewinnt 2016" },
       "detail": { "de": "..." },
       "tags": ["politik", "wahl"],
@@ -99,7 +99,9 @@ Knoten und Links in `kausalitaetsnetz.json`:
 
 Führt der Weg über ein Ereignis, das schon im Netz steht, gehört die Begründung dorthin und nicht in eine Abkürzung daneben.
 
-**Fakt und Deutung:** `detail` beschreibt zuerst, was geschah (prüfbare Zahlen, Daten, Namen). Wertungen sind erlaubt, sollen aber als Deutung erkennbar sein. Angaben einer Kriegspartei stehen nie als Befund im Text, sondern als ihre Angabe („nach ukrainischen Angaben“, „Zahlen des russischen Finanzministeriums“).
+**Texte:** ganze Sätze in der Gegenwartsform, rund 450 bis 850 Zeichen, ohne Vorwissen verständlich. Überall dieselbe Schreibweise: Prozent, Millionen und Jänner ausgeschrieben, deutsche Anführungszeichen, keine Gedankenstriche. Was ein Text über ein anderes Ereignis im Netz sagt, muss zu dessen Text und zur Begründung der Verbindung passen.
+
+**Fakt und Deutung:** `detail` beschreibt zuerst, was geschah (prüfbare Zahlen, Daten, Namen). Wertungen sind erlaubt und beginnen mit „Deutung:“. Angaben einer Kriegspartei stehen nie als Befund im Text, sondern als ihre Angabe („nach ukrainischen Angaben“, „Zahlen des russischen Finanzministeriums“).
 
 **Szenarien:** Wo ein Konflikt nicht abgeschlossen ist, führt ein Knoten „Offen: …“ zu den möglichen Fortgängen. Jedes Szenario nennt, was dafür und was dagegen spricht und an welchen Signalen man es erkennt. Derzeit ausgearbeitet: der Krieg Russlands gegen die Ukraine (`kriegsende_offen`, mit Gewichten) und der KI-Boom (`ki_ende_offen`, bewusst ohne Gewichte; die Szenarien nehmen frühere Blasen als Vorbild).
 
@@ -169,13 +171,17 @@ D3.js liegt in `vendor/` (ISC-Lizenz, siehe `vendor/D3-LICENSE`) und dient nur n
 
 ## Prüfung
 
-`python3 werkzeuge/pruefe.py` prüft den Aufbau der Daten (Kennungen, Verbindungen, Pflichtfelder, Blasen-Vergleich), findet Kreise, in denen ein Ereignis am Ende seine eigene Ursache wäre, und nennt Knoten ohne Quelle sowie Begründungen in Stichworten. Vor jeder Einreichung laufen lassen.
+`python3 werkzeuge/pruefe.py` prüft den Aufbau der Daten (Kennungen, Verbindungen, Pflichtfelder, Blasen-Vergleich), findet Kreise, in denen ein Ereignis am Ende seine eigene Ursache wäre, und nennt Knoten ohne Quelle sowie Texte und Begründungen, die in Stichworten oder in abweichender Schreibweise dastehen. Vor jeder Einreichung laufen lassen.
 
 `node werkzeuge/test_oberflaeche.mjs chromium firefox` bedient die Seite in echten Browsern: am Bildschirm, am Handy, mit allen Direktlinks und jedem einzelnen Ereignis (Aufruf und Einrichtung stehen am Anfang der Datei). Beides läuft auf GitHub bei jedem Pull Request als Prüfung „daten-und-seite“.
 
 ### Links
 
 `werkzeuge/linkcheck.py` prüft alle Quellen-Links (Knoten und Kanten). Ein GitHub-Ablauf führt die Prüfung am 1. jedes Monats und bei jeder Datenänderung auf `main` aus und legt bei toten Links ein Issue an. Unter „Actions“ lässt sie sich auch für einen Arbeitszweig oder für einzelne Adressen starten, bevor diese eingetragen werden; das Protokoll nennt zu jeder Adresse den Seitentitel. So fällt auf, wenn ein Link zwar antwortet, aber zu einer anderen Seite führt. Zu jeder Quelle zeigt die Seite außerdem einen Archiv-Link (archive.org) als Rückfall.
+
+### Zahlen
+
+`werkzeuge/zahlencheck.py` liest die Quellen eines Ereignisses und sucht darin jede Zahl, jedes Jahr und jedes Datum aus seinem Text, auch in englischer Schreibweise und gerundet. Es nennt, was in keiner Quelle steht, und dazu den nächstliegenden Wert, den es gefunden hat. Das ist ein Hinweis zum Nachsehen, kein Beweis: Eine Quelle kann für Skripte gesperrt sein oder die Zahl anders ausdrücken. Auf GitHub startet man es unter „Actions“ im Ablauf „Monatliche Linkprüfung“ mit dem Feld `zahlen` (Kennungen oder `geaendert` für alles, was von `main` abweicht).
 
 ---
 

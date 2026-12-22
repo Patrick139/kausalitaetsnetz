@@ -12,6 +12,8 @@ DATEN = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kausalit
 TYPEN = {"direkt", "indirekt", "beschleunigt"}
 GEWISSHEIT = {"belegt", "plausibel", "umstritten", "offen"}
 BLASEN_ART = {"markt", "leitwert", "krypto", "ohne"}
+# Ereignistexte stehen in ganzen Sätzen und überall in derselben Schreibweise (Prozent, Millionen, Jänner, deutsche Anführungszeichen)
+STICHWORT = re.compile(r""" — | → |\b(?:Mio|Mrd|USD|EUR|Januar)\b|\d ?%|"|(?<!\w)'|[^.!?“]$""")
 
 
 def finde_kreis(daten):
@@ -52,6 +54,9 @@ def pruefen(daten):
         for feld in ("short", "detail"):
             if not (n.get(feld) or {}).get("de"):
                 fehler.append(f"{i}: {feld}.de fehlt")
+        stich = STICHWORT.search((n.get("detail") or {}).get("de") or ".")
+        if stich:
+            hinweise.append(f"Text in Stichworten oder in abweichender Schreibweise: {i} („{stich.group(0).strip()}“)")
         if n.get("stand") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", n["stand"]):
             fehler.append(f"{i}: stand nicht im Format JJJJ-MM-TT")
         if not n.get("src") and n.get("art") != "szenario":
