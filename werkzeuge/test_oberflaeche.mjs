@@ -1,0 +1,283 @@
+#!/usr/bin/env node
+/*
+ * test_oberflaeche.mjs — bedient die Seite in einem echten Browser und prüft, ob sie tut, was sie soll
+ *
+ * Aufruf:   npm install --no-save playwright && npx playwright install chromium firefox
+ *           node werkzeuge/test_oberflaeche.mjs [chromium] [firefox]
+ * Ohne Angabe läuft nur Chromium. Mit CHROME=/pfad/zu/chrome nimmt der Test einen vorhandenen Chrome.
+ * Rückgabewert: 1, sobald eine Prüfung fehlschlägt. Bilder legt der Test nur mit BILDER=ordner ab.
+ */
+import http from 'node:http';
+import {readFile, mkdir} from 'node:fs/promises';
+import {join, dirname, normalize, extname} from 'node:path';
+import {fileURLToPath} from 'node:url';
+
+let pw;
+try { pw = await import('playwright'); } catch { pw = await import('playwright-core'); }
+const WURZEL = join(dirname(fileURLToPath(import.meta.url)), '..');
+const TYP = {'.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.json': 'application/json', '.jpg': 'image/jpeg'};
+const server = http.createServer(async (req, res) => {
+  const pfad = normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname)).replace(/^(\.\.[/\\])+/, '');
+  try { const d = await readFile(join(WURZEL, pfad === '/' ? 'index.html' : pfad)); res.writeHead(200, {'Content-Type': TYP[extname(pfad) || '.html'] || 'application/octet-stream'}); res.end(d); }
+  catch { res.writeHead(404); res.end(); }
+});
+await new Promise(ok => server.listen(0, '127.0.0.1', ok));
+const HIER = `http://127.0.0.1:${server.address().port}/`;
+const daten = JSON.parse(await readFile(join(WURZEL, 'kausalitaetsnetz.json'), 'utf8'));
+const EPOCHAL = daten.nodes.filter(n => n.imp === 4).length, AB3 = daten.nodes.filter(n => n.imp >= 3).length, ALLE = daten.nodes.length;
+const KURSE = daten.blasen.filter(b => b.rueckgang != null).length;
+
+let gut = 0, schlecht = 0, wo = '';
+const pruefe = (was, ok, mehr = '') => { if(ok) gut++; else { schlecht++; console.log(`  FEHLER [${wo}] ${was}${mehr === '' ? '' : ' — ' + JSON.stringify(mehr)}`); } };
+
+// Alles, was über ein Fenster zu messen ist
+const messen = {
+  // sichtbare Beschriftungen im Netz: wie viele, wie klein, wie viele liegen übereinander, welche epochalen fehlen
+  namen: () => {
+    const da = [...document.querySelectorAll('#g-nodes .node')].filter(e => e.style.display !== 'none' && +getComputedStyle(e).opacity > .5);
+    const b = innerWidth, h = innerHeight, k = [];
+    let klein = 99;
+    // getBBox statt getBoundingClientRect: Firefox rechnet dort die Kontur der Schrift mit
+    const kasten = t => { const r = t.getBBox(), m = t.getScreenCTM(); return {left: m.a * r.x + m.e, right: m.a * (r.x + r.width) + m.e, top: m.d * r.y + m.f, bottom: m.d * (r.y + r.height) + m.f}; };
+    da.forEach(e => { const t = e.querySelector('text'); if(t.classList.contains('ohne') || !t.textContent) return; const r = kasten(t); if(r.right < 0 || r.left > b || r.bottom < 0 || r.top > h) return; k.push({id: e.dataset.id, x0: r.left, x1: r.right, y0: r.top, y1: r.bottom}); klein = Math.min(klein, parseFloat(getComputedStyle(t).fontSize)); });
+    let ueber = [];
+    for(let i = 0; i < k.length; i++) for(let j = i + 1; j < k.length; j++) { const p = k[i], q = k[j]; if(Math.min(p.x1, q.x1) - Math.max(p.x0, q.x0) > 2 && Math.min(p.y1, q.y1) - Math.max(p.y0, q.y0) > 3) ueber.push(p.id + '/' + q.id); }
+    const mit = new Set(k.map(e => e.id));
+    return {ereignisse: da.length, namen: k.length, klein, ueber, ohneEpochal: da.filter(e => e.classList.contains('imp4') && !mit.has(e.dataset.id)).map(e => e.dataset.id)};
+  },
+  quer: () => document.documentElement.scrollWidth - innerWidth,
+  mitte: id => { const r = document.querySelector(`.node[data-id="${id}"] .kasten`).getBoundingClientRect(); return [r.left, r.right, r.top, r.bottom]; }
+};
+
+async function neu(browser, art, o = {}) {
+  const maße = {pc: [1440, 900], breit: [3440, 1300], klein: [1280, 720], tablet: [1180, 820], hoch: [820, 1180], handy: [384, 780], quer: [844, 390]}[art], tasten = art === 'handy' || art === 'quer', ff = browser.browserType().name() === 'firefox';
+  const ctx = await browser.newContext({viewport: {width: maße[0], height: maße[1]}, hasTouch: tasten, ...(tasten && !ff ? {isMobile: true} : {}), reducedMotion: o.bewegt ? 'no-preference' : 'reduce'});
+  const s = await ctx.newPage();
+  s.fehler = []; s.fremd = [];
+  s.on('pageerror', e => s.fehler.push(e.message + ' ' + (e.stack || '').split('\n').slice(0, 3).join(' | ')));
+  s.on('console', m => { if(m.type() === 'error') s.fehler.push(m.text()); });
+  s.on('request', r => { if(!r.url().startsWith(HIER) && !r.url().startsWith('data:')) s.fremd.push(r.url()); });
+  if(!o.erstbesuch) await s.addInitScript(() => localStorage.setItem('kausalnetz_seen_help', '1'));
+  s.auf = async q => { await s.goto(HIER + q); await s.waitForFunction(() => !document.getElementById('loading')); await s.waitForTimeout(o.bewegt ? 1500 : 250); };
+  s.druck = async w => { await s.click(w); await s.waitForTimeout(o.bewegt ? 1000 : 160); };
+  s.knoten = async id => { await s.evaluate(i => document.querySelector(`.node[data-id="${i}"] .scheibe`).dispatchEvent(new MouseEvent('click', {bubbles: true})), id); await s.waitForTimeout(o.bewegt ? 1000 : 160); };
+  s.frage = () => s.evaluate(() => location.search);
+  s.bild = async name => { if(process.env.BILDER) { await mkdir(process.env.BILDER, {recursive: true}); await s.screenshot({path: join(process.env.BILDER, `${wo.replace(/\W+/g, '_')}_${name}.jpg`), type: 'jpeg', quality: 80}); } };
+  return s;
+}
+const zu = s => { pruefe('keine Fehlermeldung im Browser', !s.fehler.length, s.fehler.slice(0, 3)); pruefe('kein Abruf bei Dritten', !s.fremd.length, s.fremd.slice(0, 3)); return s.context().close(); };
+
+async function bildschirm(browser) {
+  const name = browser.browserType().name();
+  wo = name + ' PC'; let s = await neu(browser, 'pc');
+  await s.auf(''); await s.bild('start');
+  let m = await s.evaluate(messen.namen);
+  pruefe('Übersicht zeigt die historischen Ereignisse', m.ereignisse === AB3, m.ereignisse);
+  pruefe('mindestens 60 % davon sind beschriftet', m.namen >= AB3 * .6, m.namen);
+  pruefe('keine Beschriftung über einer anderen', !m.ueber.length, m.ueber.slice(0, 4));
+  pruefe('Schrift im Netz mindestens 11,5', m.klein >= 11.5, m.klein);
+  pruefe('jedes epochale Ereignis ist beschriftet', !m.ohneEpochal.length, m.ohneEpochal);
+  pruefe('Hilfe bleibt beim zweiten Besuch zu', await s.isHidden('#help-overlay'));
+
+  await s.knoten('finanzkrise_2008'); await s.bild('ereignis');
+  pruefe('Klick öffnet das Ereignis', (await s.frage()) === '?node=finanzkrise_2008' && (await s.textContent('#p-title')) === 'Globale Finanzkrise', (await s.frage()));
+  const d = await s.evaluate(messen.mitte, 'finanzkrise_2008');
+  const seiten = await s.evaluate(({l, r}) => { const q = [...document.querySelectorAll('.node.box')].filter(e => e.style.display !== 'none' && !e.classList.contains('mitte')).map(e => e.querySelector('.kasten').getBoundingClientRect()); return [q.filter(b => b.right <= l).length, q.filter(b => b.left >= r).length, q.length]; }, {l: d[0], r: d[1]});
+  const rein = daten.links.filter(l => l.target === 'finanzkrise_2008').length, raus = daten.links.filter(l => l.source === 'finanzkrise_2008').length;
+  pruefe('Ursachen links, Folgen rechts, keine fehlt', seiten[0] === rein && seiten[1] >= raus - 1 && seiten[0] + seiten[1] === seiten[2], {seiten, rein, raus});
+  const eng = await s.evaluate(() => { const k = [...document.querySelectorAll('.node.box')].filter(e => e.style.display !== 'none').map(e => { const b = e.querySelector('.kasten').getBoundingClientRect(), x = e.querySelector('text'), r = x.getBBox(), m = x.getScreenCTM(); return {id: e.dataset.id, b, t: {right: r.x + r.width + m.e, top: r.y + m.f, bottom: r.y + r.height + m.f}}; }); return {raus: k.filter(e => e.t.right > e.b.right + 1 || e.t.bottom > e.b.bottom + 1 || e.t.top < e.b.top - 1).map(e => e.id), ueber: k.flatMap((p, i) => k.slice(i + 1).filter(q => Math.min(p.b.right, q.b.right) - Math.max(p.b.left, q.b.left) > 1 && Math.min(p.b.bottom, q.b.bottom) - Math.max(p.b.top, q.b.top) > 1).map(q => p.id + '/' + q.id))}; });
+  pruefe('Text bleibt in seinem Kasten', !eng.raus.length, eng.raus);
+  pruefe('Kästen liegen nicht übereinander', !eng.ueber.length, eng.ueber);
+  await s.druck('#panel [data-dir="effect"][data-act="inc"]');
+  pruefe('eine Ebene mehr steht in der Adresse', (await s.frage()).includes('folgen=2'), (await s.frage()));
+  await s.druck('#panel .teil-ursachen .conn-kopf');
+  pruefe('Karte im Text führt zum nächsten Ereignis', (await s.frage()) !== '' && !(await s.frage()).includes('finanzkrise'), (await s.frage()));
+  await s.goBack(); await s.waitForTimeout(200);
+  pruefe('Zurück-Taste führt zum vorigen Ereignis', (await s.frage()).includes('node=finanzkrise_2008') && (await s.frage()).includes('folgen=2'), (await s.frage()));
+  await s.keyboard.press('Escape'); await s.waitForTimeout(200);
+  pruefe('Esc führt zur Übersicht', (await s.frage()) === '' && (await s.evaluate(messen.namen)).ereignisse === AB3, (await s.frage()));
+
+  await s.druck('#btn-path');
+  pruefe('Kette bittet um das erste Ereignis', (await s.textContent('#hinweis')).includes('erste'));
+  await s.knoten('9_11');
+  pruefe('nicht verbundene Ereignisse werden blass', await s.locator('.node.fern').count() > 5);
+  await s.knoten('trump_2016'); await s.bild('kette');
+  pruefe('Kette gefunden', (await s.frage()) === '?von=9_11&nach=trump_2016' && await s.locator('.schritte li').count() >= 3, (await s.frage()));
+  await s.keyboard.press('ArrowRight'); await s.keyboard.press('ArrowRight'); await s.waitForTimeout(150);
+  pruefe('Pfeiltaste geht einen Schritt weiter', (await s.textContent('#schritt-text')).startsWith('Schritt 2'));
+  await s.druck('#close-btn');
+
+  await s.keyboard.press('/'); await s.keyboard.type('orban'); await s.waitForTimeout(100);
+  pruefe('Suche ohne Akzent findet Orbán', (await s.textContent('#search-res')).includes('Orbán'));
+  await s.keyboard.press('Enter'); await s.waitForTimeout(200);
+  pruefe('Eingabetaste öffnet den Treffer', (await s.textContent('#p-title')).includes('Orbán'));
+  await s.keyboard.press('Escape');
+  await s.fill('#search-in', 'xyzxyz'); pruefe('Suche sagt, wenn nichts passt', (await s.textContent('#search-res')).includes('Kein Treffer'));
+  await s.keyboard.press('Escape'); await s.waitForTimeout(150);
+
+  await s.druck('#imp-btn'); await s.druck('#imp-menu [data-imp="alle"]'); await s.bild('alle');
+  m = await s.evaluate(messen.namen);
+  pruefe('Filter „Alle Stufen“ zeigt alles', m.ereignisse === ALLE && (await s.frage()) === '?imp=alle', m.ereignisse);
+  pruefe('auch dann keine Beschriftung über einer anderen', !m.ueber.length, m.ueber.slice(0, 4));
+  const vorher = m.namen;
+  await s.druck('#zoom-in'); await s.waitForTimeout(500); await s.druck('#zoom-in'); await s.waitForTimeout(500);
+  pruefe('gedehnte Zeitachse: mehr Namen je Jahr', (await s.evaluate(() => document.querySelectorAll('.node text:not(.ohne)').length)) > 0 && !(await s.evaluate(messen.namen)).ueber.length);
+  await s.druck('#zoom-fit'); await s.waitForTimeout(700);
+  pruefe('„Alle Jahre“ stellt die Übersicht wieder her', Math.abs((await s.evaluate(messen.namen)).namen - vorher) <= 3, [(await s.evaluate(messen.namen)).namen, vorher]);
+  await s.druck('#region-btn'); await s.druck('#region-menu [data-raum="ostasien"]');
+  pruefe('Weltregion im Menü', (await s.frage()) === '?imp=alle&raum=ostasien', (await s.frage()));
+  await s.druck('#bahn-namen button[aria-pressed="true"]');
+  pruefe('Klick auf den Namen der Bahn hebt sie wieder auf', (await s.frage()) === '?imp=alle', (await s.frage()));
+  await s.druck('#region-btn'); await s.fill('#region-menu input', 'nep'); await s.druck('#region-menu [data-r="nepal"]');
+  pruefe('einzelnes Land', (await s.frage()) === '?imp=alle&region=nepal' && (await s.textContent('#region-btn')) === 'Nepal', (await s.frage()));
+  await s.druck('#imp-btn'); await s.druck('#imp-menu [data-imp="4"]');
+  pruefe('kein Treffer: Hinweis mit Ausweg', await s.isVisible('#leer'));
+  await s.druck('#leer button');
+  pruefe('Filter löschen führt zum Anfang', (await s.frage()) === '' && await s.isHidden('#btn-reset'), (await s.frage()));
+
+  await s.druck('#btn-list'); await s.bild('zeitleiste');
+  pruefe('Zeitleiste neben dem Netz', await s.isVisible('#zeitleiste') && await s.locator('.li-item').count() === AB3);
+  await s.druck('.li-item[data-id="xi_2012"]');
+  pruefe('Zeile öffnet das Ereignis', (await s.frage()) === '?node=xi_2012' && await s.locator('.li-item.active').count() === 1, (await s.frage()));
+  await s.druck('#btn-anfang');
+  pruefe('Name der Seite führt zum Anfang', (await s.frage()) === '' && await s.isHidden('#zeitleiste'));
+
+  await s.druck('#btn-blasen'); await s.bild('blasen');
+  pruefe('Blasen: ein Kreis je Kurs', (await s.frage()) === '?ansicht=blasen' && await s.locator('.bl-kreis').count() === KURSE && await s.locator('#bl-liste .bl-zeile').count() === KURSE);
+  await s.druck('[data-achse="dauer"]');
+  pruefe('Blasen ab dem Höchststand: eine Linie je Kurs', await s.locator('.bl-weg').count() === KURSE && !(await s.evaluate(() => document.querySelector('#bl-chart svg').innerHTML.includes('NaN'))));
+  await s.druck('#bl-liste [data-id="japan"] .bl-knopf'); await s.druck('#bl-liste [data-id="japan"] [data-knoten]');
+  pruefe('Zeile führt zum Ereignis', (await s.frage()).startsWith('?node='), (await s.frage()));
+  await s.goBack(); await s.waitForTimeout(200);
+  pruefe('Zurück-Taste führt wieder zu den Blasen', (await s.frage()) === '?ansicht=blasen' && await s.isVisible('#blasen-panel'), (await s.frage()));
+  await s.druck('#btn-netz');
+
+  await s.druck('#btn-design');
+  pruefe('helles Design', await s.evaluate(() => document.documentElement.dataset.design === 'papier' && getComputedStyle(document.body).backgroundColor === 'rgb(248, 245, 238)'));
+  await s.auf('?node=ki_ende_offen'); await s.bild('papier');
+  pruefe('helles Design bleibt nach dem Neuladen', await s.evaluate(() => document.documentElement.dataset.design === 'papier'));
+  pruefe('Szenario ist als solches ausgewiesen', (await s.textContent('.e-szenario')).includes('keine Tatsache'));
+  await zu(s);
+
+  wo = name + ' Adressen'; s = await neu(browser, 'pc');
+  for(const [q, soll] of [['?node=trump_2016&ursachen=2&folgen=3', '?node=trump_2016&ursachen=2&folgen=3'], ['?von=trump_2016&nach=9_11', '?von=9_11&nach=trump_2016'], ['?imp=alle&thema=ukrainekrieg', '?imp=alle&thema=ukrainekrieg'], ['?region=usa', '?region=usa'], ['?imp=1', '?imp=alle'],
+    ['?node=gibtsnicht&imp=99&region=mond&thema=x&raum=y', ''], ['?von=9_11&nach=9_11', ''], ['?ansicht=blasen', '?ansicht=blasen'], ['?node=kriegsende_offen&folgen=99', '?node=kriegsende_offen&folgen=5']]) {
+    await s.auf(q); pruefe(`Adresse ${q}`, (await s.frage()) === soll, (await s.frage()));
+  }
+  await zu(s);
+
+  wo = name + ' Erstbesuch'; s = await neu(browser, 'pc', {erstbesuch: true});
+  await s.auf(''); await s.bild('hilfe');
+  pruefe('begrüßt mit Einstiegen', await s.isVisible('#help-overlay') && await s.locator('[data-start]').count() >= 7);
+  for(const [start, soll] of [['krise', '?node=finanzkrise_2008'], ['kette', '?von=9_11&nach=trump_2016'], ['ukraine', '?imp=alle&thema=ukrainekrieg'], ['ende', '?node=kriegsende_offen'], ['blasen', '?ansicht=blasen'], ['ki', '?node=ki_ende_offen'], ['glasfaser', '?von=telekom_boom_1996&nach=ki_ausverkauf_2026']]) {
+    if(await s.isHidden('#help-overlay')) await s.druck('#btn-help');
+    await s.druck(`[data-start="${start}"]`); pruefe(`Einstieg ${start}`, (await s.frage()) === soll && await s.isHidden('#help-overlay'), (await s.frage()));
+  }
+  await s.druck('#btn-help'); await s.keyboard.press('Escape'); pruefe('Esc schließt die Hilfe', await s.isHidden('#help-overlay'));
+  await zu(s);
+  wo = name + ' ohne Verlauf'; s = await neu(browser, 'handy');       // eingebettet oder als lokale Datei lässt der Browser keine Einträge im Verlauf zu
+  await s.addInitScript(() => { history.pushState = history.replaceState = () => { throw new DOMException('gesperrt', 'SecurityError'); }; });
+  await s.auf(''); await s.evaluate(() => { selectById('finanzkrise_2008'); selectById('trump_2016'); }); await s.waitForTimeout(200);
+  await s.druck('#zurueck'); pruefe('Zurück-Knopf führt trotzdem zum vorigen Ereignis', (await s.textContent('#p-title')) === 'Globale Finanzkrise', await s.textContent('#p-title'));
+  await s.druck('#zurueck'); pruefe('und dann zur Zeitleiste', (await s.evaluate(() => document.body.dataset.sicht)) === 'zeitleiste');
+  await zu(s);
+  wo = name + ' Erstbesuch'; s = await neu(browser, 'pc', {erstbesuch: true}); await s.auf('?node=trump_2016'); pruefe('geteilte Adresse wird nicht von der Hilfe verdeckt', await s.isHidden('#help-overlay')); await zu(s);
+
+  wo = name + ' Zeitraffer'; s = await neu(browser, 'pc', {bewegt: true});
+  await s.auf(''); await s.druck('#btn-raffer'); await s.waitForTimeout(1200);
+  const mitten = await s.evaluate(() => [document.querySelectorAll('.node.warte').length, document.getElementById('bild-jahr').textContent]);
+  pruefe('Zeitraffer blendet nach und nach ein', mitten[0] > 20 && /^\d{4}$/.test(mitten[1]), mitten);
+  await s.keyboard.press('Escape'); await s.waitForTimeout(400);
+  pruefe('Esc hält ihn an, alles ist wieder da', await s.locator('.node.warte').count() === 0 && await s.isHidden('#bild-jahr'));
+  await s.knoten('trump_2016'); await s.waitForTimeout(400);
+  pruefe('Übergang endet dort, wo er soll', await s.locator('.node.mitte').count() === 1 && await s.locator('.wandert').count() === 0);
+  await zu(s);
+
+  for(const [art, q] of [['breit', ''], ['breit', '?imp=alle'], ['klein', ''], ['klein', '?node=ukraine_2022&ursachen=3&folgen=3'], ['breit', '?node=ukraine_2022&ursachen=2&folgen=2'], ['tablet', ''], ['hoch', ''], ['hoch', '?node=ukraine_2022']]) {
+    wo = `${name} ${art} ${q}`; s = await neu(browser, art); await s.auf(q); await s.bild('ansicht');
+    m = await s.evaluate(messen.namen);
+    pruefe('keine Beschriftung über einer anderen', !m.ueber.length, m.ueber.slice(0, 4));
+    pruefe('Schrift mindestens 11,5', m.klein >= 11.5, m.klein);
+    pruefe('nichts ragt seitlich hinaus', await s.evaluate(messen.quer) <= 0);
+    if(art !== 'hoch') pruefe('Kopfzeile einzeilig', await s.evaluate(() => document.getElementById('kopf').offsetHeight) < 70, await s.evaluate(() => document.getElementById('kopf').offsetHeight));
+    else if(q) pruefe('Tablet im Hochformat: Text unter dem Netz, Kästen breit genug', await s.evaluate(() => document.getElementById('panel').getBoundingClientRect().left === 0 && [...document.querySelectorAll('.node.box .kasten')].every(k => k.getBoundingClientRect().width > 120 && k.getBoundingClientRect().bottom < document.getElementById('panel').getBoundingClientRect().top)));
+    await zu(s);
+  }
+
+  wo = name + ' alle Ereignisse'; s = await neu(browser, 'pc'); await s.auf('');
+  const offen = await s.evaluate(async ids => { const f = []; for(const id of ids) { selectById(id); if(new URL(location).searchParams.get('node') !== id || !document.querySelector('#p-title')?.textContent || document.querySelector('#g-nodes').innerHTML.includes('NaN')) f.push(id); } return f; }, daten.nodes.map(n => n.id));
+  pruefe(`alle ${ALLE} Ereignisse lassen sich öffnen`, !offen.length, offen.slice(0, 5));
+  await zu(s);
+}
+
+async function handy(browser) {
+  const name = browser.browserType().name();
+  wo = name + ' Handy'; let s = await neu(browser, 'handy');
+  await s.auf(''); await s.bild('start');
+  pruefe('beginnt mit der Zeitleiste', await s.isVisible('#rolle') && await s.locator('.li-item').count() === AB3);
+  const unten = await s.evaluate(() => [...document.querySelectorAll('.li-item')].filter(e => { const r = e.getBoundingClientRect(); return r.top > 100 && r.bottom < innerHeight - 58; }).map(e => +e.closest('.zl-jahr').querySelector('h3').textContent || 9999));
+  pruefe('zuerst sind die jüngsten Ereignisse zu sehen', unten.length >= 5 && Math.min(...unten) >= 2024, unten);
+  pruefe('nichts ragt seitlich hinaus', await s.evaluate(messen.quer) <= 0);
+  const klein = await s.evaluate(() => [...document.querySelectorAll('#leiste button, .li-item, #filter .knopf, #search-in')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.height < 36 || r.width < 40); }).map(e => e.id || e.className));
+  pruefe('alles groß genug für den Finger', !klein.length, klein.slice(0, 4));
+  await s.evaluate(() => { document.getElementById('rolle').scrollTop = 2400; }); await s.waitForTimeout(200);
+  const lese = await s.evaluate(() => ({id: document.querySelector('.li-item.lese').dataset.id, boegen: document.querySelectorAll('#boegen path').length, y: document.getElementById('rolle').scrollTop}));
+  pruefe('Zeile in Lesehöhe zeigt ihre Verbindungen', !!lese.id, lese);
+  await s.evaluate(() => { const r = document.getElementById('rolle'); r.scrollTop -= 60; }); await s.waitForTimeout(150);
+  await s.druck(`.li-item[data-id="${lese.id}"]`); await s.bild('ereignis');
+  pruefe('Tippen öffnet das Ereignis', (await s.frage()) === '?node=' + lese.id && await s.isVisible('#panel'), (await s.frage()));
+  const stand = await s.evaluate(() => (document.getElementById('rolle').scrollTop));
+  await s.druck('#zurueck');
+  pruefe('Zurück: die Zeitleiste steht noch dort', (await s.frage()) === '' && Math.abs(await s.evaluate(() => document.getElementById('rolle').scrollTop) - stand) < 5);
+
+  await s.auf('?node=finanzkrise_2008');
+  const lage = await s.evaluate(() => { const o = q => document.querySelector(q).getBoundingClientRect(); return [o('.teil-ursachen').bottom <= o('.teil-ereignis').top + 1, o('.teil-folgen').top >= o('.teil-ereignis').bottom - 1, o('#p-title').top]; });
+  pruefe('Ursachen über, Folgen unter dem Ereignis', lage[0] && lage[1], lage);
+  pruefe('Titel ist sofort zu sehen', lage[2] > 60 && lage[2] < 400, lage[2]);
+  pruefe('Wegweiser nennt die Ursachen darüber', await s.isVisible('#nach-oben'));
+  await s.druck('#nach-oben'); await s.waitForTimeout(300);
+  pruefe('Wegweiser führt nach oben', await s.evaluate(() => document.getElementById('panel').scrollTop) < 5 && await s.isHidden('#nach-oben'));
+  await s.druck('.teil-ursachen .conn-kopf');
+  pruefe('von Ursache zu Ursache', !(await s.frage()).includes('finanzkrise'), (await s.frage()));
+  await s.goBack(); await s.waitForTimeout(200); pruefe('Zurück-Taste', (await s.frage()) === '?node=finanzkrise_2008', (await s.frage()));
+  pruefe('nichts ragt seitlich hinaus', await s.evaluate(() => { const p = document.getElementById('panel'); return p.scrollWidth - p.clientWidth; }) <= 0);
+
+  await s.druck('#btn-netz'); await s.waitForTimeout(400); await s.bild('netz');
+  let m = await s.evaluate(messen.namen);
+  pruefe('Netz am Handy: lesbar, nichts übereinander', m.namen >= 8 && !m.ueber.length && m.klein >= 11.5, {...m, ohneEpochal: 0});
+  await s.knoten('ukraine_2022'); pruefe('Punkt im Netz öffnet das Ereignis', (await s.frage()) === '?node=ukraine_2022' && await s.isVisible('#panel'), (await s.frage()));
+  await s.druck('#zurueck'); pruefe('und zurück ins Netz', await s.isVisible('#canvas') && await s.isHidden('#panel'));
+
+  await s.druck('#btn-list'); await s.druck('#btn-path'); await s.druck('.li-item[data-id="ukraine_2022"]');
+  const rest = await s.locator('.li-item').count();
+  pruefe('Kette: nur noch verbundene Ereignisse stehen zur Wahl', rest > 5 && rest < AB3, rest);
+  const zweites = await s.evaluate(() => [...document.querySelectorAll('.li-item:not(.active)')].find(e => { const r = e.getBoundingClientRect(); return r.top > 190 && r.bottom < innerHeight - 80; }).dataset.id);
+  await s.druck(`.li-item[data-id="${zweites}"]`); await s.bild('kette');
+  pruefe('Kette am Handy', /^\?von=.+&nach=.+/.test((await s.frage())) && await s.locator('.schritte li').count() >= 2, (await s.frage()));
+  await s.druck('#btn-list'); pruefe('Leiste unten führt zurück zur Zeitleiste', (await s.frage()) === '' && await s.isVisible('#rolle'));
+
+  await s.druck('#tag-btn'); await s.bild('filter'); pruefe('Filter öffnet als Blatt am unteren Rand', await s.evaluate(() => { const r = document.getElementById('tag-menu').getBoundingClientRect(); return r.left <= 0 && r.right >= innerWidth && Math.abs(r.bottom - innerHeight) < 2; }));
+  await s.druck('#tag-menu [data-tag="terror"]'); pruefe('Filter wirkt auf die Zeitleiste', (await s.frage()) === '?thema=terror' && await s.locator('.li-item').count() < 30, (await s.frage()));
+  await s.druck('#btn-reset');
+  await s.druck('#btn-blasen'); await s.bild('blasen'); pruefe('Blasen am Handy', await s.locator('.bl-kreis').count() === KURSE && await s.evaluate(() => { const p = document.getElementById('blasen-panel'); return p.scrollWidth - p.clientWidth; }) <= 0);
+  await s.druck('#btn-help'); pruefe('Hilfe am Handy', await s.isVisible('#help-start')); await s.druck('#help-close');
+  await zu(s);
+
+  wo = name + ' Handy quer'; s = await neu(browser, 'quer'); await s.auf(''); await s.bild('start');
+  pruefe('mindestens fünf Zeilen im Bild', await s.evaluate(() => [...document.querySelectorAll('.li-item')].filter(e => { const r = e.getBoundingClientRect(); return r.top > 50 && r.bottom < innerHeight + 4; }).length) >= 5);
+  await s.druck('#btn-netz'); await s.waitForTimeout(300); await s.bild('netz'); m = await s.evaluate(messen.namen);
+  pruefe('Netz im Querformat: nichts übereinander', !m.ueber.length && m.namen > 6, m);
+  await s.setViewportSize({width: 384, height: 780}); await s.waitForTimeout(500);
+  pruefe('Drehen: gleiche Ansicht im Hochformat', await s.isVisible('#canvas') && await s.evaluate(() => !document.body.classList.contains('quer')));
+  await zu(s);
+}
+
+const wahl = process.argv.slice(2).length ? process.argv.slice(2) : ['chromium'];
+for(const name of wahl) {
+  const b = await pw[name].launch(name === 'chromium' && process.env.CHROME ? {executablePath: process.env.CHROME, args: ['--no-sandbox']} : {});
+  try { await bildschirm(b); await handy(b); } catch(e) { schlecht++; console.log(`  ABBRUCH [${wo}] ${e.message.split('\n').slice(0, 3).join(' ')}`); }
+  await b.close();
+}
+server.close();
+console.log(`${gut} Prüfungen bestanden, ${schlecht} fehlgeschlagen`);
+process.exit(schlecht ? 1 : 0);

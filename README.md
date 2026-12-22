@@ -4,6 +4,8 @@ Interaktive Visualisierung historischer Kausalzusammenhänge — politisch, wirt
 
 **Live:** https://patrick139.github.io/kausalitaetsnetz/
 
+![Das Netz: jede Weltregion eine Bahn, von links nach rechts die Zeit](vorschau.jpg)
+
 ---
 
 ## Copyright & Lizenzen
@@ -92,7 +94,7 @@ Knoten und Links in `kausalitaetsnetz.json`:
 
 **Szenarien:** Wo ein Konflikt nicht abgeschlossen ist, führt ein Knoten „Offen: …“ zu den möglichen Fortgängen. Jedes Szenario nennt, was dafür und was dagegen spricht und an welchen Signalen man es erkennt. Derzeit ausgearbeitet: der Krieg Russlands gegen die Ukraine (`kriegsende_offen`, mit Gewichten) und der KI-Boom (`ki_ende_offen`, bewusst ohne Gewichte; die Szenarien nehmen frühere Blasen als Vorbild).
 
-**Blasen im Vergleich** (`blasen`, neben `nodes` und `links`): Grundlage der Ansicht „◍ Blasen“.
+**Blasen im Vergleich** (`blasen`, neben `nodes` und `links`): Grundlage der Ansicht „Blasen“.
 
 ```json
 {
@@ -103,7 +105,7 @@ Knoten und Links in `kausalitaetsnetz.json`:
   "hoch": "2000-03",
   "tief": "2002-10",
   "rueckgang": 78,
-  "erholt": 2015,
+  "erholt": "2015-04",
   "boom": "netscape_ipo_1995",
   "platzt": "dotcom_blase_2000",
   "erbe": "dotcom_erbe_open_source_2003"
@@ -112,7 +114,7 @@ Knoten und Links in `kausalitaetsnetz.json`:
 
 - `art`: `markt` (Leitindex oder Preise eines ganzen Marktes), `leitwert` (bekannteste Aktie des Themas), `krypto` oder `ohne` (kein gemeinsamer Kurs, dann nur `hinweis`).
 - `rueckgang`: Verlust vom höchsten zum tiefsten Stand in ganzen Prozent. Die Zahl steht auch im verlinkten Knoten.
-- `tief` fehlt, solange die Blase läuft; dann nennt `stand` das Datum der Zahl. `erholt` ist das Jahr, in dem das alte Hoch wieder erreicht wurde; fehlt es, ist das bisher nicht geschehen.
+- `tief` fehlt, solange die Blase läuft; dann nennt `stand` das Datum der Zahl. `erholt` ist der Monat, in dem das alte Hoch wieder erreicht wurde; fehlt es, ist das bisher nicht geschehen.
 - `boom`, `platzt`, `erbe`: Kennungen der zugehörigen Knoten.
 
 **Schreibweisen:** deutsche Umschrift in den Texten (Nawalny, Prigoschin, Chodorkowski, Hormus). Kennungen (`id`) bleiben unverändert, damit alte Direktlinks gelten.
@@ -126,7 +128,7 @@ Jede Ansicht hat eine eigene Adresse; der Knopf „Link kopieren“ im Panel kop
 - `?node=finanzkrise_2008` — Knoten auswählen
 - `&ursachen=2&folgen=3` — Tiefe der angezeigten Ursachen/Folgen (0–5)
 - `?von=finanzkrise_2008&nach=trump_2016` — Kausalkette zwischen zwei Knoten
-- `&imp=alle` (oder `1`–`4`), `&region=usa`, `&thema=krieg` — Filter
+- `&imp=alle` (oder `2`–`4`), `&raum=ostasien`, `&region=nepal`, `&thema=krieg` — Filter; `raum` ist eine ganze Weltregion (`afrika`, `nahost`, `russland`, `europa`, `usa`, `global`, `ostasien`, `suedasien`, `lateinamerika`), `region` ein einzelnes Land
 - `?imp=alle&thema=ukrainekrieg` — der ganze Strang Russland–Ukraine, von 1991 bis zu den Szenarien
 - `?node=kriegsende_offen` — die Szenarien zum Kriegsende
 - `?ansicht=blasen` — alle Blasen im Vergleich
@@ -139,20 +141,27 @@ Die Zurück-Taste des Browsers führt zum vorigen Ereignis.
 
 ## Bedienung
 
-- **Netz:** Ereignis anklicken zeigt Ursachen und Folgen; die Tiefe ist im Panel einstellbar. Die Zeitachse dehnt sich, wo viele Ereignisse liegen.
-- **☰ Liste:** dieselben Ereignisse in zeitlicher Folge — auch mit Tastatur und Vorleseprogramm bedienbar.
-- **◍ Blasen:** alle Spekulationsblasen seit 1987 im Vergleich — wie tief der Kurs fiel, wie lange es dauerte, was danach kam. Jede Zeile führt zu den Ereignissen im Netz.
-- **⇢ Kette:** kürzester Kausalweg zwischen zwei Ereignissen.
-- **Suche:** Taste `/`; Treffer im Titel stehen vor Treffern im Text, Akzente spielen keine Rolle.
-- **Thema im Panel:** Ein Klick auf ein Thema eines Ereignisses zeigt alle Ereignisse dazu.
+**Am Bildschirm** steht das Netz in der Mitte: jede Weltregion ist eine Bahn, die Zeit läuft von links nach rechts und dehnt sich, wo viele Ereignisse liegen. Name und Größe eines Kreises stehen für die Bedeutung, die Farbe für die Weltregion.
 
-D3.js liegt in `vendor/` (ISC-Lizenz, siehe `vendor/D3-LICENSE`); die Seite lädt nichts von fremden Servern.
+- **Ereignis anklicken:** Das Netz ordnet sich neu. Ursachen stehen links, Folgen rechts, die Begründung jeder Verbindung im Kasten oder im Text daneben. Eine oder mehrere Ebenen lassen sich über den Spalten zuschalten.
+- **Zeitleiste:** dieselben Ereignisse untereinander — auch mit Tastatur und Vorleseprogramm bedienbar.
+- **Blasen:** alle Spekulationsblasen seit 1987 im Vergleich, entweder nach dem Jahr des Höchststands oder alle vom selben Startpunkt aus: wie tief es ging, wie lange es dauerte, wann das alte Hoch wieder erreicht war. Jede Zeile führt zu den Ereignissen.
+- **Kette:** kürzester Kausalweg zwischen zwei Ereignissen, Schritt für Schritt mit den Pfeiltasten.
+- **Zeitraffer:** das Netz wächst Jahr für Jahr.
+- **Suche:** Taste `/`; Treffer im Titel stehen vor Treffern im Text, Akzente spielen keine Rolle.
+- **Halbkreis-Knopf:** dunkles oder helles Design.
+
+**Am Handy** ist die Zeitleiste der Anfang. Ein Ereignis zeigt darüber seine Ursachen, darunter seine Folgen; die Bögen am Rand verbinden, was zusammengehört. Netz, Blasen und Kette liegen in der Leiste unten. Im Netz verschiebt ein Finger die Zeit, zwei Finger dehnen sie.
+
+D3.js liegt in `vendor/` (ISC-Lizenz, siehe `vendor/D3-LICENSE`) und dient nur noch dem Verschieben und Dehnen der Zeitachse; die Lage der Ereignisse berechnet die Seite selbst, bei gleicher Fensterbreite immer gleich. Die Seite lädt nichts von fremden Servern.
 
 ---
 
 ## Prüfung
 
 `python3 werkzeuge/pruefe.py` prüft den Aufbau der Daten (Kennungen, Verbindungen, Pflichtfelder, Blasen-Vergleich) und nennt Knoten ohne Quelle. Vor jeder Einreichung laufen lassen.
+
+`node werkzeuge/test_oberflaeche.mjs chromium firefox` bedient die Seite in echten Browsern: am Bildschirm, am Handy, mit allen Direktlinks und jedem einzelnen Ereignis (Aufruf und Einrichtung stehen am Anfang der Datei). Beides läuft auf GitHub bei jedem Pull Request als Prüfung „daten-und-seite“.
 
 ### Links
 
