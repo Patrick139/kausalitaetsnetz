@@ -10604,7 +10604,7 @@
         "de": "New Deal"
       },
       "detail": {
-        "de": "Als Franklin D. Roosevelt am 4. März 1933 sein Amt antritt, sind fast alle US-Banken geschlossen. Das Glass-Steagall-Gesetz vom 16. Juni trennt Kredit- und Wertpapiergeschäft und sichert Spareinlagen. 1934 folgt die Börsenaufsicht SEC, 1935 kommen Rente und Gewerkschaftsrechte, 1938 die Hypothekenbank Fannie Mae. Die Arbeitslosigkeit sinkt, verschwindet aber erst mit der Kriegsproduktion. Danach bleiben die USA rund 50 Jahre lang von großen Bankenkrisen verschont. Konservative Unternehmer bekämpfen die Reformen von Anfang an; ab 1980 werden sie Stück für Stück abgebaut."
+        "de": "Als Franklin D. Roosevelt am 4. März 1933 sein Amt antritt, sind fast alle US-Banken geschlossen. Das Glass-Steagall-Gesetz vom 16. Juni trennt Kredit- und Wertpapiergeschäft und sichert Spareinlagen. 1934 folgt die Börsenaufsicht SEC, 1935 kommen Rente und Gewerkschaftsrechte, 1938 eine gesetzliche Arbeitszeit und die Hypothekenbank Fannie Mae. Die Arbeitslosigkeit sinkt, verschwindet aber erst mit der Kriegsproduktion. Danach bleiben die USA rund 50 Jahre lang von großen Bankenkrisen verschont. Konservative Unternehmer bekämpfen die Reformen von Anfang an; ab 1980 werden sie Stück für Stück abgebaut."
       },
       "tags": [
         "politik",
@@ -19486,7 +19486,7 @@
       "r": "global",
       "imp": 3,
       "short": {
-        "de": "Neuseeland gibt als erster Staat Frauen das Wahlrecht"
+        "de": "Frauen erkämpfen das Wahlrecht, zuerst in Neuseeland"
       },
       "karte": {
         "de": "Frauenwahlrecht"
@@ -31160,7 +31160,7 @@
       "target": "hyperinflation_1923",
       "type": "indirekt",
       "why": {
-        "de": "Das Kaiserreich hatte den Krieg auf Kredit geführt und erwartet, dass der Verlierer zahlt. Am Ende stand es selbst mit rund 150 Milliarden Mark Schulden da."
+        "de": "Das Kaiserreich hob 1914 die Pflicht auf, Geldscheine gegen Gold einzulösen, und führte den Krieg auf Kredit. Es rechnete damit, dass der Verlierer zahlt, und stand am Ende selbst mit rund 150 Milliarden Mark Schulden da."
       },
       "certainty": "belegt"
     },
@@ -34310,15 +34310,6 @@
     },
     {
       "source": "goldstandard_1873",
-      "target": "hyperinflation_1923",
-      "type": "indirekt",
-      "why": {
-        "de": "Solange das Reich Geldscheine gegen Gold einlösen musste, konnte es nicht beliebig drucken. Im August 1914 hob es diese Pflicht auf und finanzierte den Krieg auf Kredit."
-      },
-      "certainty": "belegt"
-    },
-    {
-      "source": "goldstandard_1873",
       "target": "boersenkrach_1929",
       "type": "indirekt",
       "why": {
@@ -34601,7 +34592,7 @@
       "target": "spanischer_buergerkrieg_1936",
       "type": "indirekt",
       "why": {
-        "de": "Spaniens Truppen in Marokko waren die kampferprobtesten des Landes. Mit ihnen begann Franco im Juli 1936 den Putsch."
+        "de": "Nach der zweiten Krise bekam Spanien 1912 den Norden Marokkos und führte dort jahrelang Krieg. Mit diesen kampferprobten Truppen begann Franco im Juli 1936 den Putsch."
       },
       "certainty": "belegt"
     },
@@ -35627,7 +35618,7 @@
       "target": "ford_1913",
       "type": "indirekt",
       "why": {
-        "de": "Rockefellers Raffinerien verkauften Lampenöl, Benzin war ein billiges Nebenprodukt. Als elektrisches Licht das Lampenöl verdrängte, wurde das Auto zum neuen Kunden."
+        "de": "Rockefellers Raffinerien verkauften vor allem Lampenöl, Benzin fiel dabei als billiger Rest an. Fords Auto fand damit einen günstigen Treibstoff vor, den es im ganzen Land zu kaufen gab."
       },
       "certainty": "plausibel"
     },
@@ -35744,7 +35735,7 @@
       "target": "new_deal_1933",
       "type": "indirekt",
       "why": {
-        "de": "Die Forderung nach kürzerer Arbeit war 1886 gescheitert. Eine gesetzliche Arbeitswoche für das ganze Land gab es erst 1938 unter Roosevelt."
+        "de": "Der Achtstundentag blieb die Hauptforderung der Gewerkschaften. Erst Roosevelt machte 1938 eine Arbeitszeit für das ganze Land zum Gesetz: Nach einer Übergangszeit war jede Stunde über 40 in der Woche teurer zu bezahlen."
       },
       "certainty": "plausibel"
     },
@@ -35937,15 +35928,6 @@
       "type": "indirekt",
       "why": {
         "de": "Hohe Zinsen in London zogen das Gold aus New York wieder ab. Banken und Börse gingen geschwächt in den Herbst 1907."
-      },
-      "certainty": "belegt"
-    },
-    {
-      "source": "goldstandard_1873",
-      "target": "san_francisco_1906",
-      "type": "indirekt",
-      "why": {
-        "de": "Dass ein Erdbeben in Kalifornien die Zinsen in London treibt, lag am Goldstandard: Schäden wurden in Gold beglichen, und jede Notenbank verteidigte ihren Vorrat."
       },
       "certainty": "belegt"
     },
@@ -36410,7 +36392,7 @@
       "target": "turing_1936",
       "type": "indirekt",
       "why": {
-        "de": "1950 widersprach Turing ausdrücklich Lovelaces Einwand, Maschinen könnten nichts Neues schaffen. Seine Maschine von 1936 hatte er noch ohne sie erdacht."
+        "de": "Lovelace hatte geschrieben, die Maschine könne nichts Eigenes hervorbringen. In seinem Aufsatz über denkende Maschinen griff Turing den Satz 1950 als „Lady Lovelaces Einwand“ auf und widersprach."
       },
       "certainty": "plausibel"
     },
@@ -36596,7 +36578,7 @@
       "target": "oesterreich_republik_1918",
       "type": "indirekt",
       "why": {
-        "de": "Seit den 1890ern hatten auch Österreichs Frauen dafür gekämpft, obwohl ihnen das Gesetz politische Vereine verbot. Die Republik erfüllte die Forderung an ihrem ersten Tag."
+        "de": "Österreichs Frauen kämpften seit den 1890ern um das Wahlrecht, obwohl ihnen das Gesetz politische Vereine verbot. Die Republik gab es ihnen an ihrem ersten Tag."
       },
       "certainty": "belegt"
     },
@@ -36605,7 +36587,7 @@
       "target": "prohibition_1920",
       "type": "indirekt",
       "why": {
-        "de": "In den USA wie in Neuseeland warb derselbe Frauenverband, die WCTU, für das Wahlrecht und gegen den Alkohol. 1920 traten in den USA beide Verfassungszusätze in Kraft."
+        "de": "Derselbe Frauenverband, die WCTU, warb in Neuseeland wie in den USA für das Wahlrecht und gegen den Alkohol. Die Brauereien bekämpften das Frauenwahlrecht, weil sie das Verbot fürchteten. 1920 trat in den USA beides in Kraft."
       },
       "certainty": "belegt"
     },
@@ -37115,6 +37097,15 @@
       "src": [
         "https://www.eff.org/issues/cda230"
       ]
+    },
+    {
+      "source": "goldstandard_1873",
+      "target": "panik_1907",
+      "type": "indirekt",
+      "why": {
+        "de": "Jede Notenbank verteidigte ihren Goldvorrat. Als nach dem Erdbeben von 1906 Gold nach Kalifornien floss, erhöhte London die Zinsen und zog es wieder ab. In New York wurde das Geld knapp."
+      },
+      "certainty": "belegt"
     }
   ],
   "blasen": [
