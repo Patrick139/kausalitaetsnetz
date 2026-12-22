@@ -69,7 +69,7 @@ Knoten und Links in `kausalitaetsnetz.json`:
 }
 ```
 
-- `karte` (Knoten, optional): kurze Beschriftung für die Übersicht im Netz, höchstens rund 24 Zeichen. Fehlt sie, steht dort der Titel (`short`). Bei gedehnter Zeitachse und überall sonst steht der volle Titel.
+- `karte` (Knoten, optional): Kurzname für die Übersicht im Netz und für enge Kästen, höchstens rund 24 Zeichen. Wo Platz ist, steht der volle Titel (`short`); ohne `karte` steht er überall.
 - `src` (Knoten): Quellen für das **Ereignis** selbst.
 - `src` (Kante, optional): Quellen für die **Kausalbehauptung** — also dafür, dass A zu B beigetragen hat, nicht nur dafür, dass A und B stattfanden.
 - `gegen` (Kante, optional): die wichtigste belegte Gegenposition zur Kausalbehauptung. Wird im Panel unter der Begründung angezeigt.
