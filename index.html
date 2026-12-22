@@ -61,7 +61,7 @@
 ║   AUFBAU                                                              ║
 ║   ─────────────────────────────────────────────────────────────────   ║
 ║   index.html             Oberfläche und Logik                         ║
-║   kausalitaetsnetz.json  alle Daten: nodes, links, blasen             ║
+║   kausalitaetsnetz.json  alle Daten: nodes, links, blasen, lehren     ║
 ║   vendor/                D3.js, nur für das Dehnen der Zeitachse      ║
 ║   werkzeuge/             Prüfung von Daten, Links und Oberfläche      ║
 ║   Das Datenschema steht in README.md. Neue Ereignisse, Jahre und      ║
@@ -80,7 +80,8 @@
 ║     · Beschriftungen liegen nie übereinander; was keinen Platz hat,   ║
 ║       wird beim Dehnen der Zeitachse sichtbar                         ║
 ║     · Farbe = Weltregion, Größe = Wichtigkeit, Strich = Art der       ║
-║       Verbindung, gestrichelter Rand = Szenario. Sonst nichts.        ║
+║       Verbindung, gestrichelter Rand = Szenario. Nur Linien zu einem  ║
+║       Ausgang sind verschieden dick: Dicke = Wahrscheinlichkeit.      ║
 ║     · Alles Sichtbare folgt aus dem Zustand z und der Adresse         ║
 ║                                                                       ║
 ╚═══════════════════════════════════════════════════════════════════════╝
@@ -209,7 +210,8 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 .jahrlinie { stroke: var(--linie); stroke-width: 1; vector-effect: non-scaling-stroke; }
 .heute { stroke: var(--tinte-3); stroke-width: 1; stroke-dasharray: 3 4; vector-effect: non-scaling-stroke; }
 .jahrtext { fill: var(--tinte-3); font-size: 12px; text-anchor: middle; pointer-events: none; }
-.jahrtext.rund { fill: var(--tinte-2); font-weight: 600; }
+.jahrtext.rund { fill: var(--tinte-2); font-weight: 600; } .jahrtext.kommt { font-style: italic; }
+.zukunft-feld { fill: var(--tinte); opacity: .05; }
 /* stroke-opacity statt opacity: Sonst legt Chrome für jede Linie eine eigene Ebene an und hellt bei gedehnter Zeitachse die ganze Bahn auf */
 .link { fill: none; stroke: var(--c); stroke-width: 1.3; vector-effect: non-scaling-stroke; stroke-opacity: var(--linkkraft, .25); transition: stroke-opacity .25s, opacity .25s; pointer-events: none; }
 .hat-blick .link { stroke-opacity: calc(var(--linkkraft, .25) * .3); }
@@ -239,7 +241,7 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 .node.schuettelt { animation: schuetteln .35s; }
 .kante { stroke: var(--c); fill: none; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; }
 .kante.indirekt { stroke-dasharray: 7 6; stroke-width: 1.8; }
-.kante.offen { stroke-dasharray: .5 6; stroke-width: 2.4; }
+.kante.offen { stroke-dasharray: .5 6; stroke-width: 2.4; } .kante.gewicht { stroke-dasharray: none; stroke-linecap: butt; stroke-opacity: .6; }
 .kante-doppel { stroke: var(--c); fill: none; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; }
 .licht { stroke: var(--tinte); fill: none; stroke-width: 3.2; stroke-linecap: round; stroke-dasharray: .1 46; opacity: 0; }
 .hl.laeuft .licht { animation: fluss 1.5s linear 5; }
@@ -297,7 +299,7 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 .li-item.schuettelt { animation: schuetteln .35s; }
 .li-leer { padding: 24px 18px; color: var(--tinte-2); } .li-leer .knopf { margin-top: 12px; }
 #schiene { position: absolute; right: 0; top: 50%; transform: translateY(-50%); z-index: 3; display: flex; flex-direction: column; padding: 6px 0; touch-action: none; user-select: none; -webkit-user-select: none; cursor: pointer; }
-#schiene span { padding: 5px 8px 5px 14px; font-size: 11.5px; line-height: 16px; color: var(--tinte-3); text-align: right; }
+#schiene span { padding: 0 8px 0 14px; font-size: 11.5px; line-height: var(--stufe, 26px); color: var(--tinte-3); text-align: right; }
 #schiene span.hier { color: var(--tinte); font-weight: 700; }
 #schiene-jahr { position: absolute; right: 54px; z-index: 4; padding: 6px 14px; border-radius: 10px; background: var(--akzent); color: var(--auf-akzent); font-size: 20px; font-weight: 700; pointer-events: none; transform: translateY(-50%); }
 
@@ -383,6 +385,44 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 .bl-box h3 { font-size: 16.5px; } .bl-ohne-kopf { margin: 30px 0 8px; }
 #bl-ohne { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 12px; } .bl-ohne-karte { background: var(--blatt); border: 1px solid var(--linie); border-radius: 10px; padding: 12px 14px; } .bl-ohne-karte .bl-mehr { padding: 3px 0 0; }
 
+/* ═══ ZUKUNFT ═══ */
+#zukunft-panel { position: fixed; z-index: 28; inset: var(--kopf-h) 0 0 0; background: var(--grund); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; padding: 22px 28px 60px; }
+.zk-sprung { display: flex; flex-wrap: wrap; gap: 8px; margin: -4px 0 18px; }
+#zk-annahme { position: sticky; top: -22px; z-index: 3; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 0 -10px 16px; padding: 9px 12px; background: var(--akzent-flaeche); border: 1px solid var(--akzent); border-radius: 10px; font-size: 14px; line-height: 1.35; }
+#zk-annahme .knopf { min-height: 32px; } #zk-annahme .knopf b { font-size: 17px; line-height: 1; }
+.zk-flaeche { display: grid; grid-template-columns: 372px minmax(0, 1fr) minmax(320px, 430px); gap: 48px; align-items: start; }
+.zk-flaeche > div > h3 { font-size: 16.5px; margin-bottom: 3px; } .zk-flaeche .bl-hinweis { margin: 0 0 10px; }
+#zk-karte { position: relative; --bogen: 62px; } #zk-karte ol { list-style: none; }
+#zk-boegen { position: absolute; z-index: 1; left: 0; top: 0; width: var(--bogen); overflow: visible; pointer-events: none; }
+#zk-boegen path { fill: none; stroke: var(--c); stroke-width: 1.7; stroke-opacity: .55; transition: stroke-opacity .2s; } #zk-karte.hat-blick path:not(.nah) { stroke-opacity: .12; } #zk-boegen path.nah { stroke-width: 2.6; stroke-opacity: 1; }
+.zk-z { display: grid; grid-template-columns: 10px 1fr auto; align-items: center; gap: 0 10px; width: 100%; padding: 5px 8px 6px calc(var(--bogen) - 5px); font-size: 14.5px; line-height: 1.35; border-radius: 7px; transition: opacity .2s; }
+.zk-z:hover { background: var(--blatt-2); } .zk-z .punkt { width: 10px; height: 10px; box-shadow: 0 0 0 2.5px var(--grund); position: relative; z-index: 2; } .zk-z b { font-weight: 600; }
+.zk-z span { grid-column: 2; font-size: 13.5px; color: var(--tinte-2); } .zk-z em { grid-column: 3; grid-row: 1 / span 2; font-size: 15.5px; font-style: normal; font-weight: 700; }
+.hat-blick .zk-z:not(.nah) { opacity: .4; } .zk-z.anders em { color: var(--akzent); text-decoration: underline; text-underline-offset: 3px; } .zk-z.fest { background: var(--akzent-flaeche); }
+.zk-jahr > h3 { font-size: 15px; font-weight: 700; color: var(--tinte-2); padding: 3px 0 9px; }
+.zk-frage { position: relative; padding: 0 0 30px 26px; border-left: 2px solid var(--linie-stark); } .zk-jahr:last-child .zk-frage:last-child { border-color: transparent; }
+.zk-frage::before { content: ''; position: absolute; left: -8px; top: 4px; width: 14px; height: 14px; border-radius: 50%; background: var(--grund); border: 2px dashed var(--c); }
+.zk-wann { font-size: 13.5px; line-height: 1.5; color: var(--tinte-2); } .zk-wann::first-letter, .szenario .e-jahr::first-letter { text-transform: uppercase; } .zk-frage h4 { font-size: 18px; line-height: 1.3; text-wrap: balance; } .zk-frage h4:focus-visible { outline: none; }
+.zk-frage.ziel h4 { text-decoration: underline; text-decoration-color: var(--c); text-decoration-thickness: 3px; text-underline-offset: 5px; }
+.zk-ast { position: relative; margin-top: 7px; padding-left: 96px; max-width: 560px; } .zk-ast ul { list-style: none; }
+.zk-ast svg { position: absolute; left: -26px; top: 0; width: 118px; overflow: visible; } .zk-ast path { fill: none; stroke: var(--c); stroke-opacity: .5; } .zk-ast path:first-child { stroke-opacity: .85; } .zk-ast path.aus { stroke-opacity: .18; }
+.zk-ast li { display: flex; align-items: center; gap: 10px; min-height: 34px; font-size: 15px; line-height: 1.3; }
+.zk-p { flex: none; min-width: 58px; min-height: 28px; padding: 0 9px; border: 1.5px solid var(--linie-stark); border-radius: 99px; background: var(--blatt); font-weight: 700; text-align: center; transition: background .15s, border-color .15s; } .zk-p:hover { border-color: var(--tinte-3); background: var(--blatt-2); }
+.zk-p[aria-pressed="true"] { background: var(--akzent); border-color: var(--akzent); color: var(--auf-akzent); }
+.zk-aus { padding: 4px 2px; text-decoration: underline; text-decoration-color: var(--linie-stark); text-underline-offset: 4px; } .zk-aus:hover { text-decoration-color: currentColor; } .zk-ast li.vorn .zk-aus { font-weight: 600; }
+.zk-ast li.aus { opacity: .5; } .zk-ast li:not([data-diff=""])[data-diff]::after { content: attr(data-diff); flex: none; font-size: 13px; font-weight: 700; color: var(--akzent); }
+.zk-faeden { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 7px; margin-top: 7px; font-size: 13px; color: var(--tinte-3); } .zk-faeden span { min-width: 84px; }
+.zk-faeden button { display: inline-flex; align-items: center; gap: 6px; min-height: 28px; padding: 2px 10px; border: 1px solid var(--linie); border-radius: 99px; color: var(--tinte-2); } .zk-faeden button:hover { border-color: var(--tinte-3); color: var(--tinte); } .zk-faeden .punkt { width: 8px; height: 8px; }
+.zk-mehr { display: inline-flex; align-items: center; gap: 10px; min-height: 34px; margin-top: 7px; font-size: 14px; font-weight: 600; color: var(--akzent); } .zk-mehr::after { content: ''; width: 7px; height: 7px; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); transition: transform .15s; } .zk-mehr[aria-expanded="true"]::after { transform: translateY(2px) rotate(-135deg); }
+.zk-text { max-width: 74ch; margin-top: 4px; font-size: 15px; line-height: 1.58; }
+.zk-lehre { padding: 14px 16px 15px; margin-bottom: 12px; background: var(--blatt); border: 1px solid var(--linie); border-radius: 11px; } .zk-lehre h4 { font-size: 16px; line-height: 1.35; margin-bottom: 5px; text-wrap: balance; } .zk-lehre p { font-size: 14.5px; line-height: 1.56; color: var(--tinte-2); }
+.zk-lehre .bl-links { gap: 6px; } .zk-lehre .bl-links button { font-size: 13.5px; padding: 5px 10px; } .zk-lehre p.zk-faeden { font-size: 13px; } .zk-lehre .zk-faeden span { min-width: 0; }
+.f-teil { margin-top: 16px; } .f-teil h4 { font-size: 15px; margin-bottom: 4px; } .f-teil p + p { margin-top: 8px; } .f-teil .conn { margin: 7px 0 0; } .f-teil .conn-kopf { font-size: 14.5px; }
+.f-gegen { padding: 10px 14px; border-radius: 9px; background: color-mix(in srgb, var(--warn) 12%, transparent); }
+.f-liste { list-style: none; font-size: 14.5px; } .f-liste li { display: grid; grid-template-columns: 50px 1fr; gap: 0 10px; padding: 6px 0; border-top: 1px solid var(--linie); } .f-liste li > b { font-size: 15.5px; } .f-liste small { display: block; font-size: 13px; color: var(--tinte-3); }
+.f-ast { margin: 12px 0 4px; } .f-ast .zk-ast { padding-left: 52px; } .f-ast .zk-ast svg { left: 0; width: 46px; } .f-ast li { gap: 6px; } .f-ast .zk-aus { line-height: 1.15; }
+.dann { list-style: none; margin-top: 7px; font-size: 13.5px; color: var(--tinte-2); } .dann li { padding: 1px 0; } .dann b { color: var(--tinte); }
+
 /* ═══ HILFE ═══ */
 #help-overlay { position: fixed; inset: 0; z-index: 80; display: flex; align-items: center; justify-content: center; padding: 20px; background: color-mix(in srgb, var(--grund) 74%, transparent); animation: ein .2s; }
 #help-box { position: relative; width: min(880px, 100%); max-height: 100%; overflow-y: auto; overscroll-behavior: contain; padding: 26px 30px 28px; background: var(--blatt); border: 1px solid var(--linie-stark); border-radius: 16px; box-shadow: var(--schatten); }
@@ -406,7 +446,7 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 .klein .sr { min-height: 46px; font-size: 15px; }
 .klein #filter { order: 2; flex: 1 0 100%; overflow-x: auto; scrollbar-width: none; margin: 0 -10px; padding: 0 10px; } .klein #filter::-webkit-scrollbar { display: none; }
 .klein #filter .knopf { min-height: 36px; } .klein .wahl { flex: none; }
-.klein[data-sicht="ereignis"] #filter, .klein[data-sicht="blasen"] #filter, .klein.knapp[data-sicht="zeitleiste"] #filter { display: none; }
+.klein[data-sicht="ereignis"] #filter, .klein[data-sicht="blasen"] #filter, .klein[data-sicht="zukunft"] #filter, .klein.knapp[data-sicht="zeitleiste"] #filter { display: none; }
 .klein[data-sicht="ereignis"] #marke { display: none; } .klein[data-sicht="ereignis"] #zurueck { display: inline-flex; min-height: 40px; }
 .klein .menue { position: fixed; left: 0; right: 0; top: auto; bottom: 0; width: auto; max-height: 76vh; border-radius: 16px 16px 0 0; border-width: 1px 0 0; padding: 10px 10px calc(16px + env(safe-area-inset-bottom, 0px)); box-shadow: 0 0 0 100vmax rgba(0,0,0,.5); animation: hoch .22s cubic-bezier(.2,.8,.3,1); z-index: 70; }
 .klein .menue input { font-size: 16px; min-height: 42px; } .klein .menue .suchzeile { top: -10px; margin: -10px -10px 4px; padding: 12px 10px 10px; }
@@ -414,7 +454,7 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 .klein #leiste { position: fixed; z-index: 45; left: 0; right: 0; bottom: 0; height: var(--leiste-h); padding: 0 4px env(safe-area-inset-bottom, 0px); background: var(--blatt); border-top: 1px solid var(--linie); justify-content: space-around; gap: 0; }
 .klein #leiste button { flex: 1; flex-direction: column; justify-content: center; gap: 2px; padding: 0; font-size: 12px; border-radius: 0; color: var(--tinte-3); } .klein #leiste svg { width: 23px; height: 23px; } .klein #leiste button[aria-pressed="true"] { background: none; box-shadow: inset 0 2px 0 var(--akzent); color: var(--akzent); font-weight: 600; }
 .klein #zeitleiste { top: 0; bottom: 0; left: var(--rand-l); right: 0; width: auto; border: 0; } .klein #list-head { display: none; }
-.klein #rolle { scrollbar-width: none; } .klein #rolle::-webkit-scrollbar { display: none; }
+.klein #schiene { top: calc((100% + var(--kopf-h) - var(--leiste-h)) / 2); } .klein #rolle { scrollbar-width: none; } .klein #rolle::-webkit-scrollbar { display: none; }
 .klein #rolle-inhalt { padding: calc(100px + 8px) 42px calc(var(--leiste-h) + 34vh) 0; --schritt: 7.6px; --jahr-b: 48px; }
 .klein .zl-jahr h3 { top: calc(var(--kopf-h) + 1px); padding-left: 10px; font-size: 14px; } .klein .li-item { min-height: 48px; }
 .klein:not([data-sicht="zeitleiste"]) #zeitleiste, .klein:not([data-sicht="netz"]) #netz { visibility: hidden; }
@@ -437,6 +477,10 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 .klein #bahn-namen button { min-height: 0; height: 15px !important; padding: 0 8px; border: 0; font-size: 11.5px; line-height: 15px; gap: 6px; color: var(--tinte-2); }
 .klein #netz-fuss { padding: 0 10px; height: 46px; } .klein #netz-fuss .knopf { min-height: 38px; } .klein #netz-fuss .nur-bild { width: 42px; } .klein #legende { display: none; } .klein #netz-fuss #btn-raffer { margin-right: auto; }
 .klein #blasen-panel { left: var(--rand-l); bottom: var(--leiste-h); padding: 16px 14px 30px; } .klein .bl-box h2 { font-size: 20px; } .klein .bl-flaeche { display: block; } .klein .bl-bild { position: static; margin-bottom: 16px; }
+.klein #zukunft-panel { left: var(--rand-l); bottom: var(--leiste-h); padding: 16px 14px 40px; } .klein .zk-flaeche { display: block; } .klein .zk-flaeche > div { margin-bottom: 30px; } .klein .zk-flaeche > div > h3 { font-size: 17.5px; } .klein #zk-annahme { top: -16px; margin: 0 -4px 14px; }
+.klein .zk-sprung .knopf { min-height: 40px; } .klein #zk-karte { --bogen: 52px; } .klein .zk-z { min-height: 46px; padding-right: 2px; font-size: 15.5px; } .klein .zk-z span { font-size: 14px; } .klein .zk-frage { padding: 0 0 28px 18px; } .klein .zk-ast { padding-left: 66px; } .klein .zk-ast svg { left: -18px; width: 80px; }
+.klein .zk-ast li { min-height: 42px; font-size: 16px; } .klein .zk-p { min-height: 36px; min-width: 62px; } .klein .zk-aus { padding: 9px 0; } .klein .zk-faeden button { min-height: 36px; font-size: 14px; } .klein .zk-faeden span { min-width: 0; margin-right: 3px; } .klein .zk-mehr { min-height: 42px; font-size: 15px; } .klein .zk-text { font-size: 16px; } .klein .zk-lehre p { font-size: 15.5px; } .klein .zk-lehre .bl-links button { min-height: 40px; font-size: 14.5px; }
+.klein .f-ast .zk-ast { padding-left: 62px; } .klein .f-ast .zk-ast svg { left: 0; width: 56px; } .klein .f-teil .conn::before, .klein .f-teil .conn::after { display: none; }
 .klein .umschalter { display: flex; flex: 1 1 100%; } .klein .umschalter button { flex: 1; min-height: 40px; text-align: center; padding: 0 8px; }
 .klein .bl-knopf { grid-template-columns: 40px 1fr 14px; padding: 11px 2px; } .klein .bl-balken { grid-column: 2; grid-row: 2; } .klein .bl-dauer { grid-column: 2; grid-row: 3; } .klein .bl-pfeil { grid-column: 3; grid-row: 1; } .klein .bl-mehr { padding-left: 56px; } .klein .bl-links button { padding: 10px 13px; font-size: 15px; } .klein #bl-ohne { grid-template-columns: 1fr; }
 .klein #help-overlay { padding: 0; align-items: flex-end; } .klein #help-box { max-height: 94%; padding: 20px 18px calc(24px + env(safe-area-inset-bottom, 0px)); border-radius: 18px 18px 0 0; border-width: 1px 0 0; animation: hoch .28s cubic-bezier(.2,.8,.3,1); } .klein #help-box h2 { font-size: 22px; } .klein #help-box dl { grid-template-columns: 1fr; gap: 1px; } .klein #help-box dd { margin-bottom: 9px; }
@@ -458,6 +502,9 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
 @media (max-width: 1300px) { #spanne { display: none; } #leiste button { padding: 0 8px; gap: 6px; } #filter { gap: 6px; } .wahl > .knopf { padding: 0 9px; } }
 @media (max-width: 1180px) { .bl-flaeche { display: block; } .bl-bild { position: static; margin-bottom: 20px; } }
+@media (max-width: 1400px) { .zk-flaeche { grid-template-columns: 340px minmax(0, 1fr); gap: 26px 40px; } #zk-l { grid-column: 1 / -1; } #zk-lehren { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 12px; } .zk-lehre { margin: 0; } }
+@media (min-width: 1401px) { .zk-sprung [data-sprung] { display: none; } }
+@media (max-width: 1560px) { body:not(.klein) #leiste svg { display: none; } }
 </style>
 </head>
 <body>
@@ -474,6 +521,7 @@ document.body.classList.toggle('klein', matchMedia('(max-width: 759px), (max-hei
     <button type="button" id="btn-list" data-ziel="zeitleiste" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v18M11 6h9M11 12h7M11 18h9"/><circle cx="6" cy="6" r="1.8"/><circle cx="6" cy="12" r="1.8"/><circle cx="6" cy="18" r="1.8"/></svg><span>Zeitleiste</span></button>
     <button type="button" id="btn-netz" data-ziel="netz" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7.5l4 3.5M7 17l4-4M14 12h4"/><circle cx="5" cy="6" r="2.4"/><circle cx="5" cy="18" r="2.4"/><circle cx="12.3" cy="12" r="2"/><circle cx="20" cy="12" r="2"/></svg><span>Netz</span></button>
     <button type="button" id="btn-blasen" data-ziel="blasen" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="14" r="6"/><circle cx="18" cy="7" r="3.4"/><circle cx="18.5" cy="17.5" r="1.8"/></svg><span>Blasen</span></button>
+    <button type="button" id="btn-zukunft" data-ziel="zukunft" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h5c6 0 5-6.5 12-6.5M8 12h12M8 12c6 0 5 6.5 12 6.5"/></svg><span>Zukunft</span></button>
     <button type="button" id="btn-path" data-ziel="kette" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="4.5" cy="17" r="2.3"/><circle cx="12" cy="8" r="2.3"/><circle cx="19.5" cy="17" r="2.3"/><path d="M6.1 15.2l4.3-5.3M13.6 9.9l4.3 5.3"/></svg><span>Kette</span></button>
     <button type="button" id="btn-help" data-ziel="hilfe" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.4 9.3a2.7 2.7 0 1 1 3.7 2.5c-.8.4-1.1.9-1.1 1.8M12 16.9v.1"/></svg><span>Hilfe</span></button>
   </nav>
@@ -554,6 +602,21 @@ document.body.classList.toggle('klein', matchMedia('(max-width: 759px), (max-hei
     <p class="bl-hinweis" style="margin-top:18px">Verlust vom höchsten zum tiefsten Stand, auf ganze Prozent gerundet; mehr als 99 % steht als 99 %. Bei breiten Märkten zählt der Leitindex, bei Themen die bekannteste Aktie: Eine einzelne Aktie fällt fast immer tiefer als ein ganzer Markt, deshalb die verschiedenen Farben. Die Zahlen stehen auch in den verlinkten Ereignissen.</p>
   </div>
 </section>
+
+<section id="zukunft-panel" aria-labelledby="zk-h" hidden>
+  <div class="bl-box">
+    <h2 id="zk-h" tabindex="-1">Zukunft: wie es ausgehen könnte</h2>
+    <p class="bl-lead" id="zk-lead"></p>
+    <div class="zk-sprung"><button type="button" class="knopf" data-sprung="#zk-b">Alle Fragen</button><button type="button" class="knopf" data-sprung="#zk-l">Was die Geschichte dazu sagt</button><button type="button" class="knopf" id="zk-netz">Im Netz zeigen</button></div>
+    <div id="zk-annahme" role="status" hidden></div>
+    <div class="zk-flaeche">
+      <div id="zk-u"><h3>Was womit zusammenhängt</h3><p class="bl-hinweis">Unter jeder Frage steht der derzeit wahrscheinlichste Ausgang. Ein Bogen heißt: Von der oberen Frage hängt die untere ab. <span id="zk-hebel"></span></p><div id="zk-karte"></div></div>
+      <div id="zk-b"><h3>Alle Fragen nach Termin</h3><p class="bl-hinweis">Tippe auf eine Prozentzahl, um den Ausgang als eingetreten anzunehmen. Die Fragen, die davon abhängen, rechnen mit.</p><div id="zk-baum"></div></div>
+      <div id="zk-l"><h3>Was die Geschichte dazu sagt</h3><p class="bl-hinweis">Frühere Fälle aus diesem Netz und was sie für die Zahlen bedeuten.</p><div id="zk-lehren"></div></div>
+    </div>
+    <p class="bl-hinweis" style="margin-top:18px">Grundlage der Zahlen sind Umfragen, die Häufigkeit früherer Fälle und die Lage, die bei jeder Frage steht. Die Ausgänge einer Frage ergeben zusammen 100 Prozent. Auch wie stark eine Frage auf die andere wirkt, ist geschätzt; die Rechnung nimmt an, dass sich mehrere Einflüsse nicht gegenseitig verstärken, und geht nur vorwärts in der Zeit. Ändert sich eine Zahl, bleibt die alte unter „Frühere Schätzungen“ stehen.</p>
+  </div>
+</section>
 </main>
 
 <div id="hinweis" role="status" hidden><span></span><button class="knopf" type="button" id="hinweis-weg">Abbrechen</button></div>
@@ -562,16 +625,19 @@ document.body.classList.toggle('klein', matchMedia('(max-width: 759px), (max-hei
   <div id="help-box">
     <button id="help-close" class="knopf nur-bild" type="button" aria-label="Hilfe schließen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     <h2 id="help-title" tabindex="-1">Geschichte als das, was sie ist: ein Netz von Ursachen und Folgen</h2>
-    <p>Klick auf ein Ereignis. Sieh, was dazu geführt hat. Sieh, was es ausgelöst hat. Zieh den Faden durch die Jahrzehnte.</p>
+    <p>Klick auf ein Ereignis. Sieh, was dazu geführt hat. Sieh, was es ausgelöst hat. Zieh den Faden durch die Jahrhunderte.</p>
 
     <h3>Womit willst du anfangen?</h3>
     <div class="help-starts">
+      <button type="button" data-start="zukunft" class="g-global">Wie geht es weiter?<small>Wahlen, Krieg, Zinsen, KI: offene Fragen bis <span class="ende-jahr"></span>, mit Wahrscheinlichkeiten</small></button>
       <button type="button" data-start="krise" class="g-usa">Finanzkrise 2008<small>Was sie ausgelöst hat, bis heute</small></button>
       <button type="button" data-start="kette" class="g-nahost">Von 9/11 zu Trump 2016<small>Eine Kette aus Ursachen und Folgen</small></button>
       <button type="button" data-start="ukraine" class="g-russland">Russland gegen die Ukraine<small>Der ganze Strang ab <span data-ab="ukrainekrieg"></span></small></button>
       <button type="button" data-start="ende" class="g-russland">Wie endet der Krieg?<small>Sechs Szenarien, mit Gründen dafür und dagegen</small></button>
-      <button type="button" data-start="blasen" class="g-ostasien">Blasen im Vergleich<small>Von der Eisenbahn bis zur KI</small></button>
-      <button type="button" data-start="ki" class="g-ostasien">Wie endet der KI-Boom?<small>Vier Szenarien nach früheren Blasen</small></button>
+      <button type="button" data-start="blasen" class="g-ostasien">Blasen im Vergleich<small>Von der Südsee bis zur KI</small></button>
+      <button type="button" data-start="ki" class="g-ostasien">Wie endet der KI-Boom?<small>Vier Szenarien nach früheren Blasen, mit Gewichten</small></button>
+      <button type="button" data-start="kolumbus" class="g-usa">Von Kolumbus zu Obama<small></small></button>
+      <button type="button" data-start="wahhabiten" class="g-nahost">Von den Wahhabiten zum 11. September<small></small></button>
       <button type="button" data-start="weltkrieg" class="g-europa">Vom Berliner Kongress zum Zweiten Weltkrieg<small></small></button>
       <button type="button" data-start="herzl" class="g-nahost">Von Herzl zum 7. Oktober<small></small></button>
       <button type="button" data-start="oel" class="g-nahost">Von Persiens Öl zum Iran-Krieg<small></small></button>
@@ -589,7 +655,8 @@ document.body.classList.toggle('klein', matchMedia('(max-width: 759px), (max-hei
       <dt>Größe</dt><dd>Die Wichtigkeit: von epochal über historisch und wichtig bis relevant.</dd>
       <dt>Ereignis antippen</dt><dd>Links beziehungsweise oben stehen die Ursachen, rechts beziehungsweise unten die Folgen. Von dort geht es zum nächsten Ereignis weiter.</dd>
       <dt>Kette</dt><dd>Zwei Ereignisse wählen: Das Netz findet den kürzesten Weg von Ursache zu Folge.</dd>
-      <dt>Gestrichelt</dt><dd>Keine Tatsache, sondern ein Szenario: ein möglicher Fortgang, mit Gründen dafür und dagegen und den Zeichen, an denen man ihn erkennt.</dd>
+      <dt>Gestrichelt</dt><dd>Keine Tatsache: eine offene Frage oder ein möglicher Ausgang, mit Gründen dafür und dagegen und den Signalen, an denen man ihn erkennt.</dd>
+      <dt>Dicke Linie</dt><dd>Nur bei offenen Fragen: Je dicker die Linie, desto wahrscheinlicher der Ausgang. Die Zahlen sind Einschätzungen und werden nachgeführt.</dd>
       <dt>Tastatur</dt><dd>/ springt in die Suche, Esc schließt, die Pfeiltasten gehen eine Kette durch. Die Zurück-Taste des Browsers führt zum vorigen Ereignis.</dd>
     </dl>
 
@@ -598,7 +665,7 @@ document.body.classList.toggle('klein', matchMedia('(max-width: 759px), (max-hei
       <dt><svg viewBox="0 0 40 10" aria-hidden="true"><path class="kante" d="M2 5h36" style="stroke:var(--tinte-2)"/></svg> direkt</dt><dd>A hat B ausgelöst.</dd>
       <dt><svg viewBox="0 0 40 10" aria-hidden="true"><path class="kante indirekt" d="M2 5h36" style="stroke:var(--tinte-2)"/></svg> indirekt</dt><dd>A hat zu B beigetragen.</dd>
       <dt><svg viewBox="0 0 40 10" aria-hidden="true"><path class="kante" d="M2 5h36M16 1.5l4 3.5-4 3.5M21 1.5l4 3.5-4 3.5" style="stroke:var(--tinte-2)"/></svg> beschleunigt</dt><dd>A hat B schneller oder stärker gemacht.</dd>
-      <dt>Gewissheit</dt><dd>belegt: eine Quelle nennt Ursache und Wirkung. plausibel: Abfolge und Mechanismus stimmen, ein direkter Beleg fehlt. umstritten: die Gegenposition steht dabei. offen: Szenario.</dd>
+      <dt>Gewissheit</dt><dd>belegt: eine Quelle nennt Ursache und Wirkung. plausibel: Abfolge und Mechanismus stimmen, ein direkter Beleg fehlt. umstritten: die Gegenposition steht dabei. offen: Sie betrifft die Zukunft.</dd>
     </dl>
 
     <h3>Warum es dieses Netz gibt</h3>
@@ -650,7 +717,7 @@ const RNAME = {
   uk: 'Großbritannien', japan: 'Japan', taiwan: 'Taiwan', südkorea: 'Korea', iran: 'Iran', israel: 'Israel', saudi: 'Saudi-Arabien',
   afghanistan: 'Afghanistan', brasilien: 'Brasilien', australien: 'Australien', syrien: 'Syrien', südostasien: 'Südostasien', indien: 'Indien',
   indonesien: 'Indonesien', vietnam: 'Vietnam', philippinen: 'Philippinen', thailand: 'Thailand', pakistan: 'Pakistan', malaysia: 'Malaysia',
-  argentinien: 'Argentinien', venezuela: 'Venezuela', chile: 'Chile', kolumbien: 'Kolumbien', mexiko: 'Mexiko', mittelamerika: 'Mittelamerika', afrika: 'Afrika', sudan: 'Sudan',
+  argentinien: 'Argentinien', venezuela: 'Venezuela', chile: 'Chile', kolumbien: 'Kolumbien', mexiko: 'Mexiko', mittelamerika: 'Mittelamerika, Karibik', afrika: 'Afrika', sudan: 'Sudan',
   aethiopien: 'Äthiopien', mali: 'Mali', nigeria: 'Nigeria', suedafrika: 'Südafrika', ukraine: 'Ukraine', belarus: 'Belarus', serbien: 'Serbien', nepal: 'Nepal'
 };
 const REGION_ICONS = {
@@ -666,14 +733,14 @@ const TAG_NAME = {
   revolution: 'Revolution', gesetz: 'Gesetz', klima: 'Klima', bewegung: 'Bewegung', kultur: 'Kultur', migration: 'Migration', gesundheit: 'Gesundheit',
   entdeckung: 'Entdeckung', energie: 'Energie', bubble: 'Alle Blasen', bubble_global: 'Weltweite Krisen', bubble_sectoral: 'Blasen einzelner Branchen',
   bubble_asset: 'Blasen bei Anlagen', erbe: 'Was von Blasen blieb', ukrainekrieg: 'Russland gegen die Ukraine', nahostkonflikt: 'Israel und Palästina', kalterkrieg: 'Kalter Krieg',
-  kolonialismus: 'Kolonialreiche', dekolonisierung: 'Ende der Kolonien', szenario: 'Szenarien (offen)'
+  kolonialismus: 'Kolonialreiche', dekolonisierung: 'Ende der Kolonien', szenario: 'Zukunft'
 };
 const STRAENGE = ['ukrainekrieg', 'nahostkonflikt', 'kalterkrieg', 'kolonialismus', 'dekolonisierung', 'bubble', 'bubble_global', 'bubble_sectoral', 'bubble_asset', 'erbe', 'szenario'];   // stehen im Themen-Menü oben
 const IMP_NAME = {4: 'epochal', 3: 'historisch', 2: 'wichtig', 1: 'relevant'};
 const IMP_WAHL = {4: 'Nur epochal', 3: 'Ab historisch', 2: 'Ab wichtig', alle: 'Alle Stufen'};
 const ANFANG = {imp: '3', region: 'alle', raum: 'alle', thema: 'alle'};
 const TYP_NAME = {direkt: 'direkt', indirekt: 'indirekt', beschleunigt: 'beschleunigt'};
-const GEWISS_NAME = {belegt: 'belegt', plausibel: 'plausibel', umstritten: 'umstritten', offen: 'offen (Szenario)'};
+const GEWISS_NAME = {belegt: 'belegt', plausibel: 'plausibel', umstritten: 'umstritten', offen: 'offen'};
 const MONATE = ['Jänner', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
 const MAX_DEPTH = 5;
 
@@ -689,25 +756,38 @@ function fmtDate(iso) {
 // ═══ KNOTEN UND VERBINDUNGEN ═══
 const byId = {};
 const knoten = DATEN.nodes.map(d => {
-  const n = {...d, titel: tx(d.short), kurz: tx(d.karte) || tx(d.short), g: RAUM_VON[d.r] || RAUM.global, szenario: d.art === 'szenario', rein: [], raus: []};
+  // name: Titel ohne „Szenario“ oder „Offen“ davor. knapp: Kurzname. Im Netz trägt ein Ausgang sein Gewicht im Namen.
+  const titel = tx(d.short), name = titel.replace(/^(Szenario|Offen):? /, '').replace(/^./, c => c.toUpperCase()), knapp = tx(d.karte) || name, p = d.p == null ? '' : `\u00a0${d.p}\u00a0%`;
+  const n = {...d, titel, name, knapp, kurz: knapp + p, lang: name + p, g: RAUM_VON[d.r] || RAUM.global, szenario: d.art === 'szenario', rein: [], raus: []};
   return byId[d.id] = n;
 });
 const kanten = DATEN.links.map(d => ({...d, s: byId[d.source], t: byId[d.target]})).filter(l => l.s && l.t);
 kanten.forEach(l => { l.s.raus.push(l); l.t.rein.push(l); });   // rein = Ursachen, raus = Folgen
-const BLASEN = DATEN.blasen || [];
+const BLASEN = DATEN.blasen || [], LEHREN = DATEN.lehren || [];
+// Zukunft: Fragen nach Termin, im selben Monat zuerst die, von der die andere abhängt; die Ausgänge einer Frage nach Gewicht
+const FRAGEN = [];
+{
+  const alle = knoten.filter(n => n.frage).sort((a, b) => a.frage.monat.localeCompare(b.frage.monat)), gesehen = new Set();
+  alle.forEach(q => { q.wege = q.raus.map(l => l.t).filter(n => n.p != null).sort((a, b) => b.p - a.p); q.wege.forEach(n => { n.zuFrage = q; }); });
+  const setze = q => { if(!q || gesehen.has(q)) return; gesehen.add(q); q.rein.forEach(l => { if(l.dann) setze(l.s.zuFrage); }); FRAGEN.push(q); };
+  alle.forEach(setze);
+}
 const YR_MIN = Math.min(...knoten.filter(n => !n.szenario).map(n => n.yr));
 const YR_MAX = Math.max(...knoten.filter(n => !n.szenario).map(n => n.yr));
-const jahrText = n => n.szenario ? 'offen' : String(n.yr);
-const spanneText = n => n.szenario ? 'offen' : n.end_yr && n.end_yr !== n.yr ? `${n.yr}–${n.end_yr}` : String(n.yr);
+const jahrText = n => n.szenario ? n.yr + '?' : String(n.yr);
+const wannText = n => tx(((n.zuFrage || n).frage || {}).wann) || 'offen';
+const spanneText = n => n.szenario ? wannText(n) : n.end_yr && n.end_yr !== n.yr ? `${n.yr}–${n.end_yr}` : String(n.yr);
+// Hat eine der Ursachen später begonnen als das Ereignis selbst, steht im Kasten die ganze Spanne: Flucht 2015 → AfD 2013–2017
+const kastenJahr = n => !n.szenario && n.end_yr && n.rein.some(l => l.s.yr > n.yr) ? spanneText(n) : jahrText(n);
 $('#spanne').textContent = `${YR_MIN}–${YR_MAX}`;
 $$('.start-jahr').forEach(e => e.textContent = YR_MIN);
+$$('.ende-jahr').forEach(e => e.textContent = Math.max(...knoten.map(n => n.yr)));
 document.title = `Kausalitätsnetz ${YR_MIN}–${YR_MAX}`;
 
-// Reihenfolge: nach Jahr, innerhalb eines Jahres steht die Ursache vor der Folge (gilt für Netz und Zeitleiste)
+// Reihenfolge: nach Jahr, innerhalb eines Jahres steht die Ursache vor der Folge (gilt für Netz und Zeitleiste). Danach die Zukunft: jede Frage, dahinter ihre Ausgänge.
 {
   const nachJahr = new Map();
-  const strang = n => !n.szenario ? 0 : (n.tags || []).includes('ukrainekrieg') ? 1 : 2;
-  knoten.forEach(n => { const k = n.yr * 10 + strang(n); nachJahr.has(k) ? nachJahr.get(k).push(n) : nachJahr.set(k, [n]); });
+  knoten.filter(n => !n.szenario).forEach(n => { const k = n.yr; nachJahr.has(k) ? nachJahr.get(k).push(n) : nachJahr.set(k, [n]); });
   let folge = 0;
   [...nachJahr.keys()].sort((a, b) => a - b).forEach(k => {
     const rest = nachJahr.get(k).sort((a, b) => b.imp - a.imp), menge = new Set(rest);
@@ -720,6 +800,7 @@ document.title = `Kausalitätsnetz ${YR_MIN}–${YR_MAX}`;
       n.raus.forEach(l => { if(offen.has(l.t)) offen.set(l.t, offen.get(l.t) - 1); });
     }
   });
+  FRAGEN.flatMap(q => [q, ...q.wege]).concat(knoten.filter(n => n.szenario && !n.frage && !n.zuFrage)).forEach(n => { n.folge = folge++; });
 }
 
 // Alle Ereignisse bis zur Tiefe max in einer Richtung: Map Ereignis → Zahl der Schritte
@@ -753,24 +834,25 @@ function kuerzesterWeg(a, b) {                    // immer in der Richtung Ursac
 // ═══ ZUSTAND ═══
 // Alles, was man sieht, folgt aus z. Jede Bedienung ändert z und ruft zeichne() auf.
 const z = {...ANFANG, sel: null, uT: 1, fT: 1, weg: null, schritt: -1, kWahl: false, kStart: null, erreichbar: null,
-           blasen: false, handy: 'zeitleiste', liste: false};
+           ansicht: '', handy: 'zeitleiste', liste: false};       // ansicht: „blasen“, „zukunft“ oder leer
 const KLEIN = matchMedia('(max-width: 759px), (max-height: 479px)'), RUHIG = matchMedia('(prefers-reduced-motion: reduce)');
 let klein = KLEIN.matches;
 const passt = n => (z.imp === 'alle' || n.imp >= +z.imp) && (z.thema === 'alle' || (n.tags || []).includes(z.thema));
 const imRaum = n => (z.region === 'alle' || n.r === z.region) && (z.raum === 'alle' || n.g.id === z.raum);
 const sichtbar = n => passt(n) && imRaum(n);
 const gefiltert = () => Object.keys(ANFANG).some(k => z[k] !== ANFANG[k]);
-const sicht = () => z.blasen ? 'blasen' : z.sel || z.weg ? 'ereignis' : klein ? z.handy : 'netz';
+const sicht = () => z.ansicht ? z.ansicht : z.sel || z.weg ? 'ereignis' : klein ? z.handy : 'netz';
 
 // ═══ ADRESSE ═══
 // Jede Ansicht hat eine eigene Adresse und ist damit teilbar:
 //   ?node=ID&ursachen=N&folgen=N   Ereignis mit Zahl der Ebenen (0–5)
 //   ?von=ID&nach=ID                Kette zwischen zwei Ereignissen
 //   ?ansicht=blasen                Blasen im Vergleich
+//   ?ansicht=zukunft               offene Fragen, dazu &angenommen=ID,ID für Ausgänge, die als eingetreten gelten
 //   &imp=1..4|alle &region=… &raum=… &thema=…   Filter, nur wenn vom Anfang abweichend
 function ansichtAdresse() {
   const p = new URLSearchParams();
-  if(z.blasen) p.set('ansicht', 'blasen');
+  if(z.ansicht) { p.set('ansicht', z.ansicht); if(z.ansicht === 'zukunft' && annahmen.size) p.set('angenommen', [...annahmen.values()].map(n => n.id).join(',')); }
   else if(z.weg) { p.set('von', z.weg[0].id); p.set('nach', z.weg[z.weg.length - 1].id); }
   else if(z.sel) {
     p.set('node', z.sel.id);
@@ -778,14 +860,14 @@ function ansichtAdresse() {
     if(z.fT !== 1) p.set('folgen', z.fT);
   }
   Object.keys(ANFANG).forEach(k => { if(z[k] !== ANFANG[k]) p.set(k, z[k]); });
-  const q = p.toString();
+  const q = p.toString().replace(/%2C/g, ',');
   return location.origin + location.pathname + (q ? '?' + q : '');
 }
 // Ein anderes Ereignis, eine andere Kette, die Blasen: neuer Eintrag im Verlauf, die Zurück-Taste führt dorthin zurück.
 // Filter und Ebenen ersetzen nur den laufenden Eintrag.
 let stelle = 0, letzteAnsicht = null, letzteFrage = '', stellHer = false;
 const spur = [];                                  // eigener Verlauf, falls der Browser keinen zulässt (eingebettete Seite, lokale Datei)
-const ansichtKennung = () => z.blasen ? 'b' : z.weg ? `k:${z.weg[0].id}>${z.weg[z.weg.length - 1].id}` : z.sel ? 'n:' + z.sel.id : '';
+const ansichtKennung = () => z.ansicht ? 'a:' + z.ansicht : z.weg ? `k:${z.weg[0].id}>${z.weg[z.weg.length - 1].id}` : z.sel ? 'n:' + z.sel.id : '';
 function schreibeAdresse() {
   const url = ansichtAdresse(), id = ansichtKennung(), neu = !stellHer && letzteAnsicht !== null && id !== letzteAnsicht;
   try {
@@ -803,10 +885,11 @@ function leseAdresse(frage = location.search) {
     region: knoten.some(n => n.r === p.get('region')) ? p.get('region') : 'alle',
     raum: RAUM[p.get('raum')] ? p.get('raum') : 'alle',
     thema: knoten.some(n => (n.tags || []).includes(p.get('thema'))) ? p.get('thema') : 'alle',
-    sel: null, weg: null, schritt: -1, kWahl: false, kStart: null, uT: 1, fT: 1, blasen: p.get('ansicht') === 'blasen' && BLASEN.length > 0
+    sel: null, weg: null, schritt: -1, kWahl: false, kStart: null, uT: 1, fT: 1, ansicht: {blasen: BLASEN.length, zukunft: FRAGEN.length}[p.get('ansicht')] ? p.get('ansicht') : ''
   });
   const von = byId[p.get('von')], nach = byId[p.get('nach')], n = byId[p.get('node')];
-  if(z.blasen) return;
+  if(z.ansicht === 'zukunft') { annahmen.clear(); (p.get('angenommen') || '').split(',').map(i => byId[i]).filter(n => n && n.zuFrage).forEach(n => annahmen.set(n.zuFrage, n)); }
+  if(z.ansicht) return;
   if(von && nach) z.weg = von === nach ? null : kuerzesterWeg(von, nach);
   if(!z.weg && n) Object.assign(z, {sel: n, uT: p.has('ursachen') ? tiefe(p.get('ursachen')) : 1, fT: p.has('folgen') ? tiefe(p.get('folgen')) : 1});
 }
@@ -823,30 +906,32 @@ function kopiereLink(btn) {
 function zeichne(o = {}) {
   zeigeSicht();
   zeigeFilter();
+  messeKopf();                                    // ein langer Filtername kann die Kopfzeile umbrechen
   zeichnePanel(o);
   zeichneListe(o);
-  if(z.blasen) zeigeBlasen();
+  if(z.ansicht === 'blasen') zeigeBlasen();
+  if(z.ansicht === 'zukunft') zeigeZukunft();
   schreibeAdresse();
   ordne(o.dauer);
 }
 function ereignis(n, o = {}) {                    // Ereignis öffnen, mit Ursachen und Folgen
-  Object.assign(z, {sel: n, weg: null, blasen: false, kWahl: false, kStart: null, schritt: -1});
+  Object.assign(z, {sel: n, weg: null, ansicht: '', kWahl: false, kStart: null, schritt: -1});
   if(!o.tiefeBehalten) z.uT = z.fT = 1;
   zeichne();
 }
 function uebersicht() {                           // Auswahl aufheben, Filter bleiben
   const war = z.sel;
-  Object.assign(z, {sel: null, weg: null, blasen: false, kWahl: false, kStart: null, schritt: -1});
+  Object.assign(z, {sel: null, weg: null, ansicht: '', kWahl: false, kStart: null, schritt: -1});
   zeichne({zeile: war});
 }
 function kette(a, b) {
   const weg = kuerzesterWeg(a, b);
-  Object.assign(z, {kWahl: false, kStart: null, blasen: false});
+  Object.assign(z, {kWahl: false, kStart: null, ansicht: ''});
   if(weg) Object.assign(z, {weg, sel: null, schritt: -1});
   zeichne();
 }
 function filtere(neu) {                           // Ein Filter wirkt auf die Übersicht, also wird sie auch gezeigt
-  Object.assign(z, neu, {sel: null, weg: null, blasen: false, schritt: -1});
+  Object.assign(z, neu, {sel: null, weg: null, ansicht: '', schritt: -1});
   zeichne();
 }
 function waehle(n) {                              // Klick auf ein Ereignis, egal wo
@@ -860,7 +945,7 @@ function waehle(n) {                              // Klick auf ein Ereignis, ega
 function starteKette() {
   if(z.kWahl) return uebersicht();
   const start = z.sel;                            // Ist schon ein Ereignis offen, beginnt die Kette dort
-  Object.assign(z, {kWahl: true, kStart: start, erreichbar: start && verbunden(start), sel: null, weg: null, blasen: false, schritt: -1});
+  Object.assign(z, {kWahl: true, kStart: start, erreichbar: start && verbunden(start), sel: null, weg: null, ansicht: '', schritt: -1});
   zeichne();
 }
 window.selectById = id => { if(byId[id]) ereignis(byId[id]); };   // auch von außen aufrufbar, etwa selectById("trump_2016")
@@ -878,9 +963,12 @@ function zeigeSicht() {
   b.classList.toggle('hoch', !klein && innerWidth < 1000 && innerHeight > innerWidth);
   if(b.dataset.sicht !== s) { b.classList.remove('knapp'); b.dataset.sicht = s; schwebeAus(); }
   $('#zeitleiste').hidden = !klein && !z.liste;
-  $('#blasen-panel').hidden = !z.blasen;
+  if(!$('#zukunft-panel').hidden) zkStand = $('#zukunft-panel').scrollTop;       // beim Zurückkommen steht die Seite wieder dort
+  $('#blasen-panel').hidden = z.ansicht !== 'blasen';
+  $('#zukunft-panel').hidden = z.ansicht !== 'zukunft';
+  if(z.ansicht !== 'zukunft') delete $('#zukunft-panel').dataset.da;
   $('#panel').classList.toggle('open', s === 'ereignis');
-  const an = {zeitleiste: klein ? s !== 'blasen' && !z.kWahl && z.handy === 'zeitleiste' : z.liste, netz: s !== 'blasen' && !z.kWahl && (klein ? z.handy === 'netz' : !z.weg), blasen: z.blasen, kette: z.kWahl || (!klein && !!z.weg)};
+  const an = {zeitleiste: klein ? !z.ansicht && !z.kWahl && z.handy === 'zeitleiste' : z.liste, netz: !z.ansicht && !z.kWahl && (klein ? z.handy === 'netz' : !z.weg), blasen: s === 'blasen', zukunft: s === 'zukunft', kette: z.kWahl || (!klein && !!z.weg)};
   $$('#leiste [data-ziel]').forEach(e => { if(e.dataset.ziel in an) e.setAttribute('aria-pressed', an[e.dataset.ziel]); });
   const tun = klein ? 'Tippe' : 'Klicke';
   zeigeHinweis(!z.kWahl ? '' : !z.kStart ? `Kette: ${tun} das erste Ereignis an.`
@@ -901,11 +989,11 @@ $('#leiste').addEventListener('click', e => {
   const ziel = e.target.closest('[data-ziel]')?.dataset.ziel;
   if(ziel === 'hilfe') return hilfe(true);
   if(ziel === 'kette') return starteKette();
-  if(ziel === 'blasen') { if(z.blasen && !klein) return uebersicht(); Object.assign(z, {blasen: true, sel: null, weg: null, kWahl: false, kStart: null}); return zeichne(); }
+  if(ziel === 'blasen' || ziel === 'zukunft') { if(z.ansicht === ziel && !klein) return uebersicht(); Object.assign(z, {ansicht: ziel, sel: null, weg: null, kWahl: false, kStart: null}); return zeichne(); }
   if(ziel === 'zeitleiste') {
     if(klein) { z.handy = 'zeitleiste'; return uebersicht(); }
     z.liste = !z.liste;
-    if(z.blasen) z.blasen = false, z.liste = true;
+    if(z.ansicht) z.ansicht = '', z.liste = true;
     return zeichne({zeile: z.sel});
   }
   if(ziel === 'netz') { if(klein) z.handy = 'netz'; return uebersicht(); }
@@ -990,7 +1078,7 @@ function sucheEreignisse(roh) {
   const worte = q.split(/\s+/), out = [];
   for(const e of suchIndex) {
     const yr = String(e.n.yr);
-    const p = e.t.startsWith(q) ? 100 : e.t.includes(' ' + q) ? 80 : e.t.includes(q) ? 60 : yr === q && !e.n.szenario ? 50 : e.id.includes(q) ? 40
+    const p = e.t.startsWith(q) ? 100 : e.t.includes(' ' + q) ? 80 : e.t.includes(q) ? 60 : yr === q ? (e.n.szenario ? 45 : 50) : e.id.includes(q) ? 40
       : worte.every(w => e.t.includes(w) || e.meta.includes(w) || e.id.includes(w) || yr === w) ? 30 : e.d.includes(q) ? 10
       : worte.length > 1 && worte.every(w => e.t.includes(w) || e.d.includes(w) || e.meta.includes(w)) ? 5 : 0;
     if(p) out.push({n: e.n, p: p + e.n.imp * 10});
@@ -1027,7 +1115,7 @@ document.addEventListener('keydown', e => {
   if(MENUES.some(([, m]) => !$(m).hidden)) return menue(null);
   if(suchFeld.value || suchListe.innerHTML) { suchFeld.value = ''; zeigeTreffer(); return; }
   if(rafferLaeuft()) return rafferEnde();
-  if(z.blasen || z.sel || z.weg || z.kWahl) return uebersicht();
+  if(z.ansicht || z.sel || z.weg || z.kWahl) return uebersicht();
   if(z.liste) { z.liste = false; zeichne(); }
 });
 
@@ -1036,12 +1124,14 @@ function urlLabel(u) { try { return new URL(u).hostname.replace(/^www\./, ''); }
 const quellen = src => (src ? Array.isArray(src) ? src : [src] : []).filter(u => typeof u === 'string' && /^https?:\/\//i.test(u));
 // Archivkopie: ohne Zeitstempel leitet archive.org auf die jüngste Kopie weiter
 const quellenHtml = src => src.map(u => `<div class="src-row"><a href="${html(u)}" target="_blank" rel="noopener">${html(urlLabel(u))}</a><a class="src-arch" href="${html('https://web.archive.org/web/' + u)}" target="_blank" rel="noopener" title="Kopie bei archive.org, falls die Seite nicht mehr erreichbar ist">Archivkopie</a></div>`).join('');
+// Was ein eingetretener Ausgang mit den Zahlen einer anderen Frage macht
+const dannHtml = l => !l.dann ? '' : `<ul class="dann">${l.t.wege.filter(n => l.dann[n.id] !== n.p).map(n => `<li>${html(n.knapp)}: <b>${l.dann[n.id]}\u00a0%</b> statt ${n.p}\u00a0%</li>`).join('')}</ul>`;
 const verbindungHtml = l => {
   const q = quellen(l.src), gegen = tx(l.gegen);
   return (gegen ? `<p class="conn-gegen"><b>Gegenposition:</b> ${html(gegen)}</p>` : '') +
-    `<p class="conn-art"><span>${TYP_NAME[l.type] || l.type}, ${GEWISS_NAME[l.certainty] || l.certainty}</span>${q.map((u, i) => `<a href="${html(u)}" target="_blank" rel="noopener" title="${html(urlLabel(u))}">Quelle${q.length > 1 ? ' ' + (i + 1) : ''}</a>`).join('')}</p>`;
+    dannHtml(l) + `<p class="conn-art"><span>${TYP_NAME[l.type] || l.type}, ${GEWISS_NAME[l.certainty] || l.certainty}</span>${q.map((u, i) => `<a href="${html(u)}" target="_blank" rel="noopener" title="${html(urlLabel(u))}">Quelle${q.length > 1 ? ' ' + (i + 1) : ''}</a>`).join('')}</p>`;
 };
-const karteHtml = (n, innen, klasse = '') => `<div class="conn g-${n.g.id}${n.szenario ? ' szenario' : ''}${klasse}" data-id="${n.id}"><button type="button" class="conn-kopf"><span>${jahrText(n)}</span><span>${html(n.titel)}</span></button>${innen}</div>`;
+const karteHtml = (n, innen, klasse = '') => `<div class="conn g-${n.g.id}${n.szenario ? ' szenario' : ''}${klasse}" data-id="${n.id}"><button type="button" class="conn-kopf"><span>${n.p != null ? n.p + '\u00a0%' : kastenJahr(n)}</span><span>${html(n.name)}</span></button>${innen}</div>`;
 
 function teilHtml(d, richtung) {
   const rein = richtung === 'rein', T = rein ? z.uT : z.fT, max = hoechste(d, richtung), klasse = rein ? 'ursachen' : 'folgen';
@@ -1067,19 +1157,35 @@ function teilHtml(d, richtung) {
   }
   return h + '</div>';
 }
+// Eine offene Frage: die Ausgänge als Äste, dann Lage, Begründung und Vergleich mit früheren Fällen
+const absaetze = o => tx(o).split('\n').filter(Boolean).map(t => `<p>${html(t)}</p>`).join('');
+function frageHtml(q) {
+  const f = q.frage, teil = (titel, innen, klasse = '') => innen ? `<section class="f-teil${klasse}"><h4>${titel}</h4>${innen}</section>` : '';
+  return teil('Wie es gerade aussieht', absaetze(f.lage)) + teil('Warum diese Zahlen', absaetze(f.warum)) +
+    teil('Zwischenschritte', (f.etappen || []).length ? `<ul class="f-liste">${f.etappen.map(e => `<li><b>${e.p}\u00a0%</b><span>${html(tx(e.text))}<small>bis ${fmtDate(e.bis)}</small></span></li>`).join('')}</ul>` : '') +
+    teil('Aus der Geschichte', (f.geschichte || []).filter(g => byId[g.knoten]).map(g => karteHtml(byId[g.knoten], `<p class="conn-why">${html(tx(g.text))}</p>`)).join('')) +
+    teil('Gegenposition', absaetze(f.gegen), ' f-gegen') + teil('Was die Zahlen ändern würde', absaetze(f.aendert)) +
+    teil('Frühere Schätzungen', (f.vorher || []).map(v => `<p><b>${fmtDate(v.stand)}:</b> ${html(tx(v.text))}</p>`).join(''));
+}
+const astHtml = q => {                            // dieselben Äste wie in der Ansicht Zukunft, hier mit fester Zeilenhöhe
+  const h = klein ? 42 : 34, b = klein ? 56 : 46, st = klein ? 20 : 20;
+  let oben = h / 2 - q.wege[0].p * st / 200;
+  return `<div class="f-ast"><div class="zk-ast"><svg aria-hidden="true" viewBox="0 0 ${b} ${h * q.wege.length}" height="${h * q.wege.length}">${q.wege.map((n, i) => { const w = Math.max(1.6, n.p * st / 100), s = oben + w / 2, y = (i + .5) * h; oben += n.p * st / 100; return `<path d="M0,${s.toFixed(1)}C${b * .55},${s.toFixed(1)} ${b * .4},${y} ${b},${y}" stroke-width="${w.toFixed(1)}"/>`; }).join('')}</svg><ul>${q.wege.map(n => `<li style="height:${h}px"><b style="min-width:43px">${n.p}\u00a0%</b><button type="button" class="zk-aus" data-knoten="${n.id}">${html(n.knapp)}</button></li>`).join('')}</ul></div></div>`;
+};
 function ereignisHtml(d) {
   const text = tx(d.detail), i = text.search(/\s*Deutung:\s/), q = quellen(d.src);
   const b = BLASEN.find(b => b.rueckgang != null && (b.platzt === d.id || b.boom === d.id));
   const gewicht = d.szenario && d.p != null;
   return `<div class="teil-ereignis g-${d.g.id}${d.szenario ? ' szenario' : ''}">
-    <div class="e-zeile"><span class="e-jahr">${spanneText(d)}</span><span class="e-region"><i class="punkt"></i>${html(RNAME[d.r] || d.r)}</span><span>${IMP_NAME[d.imp] || ''}</span></div>
-    <h2 id="p-title" tabindex="-1">${html(d.titel)}</h2>
-    ${d.szenario ? `<div class="e-szenario"><b>Szenario:</b> ein möglicher Fortgang, keine Tatsache.${gewicht ? `<div class="p-gewicht" role="img" aria-label="Gewicht rund ${d.p} Prozent"><span style="width:${Math.max(0, Math.min(100, d.p))}%"></span></div>Gewicht rund ${d.p} % (Einschätzung${d.stand ? ' vom ' + fmtDate(d.stand) : ''})` : ''}</div>` : ''}
-    <div class="e-text"><p>${html(i < 0 ? text : text.slice(0, i))}</p>${i < 0 ? '' : `<div class="deutung"><b>Deutung</b>${html(text.slice(i).replace(/^\s*Deutung:\s*/, '').replace(/^./, c => c.toUpperCase()))}</div>`}</div>
-    ${d.stand && !gewicht ? `<div class="e-stand">Stand ${fmtDate(d.stand)}</div>` : ''}
+    <div class="e-zeile"><span class="e-jahr">${spanneText(d)}</span><span class="e-region"><i class="punkt"></i>${html(RNAME[d.r] || d.r)}</span><span>${d.frage ? 'offene Frage' : d.szenario ? 'möglicher Ausgang' : IMP_NAME[d.imp] || ''}</span></div>
+    <h2 id="p-title" tabindex="-1">${html(d.szenario ? d.name : d.titel)}</h2>
+    ${d.frage ? `<div class="e-szenario"><b>Offene Frage, keine Tatsache.</b> Die Zahlen sind Einschätzungen${d.stand ? ' vom ' + fmtDate(d.stand) : ''}, keine Messungen.</div>` : d.szenario ? `<div class="e-szenario"><b>Szenario:</b> ein möglicher Fortgang, keine Tatsache.${gewicht ? `<div class="p-gewicht" role="img" aria-label="Wahrscheinlichkeit rund ${d.p} Prozent"><span style="width:${Math.max(0, Math.min(100, d.p))}%"></span></div>Wahrscheinlichkeit rund ${d.p} % (Einschätzung${d.stand ? ' vom ' + fmtDate(d.stand) : ''})` : ''}</div>` : ''}
+    <div class="e-text"><p>${html(i < 0 ? text : text.slice(0, i))}</p>${i < 0 ? '' : `<div class="deutung"><b>Deutung</b>${html(text.slice(i).replace(/^\s*Deutung:\s*/, '').replace(/^./, c => c.toUpperCase()))}</div>`}${d.frage && d.wege.length ? astHtml(d) + frageHtml(d) : ''}</div>
+    ${d.stand && !d.szenario ? `<div class="e-stand">Stand ${fmtDate(d.stand)}</div>` : ''}
     <div class="tag-row">${(d.tags || []).map(t => `<button type="button" class="tag-chip" data-tag="${t}" title="Alle Ereignisse zu diesem Thema zeigen">${html(TAG_NAME[t] || t)}</button>`).join('')}</div>
     <div class="e-knoepfe">${q.length ? `<button type="button" class="knopf" id="src-toggle" aria-expanded="false">${mz(q.length, 'Quelle', 'Quellen')}</button>` : ''}
       ${b ? `<button type="button" class="knopf" id="bl-verweis" data-blase="${b.id}">Im Blasen-Vergleich: ${html(tx(b.name))} −${b.rueckgang} %</button>` : ''}
+      ${d.frage || d.zuFrage ? '<button type="button" class="knopf" id="zk-verweis">In der Ansicht Zukunft</button>' : ''}
       <button type="button" class="knopf" id="share-btn">Link kopieren</button><button type="button" class="knopf" id="kette-ab">Kette ab hier</button></div>
     ${q.length ? `<div class="src-list" hidden>${quellenHtml(q)}</div>` : ''}
   </div>`;
@@ -1087,7 +1193,7 @@ function ereignisHtml(d) {
 function ketteHtml(weg) {
   const a = weg[0], b = weg[weg.length - 1];
   return `<p class="e-zeile">Kausalkette: ${weg.length} Ereignisse, ${a.yr === b.yr ? jahrText(a) : `${jahrText(a)} bis ${b.szenario ? 'zur offenen Zukunft' : b.yr}`}</p>
-    <h2 id="p-title" class="k-titel" tabindex="-1">Von „${html(a.titel)}“ zu „${html(b.titel)}“</h2>
+    <h2 id="p-title" class="k-titel" tabindex="-1">Von „${html(a.name)}“ zu „${html(b.name)}“</h2>
     <div class="e-knoepfe"><button type="button" class="knopf" id="share-btn">Link kopieren</button><button type="button" class="knopf" id="kette-neu">Neue Kette</button></div>
     <div id="spieler"><button type="button" class="depth-btn" data-schritt="-1" aria-label="Schritt zurück">‹</button><button type="button" class="depth-btn" data-schritt="1" aria-label="Schritt weiter">›</button><span id="schritt-text"></span></div>
     <ol class="schritte">${weg.map((n, i) => { const l = i < weg.length - 1 && kanteZwischen(n, weg[i + 1]);
@@ -1128,7 +1234,9 @@ $('#panel').addEventListener('click', e => {
   if((b = t('[data-schritt]'))) return gehe(z.schritt + +b.dataset.schritt);
   if((b = t('#share-btn'))) return kopiereLink(b);
   if((b = t('.tag-chip'))) return filtere({...ANFANG, imp: 'alle', thema: b.dataset.tag});
-  if((b = t('#bl-verweis'))) { Object.assign(z, {blasen: true, sel: null}); blOffen = b.dataset.blase; return zeichne(); }
+  if(t('#zk-verweis')) return zkZeige(z.sel.zuFrage || z.sel);
+  if((b = t('[data-knoten]'))) return waehle(byId[b.dataset.knoten]);
+  if((b = t('#bl-verweis'))) { Object.assign(z, {ansicht: 'blasen', sel: null}); blOffen = b.dataset.blase; return zeichne(); }
   if((b = t('#src-toggle'))) { const l = $('#panel .src-list'); l.hidden = !l.hidden; return b.setAttribute('aria-expanded', !l.hidden); }
   if(t('#kette-ab')) return starteKette();
   if(t('#kette-neu')) { uebersicht(); return starteKette(); }
@@ -1183,7 +1291,7 @@ function zeichneListe(o = {}) {
     let h = '', jahr = null;
     menge.forEach(n => {
       if(jahrText(n) !== jahr) { h += (jahr === null ? '' : '</div></div>') + `<div class="zl-jahr"><h3>${jahrText(n)}</h3><div>`; jahr = jahrText(n); }
-      h += `<button type="button" class="li-item imp${n.imp} g-${n.g.id}${n.szenario ? ' szenario' : ''}" data-id="${n.id}" style="--b:${n.g.i};--d:${[0, 7, 9, 11, 14][n.imp]}px"><span class="li-t">${html(n.titel)}</span><span class="li-sub">${html([RNAME[n.r] || n.r, anzahlText(n)].filter(Boolean).join(' · '))}</span></button>`;
+      h += `<button type="button" class="li-item imp${n.imp} g-${n.g.id}${n.szenario ? ' szenario' : ''}" data-id="${n.id}" style="--b:${n.g.i};--d:${[0, 7, 9, 11, 14][n.imp]}px"><span class="li-t">${html(n.name)}</span><span class="li-sub">${html([RNAME[n.r] || n.r, n.p != null ? `rund ${n.p}\u00a0% wahrscheinlich` : n.frage ? wannText(n) : '', anzahlText(n)].filter(Boolean).join(' · '))}</span></button>`;
     });
     $('#list-body').innerHTML = menge.length ? h + '</div></div>' : '<div class="li-leer">Kein Ereignis passt zu diesen Filtern.<br><button class="knopf" type="button" data-filter-weg>Filter löschen</button></div>';
     zeilen = $$('.li-item').map(el => ({el, n: byId[el.dataset.id], y: 0}));
@@ -1230,7 +1338,7 @@ function leseZeile(fest) {                        // fest: diese Zeile, sonst di
     const x0 = x(l.s), x1 = x(l.t), h = b.y - a.y, aus = x0 === x1 ? (l.s.g.i < 4 ? 1 : -1) * Math.min(26, 9 + h * .02) : 0;
     return `<path class="g-${l.s.g.id}" d="M${x0},${a.y}C${x0 + aus},${a.y + h * (aus ? .2 : .45)} ${x1 + aus},${b.y - h * (aus ? .2 : .45)} ${x1},${b.y}"/>`;
   }).join('');
-  const jz = n.szenario ? 'offen' : Math.floor(n.yr / 10) * 10;
+  const jz = abschnitt(n);
   $$('#schiene span').forEach(s => s.classList.toggle('hier', s.dataset.jz == jz));
 }
 let rollBild = 0;
@@ -1250,11 +1358,17 @@ rolle.addEventListener('scroll', () => {
 rolle.addEventListener('pointerover', e => { if(e.pointerType !== 'mouse') return; const r = zeileVon.get(byId[e.target.closest('.li-item')?.dataset.id]); if(r) { leseZeile(r); if(!klein) schwebe(r.n, true); } });
 rolle.addEventListener('pointerleave', () => { if(!klein) { schwebe(null); leseZeile(zeileVon.get(z.sel) || null); } });
 $('#list-body').addEventListener('click', e => { const i = e.target.closest('.li-item'); if(i) waehle(byId[i.dataset.id]); });
-// Jahrzehnte am Rand: tippen oder ziehen
-let jahrzehnte = [];
+// Jahrzehnte am Rand: tippen oder ziehen. Vor 1800 reichen halbe Jahrhunderte; ist der Bildschirm niedrig, werden die Schritte größer, damit alle Platz haben
+let jahrzehnte = [], schritte = [50, 10, 10];     // Schritt in Jahren vor 1800, vor 1900 und danach
+const abschnitt = n => { if(n.szenario) return 'offen'; const s = schritte[n.yr < 1800 ? 0 : n.yr < 1900 ? 1 : 2]; return Math.floor(n.yr / s) * s; };
 function zeichneSchiene() {
-  jahrzehnte = [];
-  zeilen.forEach((r, i) => { const jz = r.n.szenario ? 'offen' : Math.floor(r.n.yr / 10) * 10; if(!jahrzehnte.length || jahrzehnte[jahrzehnte.length - 1].jz !== jz) jahrzehnte.push({jz, i}); });
+  const platz = Math.max(240, (klein ? innerHeight - kopfMass.h - kopfMass.b : rolle.clientHeight) - 14);
+  for(schritte of [[50, 10, 10], [100, 10, 10], [100, 20, 10], [100, 50, 10], [100, 50, 20]]) {
+    jahrzehnte = [];
+    zeilen.forEach((r, i) => { const jz = abschnitt(r.n); if(!jahrzehnte.length || jahrzehnte[jahrzehnte.length - 1].jz !== jz) jahrzehnte.push({jz, i}); });
+    if(jahrzehnte.length * 20 <= platz) break;
+  }
+  $('#schiene').style.setProperty('--stufe', klemm(15, Math.floor(platz / jahrzehnte.length), 26) + 'px');
   $('#schiene').hidden = zeilen.length < 24 || jahrzehnte.length < 3;
   $('#schiene').innerHTML = jahrzehnte.map(d => `<span data-jz="${d.jz}">${d.jz}</span>`).join('');
 }
@@ -1359,9 +1473,11 @@ function achse(liste, dehnung, epochal, x0, x1) {
   liste.forEach(n => { zahl[n.yr] = (zahl[n.yr] || 0) + 1; const k = n.yr + '|' + n.g.i; je[k] = (je[k] || 0) + (n.imp === 4 ? epochal : 1); });
   const jahre = Object.keys(zahl).map(Number), y0 = Math.min(...jahre), y1 = Math.max(...jahre), voll = {};
   for(const k in je) { const y = +k.split('|')[0]; voll[y] = Math.max(voll[y] || 0, je[k]); }
-  const anfang = {}, gewicht = {};
+  const anfang = {}, gewicht = {}, leer = {};
+  // Lange Strecken ohne Ereignis werden gestaucht, sonst nähme die dünn besetzte Zeit vor 1800 der Gegenwart den Platz weg: vier leere Jahre zählen halb, jedes weitere immer weniger
+  for(let y = y0; y <= y1; y++) if(!zahl[y]) { let e = y; while(!zahl[e + 1]) e++; const l = e - y + 1; for(; y <= e; y++) leer[y] = (l <= 4 ? .5 * l : 2 + 1.2 * Math.log(l / 4)) / l; }
   let summe = 0;
-  for(let y = y0; y <= y1; y++) { anfang[y] = summe; summe += gewicht[y] = zahl[y] ? 1 + dehnung * (voll[y] + .22 * zahl[y]) : .5; }
+  for(let y = y0; y <= y1; y++) { anfang[y] = summe; summe += gewicht[y] = (zahl[y] ? 1 + dehnung * (voll[y] + .22 * zahl[y]) : leer[y]) * (y > YR_MAX ? 2 : 1); }
   const f = (x1 - x0) / summe, von = y => x0 + anfang[y] * f, bis = y => von(y) + gewicht[y] * f, ort = new Map(), nr = {};
   [...liste].sort((a, b) => a.folge - b.folge).forEach(n => { nr[n.yr] = (nr[n.yr] || 0) + 1; ort.set(n, von(n.yr) + (nr[n.yr] - .5) / zahl[n.yr] * (bis(n.yr) - von(n.yr))); });
   return {y0, y1, von, bis, ort};
@@ -1410,7 +1526,7 @@ function rechneBahnen(R) {
   const rand = klein ? 0 : RAND, W = R.w - rand - (klein ? 0 : 8), kopf = klein ? 14 : 0, rahm = klein ? 5 : 8, mindest = klein ? 13 : 30;
   const dichte = klein ? klemm(1, alle.length / 30, 14) : 1, VW = W * dichte;   // Handy: Der Bildschirm zeigt einen Ausschnitt der Zeit
   const gewicht = [0, 1, 2, 5, 40], H = R.h - bahnen.length * (kopf + rahm);
-  const nachRang = [...alle].sort((a, b) => (nachbarn.has(a) - nachbarn.has(b)) || (b === z.kStart) - (a === z.kStart) || b.imp - a.imp || (b.rein.length + b.raus.length) - (a.rein.length + a.raus.length));
+  const nachRang = [...alle].sort((a, b) => (nachbarn.has(a) - nachbarn.has(b)) || (b === z.kStart) - (a === z.kStart) || b.imp - a.imp || (b.p || 0) - (a.p || 0) || (b.rein.length + b.raus.length) - (a.rein.length + a.raus.length));
   // Anfangs sind alle nur Punkte. Der Reihe nach, das Wichtigste zuerst, bekommt jedes seine Beschriftung, solange die Höhe reicht.
   const probe = (fs, dehnung, epochal) => {
     const A = achse(alle, dehnung, epochal, 12, VW - 16), hoch = [Math.round(2.36 * fs) + 3, klein ? 12.5 : 14.5, klein ? 9.5 : 10.7], je = new Map(bahnen.map(g => [g, []])), ort = new Map();
@@ -1450,7 +1566,7 @@ function rechneBahnen(R) {
     const wunsch = e => { const v = e.n.rein.map(k => lagen.get(k.s)).filter(Boolean); return v.length ? v.reduce((s, p) => s + p.y, 0) / v.length : y + h / 2; };
     m.reihen.forEach(r => { r.ende = -1e9; });
     if(fuelle(l, m.reihen, wunsch)) l.forEach(e => { e.reihe = dicht.get(e); e.y = e.reihe.y; });
-    l.forEach(e => lagen.set(e.n, {x: x(e.x), y: e.y, ein: 0, aus: 0, r: radius(e.n) * (nachbarn.has(e.n) ? .8 : 1), text: zweizeilig(e.n, P.fs), kurz: zweizeilig(e.n, P.fs), lang: zweizeilig(e.n, P.fs, e.n.titel)}));
+    l.forEach(e => lagen.set(e.n, {x: x(e.x), y: e.y, ein: 0, aus: 0, r: radius(e.n) * (nachbarn.has(e.n) ? .8 : 1), text: zweizeilig(e.n, P.fs), kurz: zweizeilig(e.n, P.fs), lang: zweizeilig(e.n, P.fs, e.n.lang)}));
   });
   return {modus: 'bahnen', lagen, nachRang, dichte, bahnen: bandlage, links: R.l + rand, rechts: R.l + R.w,
     achse: {y0: P.A.y0, y1: P.A.y1, von: j => x(P.A.von(j)), bis: j => x(P.A.bis(j))}};
@@ -1458,9 +1574,9 @@ function rechneBahnen(R) {
 
 // ── Anordnung 2: ein Ereignis, Ursachen links, Folgen rechts ──
 function kasten(n, b, fs, maxZ, mitte, warum, grundZ = 8) {   // Titel, dazu die Begründung der Verbindung, wenn Platz ist
-  const jahr = jahrText(n), einzug = mitte ? 0 : breite(jahr + '  ', fs, 400), passe = t => umbruch(t, fs, staerke(n), b - 26 - 9, einzug, maxZ);
-  let zeilen = passe(n.titel);
-  if(!mitte && zeilen[zeilen.length - 1].endsWith(' …')) zeilen = passe(n.kurz);       // lieber der ganze Kurzname als ein halber Titel
+  const jahr = n.p != null ? n.p + '\u00a0%' : kastenJahr(n), einzug = mitte ? 0 : breite(jahr + '  ', fs, 400), passe = t => umbruch(t, fs, staerke(n), b - 26 - 9, einzug, maxZ);
+  let zeilen = passe(n.name);
+  if(!mitte && zeilen[zeilen.length - 1].endsWith(' …')) zeilen = passe(n.knapp);       // lieber der ganze Kurzname als ein halber Titel
   const wfs = Math.max(12, Math.min(13.5, fs - 1.5)), grund = warum ? umbruch(warum, wfs, 400, b - 26 - 9, 0, grundZ) : [];
   return {b, fs, jahr, zeilen, zh: fs * 1.28, mitte, wfs, wzh: wfs * 1.34, grund, h: Math.round((zeilen.length + (mitte ? 1 : 0)) * fs * 1.28 + grund.length * wfs * 1.34 + (mitte || warum ? 18 : 11) + (warum ? 4 : 0))};
 }
@@ -1568,7 +1684,7 @@ function baueNetz() {
       $('#bahn-namen').append(b);
       g.p = {y: 0, h: 0, o: 0};
     });
-    kanten.forEach(l => { l.el = mach('path', {class: 'link g-' + l.s.g.id}, gLinks); l.el.style.display = 'none'; });
+    kanten.forEach(l => { l.el = mach('path', {class: 'link g-' + l.s.g.id}, gLinks); l.el.style.display = 'none'; if(l.t.zuFrage === l.s) l.el.style.strokeWidth = (.9 + l.t.p * .055).toFixed(2); });
     [...knoten].sort((a, b) => a.imp - b.imp).forEach(n => {
       n.el = mach('g', {class: `node imp${n.imp} g-${n.g.id}${n.szenario ? ' szenario' : ''}`, 'data-id': n.id}, gNodes);
       n.el.style.display = 'none';
@@ -1598,7 +1714,7 @@ function setzeZoom(k, x) {
 // ── Eine neue Anordnung einnehmen: Was bleibt, gleitet; was kommt oder geht, blendet ──
 let lauf = 0;
 function ordne(dauer = 620) {
-  if((klein && sicht() !== 'netz') || (!klein && z.blasen)) return;       // nicht zu sehen
+  if((klein && sicht() !== 'netz') || (!klein && z.ansicht)) return;       // nicht zu sehen
   if(!netz.bereit) { baueNetz().then(() => ordne(netz.modus ? dauer : 900)); return; }
   rafferEnde();
   schwebe(null);
@@ -1726,8 +1842,10 @@ function setzeHell(liste, pfeile) {
   gHell.innerHTML = '';
   netz.hell = liste.map(l => {
     const el = mach('g', {class: `hl g-${l.s.g.id}${liste.length <= 40 ? ' laeuft' : ''}`}, gHell);
-    return {l, el, linie: mach('path', {class: `kante ${l.type}${l.certainty === 'offen' ? ' offen' : ''}`}, el), licht: mach('path', {class: 'licht'}, el),
-      spitze: pfeile && mach('path', {class: 'kante', d: 'M-7,-4.5L0,0L-7,4.5'}, el), doppel: l.type === 'beschleunigt' && mach('path', {class: 'kante-doppel', d: 'M-6,-5L-1,0L-6,5M0,-5L5,0L0,5'}, el)};
+    const p = l.t.zuFrage === l.s ? l.t.p : null, linie = mach('path', {class: `kante ${l.type}${p != null ? ' gewicht' : l.certainty === 'offen' ? ' offen' : ''}`}, el);
+    if(p != null) linie.style.strokeWidth = (1.6 + p * .13).toFixed(1);
+    return {l, el, linie, licht: mach('path', {class: 'licht'}, el),
+      spitze: pfeile && p == null && mach('path', {class: 'kante', d: 'M-7,-4.5L0,0L-7,4.5'}, el), doppel: l.type === 'beschleunigt' && mach('path', {class: 'kante-doppel', d: 'M-6,-5L-1,0L-6,5M0,-5L5,0L0,5'}, el)};
   });
 }
 function maleHell(h) {
@@ -1828,15 +1946,11 @@ function baueAchse() {
   const A = netz.achse, R = netz.R;
   if(!A) return;
   const strich = (y, klasse) => mach('line', {class: klasse, x1: y, x2: y, y1: R.t, y2: R.t + R.h}, gAchse);
-  for(let j = A.y0; j <= Math.min(A.y1, YR_MAX); j++) {
-    const el = mach('text', {class: 'jahrtext' + (j % 10 ? '' : ' rund'), y: R.t + R.h + 16}, gJahre);
-    el.textContent = j;
-    netz.jahre.push({el, x: (A.von(j) + A.bis(j)) / 2, b: A.bis(j) - A.von(j), rang: j % 10 === 0 ? 0 : j === YR_MAX || j === A.y0 ? 1 : j % 5 === 0 ? 2 : 3, linie: j > A.y0 && strich(A.von(j), 'jahrlinie')});
-  }
-  if(A.y1 > YR_MAX) {
-    const v = A.y0 > YR_MAX ? A.von(A.y0) : A.von(YR_MAX + 1), el = mach('text', {class: 'jahrtext rund', y: R.t + R.h + 16}, gJahre);
-    el.textContent = 'offen';
-    netz.jahre.push({el, x: (v + A.bis(A.y1)) / 2, b: 99, rang: -1, linie: strich(v, 'heute')});
+  if(A.y1 > YR_MAX) { const x0 = A.y0 > YR_MAX ? A.von(A.y0) : A.von(YR_MAX + 1); mach('rect', {class: 'zukunft-feld', x: x0, y: R.t, width: Math.max(0, netz.rechts - x0), height: R.h}, gAchse); strich(x0, 'heute'); }
+  for(let j = A.y0; j <= A.y1; j++) {
+    const kommt = j > YR_MAX, el = mach('text', {class: 'jahrtext' + (kommt ? ' kommt' : j % 10 ? '' : ' rund'), y: R.t + R.h + 16}, gJahre);
+    el.textContent = kommt ? j + '?' : j;
+    netz.jahre.push({el, x: (A.von(j) + A.bis(j)) / 2, b: A.bis(j) - A.von(j), rang: kommt ? (j === A.y1 ? 1 : 2) : j % 100 === 0 ? -2 : j % 50 === 0 ? -1 : j % 10 === 0 ? 0 : j === YR_MAX || j === A.y0 ? 1 : j % 5 === 0 ? 2 : 3, linie: j > A.y0 && strich(A.von(j), 'jahrlinie'), zehn: A.bis(Math.min(j + 9, A.y1)) - A.von(j)});
   }
   netz.jahre.sort((a, b) => a.rang - b.rang);
 }
@@ -1846,7 +1960,7 @@ function maleAchse() {
     const sx = k * j.x + x, an = sx > netz.links + 12 && sx < netz.rechts - 8 && (j.rang < 2 || j.b * k > (j.rang === 2 ? 5 : 40)) && !belegt.some(b => Math.abs(b - sx) < 42);
     if(an) { belegt.push(sx); j.el.setAttribute('x', sx.toFixed(1)); }
     if(an !== j.an) { j.an = an; j.el.style.display = an ? '' : 'none'; }
-    if(j.linie && j.rang > 0) j.linie.style.display = an ? '' : 'none';
+    if(j.linie) j.linie.style.display = an || j.rang < 1 && j.zehn * k > 24 ? '' : 'none';      // Jahrzehnte ohne Zahl bekommen nur eine Linie, wo sie weit genug auseinanderliegen
   });
 }
 function zeigeKoepfe(L, R) {
@@ -1868,8 +1982,8 @@ function zeigeFuss(R) {
   Object.assign(f.style, {left: R.l + 'px', width: R.w + 'px', bottom: R.unten + 'px'});
   const uebersichtlich = netz.modus === 'bahnen';
   $('#btn-raffer').hidden = $('#zoom-ctl').hidden = !uebersichtlich;
-  $('#legende').innerHTML = uebersichtlich ? 'Jede Region hat ihre Bahn. Großer Punkt: epochal. Linie: von der Ursache zur Folge.'
-    : muster('M2 5h30', '') + 'direkt' + muster('M2 5h30', 'indirekt') + 'indirekt' + muster('M2 5h30M12 1.5l4 3.5-4 3.5M17 1.5l4 3.5-4 3.5', '') + 'beschleunigt' + (netz.hell.some(h => h.l.certainty === 'offen') ? muster('M2 5h30', 'offen') + 'Szenario' : '');
+  $('#legende').innerHTML = uebersichtlich ? 'Jede Region hat ihre Bahn. Großer Punkt: epochal. Linie: von der Ursache zur Folge.' + (netz.achse && netz.achse.y1 > YR_MAX ? ' Graues Feld: Zukunft.' : '')
+    : muster('M2 5h30', '') + 'direkt' + muster('M2 5h30', 'indirekt') + 'indirekt' + muster('M2 5h30M12 1.5l4 3.5-4 3.5M17 1.5l4 3.5-4 3.5', '') + 'beschleunigt' + (netz.hell.some(h => h.l.certainty === 'offen' && h.l.t.zuFrage !== h.l.s) ? muster('M2 5h30', 'offen') + 'offen' : '') + (netz.hell.some(h => h.l.t.zuFrage === h.l.s) ? '. Dicke der Linie: Wahrscheinlichkeit' : '');
 }
 
 // ── Maus: Verbindungen hervorheben, Kurzfassung zeigen ──
@@ -1898,7 +2012,7 @@ function schwebe(n, vonAussen) {
 }
 const schwebeAus = () => schwebe(null);
 function zeigeKarte(n) {
-  const k = $('#karte'), v = netz.lagen.get(n), kopf = `<small>${spanneText(n)} · ${html(RNAME[n.r] || n.r)} · ${n.szenario ? 'Szenario' : IMP_NAME[n.imp]}</small><b>${html(n.titel)}</b>`;
+  const k = $('#karte'), v = netz.lagen.get(n), kopf = `<small>${spanneText(n)} · ${html(RNAME[n.r] || n.r)} · ${n.p != null ? `möglicher Ausgang, rund ${n.p} %` : n.szenario ? 'offene Frage' : IMP_NAME[n.imp]}</small><b>${html(n.name)}</b>`;
   let innen = '';
   if(netz.modus === 'bahnen') {
     const satz = (/^.{40,190}?[a-zäöüß)“"%]{2}\.(?=\s[A-ZÄÖÜ„])/.exec(tx(n.detail)) || [''])[0];
@@ -1977,7 +2091,7 @@ function rafferStart() {
       [...n.rein, ...n.raus].forEach(l => { if(l.an && da.has(l.s) && da.has(l.t)) l.el.classList.remove('warte'); });
     }
     while(jahr < A.y1 && A.bis(jahr) < x) jahr++;
-    bild.textContent = jahr > YR_MAX ? 'offen' : jahr;
+    bild.textContent = jahr > YR_MAX ? jahr + '?' : jahr;
     linie.setAttribute('x1', x); linie.setAttribute('x2', x);
     if(p < 1) raffer.lauf = requestAnimationFrame(schritt); else raffer.lauf = setTimeout(rafferEnde, 1100);
   };
@@ -2028,7 +2142,7 @@ function zeigeBlasen() {
 }
 // Lage jedes Kreises und jeder Linie im gewählten Blickwinkel
 function blLage(M) {
-  const STUFEN = [[1840, 0], [1926, .07], [1986, .21], [2010, .48], [2028, 1]];       // Jahr → Anteil der Breite: früher gestaucht, zuletzt gedehnt
+  const STUFEN = [[1715, 0], [1840, .045], [1926, .115], [1986, .245], [2010, .5], [2028, 1]];       // Jahr → Anteil der Breite: früher gestaucht, zuletzt gedehnt
   const jahr = m => { const j = m / 12, i = Math.max(1, STUFEN.findIndex(e => j < e[0])), [a, p] = STUFEN[i - 1], [b, q] = STUFEN[i]; return M.l + 14 + (M.w - 14) * (p + (j - a) / (b - a) * (q - p)); };
   const dauer = m => M.l + M.w * Math.log1p(Math.max(0, m) / 6) / Math.log1p(72), y = v => M.o + v / 104 * M.h;
   blPunkte.forEach(p => {
@@ -2049,7 +2163,7 @@ function zeichneBlasen(ersterBlick) {
   const S = blLage(M);
   [0, 25, 50, 75, 100].forEach(v => { mach('line', {class: 'bl-grid', x1: M.l, x2: w - 16, y1: S.y(v), y2: S.y(v)}, s); text(M.l - 8, S.y(v) + 4, v ? '−' + v + ' %' : 'Hoch', 'bl-achse', 'end'); });
   let vorige = -99;
-  if(blAchse === 'jahr') [1850, 1900, 1930, 1950, 1970, 1990, 2000, 2010, 2015, 2020, 2025].forEach(v => { const x = S.jahr(v * 12); if(x - vorige > 36) text(vorige = x, h - 26, v); });
+  if(blAchse === 'jahr') [1720, 1850, 1900, 1930, 1950, 1970, 1990, 2000, 2010, 2015, 2020, 2025].forEach(v => { const x = S.jahr(v * 12); if(x - vorige > 36) text(vorige = x, h - 26, v); });
   else [1, 2, 5, 10, 20, 30].forEach(v => { mach('line', {class: 'bl-grid', x1: S.dauer(v * 12), x2: S.dauer(v * 12), y1: M.o, y2: M.o + M.h}, s); text(S.dauer(v * 12), h - 26, v); });
   text(M.l + M.w / 2, h - 6, blAchse === 'jahr' ? 'Jahr des Höchststands' : 'Jahre seit dem Höchststand', 'bl-achse titel');
   text(2, 13, 'Verlust gegenüber dem Höchststand', 'bl-achse titel', 'start');
@@ -2098,7 +2212,7 @@ function beschrifteBlasen(g, w, h, M) {           // der Reihe nach die freie St
     const bw = el.getComputedTextLength();
     for(const [x0, y0] of [[x + a, y + 4], [x - a - bw, y + 4], [x - bw / 2, y - a - 1], [x - bw / 2, y + a + 10], [x + a - 3, y - a + 5], [x - a - bw + 3, y - a + 5], [x + a - 4, y + a + 4], [x - a - bw + 4, y + a + 4]]) {
       const k = {x0: x0 - 2, x1: x0 + bw + 2, y0: y0 - 11, y1: y0 + 3};
-      if(k.x0 < M.l - 14 || k.x1 > w - 2 || k.y0 < 14 || k.y1 > h - 40 || belegt.some(q => { const ab = q.p ? 7 : 0; return !paar.includes(q.p) && k.x0 < q.x1 + ab && k.x1 > q.x0 - ab && k.y0 < q.y1 && k.y1 > q.y0; })) continue;   // Abstand zu fremden Kreisen, sonst liest man den Namen beim falschen
+      if(k.x0 < M.l - 30 || k.x1 > w - 2 || k.y0 < 14 || k.y1 > h - 40 || belegt.some(q => { const ab = q.p ? 7 : 0; return !paar.includes(q.p) && k.x0 < q.x1 + ab && k.x1 > q.x0 - ab && k.y0 < q.y1 && k.y1 > q.y0; })) continue;   // Abstand zu fremden Kreisen, sonst liest man den Namen beim falschen
       el.setAttribute('x', x0); el.setAttribute('y', y0);
       belegt.push(k);
       paar.forEach(q => { q.nameEl = el; });
@@ -2174,6 +2288,138 @@ $('#blasen-panel').addEventListener('click', e => {
 $('#bl-liste').addEventListener('pointerover', e => { if(e.pointerType === 'mouse') markiereBlase(e.target.closest('.bl-zeile')?.dataset.id); });
 $('#bl-liste').addEventListener('pointerleave', () => markiereBlase());
 
+// ═══ ZUKUNFT ═══
+// Offene Fragen in der Reihenfolge ihrer Termine, dahinter die Ausgänge: Je dicker der Ast, desto wahrscheinlicher.
+// Wer einen Ausgang als eingetreten annimmt, sieht, wie sich die Fragen verschieben, die davon abhängen (Feld „dann“ der Verbindungen).
+const annahmen = new Map();                       // Frage → angenommener Ausgang
+let zkGebaut = false, zkStand = 0;
+const zkFaeden = [...new Map(kanten.filter(l => l.dann).map(l => [l.s.zuFrage.id + '>' + l.t.id, {von: l.s.zuFrage, zu: l.t}])).values()];
+if(!FRAGEN.length) $('#btn-zukunft').hidden = true;
+
+// Verteilung jeder Frage unter den Annahmen. Je Ursprungsfrage gilt der Satz von der totalen Wahrscheinlichkeit, mehrere Ursprungsfragen
+// wirken unabhängig voneinander. Gerechnet wird nur vorwärts: Was später kommt, ändert nichts an dem, was davor liegt.
+function rechneZukunft() {
+  const P = new Map();
+  FRAGEN.forEach(q => {
+    const fest = annahmen.get(q);
+    if(fest) return q.wege.forEach(n => P.set(n, n === fest ? 100 : 0));
+    const mal = q.wege.map(() => 1), nach = new Map();
+    q.rein.filter(l => l.dann).forEach(l => nach.set(l.s.zuFrage, [...(nach.get(l.s.zuFrage) || []), l]));
+    nach.forEach(l => {
+      if(l.every(k => Math.abs(P.get(k.s) - k.s.p) < .01) && l[0].s.zuFrage.wege.every(n => Math.abs(P.get(n) - n.p) < .01)) return;
+      const alt = l.reduce((s, k) => s + k.s.p, 0) / 100, neu = l.reduce((s, k) => s + P.get(k.s), 0) / 100;
+      q.wege.forEach((n, i) => {
+        const rest = alt < 1 ? Math.max(0, (n.p - l.reduce((s, k) => s + k.s.p / 100 * k.dann[n.id], 0)) / (1 - alt)) : 0;
+        mal[i] *= (l.reduce((s, k) => s + P.get(k.s) / 100 * k.dann[n.id], 0) + (1 - neu) * rest) / n.p;
+      });
+    });
+    const w = q.wege.map((n, i) => n.p * mal[i]), summe = w.reduce((a, b) => a + b, 0);
+    q.wege.forEach((n, i) => P.set(n, w[i] / summe * 100));
+  });
+  return P;
+}
+
+const zkKnoepfe = (titel, liste) => liste.length ? `<p class="zk-faeden"><span>${titel}</span>${liste.map(q => `<button type="button" data-zu="${q.id}" class="g-${q.g.id}"><i class="punkt"></i>${html(q.knapp.replace(/\?$/, ''))}</button>`).join('')}</p>` : '';
+const zkFrageHtml = q => `<article class="zk-frage g-${q.g.id}" data-frage="${q.id}">
+    <p class="zk-wann">${html(tx(q.frage.wann))}</p><h4 tabindex="-1">${html(q.name)}</h4>
+    <div class="zk-ast"><svg aria-hidden="true"></svg><ul>${q.wege.map(n => `<li data-aus="${n.id}"><button type="button" class="zk-p" data-annahme="${n.id}" title="Annehmen, dass es so kommt"></button><button type="button" class="zk-aus" data-knoten="${n.id}">${html(n.knapp)}</button></li>`).join('')}</ul></div>
+    ${zkKnoepfe('hängt ab von', zkFaeden.filter(f => f.zu === q).map(f => f.von))}${zkKnoepfe('wirkt auf', zkFaeden.filter(f => f.von === q).map(f => f.zu))}
+    <button type="button" class="zk-mehr" aria-expanded="false">Lage, Gründe, Geschichte</button><div class="zk-text" hidden></div></article>`;
+function baueZukunft() {
+  const jahre = [...new Set(FRAGEN.map(q => q.yr))], stand = FRAGEN.map(q => q.stand || '').sort().pop();
+  const hebel = FRAGEN.map(q => [q, zkFaeden.filter(f => f.von === q).length]).sort((a, b) => b[1] - a[1])[0];
+  $('#zk-lead').innerHTML = `<strong>${FRAGEN.length} offene Fragen bis ${Math.max(...jahre)}</strong>, jede mit Termin, Lage und Wahrscheinlichkeiten. Je dicker die Linie, desto eher kommt es so. ` +
+    `Die Zahlen sind Einschätzungen vom ${fmtDate(stand)}, keine Messungen.`;
+  $('#zk-hebel').textContent = hebel[1] > 1 ? `Am meisten hängt an „${hebel[0].knapp}“: ${hebel[1]} andere Fragen.` : '';
+  $('#zk-karte').innerHTML = `<svg id="zk-boegen" aria-hidden="true"></svg><ol>${FRAGEN.map(q => `<li><button type="button" class="zk-z g-${q.g.id}" data-zu="${q.id}"><i class="punkt"></i><b>${html(q.knapp)}</b><em></em><span></span></button></li>`).join('')}</ol>`;
+  $('#zk-baum').innerHTML = jahre.map(j => `<section class="zk-jahr"><h3>${j}</h3>${FRAGEN.filter(q => q.yr === j).map(zkFrageHtml).join('')}</section>`).join('');
+  $('#zk-lehren').innerHTML = LEHREN.map(l => `<article class="zk-lehre"><h4>${html(tx(l.titel))}</h4><p>${html(tx(l.text))}${quellen(l.src).map(u => ` <a href="${html(u)}" target="_blank" rel="noopener">Quelle</a>`).join('')}</p>
+    <div class="bl-links">${l.knoten.filter(i => byId[i]).map(i => `<button type="button" data-knoten="${i}"><b>${byId[i].yr}</b>${html(byId[i].knapp)}</button>`).join('')}</div>${zkKnoepfe('betrifft', l.fragen.map(i => byId[i]).filter(Boolean))}</article>`).join('');
+  zkGebaut = true;
+}
+function zeigeZukunft() {
+  const p = $('#zukunft-panel'), neu = !zkGebaut;
+  if(neu) baueZukunft();
+  faerbeZukunft();
+  if(!p.dataset.da) { p.dataset.da = 1; p.scrollTop = neu ? 0 : zkStand; if(neu) $('#zk-h').focus({preventScroll: true}); }
+}
+// Zahlen, Äste und Fäden zum Stand der Annahmen
+function faerbeZukunft() {
+  const P = rechneZukunft(), schmal = klein, stark = schmal ? 20 : 24;
+  let bewegt = 0;
+  FRAGEN.forEach(q => {
+    const a = $(`#zk-baum [data-frage="${q.id}"]`), ast = a.querySelector('.zk-ast svg'), b = ast.clientWidth || 70, fest = annahmen.get(q);
+    let oben = null, h = 0, d = '', anders = false;
+    q.wege.forEach((n, i) => {
+      const li = a.querySelector(`[data-aus="${n.id}"]`), v = P.get(n), diff = Math.round(v) - n.p, w = Math.max(1.6, v * stark / 100), y = li.offsetTop + li.offsetHeight / 2;
+      const knopf = li.firstElementChild, an = fest === n;
+      knopf.innerHTML = `${Math.round(v)}\u00a0%`;
+      knopf.setAttribute('aria-pressed', an); knopf.setAttribute('aria-label', `${n.knapp}: ${Math.round(v)} Prozent. ${an ? 'Annahme zurücknehmen' : 'Annehmen, dass es so kommt'}`);
+      li.classList.toggle('aus', !!fest && !an); li.classList.toggle('vorn', i === 0 && !annahmen.size);
+      li.dataset.diff = !fest && diff ? (diff > 0 ? '+' : '−') + Math.abs(diff) : '';
+      anders = anders || (!fest && !!diff);
+      if(oben === null) oben = y - w / 2;          // alle Äste beginnen gestapelt am Stamm, der erste auf Höhe seines Ausgangs
+      const s = oben + w / 2;
+      oben += v * stark / 100; h = Math.max(h, li.offsetTop + li.offsetHeight);
+      d += `<path d="M0,${s.toFixed(1)}C${(b * .55).toFixed(1)},${s.toFixed(1)} ${(b * .4).toFixed(1)},${y.toFixed(1)} ${b},${y.toFixed(1)}" stroke-width="${w.toFixed(1)}" class="${fest && !an ? 'aus' : ''}"/>`;
+    });
+    ast.setAttribute('viewBox', `0 0 ${b} ${h}`); ast.setAttribute('height', h); ast.innerHTML = d;
+    a.classList.toggle('anders', anders);
+    if(anders) bewegt++;
+    const z = $(`#zk-karte .zk-z[data-zu="${q.id}"]`), erster = q.wege.reduce((x, n) => P.get(n) > P.get(x) + .5 ? n : x);
+    z.querySelector('span').textContent = erster.knapp;
+    z.querySelector('em').textContent = Math.round(P.get(erster)) + '\u00a0%';
+    z.classList.toggle('anders', anders); z.classList.toggle('fest', !!fest);
+  });
+  // Bögen im Überblick: von der Frage zu denen, die von ihr abhängen
+  const bogen = $('#zk-boegen'), start = bogen.getBoundingClientRect().top, mitte = q => { const r = $(`#zk-karte .zk-z[data-zu="${q.id}"] .punkt`).getBoundingClientRect(); return +(r.top + r.height / 2 - start).toFixed(1); }, g = bogen.clientWidth || 60;
+  bogen.setAttribute('height', $('#zk-karte ol').offsetHeight);
+  bogen.innerHTML = zkFaeden.map(f => { const y0 = mitte(f.von), y1 = mitte(f.zu), aus = Math.min(g - 5, 12 + (y1 - y0) * .11) * 1.33; return `<path class="g-${f.von.g.id}" data-von="${f.von.id}" data-zu="${f.zu.id}" d="M${g},${y0}C${(g - aus).toFixed(1)},${y0} ${(g - aus).toFixed(1)},${y1} ${g},${y1}"/>`; }).join('');
+  const leiste = $('#zk-annahme');
+  leiste.hidden = !annahmen.size;
+  leiste.innerHTML = !annahmen.size ? '' : `<span>Angenommen:</span>${[...annahmen].map(([q, n]) => `<button type="button" class="knopf gesetzt" data-weg="${q.id}" aria-label="Annahme zurücknehmen: ${html(n.knapp)}">${html(n.knapp)}<b aria-hidden="true">×</b></button>`).join('')}<span>${bewegt ? `Dadurch verschieben sich ${mz(bewegt, 'andere Frage', 'andere Fragen')}.` : 'Davon hängt keine andere Frage ab.'}</span>`;
+}
+function zkBlick(id) {                            // Überblick: Fäden einer Frage hervorheben
+  $('#zk-karte').classList.toggle('hat-blick', !!id);
+  const nah = new Set([id]);
+  $$('#zk-boegen path').forEach(e => { const an = !!id && (e.dataset.von === id || e.dataset.zu === id); e.classList.toggle('nah', an); if(an) nah.add(e.dataset.von).add(e.dataset.zu); });
+  $$('#zk-karte .zk-z').forEach(e => e.classList.toggle('nah', nah.has(e.dataset.zu)));
+}
+function zkZu(id) {                               // zur Frage rollen
+  const a = $(`#zk-baum [data-frage="${CSS.escape(id)}"]`), p = $('#zukunft-panel');
+  if(!a) return;
+  p.scrollTo({top: p.scrollTop + a.getBoundingClientRect().top - p.getBoundingClientRect().top - (annahmen.size ? 74 : 18), behavior: RUHIG.matches ? 'auto' : 'smooth'});
+  $$('.zk-frage.ziel').forEach(e => e.classList.remove('ziel'));
+  a.classList.add('ziel');
+  a.querySelector('h4').focus({preventScroll: true});
+}
+function zkZeige(q) { Object.assign(z, {ansicht: 'zukunft', sel: null, weg: null, kWahl: false, kStart: null}); zeichne(); zkZu(q.id); }
+function nimmAn(n) {                              // Ausgang annehmen oder die Annahme zurücknehmen
+  annahmen.get(n.zuFrage) === n ? annahmen.delete(n.zuFrage) : annahmen.set(n.zuFrage, n);
+  faerbeZukunft(); schreibeAdresse();
+}
+$('#zukunft-panel').addEventListener('click', e => {
+  const t = s => e.target.closest(s);
+  let b;
+  if(t('a')) return;
+  if((b = t('[data-annahme]'))) return nimmAn(byId[b.dataset.annahme]);
+  if((b = t('[data-weg]'))) { nimmAn(annahmen.get(byId[b.dataset.weg])); return $('#zk-h').focus({preventScroll: true}); }
+  if((b = t('[data-knoten]'))) return ereignis(byId[b.dataset.knoten]);
+  if((b = t('.conn[data-id]'))) return ereignis(byId[b.dataset.id]);
+  if((b = t('button[data-zu]'))) return zkZu(b.dataset.zu);
+  if((b = t('[data-sprung]'))) return $(b.dataset.sprung).scrollIntoView({block: 'start', behavior: RUHIG.matches ? 'auto' : 'smooth'});
+  if(t('#zk-netz')) return filtere({...ANFANG, imp: 'alle', thema: 'szenario'});
+  if((b = t('.zk-mehr'))) {
+    const text = b.nextElementSibling, auf = text.hidden;
+    if(auf && !text.innerHTML) { const q = byId[b.parentElement.dataset.frage]; text.innerHTML = `<p>${html(tx(q.detail))}</p>` + frageHtml(q) + (quellen(q.src).length ? `<div class="src-list">${quellenHtml(quellen(q.src))}</div>` : ''); }
+    text.hidden = !auf; b.setAttribute('aria-expanded', auf); b.parentElement.classList.toggle('offen', auf);
+  }
+});
+$('#zk-karte').addEventListener('pointerover', e => { if(e.pointerType === 'mouse') zkBlick(e.target.closest('.zk-z')?.dataset.zu); });
+$('#zk-karte').addEventListener('pointerleave', () => zkBlick());
+$('#zk-karte').addEventListener('focusin', e => zkBlick(e.target.closest('.zk-z')?.dataset.zu));
+$('#zk-karte').addEventListener('focusout', () => zkBlick());
+
 // ═══ HILFE, DESIGN, START ═══
 function hilfe(auf) {
   $('#help-overlay').hidden = !auf;
@@ -2183,14 +2429,15 @@ function hilfe(auf) {
 const KETTEN = {                                  // Einstiege, die eine Kette öffnen: Anfang und Ende; die Jahre im Knopf kommen aus den Daten
   kette: ['9_11', 'trump_2016'], weltkrieg: ['berliner_kongress_1878', 'zweiter_weltkrieg_1939'], herzl: ['herzl_1896', 'hamas_2023'], oel: ['darcy_1901', 'iran_usa_2026'],
   kongo: ['kongokonferenz_1884', 'kongokriege_1996'], schoenerer: ['schoenerer_1882', 'fpoe_2024'], panik: ['panik_1907', 'finanzkrise_2008'],
-  klima: ['eisenbahn_1830', 'paris_klima'], glasfaser: ['telekom_boom_1996', 'ki_ausverkauf_2026']
+  klima: ['watt_1769', 'paris_klima'], kolumbus: ['kolumbus_1492', 'obama_2008'], wahhabiten: ['saud_wahhab_1744', '9_11'], glasfaser: ['telekom_boom_1996', 'ki_ausverkauf_2026']
 };
 const STARTS = {
   krise: () => ereignis(byId['finanzkrise_2008']),
   ukraine: () => filtere({...ANFANG, imp: 'alle', thema: 'ukrainekrieg'}),
   ende: () => ereignis(byId['kriegsende_offen']),
   ki: () => ereignis(byId['ki_ende_offen']),
-  blasen: () => { Object.assign(z, {blasen: true, sel: null, weg: null}); zeichne(); },
+  blasen: () => { Object.assign(z, {ansicht: 'blasen', sel: null, weg: null}); zeichne(); },
+  zukunft: () => { Object.assign(z, {ansicht: 'zukunft', sel: null, weg: null}); zeichne(); },
   raffer: () => { if(klein) z.handy = 'netz'; netz.danach = rafferStart; uebersicht(); }
 };
 Object.entries(KETTEN).forEach(([k, [a, b]]) => {
@@ -2217,7 +2464,7 @@ design(document.documentElement.dataset.design === 'dunkel');
 let warten = 0;
 addEventListener('resize', () => {
   clearTimeout(warten);
-  warten = setTimeout(() => { zeichne({dauer: 0}); if(zeilen.length) { messeListe(); leseZeile(); } }, 140);
+  warten = setTimeout(() => { zeichne({dauer: 0}); if(zeilen.length) { messeListe(); zeichneSchiene(); lese = null; leseZeile(); } }, 140);
 });
 
 leseAdresse();
