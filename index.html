@@ -777,6 +777,8 @@ const YR_MAX = Math.max(...knoten.filter(n => !n.szenario).map(n => n.yr));
 const jahrText = n => n.szenario ? n.yr + '?' : String(n.yr);
 const wannText = n => tx(((n.zuFrage || n).frage || {}).wann) || 'offen';
 const spanneText = n => n.szenario ? wannText(n) : n.end_yr && n.end_yr !== n.yr ? `${n.yr}–${n.end_yr}` : String(n.yr);
+// Hat eine der Ursachen später begonnen als das Ereignis selbst, steht im Kasten die ganze Spanne: Flucht 2015 → AfD 2013–2017
+const kastenJahr = n => !n.szenario && n.end_yr && n.rein.some(l => l.s.yr > n.yr) ? spanneText(n) : jahrText(n);
 $('#spanne').textContent = `${YR_MIN}–${YR_MAX}`;
 $$('.start-jahr').forEach(e => e.textContent = YR_MIN);
 $$('.ende-jahr').forEach(e => e.textContent = Math.max(...knoten.map(n => n.yr)));
@@ -1129,7 +1131,7 @@ const verbindungHtml = l => {
   return (gegen ? `<p class="conn-gegen"><b>Gegenposition:</b> ${html(gegen)}</p>` : '') +
     dannHtml(l) + `<p class="conn-art"><span>${TYP_NAME[l.type] || l.type}, ${GEWISS_NAME[l.certainty] || l.certainty}</span>${q.map((u, i) => `<a href="${html(u)}" target="_blank" rel="noopener" title="${html(urlLabel(u))}">Quelle${q.length > 1 ? ' ' + (i + 1) : ''}</a>`).join('')}</p>`;
 };
-const karteHtml = (n, innen, klasse = '') => `<div class="conn g-${n.g.id}${n.szenario ? ' szenario' : ''}${klasse}" data-id="${n.id}"><button type="button" class="conn-kopf"><span>${n.p != null ? n.p + '\u00a0%' : jahrText(n)}</span><span>${html(n.name)}</span></button>${innen}</div>`;
+const karteHtml = (n, innen, klasse = '') => `<div class="conn g-${n.g.id}${n.szenario ? ' szenario' : ''}${klasse}" data-id="${n.id}"><button type="button" class="conn-kopf"><span>${n.p != null ? n.p + '\u00a0%' : kastenJahr(n)}</span><span>${html(n.name)}</span></button>${innen}</div>`;
 
 function teilHtml(d, richtung) {
   const rein = richtung === 'rein', T = rein ? z.uT : z.fT, max = hoechste(d, richtung), klasse = rein ? 'ursachen' : 'folgen';
@@ -1572,7 +1574,7 @@ function rechneBahnen(R) {
 
 // ── Anordnung 2: ein Ereignis, Ursachen links, Folgen rechts ──
 function kasten(n, b, fs, maxZ, mitte, warum, grundZ = 8) {   // Titel, dazu die Begründung der Verbindung, wenn Platz ist
-  const jahr = n.p != null ? n.p + '\u00a0%' : jahrText(n), einzug = mitte ? 0 : breite(jahr + '  ', fs, 400), passe = t => umbruch(t, fs, staerke(n), b - 26 - 9, einzug, maxZ);
+  const jahr = n.p != null ? n.p + '\u00a0%' : kastenJahr(n), einzug = mitte ? 0 : breite(jahr + '  ', fs, 400), passe = t => umbruch(t, fs, staerke(n), b - 26 - 9, einzug, maxZ);
   let zeilen = passe(n.name);
   if(!mitte && zeilen[zeilen.length - 1].endsWith(' …')) zeilen = passe(n.knapp);       // lieber der ganze Kurzname als ein halber Titel
   const wfs = Math.max(12, Math.min(13.5, fs - 1.5)), grund = warum ? umbruch(warum, wfs, 400, b - 26 - 9, 0, grundZ) : [];

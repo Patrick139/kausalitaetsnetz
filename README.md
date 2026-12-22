@@ -73,7 +73,7 @@ Knoten und Links in `kausalitaetsnetz.json`:
 - `src` (Knoten): Quellen für das **Ereignis** selbst.
 - `src` (Kante, optional): Quellen für die **Kausalbehauptung** — also dafür, dass A zu B beigetragen hat, nicht nur dafür, dass A und B stattfanden.
 - `gegen` (Kante, optional): die wichtigste belegte Gegenposition zur Kausalbehauptung. Wird im Panel unter der Begründung angezeigt.
-- `end_yr` (Knoten, optional): Endjahr bei Ereignissen über mehrere Jahre; das Panel zeigt dann `2014–2022`.
+- `end_yr` (Knoten, optional): Endjahr bei Ereignissen über mehrere Jahre; das Panel zeigt dann `2014–2022`. Eine Ursache kann auch erst in dieser Zeit beginnen (Flucht 2015 → AfD 2013–2017), nie nach dem Endjahr; im Kasten steht dann die ganze Spanne.
 - `stand` (Knoten, optional): Datum `JJJJ-MM-TT`, bis zu dem ein laufendes Ereignis nachgeführt ist. Das Panel zeigt „Stand: …“.
 - `art: "szenario"` (Knoten, optional): kein Ereignis, sondern Zukunft: eine offene Frage oder einer ihrer möglichen Ausgänge. Wird gestrichelt gezeichnet, trägt ein Fragezeichen hinter der Jahreszahl („2028?“) und zählt nicht zur Jahresspanne im Titel. `yr` ist das Jahr, in dem sich die Frage entscheidet.
 - `frage`, `p`, `dann` und `lehren`: siehe „Zukunft“ weiter unten.

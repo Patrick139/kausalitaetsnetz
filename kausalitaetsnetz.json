@@ -34139,6 +34139,15 @@
       "certainty": "belegt"
     },
     {
+      "source": "franzoesische_revolution_1789",
+      "target": "polen_teilungen_1772",
+      "type": "indirekt",
+      "why": {
+        "de": "Als sich Polen 1791 eine Verfassung gab, sah Katharina II. darin die Revolution von Paris an ihrer eigenen Grenze. Sie schickte Truppen, angeblich gegen Jakobiner, und teilte das Land 1793 weiter auf."
+      },
+      "certainty": "plausibel"
+    },
+    {
       "source": "sklavenhandel_1518",
       "target": "sklavenhandel_ende_1807",
       "type": "direkt",
