@@ -72,6 +72,12 @@ def pruefen(daten):
                 fehler.append(f"{i}: rueckgang muss eine ganze Zahl von 1 bis 100 sein")
             if not re.fullmatch(r"\d{4}-\d{2}", b.get("hoch") or ""):
                 fehler.append(f"{i}: hoch nicht im Format JJJJ-MM")
+            for feld in ("tief", "erholt"):
+                if b.get(feld) and not re.fullmatch(r"\d{4}-\d{2}", str(b[feld])):
+                    fehler.append(f"{i}: {feld} nicht im Format JJJJ-MM")
+            zeiten = [str(b[f]) for f in ("hoch", "tief", "erholt") if b.get(f)]
+            if zeiten != sorted(zeiten) or (b.get("erholt") and not b.get("tief")):
+                fehler.append(f"{i}: hoch, tief und erholt müssen in dieser Reihenfolge liegen")
             if not b.get("tief") and not b.get("stand"):
                 fehler.append(f"{i}: läuft noch (kein tief), braucht dann stand")
     return fehler, hinweise
