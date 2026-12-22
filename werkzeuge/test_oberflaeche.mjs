@@ -175,7 +175,13 @@ async function bildschirm(browser) {
   }
   await s.druck('#btn-help'); await s.keyboard.press('Escape'); pruefe('Esc schließt die Hilfe', await s.isHidden('#help-overlay'));
   await zu(s);
-  s = await neu(browser, 'pc', {erstbesuch: true}); await s.auf('?node=trump_2016'); pruefe('geteilte Adresse wird nicht von der Hilfe verdeckt', await s.isHidden('#help-overlay')); await zu(s);
+  wo = name + ' ohne Verlauf'; s = await neu(browser, 'handy');       // eingebettet oder als lokale Datei lässt der Browser keine Einträge im Verlauf zu
+  await s.addInitScript(() => { history.pushState = history.replaceState = () => { throw new DOMException('gesperrt', 'SecurityError'); }; });
+  await s.auf(''); await s.evaluate(() => { selectById('finanzkrise_2008'); selectById('trump_2016'); }); await s.waitForTimeout(200);
+  await s.druck('#zurueck'); pruefe('Zurück-Knopf führt trotzdem zum vorigen Ereignis', (await s.textContent('#p-title')) === 'Globale Finanzkrise', await s.textContent('#p-title'));
+  await s.druck('#zurueck'); pruefe('und dann zur Zeitleiste', (await s.evaluate(() => document.body.dataset.sicht)) === 'zeitleiste');
+  await zu(s);
+  wo = name + ' Erstbesuch'; s = await neu(browser, 'pc', {erstbesuch: true}); await s.auf('?node=trump_2016'); pruefe('geteilte Adresse wird nicht von der Hilfe verdeckt', await s.isHidden('#help-overlay')); await zu(s);
 
   wo = name + ' Zeitraffer'; s = await neu(browser, 'pc', {bewegt: true});
   await s.auf(''); await s.druck('#btn-raffer'); await s.waitForTimeout(1200);

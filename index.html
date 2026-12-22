@@ -774,18 +774,20 @@ function ansichtAdresse() {
 }
 // Ein anderes Ereignis, eine andere Kette, die Blasen: neuer Eintrag im Verlauf, die Zurück-Taste führt dorthin zurück.
 // Filter und Ebenen ersetzen nur den laufenden Eintrag.
-let stelle = 0, letzteAnsicht = null, stellHer = false;
+let stelle = 0, letzteAnsicht = null, letzteFrage = '', stellHer = false;
+const spur = [];                                  // eigener Verlauf, falls der Browser keinen zulässt (eingebettete Seite, lokale Datei)
 const ansichtKennung = () => z.blasen ? 'b' : z.weg ? `k:${z.weg[0].id}>${z.weg[z.weg.length - 1].id}` : z.sel ? 'n:' + z.sel.id : '';
 function schreibeAdresse() {
-  const url = ansichtAdresse(), id = ansichtKennung();
+  const url = ansichtAdresse(), id = ansichtKennung(), neu = !stellHer && letzteAnsicht !== null && id !== letzteAnsicht;
   try {
-    if(!stellHer && letzteAnsicht !== null && id !== letzteAnsicht) history.pushState({stelle: ++stelle}, '', url);
+    if(neu) { history.pushState({stelle: stelle + 1}, '', url); stelle++; }
     else history.replaceState({stelle}, '', url);
-  } catch(e) { /* zum Beispiel bei file:// */ }
+  } catch(e) { if(neu) spur.push(letzteFrage); }
   letzteAnsicht = id;
+  letzteFrage = url.split('?')[1] || '';
 }
-function leseAdresse() {
-  const p = new URLSearchParams(location.search), tiefe = v => { const n = parseInt(v, 10); return Number.isFinite(n) ? Math.max(0, Math.min(MAX_DEPTH, n)) : 1; };
+function leseAdresse(frage = location.search) {
+  const p = new URLSearchParams(frage), tiefe = v => { const n = parseInt(v, 10); return Number.isFinite(n) ? Math.max(0, Math.min(MAX_DEPTH, n)) : 1; };
   const imp = p.get('imp') === '1' ? 'alle' : p.get('imp');
   Object.assign(z, {
     imp: IMP_WAHL[imp] ? imp : ANFANG.imp,
@@ -799,13 +801,8 @@ function leseAdresse() {
   if(von && nach) z.weg = von === nach ? null : kuerzesterWeg(von, nach);
   if(!z.weg && n) Object.assign(z, {sel: n, uT: p.has('ursachen') ? tiefe(p.get('ursachen')) : 1, fT: p.has('folgen') ? tiefe(p.get('folgen')) : 1});
 }
-window.addEventListener('popstate', e => {
-  stellHer = true;
-  stelle = e.state && e.state.stelle || 0;
-  leseAdresse();
-  zeichne();
-  stellHer = false;
-});
+function stelleHer(frage) { stellHer = true; leseAdresse(frage); zeichne(); stellHer = false; }
+window.addEventListener('popstate', e => { stelle = e.state && e.state.stelle || 0; stelleHer(); });
 function kopiereLink(btn) {
   const url = ansichtAdresse(), text = btn.innerHTML;
   const fertig = () => { btn.textContent = 'Link kopiert'; setTimeout(() => { btn.innerHTML = text; }, 1800); };
@@ -906,7 +903,7 @@ $('#leiste').addEventListener('click', e => {
 $('#hinweis-weg').addEventListener('click', uebersicht);
 $('#close-btn').addEventListener('click', uebersicht);
 $('#list-close').addEventListener('click', () => { z.liste = false; zeichne(); $('#btn-list').focus(); });
-$('#zurueck').addEventListener('click', () => { if(stelle > 0) history.back(); else uebersicht(); });
+$('#zurueck').addEventListener('click', () => { if(stelle > 0) history.back(); else if(spur.length) stelleHer(spur.pop()); else uebersicht(); });
 $('#btn-anfang').addEventListener('click', () => { z.liste = false; filtere({...ANFANG, kWahl: false, kStart: null}); });
 document.addEventListener('click', e => { if(e.target.closest('[data-filter-weg], #btn-reset')) filtere({...ANFANG}); });
 
