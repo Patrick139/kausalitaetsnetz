@@ -145,10 +145,8 @@ h2:focus-visible { outline: none; }
 .zahl { color: var(--tinte-3); font-size: .86em; }
 
 /* ═══ KOPFZEILE ═══ */
-#kopf {
-  position: fixed; top: 0; left: var(--rand-l); right: 0; z-index: 40; background: var(--grund); border-bottom: 1px solid var(--linie);
-  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 11px 18px;
-}
+#kopf { position: fixed; top: 0; left: var(--rand-l); right: 0; z-index: 40; background: var(--grund); border-bottom: 1px solid var(--linie); }
+#kopf-zeile { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 11px 18px; }
 h1 { font-size: 17px; font-weight: 700; letter-spacing: -.01em; white-space: nowrap; }
 h1 button { font: inherit; letter-spacing: inherit; }
 h1 em { font-style: normal; color: var(--akzent); }
@@ -200,6 +198,32 @@ h1 em { font-style: normal; color: var(--akzent); }
 button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 .sr-yr { color: var(--tinte-3); min-width: 2.5em; }
 .sr-leer { color: var(--tinte-3); }
+
+/* ═══ KETTENWAHL ═══ (zweite Kopfzeile, solange zwei Ereignisse gewählt werden) */
+#kettenwahl { position: relative; display: flex; align-items: center; gap: 4px 10px; padding: 7px 18px; background: var(--akzent-flaeche); border-top: 1px solid var(--linie); }
+#kw-frage { font-size: 14.5px; font-weight: 600; white-space: nowrap; }
+.rund-i { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; }
+.rund-i i { display: grid; place-items: center; width: 22px; height: 22px; border: 1.7px solid var(--akzent); border-radius: 50%; font: 700 14px/1 Georgia, "Times New Roman", serif; color: var(--akzent); transition: background .15s, color .15s; }
+.rund-i:hover i, .rund-i[aria-expanded="true"] i { background: var(--akzent); color: var(--auf-akzent); }
+#kw-felder { flex: 0 1 560px; min-width: 0; display: flex; align-items: center; }
+.kw-feld { flex: 1 1 0; min-width: 0; display: flex; align-items: center; gap: 9px; min-height: 40px; padding: 3px 10px 3px 8px; border: 1.5px solid var(--linie-stark); border-radius: 10px; font-size: 14px; line-height: 1.25; color: var(--tinte-3); transition: background .15s, border-color .15s; }
+.kw-feld b { flex: none; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; font-size: 13px; line-height: 1; color: var(--grund); background: var(--tinte-3); }
+.kw-feld span { flex: 1; min-width: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; hyphens: auto; overflow-wrap: anywhere; }
+.kw-feld.dran { border: 1.5px dashed var(--akzent); background: var(--blatt); font-weight: 600; color: var(--tinte); } .kw-feld.dran b { background: var(--akzent); color: var(--auf-akzent); }
+.kw-feld.da { border-color: var(--c); background: color-mix(in srgb, var(--c) 13%, var(--blatt)); color: var(--tinte); } .kw-feld.da b { background: var(--c); } .kw-feld.da small { font-size: 13px; color: var(--tinte-2); }
+.kw-feld svg { flex: none; width: 15px; height: 15px; fill: none; stroke: var(--tinte-3); stroke-width: 2; stroke-linecap: round; }
+.kw-feld:hover { border-color: var(--akzent); }
+.kw-luecke { flex: none; position: relative; width: 46px; text-align: center; font-style: normal; font-weight: 700; color: var(--akzent); }
+.kw-luecke::before { content: ''; position: absolute; left: 3px; right: 3px; top: 50%; border-top: 2px dotted var(--akzent); } .kw-luecke span { position: relative; padding: 0 4px; background: var(--akzent-flaeche); }
+#kw-lage { flex: 1 1 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13.5px; color: var(--tinte-2); } #kw-lage.nein { font-weight: 600; color: var(--warn); }
+#kw-weg { flex: none; background: var(--blatt); } #kw-weg svg { display: none; }
+.info { position: absolute; z-index: 1; max-height: calc(100vh - var(--kopf-h) - var(--leiste-h) - 20px); overflow-y: auto; overscroll-behavior: contain; padding: 16px 20px 18px; background: var(--blatt); border: 1px solid var(--linie-stark); border-radius: 12px; box-shadow: var(--schatten); font-size: 15px; line-height: 1.5; color: var(--tinte-2); animation: auf .16s ease-out; }
+.info h2 { font-size: 17px; line-height: 1.3; color: var(--tinte); margin-bottom: 4px; } .info b { color: var(--tinte); }
+.info ol { margin: 8px 0 10px; padding-left: 22px; } .info li { padding-left: 3px; } .info li + li { margin-top: 5px; } .info li::marker { font-weight: 700; color: var(--akzent); }
+#kw-hilfe { left: 18px; top: calc(100% + 7px); width: min(600px, calc(100vw - 36px)); }
+#kw-weg-beispiel { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 0; } #kw-weg-beispiel b { margin-right: 9px; }
+#kw-weg-beispiel span { padding: 3px 7px; border: 1px solid var(--c); border-radius: 7px; background: color-mix(in srgb, var(--c) 11%, var(--blatt)); font-size: 13px; line-height: 1.35; white-space: nowrap; color: var(--tinte); }
+#kw-weg-beispiel span + span { margin-left: 18px; position: relative; } #kw-weg-beispiel span + span::before { content: '→'; position: absolute; left: -16px; color: var(--tinte-3); }
 
 /* ═══ NETZ ═══ */
 #netz { position: fixed; inset: 0; }
@@ -267,23 +291,18 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 #karte { position: absolute; z-index: 5; max-width: 320px; padding: 9px 12px; background: var(--blatt); border: 1px solid var(--linie-stark); border-radius: 9px; box-shadow: var(--schatten); font-size: 13.5px; line-height: 1.42; pointer-events: none; }
 #karte b { display: block; font-size: 14.5px; line-height: 1.3; margin: 1px 0 3px; } #karte small { font-size: 12.5px; color: var(--tinte-3); } #karte p { color: var(--tinte-2); margin-top: 3px; }
 #leer { position: absolute; left: 0; right: 0; top: 42%; text-align: center; color: var(--tinte-2); } #leer .knopf { margin-top: 12px; }
-#hinweis {
-  position: fixed; z-index: 30; left: 50%; top: calc(var(--kopf-h) + 12px); transform: translateX(-50%); display: flex; align-items: center; gap: 12px; max-width: calc(100vw - 24px);
-  padding: 8px 8px 8px 16px; background: var(--akzent-flaeche); border: 1px solid var(--akzent); border-radius: 10px; box-shadow: var(--schatten); font-size: 14.5px; line-height: 1.35;
-}
-#hinweis .knopf { flex: none; }
 
 /* ═══ ZEITLEISTE (am Handy die Hauptansicht, am Bildschirm neben dem Netz) ═══ */
 #zeitleiste { position: fixed; z-index: 20; top: var(--kopf-h); bottom: 0; left: 0; width: 400px; background: var(--grund); border-right: 1px solid var(--linie); display: flex; flex-direction: column; }
 #list-head { display: flex; align-items: center; justify-content: space-between; padding: 8px 10px 8px 16px; font-size: 13.5px; color: var(--tinte-2); border-bottom: 1px solid var(--linie); }
 #rolle { flex: 1; overflow-y: auto; overscroll-behavior: contain; position: relative; scrollbar-width: thin; }
-#rolle-inhalt { position: relative; padding: 10px 46px 30vh 0; --schritt: 8px; --jahr-b: 50px; --bahn-b: calc(var(--schritt) * 9); }
+#rolle-inhalt { position: relative; min-height: 100%; padding: 10px 46px 30vh 0; --schritt: 8px; --jahr-b: 50px; --bahnen: 9; --bahn-b: calc(var(--schritt) * var(--bahnen)); }
 #boegen { position: absolute; top: 0; left: var(--jahr-b); width: var(--bahn-b); overflow: visible; pointer-events: none; z-index: 1; }
 #boegen path { fill: none; stroke: var(--c); stroke-width: 2; stroke-linecap: round; animation: ein .3s; }
 .bahn-striche { position: absolute; top: 0; bottom: 0; left: var(--jahr-b); width: var(--bahn-b); pointer-events: none; }
 .bahn-striche i { position: absolute; top: 0; bottom: 0; width: 1px; left: calc((var(--b) + .5) * var(--schritt)); background: var(--c); opacity: .3; }
 .zl-jahr { position: relative; display: grid; grid-template-columns: var(--jahr-b) 1fr; }
-.zl-jahr h3 { position: sticky; top: 0; align-self: start; padding: 11px 0 11px 14px; font-size: 13.5px; font-weight: 600; line-height: 22px; color: var(--tinte-2); z-index: 2; }
+.zl-jahr h2 { position: sticky; top: 0; align-self: start; padding: 11px 0 11px 14px; font-size: 13.5px; font-weight: 600; line-height: 22px; color: var(--tinte-2); z-index: 2; }
 .zl-jahr + .zl-jahr { border-top: 1px solid color-mix(in srgb, var(--linie) 60%, transparent); }
 .li-item { position: relative; display: block; width: 100%; padding: 11px 14px 11px calc(var(--bahn-b) + 10px); font-size: 15px; line-height: 22px; border-radius: 0; }
 .li-item::before { content: ''; position: absolute; left: calc((var(--b) + .5) * var(--schritt)); top: 22px; width: var(--d); height: var(--d); margin: calc(var(--d) / -2); border-radius: 50%; background: var(--c); box-shadow: 0 0 0 2.5px var(--grund); z-index: 2; transition: transform .2s; }
@@ -292,7 +311,7 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 .li-t { display: block; color: var(--tinte-2); text-wrap: pretty; }
 .li-item.imp4 .li-t { font-size: 17px; font-weight: 700; color: var(--tinte); } .li-item.imp3 .li-t { font-weight: 600; color: var(--tinte); }
 .li-item.imp2 .li-t { color: var(--tinte); } .li-item.szenario .li-t { font-style: italic; }
-.li-sub { display: block; font-size: 13px; line-height: 18px; color: var(--tinte-3); }
+.li-sub { display: flex; flex-wrap: wrap; gap: 0 .9em; font-size: 13px; line-height: 18px; color: var(--tinte-3); }
 .li-item.lese { background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--c) 13%, transparent) var(--bahn-b), transparent 85%); }
 .li-item.lese::before, .li-item.nah::before { transform: scale(1.45); }
 .li-item.active { background: color-mix(in srgb, var(--c) 18%, transparent); }
@@ -433,19 +452,20 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 #help-box dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; font-size: 14.5px; } #help-box dt { font-weight: 600; } #help-box dd { color: var(--tinte-2); }
 #help-box dt svg { width: 40px; height: 10px; }
 #help-start { margin-top: 22px; }
+#help-mehr { display: none; } .klein #help-mehr { display: flex; width: 100%; min-height: 44px; margin-top: 10px; } .klein .help-starts:not(.alle) button:nth-child(n+7), .klein .help-starts.alle + #help-mehr { display: none; }
 
 #loading { position: fixed; top: 46%; left: 0; right: 0; text-align: center; color: var(--tinte-2); padding: 0 20px; } #loading code { color: var(--tinte); }
 
 /* ═══ HANDY ═══ (Klasse „klein“: Fenster schmaler als 760 oder niedriger als 480 Bildpunkte) */
 .klein { --leiste-h: calc(58px + env(safe-area-inset-bottom, 0px)); --kopf-h: 100px; }
-.klein #kopf { padding: 8px 10px; gap: 8px 10px; }
+.klein #kopf-zeile { padding: 8px 10px; gap: 8px 10px; }
 .klein h1 { font-size: 16px; } .klein #spanne { display: none; }
 .klein #suche { flex: 1 1 150px; max-width: none; margin: 0; order: 1; } .klein #search-in { min-height: 40px; font-size: 16px; } .klein #suche svg { top: 12px; }
 .klein #btn-design { order: 1; width: 40px; min-height: 40px; }
 .klein #search-res { position: fixed; left: 8px; right: 8px; top: 56px; width: auto; max-height: 60vh; overflow-y: auto; }
 .klein .sr { min-height: 46px; font-size: 15px; }
 .klein #filter { order: 2; flex: 1 0 100%; overflow-x: auto; scrollbar-width: none; margin: 0 -10px; padding: 0 10px; } .klein #filter::-webkit-scrollbar { display: none; }
-.klein #filter .knopf { min-height: 36px; } .klein .wahl { flex: none; }
+.klein #filter { gap: 6px; } .klein #filter .knopf { min-height: 36px; } .klein .wahl > .knopf { padding: 0 8px; gap: 5px; } .klein .wahl { flex: none; }
 .klein[data-sicht="ereignis"] #filter, .klein[data-sicht="blasen"] #filter, .klein[data-sicht="zukunft"] #filter, .klein.knapp[data-sicht="zeitleiste"] #filter { display: none; }
 .klein[data-sicht="ereignis"] #marke { display: none; } .klein[data-sicht="ereignis"] #zurueck { display: inline-flex; min-height: 40px; }
 .klein .menue { position: fixed; left: 0; right: 0; top: auto; bottom: 0; width: auto; max-height: 76vh; border-radius: 16px 16px 0 0; border-width: 1px 0 0; padding: 10px 10px calc(16px + env(safe-area-inset-bottom, 0px)); box-shadow: 0 0 0 100vmax rgba(0,0,0,.5); animation: hoch .22s cubic-bezier(.2,.8,.3,1); z-index: 70; }
@@ -455,8 +475,8 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 .klein #leiste button { flex: 1; flex-direction: column; justify-content: center; gap: 2px; padding: 0; font-size: 12px; border-radius: 0; color: var(--tinte-3); } .klein #leiste svg { width: 23px; height: 23px; } .klein #leiste button[aria-pressed="true"] { background: none; box-shadow: inset 0 2px 0 var(--akzent); color: var(--akzent); font-weight: 600; }
 .klein #zeitleiste { top: 0; bottom: 0; left: var(--rand-l); right: 0; width: auto; border: 0; } .klein #list-head { display: none; }
 .klein #schiene { top: calc((100% + var(--kopf-h) - var(--leiste-h)) / 2); } .klein #rolle { scrollbar-width: none; } .klein #rolle::-webkit-scrollbar { display: none; }
-.klein #rolle-inhalt { padding: calc(100px + 8px) 42px calc(var(--leiste-h) + 34vh) 0; --schritt: 7.6px; --jahr-b: 48px; }
-.klein .zl-jahr h3 { top: calc(var(--kopf-h) + 1px); padding-left: 10px; font-size: 14px; } .klein .li-item { min-height: 48px; }
+.klein #rolle-inhalt { padding: calc(108px + var(--kw-h, 0px)) 42px calc(var(--leiste-h) + 34vh) 0; --schritt: 7.6px; --jahr-b: 48px; }
+.klein .zl-jahr h2 { top: calc(var(--kopf-h) + 1px); padding-left: 10px; font-size: 14px; } .klein .li-item { min-height: 48px; }
 .klein:not([data-sicht="zeitleiste"]) #zeitleiste, .klein:not([data-sicht="netz"]) #netz { visibility: hidden; }
 .klein #panel { left: var(--rand-l); right: 0; width: auto; bottom: var(--leiste-h); border: 0; background: var(--grund); padding: 16px 14px 40vh; transform: none; transition: none; }
 .klein #panel.open { animation: rein .26s cubic-bezier(.2,.8,.3,1); transition: none; } .klein #close-btn { display: none; }
@@ -475,7 +495,9 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 .klein .schritte .conn::before, .klein .schritte .conn::after { display: none; } .klein #spieler { display: none; }
 .klein #netz { left: var(--rand-l); }
 .klein #bahn-namen button { min-height: 0; height: 15px !important; padding: 0 8px; border: 0; font-size: 11.5px; line-height: 15px; gap: 6px; color: var(--tinte-2); }
-.klein #netz-fuss { padding: 0 10px; height: 46px; } .klein #netz-fuss .knopf { min-height: 38px; } .klein #netz-fuss .nur-bild { width: 42px; } .klein #legende { display: none; } .klein #netz-fuss #btn-raffer { margin-right: auto; }
+.klein #netz-fuss { padding: 0 10px; height: 46px; } .klein #netz-fuss .knopf { min-height: 38px; } .klein #netz-fuss .nur-bild { width: 42px; } .klein #legende { display: none; } .klein #netz-fuss #zoom-ctl { margin-left: auto; }
+#netz-info { display: none; } .klein #netz-info { display: grid; width: 40px; height: 40px; margin: 0 -8px; } #netz-hilfe { left: 0; bottom: calc(100% + 2px); border-radius: 14px 14px 0 0; }
+#netz-hilfe dl { display: grid; grid-template-columns: max-content 1fr; gap: 5px 14px; margin-top: 7px; } #netz-hilfe dt { font-weight: 600; color: var(--tinte); }
 .klein #blasen-panel { left: var(--rand-l); bottom: var(--leiste-h); padding: 16px 14px 30px; } .klein .bl-box h2 { font-size: 20px; } .klein .bl-flaeche { display: block; } .klein .bl-bild { position: static; margin-bottom: 16px; }
 .klein #zukunft-panel { left: var(--rand-l); bottom: var(--leiste-h); padding: 16px 14px 40px; } .klein .zk-flaeche { display: block; } .klein .zk-flaeche > div { margin-bottom: 30px; } .klein .zk-flaeche > div > h3 { font-size: 17.5px; } .klein #zk-annahme { top: -16px; margin: 0 -4px 14px; }
 .klein .zk-sprung .knopf { min-height: 40px; } .klein #zk-karte { --bogen: 52px; } .klein .zk-z { min-height: 46px; padding-right: 2px; font-size: 15.5px; } .klein .zk-z span { font-size: 14px; } .klein .zk-frage { padding: 0 0 28px 18px; } .klein .zk-ast { padding-left: 66px; } .klein .zk-ast svg { left: -18px; width: 80px; }
@@ -484,12 +506,17 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 .klein .umschalter { display: flex; flex: 1 1 100%; } .klein .umschalter button { flex: 1; min-height: 40px; text-align: center; padding: 0 8px; }
 .klein .bl-knopf { grid-template-columns: 40px 1fr 14px; padding: 11px 2px; } .klein .bl-balken { grid-column: 2; grid-row: 2; } .klein .bl-dauer { grid-column: 2; grid-row: 3; } .klein .bl-pfeil { grid-column: 3; grid-row: 1; } .klein .bl-mehr { padding-left: 56px; } .klein .bl-links button { padding: 10px 13px; font-size: 15px; } .klein #bl-ohne { grid-template-columns: 1fr; }
 .klein #help-overlay { padding: 0; align-items: flex-end; } .klein #help-box { max-height: 94%; padding: 20px 18px calc(24px + env(safe-area-inset-bottom, 0px)); border-radius: 18px 18px 0 0; border-width: 1px 0 0; animation: hoch .28s cubic-bezier(.2,.8,.3,1); } .klein #help-box h2 { font-size: 22px; } .klein #help-box dl { grid-template-columns: 1fr; gap: 1px; } .klein #help-box dd { margin-bottom: 9px; }
-.klein #hinweis { left: 8px; right: 8px; transform: none; max-width: none; justify-content: space-between; } .klein.knapp #hinweis { top: 64px; }
+.klein #kettenwahl { display: grid; grid-template-columns: minmax(0, max-content) 1fr 44px; gap: 0 2px; padding: 0 2px 7px 12px; } .klein #kw-frage { font-size: 15px; } .klein .rund-i { width: 40px; height: 40px; }
+.klein #kw-felder { grid-column: 1 / -1; grid-row: 2; padding-right: 10px; } .klein .kw-feld { min-height: 46px; padding: 3px 7px; gap: 7px; font-size: 13.5px; } .klein .kw-feld span { -webkit-line-clamp: 3; } .klein .kw-luecke { width: 30px; }
+.klein #kw-lage { grid-column: 1 / -1; grid-row: 3; padding: 6px 10px 0 0; font-size: 13px; line-height: 18px; } .klein #kw-weg { grid-column: 3; grid-row: 1; width: 40px; min-height: 40px; padding: 0; border: 0; background: none; } .klein #kw-weg span { display: none; } .klein #kw-weg svg { display: block; }
+.klein .info { left: 0; right: 0; width: auto; max-height: calc(100vh - var(--kopf-h) - var(--leiste-h) - 14px); max-height: calc(100dvh - var(--kopf-h) - var(--leiste-h) - 14px); padding: 13px 16px 16px; border-width: 1px 0; font-size: 14.5px; line-height: 1.45; } .klein .info .knopf { min-height: 42px; }
+.klein #kw-hilfe { left: 0; top: 100%; width: auto; border-radius: 0 0 14px 14px; }
 /* Handy quer: Leiste links statt unten, damit die Höhe dem Inhalt bleibt */
 .klein.quer { --leiste-h: 0px; --rand-l: 66px; --kopf-h: 56px; }
-.klein.quer #kopf { flex-wrap: nowrap; } .klein.quer #filter { flex: 0 1 auto; order: 1; margin: 0; padding: 0; } .klein.quer #suche { flex: 1 1 110px; } .klein.quer #search-res { left: 74px; }
+.klein.quer #kopf-zeile { flex-wrap: nowrap; } .klein.quer #filter { flex: 0 1 auto; order: 1; margin: 0; padding: 0; } .klein.quer #suche { flex: 1 1 110px; } .klein.quer #search-res { left: 74px; }
 .klein.quer #leiste { top: 0; right: auto; width: 66px; height: auto; flex-direction: column; border: 0; border-right: 1px solid var(--linie); padding: 4px 0; } .klein.quer #leiste button[aria-pressed="true"] { box-shadow: inset 2px 0 0 var(--akzent); }
-.klein.quer #rolle-inhalt { padding-top: 64px; } .klein.quer .wegweiser { display: none; }
+.klein.quer #kettenwahl { grid-template-columns: 1fr 40px 44px; padding: 4px 2px 4px 10px; } .klein.quer #kw-frage, .klein.quer #kw-lage:not(.nein) { display: none; } .klein.quer #kw-felder { grid-column: 1; grid-row: 1; padding: 0; } .klein.quer .kw-feld { min-height: 40px; } .klein.quer #kw-lage.nein { position: absolute; left: 0; right: 0; top: 100%; padding: 5px 12px; background: var(--akzent-flaeche); }
+.klein.quer #rolle-inhalt { padding-top: calc(64px + var(--kw-h, 0px)); } .klein.quer .wegweiser { display: none; }
 
 @keyframes ein { from { opacity: 0; } }
 @keyframes auf { from { opacity: 0; transform: translateY(-5px); } }
@@ -501,7 +528,7 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 @keyframes puls { 0% { transform: scale(1); opacity: .9; } 70%, 100% { transform: scale(2.3); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
 @media (max-width: 1300px) { #spanne { display: none; } #leiste button { padding: 0 8px; gap: 6px; } #filter { gap: 6px; } .wahl > .knopf { padding: 0 9px; } }
-@media (max-width: 1180px) { .bl-flaeche { display: block; } .bl-bild { position: static; margin-bottom: 20px; } }
+@media (max-width: 1180px) { body:not(.klein) #kw-frage { display: none; } body:not(.klein) #kw-lage { flex: 1 0 215px; }  .bl-flaeche { display: block; } .bl-bild { position: static; margin-bottom: 20px; } }
 @media (max-width: 1400px) { .zk-flaeche { grid-template-columns: 340px minmax(0, 1fr); gap: 26px 40px; } #zk-l { grid-column: 1 / -1; } #zk-lehren { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 12px; } .zk-lehre { margin: 0; } }
 @media (min-width: 1401px) { .zk-sprung [data-sprung] { display: none; } }
 @media (max-width: 1560px) { body:not(.klein) #leiste svg { display: none; } }
@@ -515,6 +542,7 @@ document.body.classList.toggle('klein', matchMedia('(max-width: 759px), (max-hei
 </script>
 
 <header id="kopf">
+<div id="kopf-zeile">
   <button id="zurueck" class="knopf" type="button" aria-label="Zurück zur vorigen Ansicht"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Zurück</button>
   <h1 id="marke"><button type="button" id="btn-anfang" title="Zurück zum Anfang: alle Filter und die Auswahl aufheben">Kausal<em>netz</em></button><span id="spanne"></span></h1>
   <nav id="leiste" aria-label="Ansichten">
@@ -534,6 +562,25 @@ document.body.classList.toggle('klein', matchMedia('(max-width: 759px), (max-hei
   <div id="suche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
     <input id="search-in" type="search" placeholder="Ereignis suchen" aria-label="Ereignis suchen" autocomplete="off" enterkeyhint="search"><div id="search-res"></div></div>
   <button class="knopf nur-bild" id="btn-design" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor"/></svg></button>
+</div>
+<section id="kettenwahl" aria-label="Kette: zwei Ereignisse wählen" hidden>
+  <p id="kw-frage">Was verbindet zwei Ereignisse?</p>
+  <button type="button" id="kw-info" class="rund-i" aria-expanded="false" aria-controls="kw-hilfe" title="Was ist eine Kette?" aria-label="Was ist eine Kette?"><i aria-hidden="true">i</i></button>
+  <div id="kw-felder"></div>
+  <p id="kw-lage" role="status"></p>
+  <button type="button" id="kw-weg" class="knopf" aria-label="Kette abbrechen"><span>Abbrechen</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div id="kw-hilfe" class="info" hidden>
+    <h2>Was ist eine Kette?</h2>
+    <p>Sie zeigt Schritt für Schritt, wie ein Ereignis zu einem anderen geführt hat.</p>
+    <ol>
+      <li><b>Erstes Ereignis wählen:</b> in der Zeitleiste oder im Netz antippen oder oben suchen.</li>
+      <li><b>Zweites Ereignis wählen:</b> genauso. Welches der beiden früher war, ist egal.</li>
+      <li><b>Kette lesen:</b> der kürzeste Weg von der Ursache zur Folge, jeder Schritt begründet.</li>
+    </ol>
+    <div id="kw-weg-beispiel"><b>Beispiel:</b></div>
+    <div class="e-knoepfe"><button type="button" class="knopf haupt" id="kw-beispiel">Beispiel ansehen</button><button type="button" class="knopf" id="kw-zufall">Überrasch mich</button></div>
+  </div>
+</section>
 </header>
 
 <main>
@@ -553,6 +600,17 @@ document.body.classList.toggle('klein', matchMedia('(max-width: 759px), (max-hei
   <div id="leer" hidden><div>Kein Ereignis passt zu diesen Filtern.</div><button class="knopf" type="button" data-filter-weg>Filter löschen</button></div>
   <div id="netz-fuss">
     <button class="knopf" id="btn-raffer" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><span>Zeitraffer</span></button>
+    <button type="button" id="netz-info" class="rund-i" aria-expanded="false" aria-controls="netz-hilfe" title="So liest du das Netz" aria-label="So liest du das Netz"><i aria-hidden="true">i</i></button>
+    <div id="netz-hilfe" class="info" hidden>
+      <h2>So liest du das Netz</h2>
+      <dl>
+        <dt>Zeile</dt><dd>eine Weltregion, links früher, rechts später</dd>
+        <dt>Punkt</dt><dd>ein Ereignis: je größer, desto wichtiger. Antippen zeigt Ursachen und Folgen.</dd>
+        <dt>Gestrichelt</dt><dd>offene Frage oder möglicher Ausgang, keine Tatsache</dd>
+        <dt>Linie</dt><dd>führt von der Ursache zur Folge</dd>
+        <dt>Finger</dt><dd>Einer verschiebt die Zeit, zwei dehnen sie. Beim Dehnen erscheinen mehr Namen.</dd>
+      </dl>
+    </div>
     <div id="legende"></div>
     <div id="zoom-ctl" role="group" aria-label="Zeitachse dehnen">
       <button class="knopf nur-bild" id="zoom-out" type="button" title="Mehr Jahre zeigen" aria-label="Mehr Jahre zeigen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
@@ -619,8 +677,6 @@ document.body.classList.toggle('klein', matchMedia('(max-width: 759px), (max-hei
 </section>
 </main>
 
-<div id="hinweis" role="status" hidden><span></span><button class="knopf" type="button" id="hinweis-weg">Abbrechen</button></div>
-
 <div id="help-overlay" role="dialog" aria-modal="true" aria-labelledby="help-title" hidden>
   <div id="help-box">
     <button id="help-close" class="knopf nur-bild" type="button" aria-label="Hilfe schließen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
@@ -642,19 +698,20 @@ document.body.classList.toggle('klein', matchMedia('(max-width: 759px), (max-hei
       <button type="button" data-start="herzl" class="g-nahost">Von Herzl zum 7. Oktober<small></small></button>
       <button type="button" data-start="oel" class="g-nahost">Von Persiens Öl zum Iran-Krieg<small></small></button>
       <button type="button" data-start="kongo" class="g-afrika">Vom Wettlauf um Afrika zum Kongokrieg<small></small></button>
-      <button type="button" data-start="schoenerer" class="g-europa">Von Schönerer zur FPÖ<small></small></button>
+      <button type="button" data-start="oesterreich" class="g-europa">Österreich: vom Gründerkrach zum EU-Beitritt<small></small></button>
       <button type="button" data-start="panik" class="g-usa">Von Bankenpanik zu Bankenpanik<small></small></button>
       <button type="button" data-start="klima" class="g-global">Von der Dampfmaschine zum Klimavertrag<small></small></button>
       <button type="button" data-start="glasfaser" class="g-usa">Vom Glasfaser-Wahn zur KI<small></small></button>
       <button type="button" data-start="raffer" class="g-europa">Zeitraffer<small>Zusehen, wie das Netz seit <span class="start-jahr"></span> wächst</small></button>
     </div>
+    <button type="button" class="knopf" id="help-mehr"></button>
 
     <h3>So liest du es</h3>
     <dl>
       <dt>Farbe</dt><dd>Die Weltregion. Im Netz hat jede Region eine eigene Bahn, die Zeit läuft von links nach rechts.</dd>
       <dt>Größe</dt><dd>Die Wichtigkeit: von epochal über historisch und wichtig bis relevant.</dd>
       <dt>Ereignis antippen</dt><dd>Links beziehungsweise oben stehen die Ursachen, rechts beziehungsweise unten die Folgen. Von dort geht es zum nächsten Ereignis weiter.</dd>
-      <dt>Kette</dt><dd>Zwei Ereignisse wählen: Das Netz findet den kürzesten Weg von Ursache zu Folge.</dd>
+      <dt>Kette</dt><dd>Zwei Ereignisse wählen: Das Netz findet den kürzesten Weg von der Ursache zur Folge und begründet jeden Schritt. Das runde „i“ daneben erklärt es an einem Beispiel.</dd>
       <dt>Gestrichelt</dt><dd>Keine Tatsache: eine offene Frage oder ein möglicher Ausgang, mit Gründen dafür und dagegen und den Signalen, an denen man ihn erkennt.</dd>
       <dt>Dicke Linie</dt><dd>Nur bei offenen Fragen: Je dicker die Linie, desto wahrscheinlicher der Ausgang. Die Zahlen sind Einschätzungen und werden nachgeführt.</dd>
       <dt>Tastatur</dt><dd>/ springt in die Suche, Esc schließt, die Pfeiltasten gehen eine Kette durch. Die Zurück-Taste des Browsers führt zum vorigen Ereignis.</dd>
@@ -833,13 +890,14 @@ function kuerzesterWeg(a, b) {                    // immer in der Richtung Ursac
 
 // ═══ ZUSTAND ═══
 // Alles, was man sieht, folgt aus z. Jede Bedienung ändert z und ruft zeichne() auf.
-const z = {...ANFANG, sel: null, uT: 1, fT: 1, weg: null, schritt: -1, kWahl: false, kStart: null, erreichbar: null,
-           ansicht: '', handy: 'zeitleiste', liste: false};       // ansicht: „blasen“, „zukunft“ oder leer
+const z = {...ANFANG, sel: null, uT: 1, fT: 1, weg: null, schritt: -1, kWahl: false, kStart: null, kVon: false, erreichbar: null,
+           ansicht: '', handy: 'zeitleiste', liste: false};       // ansicht: „blasen“, „zukunft“ oder leer; kVon: Die Kettenwahl begann bei einem Ereignis oder einer Kette
 const KLEIN = matchMedia('(max-width: 759px), (max-height: 479px)'), RUHIG = matchMedia('(prefers-reduced-motion: reduce)');
 let klein = KLEIN.matches;
-const passt = n => (z.imp === 'alle' || n.imp >= +z.imp) && (z.thema === 'alle' || (n.tags || []).includes(z.thema));
+const imThema = n => z.thema === 'alle' || (n.tags || []).includes(z.thema);
+const passt = n => (z.imp === 'alle' || n.imp >= +z.imp) && imThema(n);
 const imRaum = n => (z.region === 'alle' || n.r === z.region) && (z.raum === 'alle' || n.g.id === z.raum);
-const sichtbar = n => passt(n) && imRaum(n);
+const sichtbar = n => passt(n) && imRaum(n), imFilter = n => imThema(n) && imRaum(n);       // imFilter: ohne Rücksicht auf die Wichtigkeit
 const gefiltert = () => Object.keys(ANFANG).some(k => z[k] !== ANFANG[k]);
 const sicht = () => z.ansicht ? z.ansicht : z.sel || z.weg ? 'ereignis' : klein ? z.handy : 'netz';
 
@@ -864,16 +922,17 @@ function ansichtAdresse() {
   return location.origin + location.pathname + (q ? '?' + q : '');
 }
 // Ein anderes Ereignis, eine andere Kette, die Blasen: neuer Eintrag im Verlauf, die Zurück-Taste führt dorthin zurück.
-// Filter und Ebenen ersetzen nur den laufenden Eintrag.
-let stelle = 0, letzteAnsicht = null, letzteFrage = '', stellHer = false;
+// Filter und Ebenen ersetzen nur den laufenden Eintrag, ebenso das Ergebnis einer Kettenwahl, die bei einem Ereignis begann.
+let stelle = 0, letzteAnsicht = null, letzteFrage = '', stellHer = false, wahlOffen = false;
 const spur = [];                                  // eigener Verlauf, falls der Browser keinen zulässt (eingebettete Seite, lokale Datei)
 const ansichtKennung = () => z.ansicht ? 'a:' + z.ansicht : z.weg ? `k:${z.weg[0].id}>${z.weg[z.weg.length - 1].id}` : z.sel ? 'n:' + z.sel.id : '';
 function schreibeAdresse() {
-  const url = ansichtAdresse(), id = ansichtKennung(), neu = !stellHer && letzteAnsicht !== null && id !== letzteAnsicht;
+  const url = ansichtAdresse(), id = ansichtKennung(), anders = !stellHer && letzteAnsicht !== null && id !== letzteAnsicht, neu = anders && !wahlOffen;
   try {
     if(neu) { history.pushState({stelle: stelle + 1}, '', url); stelle++; }
     else history.replaceState({stelle}, '', url);
   } catch(e) { if(neu) spur.push(letzteFrage); }
+  wahlOffen = z.kWahl && (anders || wahlOffen);
   letzteAnsicht = id;
   letzteFrage = url.split('?')[1] || '';
 }
@@ -894,6 +953,7 @@ function leseAdresse(frage = location.search) {
   if(!z.weg && n) Object.assign(z, {sel: n, uT: p.has('ursachen') ? tiefe(p.get('ursachen')) : 1, fT: p.has('folgen') ? tiefe(p.get('folgen')) : 1});
 }
 function stelleHer(frage) { stellHer = true; leseAdresse(frage); zeichne(); stellHer = false; }
+function zurueck() { if(stelle > 0) history.back(); else if(spur.length) stelleHer(spur.pop()); else uebersicht(); }
 window.addEventListener('popstate', e => { stelle = e.state && e.state.stelle || 0; stelleHer(); });
 function kopiereLink(btn) {
   const url = ansichtAdresse(), text = btn.innerHTML;
@@ -904,6 +964,7 @@ function kopiereLink(btn) {
 
 // ═══ BEDIENUNG: WAS DIE KLICKS TUN ═══
 function zeichne(o = {}) {
+  info(null);
   zeigeSicht();
   zeigeFilter();
   messeKopf();                                    // ein langer Filtername kann die Kopfzeile umbrechen
@@ -913,6 +974,7 @@ function zeichne(o = {}) {
   if(z.ansicht === 'zukunft') zeigeZukunft();
   schreibeAdresse();
   ordne(o.dauer);
+  bewache();
 }
 function ereignis(n, o = {}) {                    // Ereignis öffnen, mit Ursachen und Folgen
   Object.assign(z, {sel: n, weg: null, ansicht: '', kWahl: false, kStart: null, schritt: -1});
@@ -940,25 +1002,78 @@ function waehle(n) {                              // Klick auf ein Ereignis, ega
   if(n === z.kStart) { z.kStart = null; return zeichne(); }
   if(z.erreichbar.has(n)) return kette(z.kStart, n);
   schuettle(n);
-  zeigeHinweis(`„${n.titel}“ ist mit „${z.kStart.titel}“ nicht verbunden. Wähle ein anderes Ereignis.`);
+  zeigeKettenwahl(n);
 }
 function starteKette() {
-  if(z.kWahl) return uebersicht();
+  if(z.kWahl) return ketteAb();
   const start = z.sel;                            // Ist schon ein Ereignis offen, beginnt die Kette dort
-  Object.assign(z, {kWahl: true, kStart: start, erreichbar: start && verbunden(start), sel: null, weg: null, ansicht: '', schritt: -1});
+  Object.assign(z, {kWahl: true, kStart: start, kVon: !!(z.sel || z.weg), erreichbar: start && verbunden(start), sel: null, weg: null, ansicht: '', schritt: -1});
   zeichne();
 }
+function ketteAb() { z.kVon ? zurueck() : uebersicht(); }    // Wahl abbrechen: dorthin zurück, wo sie begonnen hat
 window.selectById = id => { if(byId[id]) ereignis(byId[id]); };   // auch von außen aufrufbar, etwa selectById("trump_2016")
 function schuettle(n) {
   [n.el, $(`#list-body [data-id="${CSS.escape(n.id)}"]`)].forEach(e => { if(e) { e.classList.add('schuettelt'); setTimeout(() => e.classList.remove('schuettelt'), 400); } });
 }
-function zeigeHinweis(text) { const h = $('#hinweis'); h.hidden = !text; if(text) h.firstElementChild.textContent = text; }
+// Kettenwahl: zwei Felder, die der Reihe nach gefüllt werden. nein: dieses Ereignis ist mit dem ersten nicht verbunden
+function zeigeKettenwahl(nein) {
+  const a = z.kStart, tun = klein ? 'antippen' : 'anklicken', lage = $('#kw-lage');
+  $('#kettenwahl').hidden = !z.kWahl;
+  $('#search-in').placeholder = !z.kWahl ? klein ? 'Suchen' : 'Ereignis suchen' : (a ? 'Zweites' : 'Erstes') + (klein ? ' suchen' : ' Ereignis suchen');
+  if(!z.kWahl) return;
+  const feld = (nr, n, text, dran) => n ? `<button type="button" class="kw-feld da g-${n.g.id}" aria-label="Erstes Ereignis: ${html(n.titel)}. Ein anderes nehmen"><b>${nr}</b><span><small>${jahrText(n)}</small> ${html(n.knapp)}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>`
+    : `<button type="button" class="kw-feld${dran ? ' dran' : ''}"><b>${nr}</b><span>${text}</span></button>`;
+  $('#kw-felder').innerHTML = feld(1, a, `Erstes Ereignis ${tun}`, true) + '<i class="kw-luecke" aria-hidden="true"><span>?</span></i>' + feld(2, null, a ? `Zweites Ereignis ${tun}` : 'Zweites Ereignis', !!a);
+  const liste = klein && z.handy === 'zeitleiste', weiter = a && liste && !zurWahl().every(n => n === a || imFilter(n));
+  lage.classList.toggle('nein', !!nein);
+  lage.textContent = nein ? `Nicht verbunden: „${nein.knapp}“` : !a ? klein ? 'In der Liste, im Netz oder über die Suche' : 'Im Netz, in der Zeitleiste oder über die Suche'
+    : !liste ? 'Blasse Ereignisse sind nicht damit verbunden' : weiter ? 'Zum Filter passt zu wenig, hier stehen alle verbundenen' : 'Unten stehen nur noch verbundene' + (gefiltert() ? ', passend zum Filter' : ' Ereignisse');
+}
+// Zweites Ereignis: verbunden und passend zum Filter. Sind das weniger als sechs, kommen die weniger wichtigen dazu, dann die historischen aus allen Regionen und Themen
+function zurWahl() {
+  const wahl = f => knoten.filter(n => n === z.kStart || z.erreichbar.has(n) && f(n));
+  return [sichtbar, imFilter, n => n.imp >= 3, () => true].map(wahl).find((m, i) => m.length > 6 || i === 3);
+}
+$('#kw-felder').addEventListener('click', e => {  // volles Feld: anderes Ereignis nehmen; leeres Feld: suchen
+  const f = e.target.closest('.kw-feld');
+  if(!f) return;
+  if(f.classList.contains('da')) { z.kStart = null; return zeichne(); }
+  suchFeld.focus();
+});
+$('#kw-weg').addEventListener('click', ketteAb);
+// Runde „i“-Knöpfe klappen ihre Erklärung auf (aria-controls), höchstens eine auf einmal; ohne Knopf gehen alle zu
+const infoOffen = () => $('.rund-i[aria-expanded="true"]');
+function info(knopf) {
+  const war = infoOffen();
+  if(knopf === war || !knopf && !war) return;
+  $$('.rund-i').forEach(b => { b.setAttribute('aria-expanded', b === knopf); document.getElementById(b.getAttribute('aria-controls')).hidden = b !== knopf; });
+  if(knopf && !$('#kw-weg-beispiel span')) $('#kw-weg-beispiel').innerHTML += kuerzesterWeg(...KETTEN.kette.map(i => byId[i])).map(n => `<span class="g-${n.g.id}">${html(n.knapp)}</span>`).join('');
+  bewache();
+}
+document.addEventListener('click', e => { const b = e.target.closest('.rund-i'); if(b) info(b === infoOffen() ? null : b); else if(!e.target.closest('.info')) info(null); });
+$('#kw-beispiel').addEventListener('click', () => STARTS.kette());
+$('#kw-zufall').addEventListener('click', () => { // irgendein historisches Ereignis und eines, das vier bis sechs Schritte danach kommt
+  const gross = knoten.filter(n => n.imp >= 3 && !n.szenario);
+  for(let i = 0; i < 200; i++) {
+    const a = gross[Math.floor(Math.random() * gross.length)], ziele = [...ebenen(a, 'raus', 6)].filter(([n, t]) => t > 3 && gross.includes(n));
+    if(ziele.length) return kette(a, ziele[Math.floor(Math.random() * ziele.length)][0]);
+  }
+});
+// Zurück-Geste am Handy: schließt, was gerade offen ist, statt die Seite zu verlassen (Browser ohne CloseWatcher gehen wie bisher zurück)
+let waechter = null;
+function bewache() {
+  if(waechter) { waechter.onclose = null; waechter.destroy(); waechter = null; }
+  const zu = !klein || !window.CloseWatcher ? null : !$('#help-overlay').hidden ? () => hilfe(false) : MENUES.some(([, m]) => !$(m).hidden) ? () => menue(null)
+    : infoOffen() ? () => info(null) : z.kWahl ? ketteAb : null;
+  if(!zu) return;
+  waechter = new CloseWatcher();
+  waechter.onclose = () => { waechter = null; zu(); };
+}
 
 function zeigeSicht() {
   klein = KLEIN.matches;
   const s = sicht(), b = document.body;
   b.classList.toggle('klein', klein);
-  $('#search-in').placeholder = klein ? 'Suchen' : 'Ereignis suchen';
   b.classList.toggle('quer', klein && innerHeight < 480 && innerWidth > innerHeight);
   b.classList.toggle('hoch', !klein && innerWidth < 1000 && innerHeight > innerWidth);
   if(b.dataset.sicht !== s) { b.classList.remove('knapp'); b.dataset.sicht = s; schwebeAus(); }
@@ -968,19 +1083,19 @@ function zeigeSicht() {
   $('#zukunft-panel').hidden = z.ansicht !== 'zukunft';
   if(z.ansicht !== 'zukunft') delete $('#zukunft-panel').dataset.da;
   $('#panel').classList.toggle('open', s === 'ereignis');
-  const an = {zeitleiste: klein ? !z.ansicht && !z.kWahl && z.handy === 'zeitleiste' : z.liste, netz: !z.ansicht && !z.kWahl && (klein ? z.handy === 'netz' : !z.weg), blasen: s === 'blasen', zukunft: s === 'zukunft', kette: z.kWahl || (!klein && !!z.weg)};
+  const an = {zeitleiste: klein ? !z.ansicht && !z.kWahl && !z.weg && z.handy === 'zeitleiste' : z.liste, netz: !z.ansicht && !z.kWahl && !z.weg && (!klein || z.handy === 'netz'), blasen: s === 'blasen', zukunft: s === 'zukunft', kette: z.kWahl || !!z.weg};
   $$('#leiste [data-ziel]').forEach(e => { if(e.dataset.ziel in an) e.setAttribute('aria-pressed', an[e.dataset.ziel]); });
-  const tun = klein ? 'Tippe' : 'Klicke';
-  zeigeHinweis(!z.kWahl ? '' : !z.kStart ? `Kette: ${tun} das erste Ereignis an.`
-    : `Kette ab „${z.kStart.titel}“ (${jahrText(z.kStart)}): ${tun} das zweite Ereignis an. ` + (klein ? 'Hier stehen nur die verbundenen.' : 'Die blassen sind nicht verbunden.'));
+  zeigeKettenwahl();
   messeKopf();
 }
-const kopfMass = {h: 57, l: 0, b: 0};
+const kopfMass = {h: 57, l: 0, b: 0, kw: 0};      // Kopfzeile, linke und untere Leiste, Kettenwahl
 function messeKopf() {                            // Die Kopfzeile kann umbrechen: Alles darunter richtet sich nach ihrer wirklichen Höhe
   const h = $('#kopf').offsetHeight;
   if(klein) document.documentElement.style.removeProperty('--kopf-h'); else document.documentElement.style.setProperty('--kopf-h', h + 'px');
   document.body.style.setProperty('--kopf-h', h + 'px');
   kopfMass.h = h;
+  kopfMass.kw = $('#kettenwahl').offsetHeight;
+  document.body.style.setProperty('--kw-h', kopfMass.kw + 'px');
   kopfMass.l = document.body.classList.contains('quer') ? 66 : 0;
   kopfMass.b = klein && !kopfMass.l ? $('#leiste').offsetHeight : 0;
 }
@@ -998,10 +1113,9 @@ $('#leiste').addEventListener('click', e => {
   }
   if(ziel === 'netz') { if(klein) z.handy = 'netz'; return uebersicht(); }
 });
-$('#hinweis-weg').addEventListener('click', uebersicht);
 $('#close-btn').addEventListener('click', uebersicht);
 $('#list-close').addEventListener('click', () => { z.liste = false; zeichne(); $('#btn-list').focus(); });
-$('#zurueck').addEventListener('click', () => { if(stelle > 0) history.back(); else if(spur.length) stelleHer(spur.pop()); else uebersicht(); });
+$('#zurueck').addEventListener('click', zurueck);
 $('#btn-anfang').addEventListener('click', () => { z.liste = false; filtere({...ANFANG, kWahl: false, kStart: null}); });
 document.addEventListener('click', e => { if(e.target.closest('[data-filter-weg], #btn-reset')) filtere({...ANFANG}); });
 
@@ -1028,6 +1142,7 @@ const MENUES = [['#region-btn', '#region-menu'], ['#imp-btn', '#imp-menu'], ['#t
 }
 function menue(offen) {                           // genau eines oder keines
   MENUES.forEach(([b, m]) => { const auf = m === offen; $(m).hidden = !auf; $(b).setAttribute('aria-expanded', auf); });
+  bewache();
   if(!offen) return;
   const feld = $(offen + ' input');
   if(feld) { feld.value = ''; feld.dispatchEvent(new Event('input')); if(!klein) feld.focus(); }
@@ -1056,9 +1171,9 @@ MENUES.forEach(([b, m]) => {
 document.addEventListener('click', () => menue(null));
 function zeigeFilter() {
   const setz = (btn, text, an) => { $(btn).textContent = text; $(btn).classList.toggle('gesetzt', an); };
-  setz('#region-btn', z.region !== 'alle' ? RNAME[z.region] || z.region : z.raum !== 'alle' ? RAUM[z.raum].name : 'Alle Regionen', z.region !== 'alle' || z.raum !== 'alle');
+  setz('#region-btn', z.region !== 'alle' ? RNAME[z.region] || z.region : z.raum !== 'alle' ? RAUM[z.raum].name : klein ? 'Region' : 'Alle Regionen', z.region !== 'alle' || z.raum !== 'alle');
   setz('#imp-btn', IMP_WAHL[z.imp], z.imp !== ANFANG.imp);
-  setz('#tag-btn', z.thema === 'alle' ? 'Alle Themen' : TAG_NAME[z.thema] || z.thema, z.thema !== 'alle');
+  setz('#tag-btn', z.thema === 'alle' ? klein ? 'Thema' : 'Alle Themen' : TAG_NAME[z.thema] || z.thema, z.thema !== 'alle');
   $('#btn-reset').hidden = !gefiltert();
   $$('#imp-menu .dd-item').forEach(i => i.setAttribute('aria-pressed', i.dataset.imp === z.imp));
   $$('#tag-menu .dd-item').forEach(i => i.setAttribute('aria-pressed', i.dataset.tag === z.thema));
@@ -1081,7 +1196,7 @@ function sucheEreignisse(roh) {
     const p = e.t.startsWith(q) ? 100 : e.t.includes(' ' + q) ? 80 : e.t.includes(q) ? 60 : yr === q ? (e.n.szenario ? 45 : 50) : e.id.includes(q) ? 40
       : worte.every(w => e.t.includes(w) || e.meta.includes(w) || e.id.includes(w) || yr === w) ? 30 : e.d.includes(q) ? 10
       : worte.length > 1 && worte.every(w => e.t.includes(w) || e.d.includes(w) || e.meta.includes(w)) ? 5 : 0;
-    if(p) out.push({n: e.n, p: p + e.n.imp * 10});
+    if(p && (!z.kStart || e.n !== z.kStart && z.erreichbar.has(e.n))) out.push({n: e.n, p: p + e.n.imp * 10});      // zweites Ereignis einer Kette: nur, was verbunden ist
   }
   return out.sort((a, b) => b.p - a.p || a.n.folge - b.n.folge).slice(0, 8).map(o => o.n);
 }
@@ -1089,7 +1204,7 @@ const suchFeld = $('#search-in'), suchListe = $('#search-res');
 function zeigeTreffer() {
   treffer = sucheEreignisse(suchFeld.value);
   trefferNr = -1;
-  suchListe.innerHTML = suchFeld.value.trim().length < 2 ? '' : !treffer.length ? '<div class="sr sr-leer">Kein Treffer</div>'
+  suchListe.innerHTML = suchFeld.value.trim().length < 2 ? '' : !treffer.length ? `<div class="sr sr-leer">${z.kStart ? 'Kein verbundenes Ereignis gefunden' : 'Kein Treffer'}</div>`
     : treffer.map((n, i) => `<button type="button" class="sr g-${n.g.id}" data-nr="${i}" tabindex="-1"><i class="punkt"></i><span class="sr-yr">${jahrText(n)}</span><span>${html(n.titel)}</span></button>`).join('');
 }
 function nimmTreffer(n) { suchFeld.value = ''; zeigeTreffer(); suchFeld.blur(); waehle(n); }
@@ -1113,9 +1228,11 @@ document.addEventListener('keydown', e => {
   if(e.key !== 'Escape') return;
   if(!$('#help-overlay').hidden) return hilfe(false);
   if(MENUES.some(([, m]) => !$(m).hidden)) return menue(null);
+  if(infoOffen()) { const b = infoOffen(); info(null); return b.focus(); }
   if(suchFeld.value || suchListe.innerHTML) { suchFeld.value = ''; zeigeTreffer(); return; }
   if(rafferLaeuft()) return rafferEnde();
-  if(z.ansicht || z.sel || z.weg || z.kWahl) return uebersicht();
+  if(z.kWahl) return ketteAb();
+  if(z.ansicht || z.sel || z.weg) return uebersicht();
   if(z.liste) { z.liste = false; zeichne(); }
 });
 
@@ -1239,7 +1356,7 @@ $('#panel').addEventListener('click', e => {
   if((b = t('#bl-verweis'))) { Object.assign(z, {ansicht: 'blasen', sel: null}); blOffen = b.dataset.blase; return zeichne(); }
   if((b = t('#src-toggle'))) { const l = $('#panel .src-list'); l.hidden = !l.hidden; return b.setAttribute('aria-expanded', !l.hidden); }
   if(t('#kette-ab')) return starteKette();
-  if(t('#kette-neu')) { uebersicht(); return starteKette(); }
+  if(t('#kette-neu')) return starteKette();
   if(t('a')) return;
   if((b = t('.conn[data-id]'))) waehle(byId[b.dataset.id]);
 });
@@ -1275,8 +1392,7 @@ function gehe(i) {
 // Eine Zeile je Ereignis, von oben nach unten durch die Zeit. Die feinen Linien links sind dieselben Weltregionen wie im Netz.
 // Was beim Rollen in Lesehöhe steht, zeigt seine Verbindungen: nach oben die Ursachen, nach unten die Folgen.
 const rolle = $('#rolle');
-let zeilen = [], zeileVon = new Map(), listenStand = null, lese = null, letzteHoehe = 0;
-$('#bahn-striche').innerHTML = RAEUME.map((g, i) => `<i class="g-${g.id}" style="--b:${i}"></i>`).join('');
+let zeilen = [], zeileVon = new Map(), bahnNr = new Map(), listenStand = null, listenKopf = 0, lese = null, letzteHoehe = 0;
 const anzahlText = n => [n.rein.length && mz(n.rein.length, 'Ursache', 'Ursachen'), n.raus.length && mz(n.raus.length, 'Folge', 'Folgen')].filter(Boolean).join(' · ');
 function zeichneListe(o = {}) {
   if(!klein && !z.liste) { listenStand = null; return; }
@@ -1284,14 +1400,18 @@ function zeichneListe(o = {}) {
   if(k !== listenStand) {
     const erstes = listenStand === null, vorher = lese;
     listenStand = k;
-    let menge = knoten.filter(sichtbar);
-    if(z.kStart) { menge = knoten.filter(n => z.erreichbar.has(n) && (passt(n) || n === z.kStart)); if(menge.length < 6) menge = [...z.erreichbar]; }
+    const menge = z.kStart ? zurWahl() : knoten.filter(sichtbar);
     menge.sort((a, b) => a.folge - b.folge);
+    // Nur die Bahnen, die vorkommen: Wer nach einem Land filtert, bekommt mehr Platz für den Text
+    const bahnen = RAEUME.filter(g => menge.some(n => n.g === g));
+    bahnNr = new Map(bahnen.map((g, i) => [g, i + (bahnen.length < 4 ? .5 : 0)]));
+    $('#rolle-inhalt').style.setProperty('--bahnen', Math.max(4, bahnen.length));
+    $('#bahn-striche').innerHTML = bahnen.map(g => `<i class="g-${g.id}" style="--b:${bahnNr.get(g)}"></i>`).join('');
     $('#list-count').textContent = mz(menge.length, 'Ereignis', 'Ereignisse');
     let h = '', jahr = null;
     menge.forEach(n => {
-      if(jahrText(n) !== jahr) { h += (jahr === null ? '' : '</div></div>') + `<div class="zl-jahr"><h3>${jahrText(n)}</h3><div>`; jahr = jahrText(n); }
-      h += `<button type="button" class="li-item imp${n.imp} g-${n.g.id}${n.szenario ? ' szenario' : ''}" data-id="${n.id}" style="--b:${n.g.i};--d:${[0, 7, 9, 11, 14][n.imp]}px"><span class="li-t">${html(n.name)}</span><span class="li-sub">${html([RNAME[n.r] || n.r, n.p != null ? `rund ${n.p}\u00a0% wahrscheinlich` : n.frage ? wannText(n) : '', anzahlText(n)].filter(Boolean).join(' · '))}</span></button>`;
+      if(jahrText(n) !== jahr) { h += (jahr === null ? '' : '</div></div>') + `<div class="zl-jahr"><h2>${jahrText(n)}</h2><div>`; jahr = jahrText(n); }
+      h += `<button type="button" class="li-item imp${n.imp} g-${n.g.id}${n.szenario ? ' szenario' : ''}" data-id="${n.id}" style="--b:${bahnNr.get(n.g)};--d:${[0, 7, 9, 11, 14][n.imp]}px"><span class="li-t">${html(n.name)}</span><span class="li-sub">${[n.r === z.region ? '' : RNAME[n.r] || n.r, n.p != null ? `rund ${n.p}\u00a0% wahrscheinlich` : n.frage ? wannText(n) : '', anzahlText(n)].filter(Boolean).map(t => `<span>${html(t)}</span>`).join('')}</span></button>`;
     });
     $('#list-body').innerHTML = menge.length ? h + '</div></div>' : '<div class="li-leer">Kein Ereignis passt zu diesen Filtern.<br><button class="knopf" type="button" data-filter-weg>Filter löschen</button></div>';
     zeilen = $$('.li-item').map(el => ({el, n: byId[el.dataset.id], y: 0}));
@@ -1300,10 +1420,11 @@ function zeichneListe(o = {}) {
     messeListe();
     zeichneSchiene();
     // Erster Aufruf: bei den jüngsten Ereignissen beginnen. Nach einem Filter: beim selben Zeitpunkt bleiben.
-    if(z.kStart) rolleZu(zeileVon.get(z.kStart));
+    if(z.kStart) { const r = zeileVon.get(z.kStart), danach = zeilen[zeilen.length - 1].y - r.y; rolleZu(r, klemm(.42, 1 - (kopfMass.b + 70 + danach) / rolle.clientHeight, .8)); }     // folgt kaum noch etwas, steht es weiter unten und die Ursachen sind zu sehen
     else if(erstes || !vorher) { const s = zeilen.findIndex(r => r.n.szenario); rolleAuf(s < 0 ? rolle.scrollHeight : s === 0 ? 0 : zeilen[s].y - rolle.clientHeight * .74); }
     else rolleZu(zeilen.reduce((a, r) => !a || Math.abs(r.n.folge - vorher.folge) < Math.abs(a.n.folge - vorher.folge) ? r : a, null));
-  }
+  } else if(listenKopf !== kopfMass.kw) { messeListe(); zeichneSchiene(); lese = null; }     // Die Kettenwahl schiebt die Zeilen nach unten
+  listenKopf = kopfMass.kw;
   zeilen.forEach(r => { const an = r.n === z.sel || r.n === z.kStart; if(an !== r.an) { r.an = an; r.el.classList.toggle('active', an); if(an) r.el.setAttribute('aria-current', 'true'); else r.el.removeAttribute('aria-current'); } });
   const zu = zeileVon.get(o.zeile || (!klein && z.sel));
   if(zu && (zu.y < rolle.scrollTop + 110 || zu.y > rolle.scrollTop + rolle.clientHeight - 90)) rolleZu(zu);
@@ -1315,7 +1436,7 @@ function messeListe() {
   $('#boegen').setAttribute('height', $('#rolle-inhalt').offsetHeight);
 }
 function rolleAuf(y) { rolle.scrollTop = y; letzteHoehe = rolle.scrollTop; }      // eigenes Rollen blendet die Filterzeile nicht aus
-function rolleZu(r) { if(r) rolleAuf(r.y - rolle.clientHeight * .42); }
+function rolleZu(r, hoehe = .42) { if(r) rolleAuf(r.y - rolle.clientHeight * hoehe); }
 function leseZeile(fest) {                        // fest: diese Zeile, sonst die in Lesehöhe
   let r = fest;
   if(!r) {
@@ -1330,12 +1451,12 @@ function leseZeile(fest) {                        // fest: diese Zeile, sonst di
   lese = n;
   if(!r) { $('#boegen').innerHTML = ''; return; }
   r.el.classList.add('lese');
-  const sch = parseFloat(getComputedStyle($('#rolle-inhalt')).getPropertyValue('--schritt')), x = k => (k.g.i + .5) * sch;
+  const sch = parseFloat(getComputedStyle($('#rolle-inhalt')).getPropertyValue('--schritt')), x = k => (bahnNr.get(k.g) + .5) * sch, mitte = Math.max(4, bahnNr.size) / 2;
   $('#boegen').innerHTML = [...n.rein, ...n.raus].map(l => {
     const a = zeileVon.get(l.s), b = zeileVon.get(l.t);
     if(!a || !b) return '';
     (a === r ? b : a).el.classList.add('nah');
-    const x0 = x(l.s), x1 = x(l.t), h = b.y - a.y, aus = x0 === x1 ? (l.s.g.i < 4 ? 1 : -1) * Math.min(26, 9 + h * .02) : 0;
+    const x0 = x(l.s), x1 = x(l.t), h = b.y - a.y, aus = x0 === x1 ? (bahnNr.get(l.s.g) < mitte ? 1 : -1) * Math.min(26, 9 + h * .02) : 0;
     return `<path class="g-${l.s.g.id}" d="M${x0},${a.y}C${x0 + aus},${a.y + h * (aus ? .2 : .45)} ${x1 + aus},${b.y - h * (aus ? .2 : .45)} ${x1},${b.y}"/>`;
   }).join('');
   const jz = abschnitt(n);
@@ -2423,12 +2544,13 @@ $('#zk-karte').addEventListener('focusout', () => zkBlick());
 // ═══ HILFE, DESIGN, START ═══
 function hilfe(auf) {
   $('#help-overlay').hidden = !auf;
-  ['#kopf', 'main', '#hinweis'].forEach(s => { $(s).inert = auf; });
+  ['#kopf', 'main'].forEach(s => { $(s).inert = auf; });
   if(auf) { $('#help-box').scrollTop = 0; $('#help-title').focus({preventScroll: true}); } else $('#btn-help').focus({preventScroll: true});
+  bewache();
 }
 const KETTEN = {                                  // Einstiege, die eine Kette öffnen: Anfang und Ende; die Jahre im Knopf kommen aus den Daten
   kette: ['9_11', 'trump_2016'], weltkrieg: ['berliner_kongress_1878', 'zweiter_weltkrieg_1939'], herzl: ['herzl_1896', 'hamas_2023'], oel: ['darcy_1901', 'iran_usa_2026'],
-  kongo: ['kongokonferenz_1884', 'kongokriege_1996'], schoenerer: ['schoenerer_1882', 'fpoe_2024'], panik: ['panik_1907', 'finanzkrise_2008'],
+  kongo: ['kongokonferenz_1884', 'kongokriege_1996'], oesterreich: ['gruenderkrach_1873', 'oesterreich_eu_beitritt_1995'], panik: ['panik_1907', 'finanzkrise_2008'],
   klima: ['watt_1769', 'paris_klima'], kolumbus: ['kolumbus_1492', 'obama_2008'], wahhabiten: ['saud_wahhab_1744', '9_11'], glasfaser: ['telekom_boom_1996', 'ki_ausverkauf_2026']
 };
 const STARTS = {
@@ -2445,6 +2567,8 @@ Object.entries(KETTEN).forEach(([k, [a, b]]) => {
   if(!unter.textContent) unter.textContent = `Eine Kette von ${byId[a].yr} bis ${byId[b].yr}`;
   STARTS[k] = () => kette(byId[a], byId[b]);
 });
+$('#help-mehr').textContent = `${$$('[data-start]').length - 6} weitere Einstiege`;
+$('#help-mehr').addEventListener('click', () => { $('.help-starts').classList.add('alle'); $('.help-starts button:nth-child(7)').focus({preventScroll: true}); });
 $$('[data-ab]').forEach(e => e.textContent = Math.min(...knoten.filter(n => n.tags.includes(e.dataset.ab)).map(n => n.yr)));
 $('#help-overlay').addEventListener('click', e => {
   const s = e.target.closest('[data-start]');

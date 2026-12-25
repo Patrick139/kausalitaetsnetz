@@ -106,14 +106,36 @@ async function bildschirm(browser) {
   await s.keyboard.press('Escape'); await s.waitForTimeout(200);
   pruefe('Esc führt zur Übersicht', (await s.frage()) === '' && (await s.evaluate(messen.namen)).ereignisse === AB3, (await s.frage()));
 
-  await s.druck('#btn-path');
-  pruefe('Kette bittet um das erste Ereignis', (await s.textContent('#hinweis')).includes('erste'));
+  await s.druck('#btn-path'); await s.bild('kettenwahl');
+  pruefe('Kette bittet um das erste Ereignis', await s.isVisible('#kettenwahl') && (await s.textContent('.kw-feld.dran')).includes('Erstes Ereignis'), await s.textContent('#kw-felder'));
+  pruefe('die Wahl steht über dem Netz und verdeckt nichts', await s.evaluate(() => document.getElementById('kopf').getBoundingClientRect().bottom <= Math.min(...[...document.querySelectorAll('#bahn-namen button:not([hidden])')].map(e => e.getBoundingClientRect().top)) + 1));
+  await s.druck('#kw-info'); await s.bild('kettenwahl_i');
+  pruefe('Das „i“ klappt die Erklärung auf', await s.isVisible('#kw-hilfe') && await s.getAttribute('#kw-info', 'aria-expanded') === 'true' && await s.locator('#kw-weg-beispiel span').count() >= 3 && !/undefined/.test(await s.textContent('#kw-hilfe')));
+  await s.keyboard.press('Escape');
+  pruefe('Esc schließt die Erklärung, die Wahl bleibt', await s.isHidden('#kw-hilfe') && await s.isVisible('#kettenwahl'));
   await s.knoten('9_11');
   pruefe('nicht verbundene Ereignisse werden blass', await s.locator('.node.fern').count() > 5);
-  await s.knoten('trump_2016'); await s.bild('kette');
+  pruefe('das erste Ereignis steht im ersten Feld, jetzt ist das zweite dran', (await s.textContent('.kw-feld.da')).includes('2001') && (await s.textContent('.kw-feld.dran')).includes('Zweites'), await s.textContent('#kw-felder'));
+  const fern = await s.evaluate(() => document.querySelector('.node.fern').dataset.id); await s.knoten(fern);
+  pruefe('nicht verbunden: Die Seite sagt es und bleibt bei der Wahl', (await s.textContent('#kw-lage')).startsWith('Nicht verbunden') && await s.isVisible('#kettenwahl'), await s.textContent('#kw-lage'));
+  await s.fill('#search-in', titel(fern)); pruefe('die Suche nennt nur Verbundenes', !(await s.locator('.sr').allTextContents()).some(t => t.includes(titel(fern))), await s.locator('.sr').allTextContents()); await s.fill('#search-in', '');
+  await s.druck('.kw-feld.da'); pruefe('volles Feld antippen: anderes Ereignis nehmen', await s.locator('.kw-feld.da').count() === 0 && await s.locator('.node.fern').count() === 0);
+  await s.druck('.kw-feld.dran'); pruefe('leeres Feld führt in die Suche', await s.evaluate(() => document.activeElement.id) === 'search-in'); await s.evaluate(() => document.activeElement.blur());
+  await s.knoten('9_11'); await s.knoten('trump_2016'); await s.bild('kette');
   pruefe('Kette gefunden', (await s.frage()) === '?von=9_11&nach=trump_2016' && await s.locator('.schritte li').count() >= 3, (await s.frage()));
   await s.keyboard.press('ArrowRight'); await s.keyboard.press('ArrowRight'); await s.waitForTimeout(150);
   pruefe('Pfeiltaste geht einen Schritt weiter', (await s.textContent('#schritt-text')).startsWith('Schritt 2'));
+  await s.druck('#kette-neu'); await s.druck('#kw-weg');
+  pruefe('Neue Kette abgebrochen: die alte ist wieder da', (await s.frage()) === '?von=9_11&nach=trump_2016' && await s.isHidden('#kettenwahl'), (await s.frage()));
+  await s.druck('#close-btn');
+  await s.knoten('mauerfall_1989'); await s.druck('#kette-ab');
+  pruefe('Kette ab hier: Das Ereignis ist schon gewählt', (await s.textContent('.kw-feld.da')).includes('1989') && await s.isHidden('#panel'));
+  await s.knoten('gorbatschow_1985'); await s.waitForTimeout(100);
+  pruefe('auch mit der Ursache als zweitem Ereignis', (await s.frage()) === '?von=gorbatschow_1985&nach=mauerfall_1989', (await s.frage()));
+  await s.goBack(); await s.waitForTimeout(200);
+  pruefe('Zurück-Taste führt von der Kette zum Ereignis, bei dem sie begann', (await s.frage()) === '?node=mauerfall_1989', (await s.frage()));
+  await s.druck('#close-btn'); await s.druck('#btn-path'); await s.druck('#kw-info'); await s.druck('#kw-zufall');
+  pruefe('„Überrasch mich“ zeigt eine längere Kette', /^\?von=.+&nach=.+/.test(await s.frage()) && await s.locator('.schritte li').count() >= 5 && await s.isHidden('#kw-hilfe'), (await s.frage()));
   await s.druck('#close-btn');
 
   await s.keyboard.press('/'); await s.keyboard.type('orban'); await s.waitForTimeout(100);
@@ -216,7 +238,7 @@ async function bildschirm(browser) {
   pruefe('jeder Einstieg sagt, was kommt', unter.every(u => u.length > 12 && !/undefined|NaN|Infinity/.test(u)), unter);
   for(const [start, soll] of [['krise', '?node=finanzkrise_2008'], ['kette', '?von=9_11&nach=trump_2016'], ['ukraine', '?imp=alle&thema=ukrainekrieg'], ['ende', '?node=kriegsende_offen'], ['blasen', '?ansicht=blasen'], ['ki', '?node=ki_ende_offen'], ['glasfaser', '?von=telekom_boom_1996&nach=ki_ausverkauf_2026'],
     ['weltkrieg', '?von=berliner_kongress_1878&nach=zweiter_weltkrieg_1939'], ['herzl', '?von=herzl_1896&nach=hamas_2023'], ['oel', '?von=darcy_1901&nach=iran_usa_2026'], ['kongo', '?von=kongokonferenz_1884&nach=kongokriege_1996'],
-    ['schoenerer', '?von=schoenerer_1882&nach=fpoe_2024'], ['panik', '?von=panik_1907&nach=finanzkrise_2008'], ['klima', '?von=watt_1769&nach=paris_klima'], ['kolumbus', '?von=kolumbus_1492&nach=obama_2008'], ['wahhabiten', '?von=saud_wahhab_1744&nach=9_11'], ['zukunft', '?ansicht=zukunft']]) {
+    ['oesterreich', '?von=gruenderkrach_1873&nach=oesterreich_eu_beitritt_1995'], ['panik', '?von=panik_1907&nach=finanzkrise_2008'], ['klima', '?von=watt_1769&nach=paris_klima'], ['kolumbus', '?von=kolumbus_1492&nach=obama_2008'], ['wahhabiten', '?von=saud_wahhab_1744&nach=9_11'], ['zukunft', '?ansicht=zukunft']]) {
     if(await s.isHidden('#help-overlay')) await s.druck('#btn-help');
     await s.druck(`[data-start="${start}"]`); pruefe(`Einstieg ${start}`, (await s.frage()) === soll && await s.isHidden('#help-overlay'), (await s.frage()));
   }
@@ -269,7 +291,7 @@ async function handy(browser) {
   wo = name + ' Handy'; let s = await neu(browser, 'handy');
   await s.auf(''); await s.bild('start');
   pruefe('beginnt mit der Zeitleiste', await s.isVisible('#rolle') && await s.locator('.li-item').count() === AB3);
-  const unten = await s.evaluate(() => [...document.querySelectorAll('.li-item')].filter(e => { const r = e.getBoundingClientRect(); return r.top > 100 && r.bottom < innerHeight - 58; }).map(e => +e.closest('.zl-jahr').querySelector('h3').textContent || 9999));
+  const unten = await s.evaluate(() => [...document.querySelectorAll('.li-item')].filter(e => { const r = e.getBoundingClientRect(); return r.top > 100 && r.bottom < innerHeight - 58; }).map(e => +e.closest('.zl-jahr').querySelector('h2').textContent || 9999));
   pruefe('zuerst sind die jüngsten Ereignisse zu sehen', unten.length >= 5 && Math.min(...unten) >= 2024, unten);
   pruefe('nichts ragt seitlich hinaus', await s.evaluate(messen.quer) <= 0);
   const klein = await s.evaluate(() => [...document.querySelectorAll('#leiste button, .li-item, #filter .knopf, #search-in, #btn-design')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.height < 36 || r.width < 40); }).map(e => e.id || e.className));
@@ -305,17 +327,37 @@ async function handy(browser) {
   await s.knoten('ukraine_2022'); pruefe('Punkt im Netz öffnet das Ereignis', (await s.frage()) === '?node=ukraine_2022' && await s.isVisible('#panel'), (await s.frage()));
   await s.druck('#zurueck'); pruefe('und zurück ins Netz', await s.isVisible('#canvas') && await s.isHidden('#panel'));
 
-  await s.druck('#btn-list'); await s.druck('#btn-path'); await s.druck('.li-item[data-id="ukraine_2022"]');
+  await s.druck('#netz-info'); pruefe('Das „i“ im Netz erklärt Zeilen, Punkte und Linien', await s.isVisible('#netz-hilfe')); await s.druck('#netz-info'); pruefe('und klappt wieder zu', await s.isHidden('#netz-hilfe'));
+
+  await s.druck('#btn-list'); await s.druck('#btn-path'); await s.bild('kettenwahl');
+  const kopf = await s.evaluate(() => { const k = document.getElementById('kopf').getBoundingClientRect(), z = [...document.querySelectorAll('#kettenwahl button, #kettenwahl p')].map(e => e.getBoundingClientRect()).filter(r => r.width); return {rechts: Math.max(...z.map(r => r.right)), breit: innerWidth, unten: k.bottom, zuKlein: [...document.querySelectorAll('#kettenwahl button')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.height < 36 || r.width < 40); }).map(e => e.id || e.className)}; });
+  pruefe('Kettenwahl am Handy: alles im Bild und groß genug für den Finger', kopf.rechts <= kopf.breit && kopf.unten < 260 && !kopf.zuKlein.length, kopf);
+  await s.druck('#kw-info'); await s.bild('kettenwahl_i');
+  pruefe('Erklärung passt zwischen Kopf und Leiste', await s.evaluate(() => { const r = document.getElementById('kw-hilfe').getBoundingClientRect(); return r.bottom <= document.getElementById('leiste').getBoundingClientRect().top + 1 && r.left >= 0 && r.right <= innerWidth; }));
+  if(await s.evaluate(() => !!window.CloseWatcher)) {      // Die Zurück-Geste löst dasselbe aus wie Esc, wenn die Seite die Taste selbst nicht behandelt
+    await s.evaluate(() => addEventListener('keydown', window.halt = e => e.stopImmediatePropagation(), true));
+    await s.keyboard.press('Escape'); await s.waitForTimeout(150); pruefe('Zurück-Geste schließt zuerst die Erklärung', await s.isHidden('#kw-hilfe') && await s.isVisible('#kettenwahl'));
+    await s.keyboard.press('Escape'); await s.waitForTimeout(150); pruefe('und dann die Kettenwahl', await s.isHidden('#kettenwahl') && (await s.frage()) === '');
+    await s.evaluate(() => removeEventListener('keydown', window.halt, true)); await s.druck('#btn-path');
+  } else await s.druck('#kw-info');
+  await s.druck('.li-item[data-id="ukraine_2022"]');
   const rest = await s.locator('.li-item').count();
   pruefe('Kette: nur noch verbundene Ereignisse stehen zur Wahl', rest > 5 && rest < AB3, rest);
-  const zweites = await s.evaluate(() => [...document.querySelectorAll('.li-item:not(.active)')].find(e => { const r = e.getBoundingClientRect(); return r.top > 190 && r.bottom < innerHeight - 80; }).dataset.id);
+  const zweites = await s.evaluate(() => [...document.querySelectorAll('.li-item:not(.active)')].find(e => { const r = e.getBoundingClientRect(); return r.top > document.getElementById('kopf').getBoundingClientRect().bottom + 4 && r.bottom < innerHeight - 80; }).dataset.id);
   await s.druck(`.li-item[data-id="${zweites}"]`); await s.bild('kette');
   pruefe('Kette am Handy', /^\?von=.+&nach=.+/.test((await s.frage())) && await s.locator('.schritte li').count() >= 2, (await s.frage()));
+  pruefe('die Leiste unten zeigt, dass es eine Kette ist', await s.evaluate(() => [...document.querySelectorAll('#leiste [aria-pressed="true"]')].map(e => e.id).join()) === 'btn-path');
   await s.druck('#btn-list'); pruefe('Leiste unten führt zurück zur Zeitleiste', (await s.frage()) === '' && await s.isVisible('#rolle'));
 
   await s.druck('#tag-btn'); await s.bild('filter'); pruefe('Filter öffnet als Blatt am unteren Rand', await s.evaluate(() => { const r = document.getElementById('tag-menu').getBoundingClientRect(); return r.left <= 0 && r.right >= innerWidth && Math.abs(r.bottom - innerHeight) < 2; }));
   await s.druck('#tag-menu [data-tag="terror"]'); pruefe('Filter wirkt auf die Zeitleiste', (await s.frage()) === '?thema=terror' && await s.locator('.li-item').count() < 30, (await s.frage()));
   await s.druck('#btn-reset');
+  await s.setViewportSize({width: 360, height: 672}); await s.auf('?region=oesterreich');         // schmales Handy: Land, Stufe, Thema und Kreuz nebeneinander
+  const chips = await s.evaluate(() => { const f = document.getElementById('filter'); return [f.scrollWidth, f.clientWidth]; }); pruefe('Filterzeile passt auch auf 360 Punkte', chips[0] <= chips[1], chips);
+  await s.auf('?region=oesterreich&imp=2'); await s.bild('land');
+  const land = await s.evaluate(() => { const f = document.getElementById('filter'); return {chips: f.scrollWidth - f.clientWidth, bahnen: document.querySelectorAll('#bahn-striche i').length, text: document.querySelector('.li-sub').textContent, titelLinks: document.querySelector('.li-t').getBoundingClientRect().left}; });
+  pruefe('ein Land: alle Filterknöpfe im Bild, eine Bahn, kein Landesname in jeder Zeile', land.chips <= 0 && land.bahnen === 1 && !land.text.includes('Österreich') && land.titelLinks < 100, land);
+  await s.setViewportSize({width: 384, height: 780}); await s.auf('');
   await s.druck('#btn-blasen'); await s.bild('blasen'); pruefe('Blasen am Handy', await s.locator('.bl-kreis').count() === KURSE && await s.evaluate(() => { const p = document.getElementById('blasen-panel'); return p.scrollWidth - p.clientWidth; }) <= 0);
   await s.druck('#btn-zukunft'); await s.bild('zukunft');
   await s.evaluate(() => document.querySelectorAll('.zk-mehr').forEach(b => b.click()));
@@ -326,11 +368,14 @@ async function handy(browser) {
   await s.druck(`[data-frage="${PROBE.target}"] .zk-aus`); await s.bild('ausgang');
   pruefe('Ausgang am Handy: Frage darüber, Wahrscheinlichkeit im Text', (await s.frage()).startsWith('?node=') && await s.evaluate(messen.ueberstand, 'panel') <= 0 && /rund \d+\s%/.test(await s.textContent('#panel')), (await s.frage()));
   await s.druck('#zurueck'); pruefe('und zurück in die Zukunft', (await s.frage()) === '?ansicht=zukunft' && await s.isVisible('#zukunft-panel'), (await s.frage()));
-  await s.druck('#btn-help'); pruefe('Hilfe am Handy', await s.isVisible('#help-start')); await s.druck('#help-close');
+  await s.druck('#btn-help'); pruefe('Hilfe am Handy: sechs Einstiege, der Rest auf Wunsch', await s.isVisible('#help-start') && await s.locator('[data-start]:visible').count() === 6);
+  await s.druck('#help-mehr'); pruefe('und dann alle', await s.locator('[data-start]:visible').count() === 18 && await s.isHidden('#help-mehr')); await s.druck('#help-close');
   await zu(s);
 
   wo = name + ' Handy quer'; s = await neu(browser, 'quer'); await s.auf(''); await s.bild('start');
   pruefe('mindestens fünf Zeilen im Bild', await s.evaluate(() => [...document.querySelectorAll('.li-item')].filter(e => { const r = e.getBoundingClientRect(); return r.top > 50 && r.bottom < innerHeight + 4; }).length) >= 5);
+  await s.druck('#btn-path'); await s.bild('kettenwahl');
+  pruefe('Kettenwahl im Querformat: eine Zeile, nichts abgeschnitten', await s.evaluate(() => { const r = [...document.querySelectorAll('#kettenwahl button')].map(e => e.getBoundingClientRect()).filter(r => r.width); return document.getElementById('kopf').offsetHeight < 120 && r.length === 4 && r.every(q => q.left >= 66 && q.right <= innerWidth && Math.abs(q.top + q.height / 2 - r[0].top - r[0].height / 2) < 4); }));
   await s.druck('#btn-netz'); await s.waitForTimeout(300); await s.bild('netz'); m = await s.evaluate(messen.namen);
   pruefe('Netz im Querformat: nichts übereinander', !m.ueber.length && m.namen > 6, m);
   await s.setViewportSize({width: 384, height: 780}); await s.waitForTimeout(500);
