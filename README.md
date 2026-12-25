@@ -101,6 +101,8 @@ Führt der Weg über ein Ereignis, das schon im Netz steht, gehört die Begründ
 
 **Wie weit zurück:** bis um 1450, an den Anfang der Neuzeit. Erst danach wachsen die Kontinente zu einem Geschehen zusammen. Weiter zurück würden aus Ursachen bloße Berufungen auf alte Geschichten. Vor 1823 steht nur, was ein späteres Ereignis des Netzes erklärt; einzige Ausnahme ist die Tulpenmanie, die als erste bekannte Spekulation zum Vergleich der Blasen gehört.
 
+**Auswahl:** Kein Land wird über eine einzelne Partei oder Person erzählt. Innenpolitik steht neben Wirtschaft, Gesellschaft, Umwelt und Verträgen, und der Titel nennt, was geschah, nicht wer davon profitierte.
+
 **Texte:** ganze Sätze in der Gegenwartsform, rund 450 bis 850 Zeichen, ohne Vorwissen verständlich. Überall dieselbe Schreibweise: Prozent, Millionen und Jänner ausgeschrieben, deutsche Anführungszeichen, keine Gedankenstriche. Was ein Text über ein anderes Ereignis im Netz sagt, muss zu dessen Text und zur Begründung der Verbindung passen.
 
 **Fakt und Deutung:** `detail` beschreibt zuerst, was geschah (prüfbare Zahlen, Daten, Namen). Wertungen sind erlaubt und beginnen mit „Deutung:“. Angaben einer Kriegspartei stehen nie als Befund im Text, sondern als ihre Angabe („nach ukrainischen Angaben“, „Zahlen des russischen Finanzministeriums“).
@@ -191,12 +193,12 @@ Die Zurück-Taste des Browsers führt zum vorigen Ereignis.
 - **Zeitleiste:** dieselben Ereignisse untereinander — auch mit Tastatur und Vorleseprogramm bedienbar.
 - **Blasen:** alle Spekulationsblasen seit 1720 im Vergleich, entweder nach dem Jahr des Höchststands oder alle vom selben Startpunkt aus: wie tief es ging, wie lange es dauerte, wann das alte Hoch wieder erreicht war. Jede Zeile führt zu den Ereignissen.
 - **Zukunft:** die offenen Fragen der nächsten fünf Jahre nach Termin, mit den möglichen Ausgängen, ihrer Wahrscheinlichkeit, der Begründung und den Vergleichsfällen aus dem Netz. „Angenommen, das passiert“ zeigt, wie ein Ausgang die anderen Fragen verschiebt. Am Ende steht, was sich aus der Geschichte dafür lernen lässt.
-- **Kette:** kürzester Kausalweg zwischen zwei Ereignissen, Schritt für Schritt mit den Pfeiltasten.
+- **Kette:** Was verbindet zwei Ereignisse? Erst das eine, dann das andere wählen (im Netz, in der Zeitleiste oder über die Suche), welches früher war, ist egal. Gezeigt wird der kürzeste Weg von der Ursache zur Folge, Schritt für Schritt mit den Pfeiltasten. Das runde „i“ neben den beiden Feldern erklärt es an einem Beispiel und öffnet auf Wunsch eine zufällige Kette.
 - **Zeitraffer:** das Netz wächst Jahr für Jahr.
 - **Suche:** Taste `/`; Treffer im Titel stehen vor Treffern im Text, Akzente spielen keine Rolle.
 - **Halbkreis-Knopf** oben rechts, auch am Handy: hell oder dunkel. Hell ist die Vorgabe; die Seite merkt sich die Wahl in diesem Browser.
 
-**Am Handy** ist die Zeitleiste der Anfang. Ein Ereignis zeigt darüber seine Ursachen, darunter seine Folgen; die Bögen am Rand verbinden, was zusammengehört. Netz, Blasen, Zukunft und Kette liegen in der Leiste unten. Im Netz verschiebt ein Finger die Zeit, zwei Finger dehnen sie.
+**Am Handy** ist die Zeitleiste der Anfang. Ein Ereignis zeigt darüber seine Ursachen, darunter seine Folgen; die Bögen am Rand verbinden, was zusammengehört. Netz, Blasen, Zukunft und Kette liegen in der Leiste unten. Im Netz verschiebt ein Finger die Zeit, zwei Finger dehnen sie; das runde „i“ darunter sagt, was Zeilen, Punkte und Linien bedeuten. Die Zurück-Geste schließt zuerst, was gerade offen ist: ein Menü, die Hilfe, die Wahl einer Kette.
 
 D3.js liegt in `vendor/` (ISC-Lizenz, siehe `vendor/D3-LICENSE`) und dient nur noch dem Verschieben und Dehnen der Zeitachse; die Lage der Ereignisse berechnet die Seite selbst, bei gleicher Fensterbreite immer gleich. Die Seite lädt nichts von fremden Servern.
 
