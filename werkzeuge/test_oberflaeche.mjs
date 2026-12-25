@@ -334,12 +334,25 @@ async function handy(browser) {
   pruefe('Kettenwahl am Handy: alles im Bild und groß genug für den Finger', kopf.rechts <= kopf.breit && kopf.unten < 260 && !kopf.zuKlein.length, kopf);
   await s.druck('#kw-info'); await s.bild('kettenwahl_i');
   pruefe('Erklärung passt zwischen Kopf und Leiste', await s.evaluate(() => { const r = document.getElementById('kw-hilfe').getBoundingClientRect(); return r.bottom <= document.getElementById('leiste').getBoundingClientRect().top + 1 && r.left >= 0 && r.right <= innerWidth; }));
-  if(await s.evaluate(() => !!window.CloseWatcher)) {      // Die Zurück-Geste löst dasselbe aus wie Esc, wenn die Seite die Taste selbst nicht behandelt
-    await s.evaluate(() => addEventListener('keydown', window.halt = e => e.stopImmediatePropagation(), true));
-    await s.keyboard.press('Escape'); await s.waitForTimeout(150); pruefe('Zurück-Geste schließt zuerst die Erklärung', await s.isHidden('#kw-hilfe') && await s.isVisible('#kettenwahl'));
-    await s.keyboard.press('Escape'); await s.waitForTimeout(150); pruefe('und dann die Kettenwahl', await s.isHidden('#kettenwahl') && (await s.frage()) === '');
-    await s.evaluate(() => removeEventListener('keydown', window.halt, true)); await s.druck('#btn-path');
-  } else await s.druck('#kw-info');
+  // Zurück-Geste: mit CloseWatcher dasselbe wie Esc, wenn die Seite die Taste nicht selbst behandelt; ohne ihn ein Schritt im Verlauf
+  for(const art of await s.evaluate(() => window.CloseWatcher ? ['gemeldet', 'verlauf'] : ['verlauf'])) {
+    if(art === 'verlauf') { await s.auf(''); await s.evaluate(() => { delete window.CloseWatcher; }); await s.druck('#btn-path'); await s.druck('#kw-info'); }
+    else await s.evaluate(() => addEventListener('keydown', window.halt = e => e.stopImmediatePropagation(), true));
+    const geste = async () => { if(art === 'verlauf') await s.goBack(); else await s.keyboard.press('Escape'); await s.waitForTimeout(200); };
+    await geste(); pruefe(`Zurück-Geste (${art}) schließt zuerst die Erklärung`, await s.isHidden('#kw-hilfe') && await s.isVisible('#kettenwahl'));
+    await geste(); pruefe(`dann die Kettenwahl (${art})`, await s.isHidden('#kettenwahl') && (await s.frage()) === '');
+    await s.druck('#region-btn'); await geste(); pruefe(`und ein offenes Menü (${art})`, await s.isHidden('#region-menu') && await s.locator('.li-item').count() > 20);
+    if(art === 'gemeldet') await s.evaluate(() => removeEventListener('keydown', window.halt, true));
+    else {
+      await s.druck('#imp-btn'); await s.druck('#imp-menu [data-imp="4"]'); await s.waitForTimeout(200); const lang = await s.evaluate(() => history.length);
+      await s.druck('.li-item[data-id="mauerfall_1989"]'); await s.goBack(); await s.waitForTimeout(200);
+      pruefe('nach einem Menü bleibt kein überzähliger Schritt im Verlauf', (await s.frage()) === '?imp=4' && await s.isHidden('#panel') && await s.evaluate(() => history.state.stelle) === 0, [await s.frage(), lang, await s.evaluate(() => history.state)]);
+      await s.druck('#btn-path'); await s.druck('.li-item[data-id="mauerfall_1989"]'); await s.druck('.li-item:not(.active)'); await s.goBack(); await s.waitForTimeout(200);
+      pruefe('von der Kette zurück geht es in die Zeitleiste', (await s.frage()) === '?imp=4' && await s.isHidden('#kettenwahl') && await s.evaluate(() => history.state.stelle) === 0, [await s.frage(), await s.evaluate(() => history.state)]);
+      await s.druck('#btn-reset');
+    }
+  }
+  await s.auf(''); await s.druck('#btn-path');
   await s.druck('.li-item[data-id="ukraine_2022"]');
   const rest = await s.locator('.li-item').count();
   pruefe('Kette: nur noch verbundene Ereignisse stehen zur Wahl', rest > 5 && rest < AB3, rest);

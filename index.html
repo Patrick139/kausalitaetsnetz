@@ -923,16 +923,17 @@ function ansichtAdresse() {
 }
 // Ein anderes Ereignis, eine andere Kette, die Blasen: neuer Eintrag im Verlauf, die Zurück-Taste führt dorthin zurück.
 // Filter und Ebenen ersetzen nur den laufenden Eintrag, ebenso das Ergebnis einer Kettenwahl, die bei einem Ereignis begann.
-let stelle = 0, letzteAnsicht = null, letzteFrage = '', stellHer = false, wahlOffen = false;
+let stelle = 0, letzteAnsicht = null, letzteFrage = '', stellHer = false, wahlOffen = false, polster = false, still = false;       // polster, still: siehe bewache()
 const spur = [];                                  // eigener Verlauf, falls der Browser keinen zulässt (eingebettete Seite, lokale Datei)
 const ansichtKennung = () => z.ansicht ? 'a:' + z.ansicht : z.weg ? `k:${z.weg[0].id}>${z.weg[z.weg.length - 1].id}` : z.sel ? 'n:' + z.sel.id : '';
 function schreibeAdresse() {
-  const url = ansichtAdresse(), id = ansichtKennung(), anders = !stellHer && letzteAnsicht !== null && id !== letzteAnsicht, neu = anders && !wahlOffen;
+  const url = ansichtAdresse(), id = ansichtKennung(), anders = !stellHer && letzteAnsicht !== null && id !== letzteAnsicht, neu = anders && !wahlOffen && !polster;
   try {
     if(neu) { history.pushState({stelle: stelle + 1}, '', url); stelle++; }
     else history.replaceState({stelle}, '', url);
   } catch(e) { if(neu) spur.push(letzteFrage); }
   wahlOffen = z.kWahl && (anders || wahlOffen);
+  if(anders) polster = false;                     // der Eintrag gehört jetzt der neuen Ansicht
   letzteAnsicht = id;
   letzteFrage = url.split('?')[1] || '';
 }
@@ -954,7 +955,14 @@ function leseAdresse(frage = location.search) {
 }
 function stelleHer(frage) { stellHer = true; leseAdresse(frage); zeichne(); stellHer = false; }
 function zurueck() { if(stelle > 0) history.back(); else if(spur.length) stelleHer(spur.pop()); else uebersicht(); }
-window.addEventListener('popstate', e => { stelle = e.state && e.state.stelle || 0; stelleHer(); });
+window.addEventListener('popstate', e => {
+  const zu = polster && !still && offenes();
+  stelle = e.state && e.state.stelle || 0;
+  polster = false;
+  if(zu) zu(); else if(!still) return stelleHer();
+  still = false;
+  schreibeAdresse();
+});
 function kopiereLink(btn) {
   const url = ansichtAdresse(), text = btn.innerHTML;
   const fertig = () => { btn.textContent = 'Link kopiert'; setTimeout(() => { btn.innerHTML = text; }, 1800); };
@@ -1059,15 +1067,18 @@ $('#kw-zufall').addEventListener('click', () => { // irgendein historisches Erei
     if(ziele.length) return kette(a, ziele[Math.floor(Math.random() * ziele.length)][0]);
   }
 });
-// Zurück-Geste am Handy: schließt, was gerade offen ist, statt die Seite zu verlassen (Browser ohne CloseWatcher gehen wie bisher zurück)
+// Zurück-Geste am Handy: schließt, was gerade offen ist, statt die Seite zu verlassen. Manche Browser melden die Geste (CloseWatcher).
+// Für die anderen liegt so lange ein Eintrag mehr im Verlauf (polster); wird anders geschlossen, verschwindet er still wieder.
 let waechter = null;
+const offenes = () => !klein ? null : !$('#help-overlay').hidden ? () => hilfe(false) : MENUES.some(([, m]) => !$(m).hidden) ? () => menue(null) : infoOffen() ? () => info(null) : z.kWahl ? ketteAb : null;
 function bewache() {
-  if(waechter) { waechter.onclose = null; waechter.destroy(); waechter = null; }
-  const zu = !klein || !window.CloseWatcher ? null : !$('#help-overlay').hidden ? () => hilfe(false) : MENUES.some(([, m]) => !$(m).hidden) ? () => menue(null)
-    : infoOffen() ? () => info(null) : z.kWahl ? ketteAb : null;
-  if(!zu) return;
-  waechter = new CloseWatcher();
-  waechter.onclose = () => { waechter = null; zu(); };
+  const zu = offenes();
+  if(window.CloseWatcher) {
+    if(waechter) { waechter.onclose = null; waechter.destroy(); waechter = null; }
+    if(zu) { waechter = new CloseWatcher(); waechter.onclose = () => { waechter = null; zu(); }; }
+  } else if(zu && !polster && !(zu === ketteAb && wahlOffen)) {
+    try { history.pushState({stelle: stelle + 1}, '', location.href); stelle++; polster = true; still = false; } catch(e) { /* kein Verlauf, keine Geste */ }
+  } else if(!zu && polster) setTimeout(() => { if(polster && !still && !offenes()) { still = true; history.back(); } });
 }
 
 function zeigeSicht() {
