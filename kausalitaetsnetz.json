@@ -49290,8 +49290,8 @@
       },
       "certainty": "belegt",
       "src": [
-        "https://www.demokratiezentrum.org/wp-content/uploads/2022/10/rathkolb_parl.pdf",
-        "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk1013"
+        "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk1013",
+        "https://de.wikipedia.org/wiki/Waldheim-Aff%C3%A4re"
       ]
     },
     {
@@ -49567,13 +49567,17 @@
       ]
     },
     {
-      "source": "staatsvertrag_1955",
+      "source": "fpoe_2000",
       "target": "wehrdienst_2026",
       "type": "indirekt",
       "why": {
-        "de": "Mit der Neutralität verzichtete Österreich auf Verbündete und verpflichtete sich, sie mit allen Mitteln zu verteidigen, die es hat. Weil es keinem Bündnis angehört, hängt seine Verteidigung bis heute an Wehrpflicht und Miliz."
+        "de": "Schüssels Regierung hatte den Dienst 2006 von acht auf sechs Monate verkürzt und die verpflichtenden Übungen der Miliz ausgesetzt. Seither fehlten dem Heer geübte Reservisten. Der Vorsitzende der Wehrdienstkommission nannte das einen schweren Fehler, und die Reform macht es rückgängig."
       },
-      "certainty": "plausibel"
+      "certainty": "belegt",
+      "src": [
+        "https://orf.at/stories/3388215/",
+        "https://orf.at/stories/3432030/"
+      ]
     }
   ],
   "blasen": [
