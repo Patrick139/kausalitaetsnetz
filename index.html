@@ -6,8 +6,9 @@
 ║                                                                       ║
 ║   Copyright © 2026 Patrick Valda                                      ║
 ║                                                                       ║
-║   Code:  AGPL-3.0     (siehe LICENSE)                                 ║
-║   Daten: CC BY-SA 4.0 (siehe LICENSE-DATA)                            ║
+║   Bis 490ad19769ae: AGPL (Code), CC BY-SA 4.0 (Daten).                ║
+║   Neue eigene Beiträge: siehe LICENSE und LICENSE-DATA.               ║
+║   Für kommerzielle Verwertung neuer Teile Zustimmung einholen.        ║
 ║                                                                       ║
 ║   https://github.com/Patrick139/kausalitaetsnetz                      ║
 ║                                                                       ║
@@ -447,6 +448,8 @@ button.sr:hover, .sr.sr-active { background: var(--blatt-2); }
 #help-box { position: relative; width: min(880px, 100%); max-height: 100%; overflow-y: auto; overscroll-behavior: contain; padding: 26px 30px 28px; background: var(--blatt); border: 1px solid var(--linie-stark); border-radius: 16px; box-shadow: var(--schatten); }
 #help-close { position: sticky; float: right; top: 0; background: var(--blatt); }
 #help-box h2 { font-size: 25px; line-height: 1.25; margin-bottom: 6px; } #help-box h3 { font-size: 16.5px; margin: 24px 0 8px; } #help-box p { max-width: 74ch; color: var(--tinte-2); margin-bottom: 8px; } #help-box p strong { color: var(--tinte); }
+.help-rechte { display: flex; flex-wrap: wrap; align-items: center; gap: 0 16px; font-size: 14px; }
+.help-rechte a { padding: 8px 0; text-underline-offset: 3px; }
 .help-starts { display: grid; grid-template-columns: repeat(auto-fill, minmax(245px, 1fr)); gap: 10px; }
 .help-starts button { position: relative; padding: 12px 14px 12px 18px; border: 1px solid var(--linie-stark); border-radius: 10px; font-weight: 600; line-height: 1.35; overflow: hidden; transition: border-color .15s, background .15s, transform .15s; } .help-starts button::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--c); } .help-starts button:hover { border-color: var(--c); background: var(--blatt-2); transform: translateY(-1px); } .help-starts small { display: block; font-size: 13px; font-weight: 400; color: var(--tinte-3); margin-top: 2px; }
 #help-box dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; font-size: 14.5px; } #help-box dt { font-weight: 600; } #help-box dd { color: var(--tinte-2); }
@@ -682,6 +685,13 @@ document.body.classList.toggle('klein', matchMedia('(max-width: 759px), (max-hei
     <button id="help-close" class="knopf nur-bild" type="button" aria-label="Hilfe schließen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     <h2 id="help-title" tabindex="-1">Geschichte als das, was sie ist: ein Netz von Ursachen und Folgen</h2>
     <p>Klick auf ein Ereignis. Sieh, was dazu geführt hat. Sieh, was es ausgelöst hat. Zieh den Faden durch die Jahrhunderte.</p>
+
+    <p class="help-rechte">
+      <span>© 2026 Patrick Valda. Für die kommerzielle Nutzung seiner neuen Beiträge ist vorab seine Zustimmung nötig.</span>
+      <a href="https://github.com/Patrick139/kausalitaetsnetz#nutzungsrechte" target="_blank" rel="noopener">Nutzungsrechte</a>
+      <a href="https://github.com/Patrick139/kausalitaetsnetz/tree/main" target="_blank" rel="noopener">Quellcode</a>
+      <a href="https://github.com/Patrick139/kausalitaetsnetz/blob/main/vendor/D3-LICENSE" target="_blank" rel="noopener">D3.js (ISC)</a>
+    </p>
 
     <h3>Womit willst du anfangen?</h3>
     <div class="help-starts">

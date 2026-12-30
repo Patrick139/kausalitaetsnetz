@@ -234,6 +234,12 @@ async function bildschirm(browser) {
   wo = name + ' Erstbesuch'; s = await neu(browser, 'pc', {erstbesuch: true});
   await s.auf(''); await s.bild('hilfe');
   pruefe('begrüßt mit Einstiegen', await s.isVisible('#help-overlay') && await s.locator('[data-start]').count() === 18);
+  const hinweis = s.locator('#help-box .help-rechte');
+  pruefe('die Hilfe nennt Urheber und Zustimmung zur kommerziellen Nutzung',
+    await hinweis.isVisible() && /Patrick Valda.*kommerziell.*Zustimmung/.test(await hinweis.innerText()));
+  for(const ziel of ['#nutzungsrechte', '/tree/main', '/blob/main/vendor/D3-LICENSE']) {
+    pruefe('Link in der Hilfe ' + ziel, await hinweis.locator(`a[href="https://github.com/Patrick139/kausalitaetsnetz${ziel}"]`).isVisible());
+  }
   const unter = await s.locator('[data-start] small').allTextContents();
   pruefe('jeder Einstieg sagt, was kommt', unter.every(u => u.length > 12 && !/undefined|NaN|Infinity/.test(u)), unter);
   for(const [start, soll] of [['krise', '?node=finanzkrise_2008'], ['kette', '?von=9_11&nach=trump_2016'], ['ukraine', '?imp=alle&thema=ukrainekrieg'], ['ende', '?node=kriegsende_offen'], ['blasen', '?ansicht=blasen'], ['ki', '?node=ki_ende_offen'], ['glasfaser', '?von=telekom_boom_1996&nach=ki_ausverkauf_2026'],
@@ -382,6 +388,7 @@ async function handy(browser) {
   pruefe('Ausgang am Handy: Frage darüber, Wahrscheinlichkeit im Text', (await s.frage()).startsWith('?node=') && await s.evaluate(messen.ueberstand, 'panel') <= 0 && /rund \d+\s%/.test(await s.textContent('#panel')), (await s.frage()));
   await s.druck('#zurueck'); pruefe('und zurück in die Zukunft', (await s.frage()) === '?ansicht=zukunft' && await s.isVisible('#zukunft-panel'), (await s.frage()));
   await s.druck('#btn-help'); pruefe('Hilfe am Handy: sechs Einstiege, der Rest auf Wunsch', await s.isVisible('#help-start') && await s.locator('[data-start]:visible').count() === 6);
+  pruefe('Hilfe am Handy: Nutzungsrechte ohne seitlichen Überlauf', await s.isVisible('#help-box .help-rechte') && await s.evaluate(messen.ueberstand, 'help-box') <= 0);
   await s.druck('#help-mehr'); pruefe('und dann alle', await s.locator('[data-start]:visible').count() === 18 && await s.isHidden('#help-mehr')); await s.druck('#help-close');
   await zu(s);
 

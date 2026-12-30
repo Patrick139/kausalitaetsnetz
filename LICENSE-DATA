@@ -1,49 +1,43 @@
-The data files in this repository (kausalitaetsnetz.json and any other
-content files describing nodes, links, descriptions, and metadata) are
-licensed under the Creative Commons Attribution-ShareAlike 4.0
-International License (CC BY-SA 4.0).
+Kausalnetz – Nutzungsrechte an Texten und Daten
+Copyright © 2026 Patrick Valda
 
-Copyright (c) 2026 Patrick Valda
+Neue Inhalte
 
-You are free to:
+Für neue eigene Texte, Erläuterungen, Auswahlen und Anordnungen von
+Patrick Valda gilt, soweit sie geschützt und eigenständig lizenzierbar
+sind, Creative Commons Namensnennung – Nicht kommerziell – Share Alike
+4.0 International (CC BY-NC-SA 4.0).
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de
 
-  Share — copy and redistribute the material in any medium or format
-  Adapt — remix, transform, and build upon the material for any purpose,
-          even commercially
+Das betrifft die nach dem unten genannten Stand erstmals eingebrachten
+Beiträge, auch innerhalb von kausalitaetsnetz.json. Bei Ergänzungen
+zu bestehenden Knoten und Verbindungen gilt die neue Lizenz nur für
+den neuen Anteil. Er lässt sich im Versionsvergleich ermitteln.
 
-Under the following terms:
+Du darfst diese Inhalte nach den Bedingungen der Lizenz nichtkommerziell
+teilen und bearbeiten. Nenne bei Weitergabe Patrick Valda, verlinke die
+Quelle und die Lizenz und kennzeichne Änderungen. Für weitergegebene
+Bearbeitungen gilt Share Alike. Maßgeblich ist der verlinkte Lizenztext.
 
-  Attribution — You must give appropriate credit, provide a link to the
-                license, and indicate if changes were made. You may do
-                so in any reasonable manner, but not in any way that
-                suggests the licensor endorses you or your use.
+Für eine kommerzielle Verwertung dieser neuen Inhalte ist vorab eine
+gesonderte ausdrückliche Zustimmung von Patrick Valda erforderlich.
+Die Abgrenzung richtet sich nach Abschnitt 1 der Lizenz. Entscheidend
+ist, ob die Nutzung vorrangig auf einen geschäftlichen Vorteil oder
+eine geldwerte Vergütung gerichtet ist.
 
-  ShareAlike  — If you remix, transform, or build upon the material,
-                you must distribute your contributions under the same
-                license as the original.
+Anfragen an Patrick139 über https://github.com/Patrick139/kausalitaetsnetz/issues
+Bitte die betroffenen Inhalte und die geplante Nutzung angeben.
+Eine Anfrage allein erteilt keine Erlaubnis.
 
-  No additional restrictions — You may not apply legal terms or
-                technological measures that legally restrict others from
-                doing anything the license permits.
+Bisherige Inhalte
 
-Notices:
+Die bereits veröffentlichten Inhalte bis einschließlich
+https://github.com/Patrick139/kausalitaetsnetz/tree/490ad19769ae00b9d196c1b7fb0e44722dfb562c
+bleiben unter CC BY-SA 4.0 nutzbar, auch wenn sie in einer neueren
+Datei enthalten sind. Siehe lizenzen/bestand/LICENSE-DATA und
+https://creativecommons.org/licenses/by-sa/4.0/legalcode.de
 
-  You do not have to comply with the license for elements of the
-  material in the public domain or where your use is permitted by an
-  applicable exception or limitation.
-
-  No warranties are given. The license may not give you all of the
-  permissions necessary for your intended use. For example, other
-  rights such as publicity, privacy, or moral rights may limit how
-  you use the material.
-
-================================================================
-Full legal code:
-https://creativecommons.org/licenses/by-sa/4.0/legalcode
-
-Human-readable summary:
-https://creativecommons.org/licenses/by-sa/4.0/
-================================================================
-
-For the source code in this repository (index.html and all code files),
-see the separate LICENSE file (GNU Affero General Public License v3.0).
+Diese Regelung schränkt weder bereits gewährte Rechte noch gesetzliche
+Ausnahmen ein. Sie erfasst keine bloßen historischen Tatsachen und
+keine gemeinfreien Inhalte. Für fremde Inhalte und verlinkte Quellen
+gelten die jeweiligen Rechte. Für den Programmcode gilt LICENSE.

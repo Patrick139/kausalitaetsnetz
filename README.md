@@ -8,31 +8,28 @@ Interaktive Visualisierung historischer Kausalzusammenhänge — politisch, wirt
 
 ---
 
-## Copyright & Lizenzen
+## Nutzungsrechte
 
-Copyright © 2026 Patrick Valda
+© 2026 Patrick Valda. Du kannst das Kausalnetz weiterhin kostenlos im Browser nutzen.
+**Wer neue Beiträge von Patrick Valda kommerziell verwerten möchte,
+braucht vorher seine ausdrückliche Zustimmung.** Das betrifft beispielsweise
+den Einbau in ein kostenpflichtiges Produkt.
 
-Dieses Projekt ist unter zwei Lizenzen veröffentlicht:
+| Bestandteil | Bisheriger Stand | Neue, eigenständig lizenzierbare Beiträge von Patrick Valda |
+| --- | --- | --- |
+| Programmcode | [GNU AGPL v3 oder später](lizenzen/bestand/LICENSE) | [Nutzung im Browser und privates Lernen](LICENSE). Kommerzielle Verwertung, Weitergabe oder ein eigener öffentlicher Dienst erfordern vorherige schriftliche Zustimmung. |
+| Texte und Daten | [CC BY-SA 4.0](lizenzen/bestand/LICENSE-DATA) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de). Für kommerzielle Verwertung ist eine gesonderte Zustimmung erforderlich. [Geltungsbereich](LICENSE-DATA) |
 
-- **Quellcode** (`index.html` und alle Code-Dateien): [GNU AGPL-3.0](LICENSE)
-- **Daten** (`kausalitaetsnetz.json` und alle Knoten/Verbindungs-Inhalte): [Creative Commons BY-SA 4.0](LICENSE-DATA)
+Die Grenze ist der [letzte Stand vor der Umstellung](https://github.com/Patrick139/kausalitaetsnetz/tree/490ad19769ae00b9d196c1b7fb0e44722dfb562c).
+Der [Versionsvergleich](https://github.com/Patrick139/kausalitaetsnetz/compare/490ad19769ae00b9d196c1b7fb0e44722dfb562c...main)
+zeigt die Änderungen. Auch in einer geänderten Datei behalten die bisherigen Teile ihre Lizenzen.
+Wer deren Bedingungen erfüllt, darf sie weiterhin kommerziell nutzen.
+Bloße Fakten, gesetzliche Nutzungsbefugnisse und die Rechte an fremden Bestandteilen
+wie [D3.js (ISC)](vendor/D3-LICENSE) bleiben unberührt.
 
-### Was das bedeutet
-
-**Du darfst:**
-- Den Code und die Daten frei nutzen, verändern und weiterverbreiten
-- Eigene Forks erstellen
-- Das Tool für eigene Zwecke einsetzen
-
-**Du musst:**
-- Den ursprünglichen Autor nennen (Patrick Valda)
-- Veränderte Versionen unter derselben Lizenz veröffentlichen (Copyleft)
-- Bei Web-Anwendungen den Quellcode der modifizierten Version zugänglich machen (AGPL-Klausel)
-
-**Du darfst NICHT:**
-- Diese Arbeit als deine eigene ausgeben
-- Eine geschlossene (proprietäre) Version vertreiben
-- Die Lizenzbedingungen weglassen oder ändern
+[Erlaubnis anfragen](https://github.com/Patrick139/kausalitaetsnetz/issues/new) bei Patrick139.
+Bitte nenne die Fassung, die betreffenden Teile und den Verwendungszweck.
+Anfragen sind öffentlich. Bitte keine vertraulichen Angaben eintragen.
 
 ---
 
@@ -231,7 +228,12 @@ D3.js liegt in `vendor/` (ISC-Lizenz, siehe `vendor/D3-LICENSE`) und dient nur n
 
 ## Beitragen
 
-Pull Requests willkommen. Alle Beiträge fallen unter die hier verwendeten Lizenzen (AGPL-3.0 für Code, CC BY-SA 4.0 für Daten). Mit dem Einreichen eines PR bestätigst du, dass du die Rechte an deinem Beitrag hast und ihn unter den Projektlizenzen freigibst.
+Hinweise, Korrekturen und Quellen sind willkommen. Bitte vor einem Pull Request
+klären, welche Rechte für den Beitrag gelten. Bei neuem Code oder neuen Inhalten
+die eigenen Änderungen, verwendete Quellen und etwaige Fremdlizenzen angeben.
+Für die Aufnahme fremder Beiträge müssen die nötigen Nutzungsrechte und die
+Vereinbarkeit mit den betroffenen Lizenzen geklärt sein. Das gilt insbesondere
+für Bearbeitungen von AGPL-Code und CC-BY-SA-Inhalten.
 
 ---
 
